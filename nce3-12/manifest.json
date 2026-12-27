@@ -66,7 +66,7 @@
     {
       "idx": 3,
       "text": "Ripe fruit falls from the trees and you never have to work.",
-      "translation": "成熟的果实会从树上掉下来，你根本不需要费任何力气去采摘它们。",
+      "translation": "成熟的果实从树上落下，你根本不必干活。",
       "start_ms": 32320,
       "end_ms": 37140,
       "clip": "clips/sentence-04.flac",
@@ -123,7 +123,7 @@
     {
       "idx": 6,
       "text": "You either starve to death or live like Robinson Crusoe, waiting for a boat which never comes.",
-      "translation": "要么你饿死；要么你像鲁滨逊·克鲁索一样孤独地生活，等待着一艘永远都不会到来的船。",
+      "translation": "要么你饿死；要么你像鲁滨逊·克鲁索一样生活，等待着一艘永远都不会到来的船。",
       "start_ms": 43624,
       "end_ms": 51460,
       "clip": "clips/sentence-07.flac",
@@ -151,7 +151,7 @@
     {
       "idx": 7,
       "text": "Perhaps there is an element of truth in both these pictures, but few of us have had the opportunity to find out.",
-      "translation": "也许这两种设想都包含一定的真相，但很少有人有机会去验证这一点。",
+      "translation": "也许这两种描绘都有几分道理，但我们很少有人有机会去弄清楚。",
       "start_ms": 52144,
       "end_ms": 60048,
       "clip": "clips/sentence-08.flac",
@@ -179,7 +179,7 @@
     {
       "idx": 8,
       "text": "Two men who recently spent five days on a coral island wished they had stayed there longer.",
-      "translation": "两名最近在珊瑚岛上度过了五天时间的男子，希望自己能多待一段时间。",
+      "translation": "两名最近在珊瑚岛上度过了五天的男子，真希望自己当时能多待一段时间。",
       "start_ms": 60560,
       "end_ms": 68180,
       "clip": "clips/sentence-09.flac",
@@ -198,7 +198,7 @@
     {
       "idx": 9,
       "text": "They were taking a badly damaged boat from the Virgin Islands to Miami to have it repaired.",
-      "translation": "他们正将一艘严重损坏的船只从维尔京群岛运往迈阿密进行修理。",
+      "translation": "他们正驾驶一艘严重受损的船从维尔京群岛前往迈阿密修理。",
       "start_ms": 68912,
       "end_ms": 75420,
       "clip": "clips/sentence-10.flac",
@@ -236,7 +236,7 @@
     {
       "idx": 11,
       "text": "They quickly loaded a small rubber dinghy with food, matches, and cans of beer and rowed for a few miles across the Caribbean until they arrived at a tiny coral island.",
-      "translation": "他们迅速将食物、火柴和几罐啤酒装进了一艘小橡皮艇里，然后划船穿越了加勒比海，行驶了几英里，最终抵达了一个小小的珊瑚岛。",
+      "translation": "他们迅速将食物、火柴和几罐啤酒装进了一艘小橡皮艇里，然后划船穿越加勒比海，行驶了几英里，最终抵达了一个小小的珊瑚岛。",
       "start_ms": 79792,
       "end_ms": 92980,
       "clip": "clips/sentence-12.flac",
@@ -292,7 +292,7 @@
     {
       "idx": 13,
       "text": "The men collected rainwater in the rubber dinghy.",
-      "translation": "这两个人用橡皮艇收集雨水。",
+      "translation": "两名男子用橡皮艇收集雨水。",
       "start_ms": 101232,
       "end_ms": 104748,
       "clip": "clips/sentence-14.flac",
@@ -311,7 +311,7 @@
     {
       "idx": 14,
       "text": "As they had brought a spear gun with them, they had plenty to eat.",
-      "translation": "因为他们随身携带了一把鱼叉枪，所以他们有足够的食物吃。",
+      "translation": "因为他们随身带了一支鱼叉枪，所以他们有很多东西吃。",
       "start_ms": 104748,
       "end_ms": 109342,
       "clip": "clips/sentence-15.flac",
@@ -329,14 +329,14 @@
     },
     {
       "idx": 15,
-      "text": "They caught lobster and fish every day, and, as one of them put it 'ate like kings'.",
-      "translation": "他们每天都会捕到龙虾和鱼，用其中一个人的话来说：“我们吃得像国王一样丰盛。”",
+      "text": "They caught lobster and fish every day，and, as one of them put it 'ate like kings'.",
+      "translation": "他们每天捕龙虾和鱼，用他们中一个人的话来说，就是“吃得像国王一样”。",
       "start_ms": 109342,
       "end_ms": 116640,
       "clip": "clips/sentence-16.flac",
       "segments": [
         {
-          "text": "They caught lobster and fish every day, and,",
+          "text": "They caught lobster and fish every day，and,",
           "translation": null,
           "start_ms": 109342,
           "end_ms": 113240,
@@ -358,7 +358,7 @@
     {
       "idx": 16,
       "text": "When a passing tanker rescued them five days later, both men were genuinely sorry that they had to leave.",
-      "translation": "五天后，当一艘路过的油轮救起了他们时，两名男子都真心感到遗憾——因为他们不得不离开那里。",
+      "translation": "五天后，一艘路过的油轮救起了他们，两名男子都真心为不得不离开而感到遗憾。",
       "start_ms": 116912,
       "end_ms": 125140,
       "clip": "clips/sentence-17.flac",

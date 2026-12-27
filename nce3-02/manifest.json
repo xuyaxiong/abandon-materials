@@ -9,7 +9,7 @@
     {
       "idx": 0,
       "text": "Our vicar is always raising money for one cause or another, but he has never managed to get enough money to have the church clock repaired.",
-      "translation": "我们的牧师总是为各种慈善事业筹款，但他始终没能筹集到足够的钱来修理教堂的时钟。",
+      "translation": "我们的牧师总是为这样或那样的事业筹款，但他始终没能筹集到足够的钱来修理教堂的时钟。",
       "start_ms": 16304,
       "end_ms": 25740,
       "clip": "clips/sentence-01.flac",
@@ -37,7 +37,7 @@
     {
       "idx": 1,
       "text": "The big clock which used to strike the hours day and night was damaged many years ago and has been silent ever since.",
-      "translation": "那座曾经日夜报时的大钟在多年前就损坏了，从那以后就一直处于“沉默”状态。",
+      "translation": "那座曾经日夜报时的大钟在多年前就损坏了，从那以后就一直沉默至今。",
       "start_ms": 26160,
       "end_ms": 35580,
       "clip": "clips/sentence-02.flac",
@@ -56,7 +56,7 @@
     {
       "idx": 2,
       "text": "One night, however, our vicar woke up with a start: the clock was striking the hours!",
-      "translation": "然而有一天晚上，牧师突然被惊醒了——时钟竟然又开始报时了！",
+      "translation": "然而有一天晚上，我们的牧师猛然惊醒：时钟竟然又开始报时了！",
       "start_ms": 36100,
       "end_ms": 42880,
       "clip": "clips/sentence-03.flac",
@@ -84,7 +84,7 @@
     {
       "idx": 3,
       "text": "Looking at his watch, he saw that it was one o'clock, but the bell struck thirteen times before it stopped.",
-      "translation": "他看了看手表，发现时间是凌晨一点，但钟声却响了十三下才停止。",
+      "translation": "他看了看手表，发现时间是凌晨一点，但钟却敲了十三下才停下来。",
       "start_ms": 43152,
       "end_ms": 51248,
       "clip": "clips/sentence-04.flac",
@@ -112,7 +112,7 @@
     {
       "idx": 4,
       "text": "Armed with a torch, the vicar went up into the clock tower to see what was going on.",
-      "translation": "牧师拿着火把走上钟楼，想弄清楚发生了什么。",
+      "translation": "牧师拿着一支手电筒走上钟楼，想看看发生了什么事。",
       "start_ms": 51568,
       "end_ms": 57690,
       "clip": "clips/sentence-05.flac",
@@ -140,7 +140,7 @@
     {
       "idx": 5,
       "text": "In the torchlight, he caught sight of a figure whom he immediately recognized as Bill Wilkins, our local grocer.",
-      "translation": "在火把的光芒中，他看到了一个人影，立刻认出那是当地的杂货商比尔·威尔金斯。",
+      "translation": "在手电筒的光照下，他看见一个人影，立刻认出那是我们当地的杂货商比尔·威尔金斯。",
       "start_ms": 57690,
       "end_ms": 65720,
       "clip": "clips/sentence-06.flac",
@@ -177,7 +177,7 @@
     {
       "idx": 6,
       "text": "'Whatever are you doing up here Bill?' asked the vicar in surprise.",
-      "translation": "“比尔，你在这里干什么？”牧师惊讶地问道。",
+      "translation": "“比尔，你到底在这里干什么？”牧师惊讶地问道。",
       "start_ms": 65936,
       "end_ms": 70580,
       "clip": "clips/sentence-07.flac",
@@ -196,7 +196,7 @@
     {
       "idx": 7,
       "text": "'I'm trying to repair the bell,' answered Bill.",
-      "translation": "“我正在尝试修理这个铃铛，”比尔回答道。",
+      "translation": "“我正在设法修这口钟，”比尔回答说。",
       "start_ms": 71088,
       "end_ms": 74600,
       "clip": "clips/sentence-08.flac",
@@ -215,7 +215,7 @@
     {
       "idx": 8,
       "text": "'I've been coming up here night after night for weeks now.",
-      "translation": "“这几周来，我每晚都来到这里。”",
+      "translation": "“几周来，我每晚都到这里来。”",
       "start_ms": 74928,
       "end_ms": 78454,
       "clip": "clips/sentence-09.flac",
@@ -234,7 +234,7 @@
     {
       "idx": 9,
       "text": "You see, I was hoping to give you a surprise.'",
-      "translation": "你看，我本来想给你一个惊喜的。",
+      "translation": "“要知道，我本来是想给你一个惊喜的。”",
       "start_ms": 78454,
       "end_ms": 81360,
       "clip": "clips/sentence-10.flac",
@@ -272,7 +272,7 @@
     {
       "idx": 11,
       "text": "'You've probably woken up everyone in the village as well.",
-      "translation": "你可能也把村子里的所有人都吵醒了。",
+      "translation": "“你大概也把村里所有人都吵醒了。”",
       "start_ms": 85620,
       "end_ms": 89210,
       "clip": "clips/sentence-12.flac",
@@ -291,7 +291,7 @@
     {
       "idx": 12,
       "text": "Still, I'm glad the bell is working again.'",
-      "translation": "不过，我很高兴这个铃铛又能正常使用了。",
+      "translation": "“不过，我很高兴这口钟又能正常工作了。”",
       "start_ms": 89210,
       "end_ms": 92240,
       "clip": "clips/sentence-13.flac",
@@ -309,39 +309,58 @@
     },
     {
       "idx": 13,
-      "text": "'That's the trouble, vicar,' answered Bill. 'It's working all right, but I'm afraid that at one o'clock it will strike thirteen times and there's nothing I can do about it.'",
-      "translation": "“问题就在这里，牧师，”比尔回答说，“这个装置本身运作得挺正常的。”但我担心，到了凌晨一点的时候，钟声会敲响十三下，而我对此无能为力。",
+      "text": "'That's the trouble, vicar,' answered Bill.",
+      "translation": "“问题就在这儿，牧师，”比尔回答说。",
       "start_ms": 92480,
-      "end_ms": 104480,
+      "end_ms": 95480,
       "clip": "clips/sentence-14.flac",
       "segments": [
         {
-          "text": "'That's the trouble, vicar,' answered Bill. 'It's working all right,",
+          "text": "'That's the trouble, vicar,' answered Bill.",
           "translation": null,
           "start_ms": 92480,
+          "end_ms": 95480,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "'It's working all right, but I'm afraid that at one o'clock it will strike thirteen times and there's nothing I can do about it.'",
+      "translation": "“它运转得倒还算正常，但恐怕到一点钟它就会敲十三下，而我对此无能为力。”",
+      "start_ms": 95480,
+      "end_ms": 104480,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "'It's working all right,",
+          "translation": null,
+          "start_ms": 95480,
           "end_ms": 97140,
           "slot_start": 0,
-          "slot_end": 50,
-          "clip": "clips/sentence-14-1.flac"
+          "slot_end": 18,
+          "clip": "clips/sentence-15-1.flac"
         },
         {
           "text": "but I'm afraid that at one o'clock it will strike thirteen times and there's nothing I can do about it.'",
           "translation": null,
           "start_ms": 97712,
           "end_ms": 104480,
-          "slot_start": 50,
-          "slot_end": 130,
-          "clip": "clips/sentence-14-2.flac"
+          "slot_start": 18,
+          "slot_end": 98,
+          "clip": "clips/sentence-15-2.flac"
         }
       ]
     },
     {
-      "idx": 14,
+      "idx": 15,
       "text": "'We'll get used to that, Bill,' said the vicar.",
       "translation": "“我们会慢慢习惯的，比尔，”牧师说道。",
       "start_ms": 104720,
       "end_ms": 107766,
-      "clip": "clips/sentence-15.flac",
+      "clip": "clips/sentence-16.flac",
       "segments": [
         {
           "text": "'We'll get used to that, Bill,' said the vicar.",
@@ -350,17 +369,17 @@
           "end_ms": 107766,
           "slot_start": 0,
           "slot_end": 33,
-          "clip": "clips/sentence-15.flac"
+          "clip": "clips/sentence-16.flac"
         }
       ]
     },
     {
-      "idx": 15,
+      "idx": 16,
       "text": "'Thirteen is not as good as one, but it's better than nothing.",
-      "translation": "十三虽然不如一，但总比没有好。",
+      "translation": "“十三下虽然不如一下，但总比没有好。”",
       "start_ms": 107766,
       "end_ms": 112380,
-      "clip": "clips/sentence-16.flac",
+      "clip": "clips/sentence-17.flac",
       "segments": [
         {
           "text": "'Thirteen is not as good as one, but it's better than nothing.",
@@ -369,17 +388,17 @@
           "end_ms": 112380,
           "slot_start": 0,
           "slot_end": 47,
-          "clip": "clips/sentence-16.flac"
+          "clip": "clips/sentence-17.flac"
         }
       ]
     },
     {
-      "idx": 16,
+      "idx": 17,
       "text": "Now let's go downstairs and have a cup of tea.'",
-      "translation": "现在，我们下楼去喝杯茶吧。",
+      "translation": "“现在，我们下楼去喝杯茶吧。”",
       "start_ms": 112640,
       "end_ms": 116240,
-      "clip": "clips/sentence-17.flac",
+      "clip": "clips/sentence-18.flac",
       "segments": [
         {
           "text": "Now let's go downstairs and have a cup of tea.'",
@@ -388,7 +407,7 @@
           "end_ms": 116240,
           "slot_start": 0,
           "slot_end": 35,
-          "clip": "clips/sentence-17.flac"
+          "clip": "clips/sentence-18.flac"
         }
       ]
     }

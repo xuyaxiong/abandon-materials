@@ -9,7 +9,7 @@
     {
       "idx": 0,
       "text": "After her husband had gone to work, Mrs. Richards sent her children to school and went upstairs to her bedroom.",
-      "translation": "在她丈夫上班后，理查兹夫人送孩子们去了学校，然后上楼去了自己的卧室。",
+      "translation": "丈夫上班后，理查兹夫人把孩子们送到学校，然后上楼回到自己的卧室。",
       "start_ms": 16080,
       "end_ms": 24240,
       "clip": "clips/sentence-01.flac",
@@ -37,7 +37,7 @@
     {
       "idx": 1,
       "text": "She was too excited to do any housework that morning, for in the evening she would be going to a fancy-dress party with her husband.",
-      "translation": "那天早上她兴奋得根本无心做任何家务，因为晚上她要和丈夫一起去参加一个化装舞会。",
+      "translation": "那天早上她兴奋得无心做任何家务，因为晚上她要和丈夫一起去参加一个化装舞会。",
       "start_ms": 24624,
       "end_ms": 34060,
       "clip": "clips/sentence-02.flac",
@@ -65,7 +65,7 @@
     {
       "idx": 2,
       "text": "She intended to dress up as a ghost and as she had made her costume the night before, she was impatient to try it on.",
-      "translation": "她打算打扮成鬼的样子，由于她前一天晚上就已经做好了服装，因此迫不及待地想试穿它了。",
+      "translation": "她打算装扮成一个鬼，由于前一天晚上就做好了服装，她迫不及待地想试穿。",
       "start_ms": 34544,
       "end_ms": 43020,
       "clip": "clips/sentence-03.flac",
@@ -93,7 +93,7 @@
     {
       "idx": 3,
       "text": "Though the costume consisted only of a sheet, it was very effective.",
-      "translation": "虽然这套服装只由一块床单制成，但效果非常好。",
+      "translation": "虽然这套服装只不过是用一条床单做的，但效果非常好。",
       "start_ms": 43888,
       "end_ms": 49060,
       "clip": "clips/sentence-04.flac",
@@ -112,7 +112,7 @@
     {
       "idx": 4,
       "text": "After putting it on, Mrs. Richards went downstairs.",
-      "translation": "穿上它之后，理查兹夫人下楼去了。",
+      "translation": "穿上它之后，理查兹夫人下了楼。",
       "start_ms": 49328,
       "end_ms": 53400,
       "clip": "clips/sentence-05.flac",
@@ -131,7 +131,7 @@
     {
       "idx": 5,
       "text": "She wanted to find out whether it would be comfortable to wear.",
-      "translation": "她想知道穿起来是否舒适。",
+      "translation": "她想看看穿起来是否舒适。",
       "start_ms": 53584,
       "end_ms": 57420,
       "clip": "clips/sentence-06.flac",
@@ -150,7 +150,7 @@
     {
       "idx": 6,
       "text": "Just as Mrs. Richards was entering the dining room, there was a knock on the front door.",
-      "translation": "就在理查兹夫人刚走进餐厅的时候，前门突然传来了敲门声。",
+      "translation": "就在理查兹夫人走进餐厅时，前门响起了敲门声。",
       "start_ms": 57904,
       "end_ms": 64040,
       "clip": "clips/sentence-07.flac",
@@ -178,7 +178,7 @@
     {
       "idx": 7,
       "text": "She knew that it must be the baker.",
-      "translation": "她知道，那一定是面包师。",
+      "translation": "她知道那一定是面包师来了。",
       "start_ms": 64496,
       "end_ms": 67216,
       "clip": "clips/sentence-08.flac",
@@ -197,7 +197,7 @@
     {
       "idx": 8,
       "text": "She had told him to come straight in if ever she failed to open the door and to leave the bread on the kitchen table.",
-      "translation": "她曾告诉他：如果她没能打开门，就直接进来，并把面包放在厨房的桌子上。",
+      "translation": "她曾告诉过他，如果她没能开门，他就直接进来，把面包放在厨房的桌子上。",
       "start_ms": 67216,
       "end_ms": 74000,
       "clip": "clips/sentence-09.flac",
@@ -216,7 +216,7 @@
     {
       "idx": 9,
       "text": "Not wanting to frighten the poor man, Mrs. Richards quickly hid in the small storeroom under the stairs.",
-      "translation": "为了不吓到那个可怜的人，理查兹夫人迅速躲进了楼梯下方的小储藏室里。",
+      "translation": "因为不想吓到那个可怜的人，理查兹夫人迅速躲进了楼梯下面的小储藏室。",
       "start_ms": 74096,
       "end_ms": 81420,
       "clip": "clips/sentence-10.flac",
@@ -244,7 +244,7 @@
     {
       "idx": 10,
       "text": "She heard the front door open and heavy footsteps in the hall.",
-      "translation": "她听到前门被打开的声音，以及大厅里沉重的脚步声。",
+      "translation": "她听到前门打开了，还听到大厅里有沉重的脚步声。",
       "start_ms": 81776,
       "end_ms": 86000,
       "clip": "clips/sentence-11.flac",
@@ -282,7 +282,7 @@
     {
       "idx": 12,
       "text": "Mrs. Richards realized that it must be the man from the Electricity Board who had come to read the metre.",
-      "translation": "理查兹夫人意识到，来读取电表数据的肯定就是电力公司的工作人员。",
+      "translation": "理查兹夫人意识到，那一定是电力公司来抄表的人。",
       "start_ms": 91120,
       "end_ms": 98260,
       "clip": "clips/sentence-13.flac",
@@ -301,7 +301,7 @@
     {
       "idx": 13,
       "text": "She tried to explain the situation, saying 'It's only me', but it was too late.",
-      "translation": "她试图解释当时的情况，说道：“只是我一个人而已……”但为时已晚。",
+      "translation": "她试图解释情况，说“只是我一个人”，但已经太晚了。",
       "start_ms": 98448,
       "end_ms": 106000,
       "clip": "clips/sentence-14.flac",
@@ -320,7 +320,7 @@
     {
       "idx": 14,
       "text": "The man let out a cry and jumped back several paces.",
-      "translation": "那个男人突然大叫一声，然后向后跳了几步。",
+      "translation": "那个男人惊叫一声，向后跳了好几步。",
       "start_ms": 106192,
       "end_ms": 111040,
       "clip": "clips/sentence-15.flac",
@@ -339,7 +339,7 @@
     {
       "idx": 15,
       "text": "When Mrs. Richards walked towards him, he fled, slamming the door behind him.",
-      "translation": "当理查兹夫人朝他走去时，他立刻逃跑了，并砰地关上了身后的门。",
+      "translation": "当理查兹夫人朝他走去时，他逃走了，把身后的门砰地关上。",
       "start_ms": 111504,
       "end_ms": 117520,
       "clip": "clips/sentence-16.flac",

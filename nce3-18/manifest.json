@@ -28,7 +28,7 @@
     {
       "idx": 1,
       "text": "The idea that modern art can only be seen in museums is mistaken.",
-      "translation": "认为现代艺术只能通过博物馆来欣赏，这种观点是错误的。",
+      "translation": "认为现代艺术只能在博物馆里看到，这种观点是错误的。",
       "start_ms": 19248,
       "end_ms": 24820,
       "clip": "clips/sentence-02.flac",
@@ -47,7 +47,7 @@
     {
       "idx": 2,
       "text": "Even people who take no interest in art cannot have failed to notice examples of modern sculpture on display in public places.",
-      "translation": "即使是对艺术毫无兴趣的人，也不可能注意不到公共场所中展示的现代雕塑作品。",
+      "translation": "即使是对艺术毫无兴趣的人，也不可能没有注意到公共场所中展示的现代雕塑作品。",
       "start_ms": 25232,
       "end_ms": 34760,
       "clip": "clips/sentence-03.flac",
@@ -122,27 +122,27 @@
     },
     {
       "idx": 6,
-      "text": "In spite of this, some people--including myself--were surprised by a recent exhibition of modern sculpture.",
-      "translation": "尽管如此，包括我在内的一些人，还是被最近的一场现代雕塑展览所震撼。",
+      "text": "In spite of this, some people -- including myself -- were surprised by a recent exhibition of modern sculpture.",
+      "translation": "尽管如此，包括我在内的一些人还是对最近的一场现代雕塑展览感到惊讶。",
       "start_ms": 49552,
       "end_ms": 57980,
       "clip": "clips/sentence-07.flac",
       "segments": [
         {
-          "text": "In spite of this,",
+          "text": "In spite of this, some people -- including myself --",
           "translation": null,
           "start_ms": 49552,
-          "end_ms": 51050,
+          "end_ms": 53762,
           "slot_start": 0,
-          "slot_end": 13,
+          "slot_end": 38,
           "clip": "clips/sentence-07-1.flac"
         },
         {
-          "text": "some people--including myself--were surprised by a recent exhibition of modern sculpture.",
+          "text": "were surprised by a recent exhibition of modern sculpture.",
           "translation": null,
-          "start_ms": 51050,
+          "start_ms": 53762,
           "end_ms": 57980,
-          "slot_start": 13,
+          "slot_start": 38,
           "slot_end": 87,
           "clip": "clips/sentence-07-2.flac"
         }
@@ -150,10 +150,10 @@
     },
     {
       "idx": 7,
-      "text": "The first thing I saw when I entered the art gallery was a notice which said: 'Do not touch the exhibits. Some of them are dangerous!'",
-      "translation": "当我走进艺术画廊时，首先看到的是一张告示，上面写着：“请勿触摸展品，其中一些具有危险性！”",
+      "text": "The first thing I saw when I entered the art gallery was a notice which said: 'Do not touch the exhibits.",
+      "translation": "我走进艺术画廊时，首先看到的是一张告示，上面写着：“请勿触摸展品。",
       "start_ms": 58416,
-      "end_ms": 68380,
+      "end_ms": 66188,
       "clip": "clips/sentence-08.flac",
       "segments": [
         {
@@ -166,23 +166,42 @@
           "clip": "clips/sentence-08-1.flac"
         },
         {
-          "text": "'Do not touch the exhibits. Some of them are dangerous!'",
+          "text": "'Do not touch the exhibits.",
           "translation": null,
           "start_ms": 63980,
-          "end_ms": 68380,
+          "end_ms": 66188,
           "slot_start": 61,
-          "slot_end": 104,
+          "slot_end": 82,
           "clip": "clips/sentence-08-2.flac"
         }
       ]
     },
     {
       "idx": 8,
+      "text": "Some of them are dangerous!'",
+      "translation": "其中一些具有危险性！”",
+      "start_ms": 66188,
+      "end_ms": 68380,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Some of them are dangerous!'",
+          "translation": null,
+          "start_ms": 66188,
+          "end_ms": 68380,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
       "text": "The objects on display were pieces of moving sculpture.",
       "translation": "展出的作品都是可以移动的雕塑。",
       "start_ms": 69104,
       "end_ms": 73280,
-      "clip": "clips/sentence-09.flac",
+      "clip": "clips/sentence-10.flac",
       "segments": [
         {
           "text": "The objects on display were pieces of moving sculpture.",
@@ -191,17 +210,17 @@
           "end_ms": 73280,
           "slot_start": 0,
           "slot_end": 46,
-          "clip": "clips/sentence-09.flac"
+          "clip": "clips/sentence-10.flac"
         }
       ]
     },
     {
-      "idx": 9,
+      "idx": 10,
       "text": "Oddly shaped forms that are suspended from the ceiling and move in response to a gust of wind are quite familiar to everybody.",
       "translation": "那些形状奇特、悬挂在天花板上的物体，会随着一阵风吹动而移动——这种景象对每个人来说都十分熟悉。",
       "start_ms": 73808,
       "end_ms": 83440,
-      "clip": "clips/sentence-10.flac",
+      "clip": "clips/sentence-11.flac",
       "segments": [
         {
           "text": "Oddly shaped forms that are suspended from the ceiling and move in response to a gust of wind are quite familiar to everybody.",
@@ -210,17 +229,17 @@
           "end_ms": 83440,
           "slot_start": 0,
           "slot_end": 103,
-          "clip": "clips/sentence-10.flac"
+          "clip": "clips/sentence-11.flac"
         }
       ]
     },
     {
-      "idx": 10,
+      "idx": 11,
       "text": "These objects, however, were different.",
       "translation": "然而，这些物体有所不同。",
       "start_ms": 83664,
       "end_ms": 87320,
-      "clip": "clips/sentence-11.flac",
+      "clip": "clips/sentence-12.flac",
       "segments": [
         {
           "text": "These objects, however, were different.",
@@ -229,17 +248,17 @@
           "end_ms": 87320,
           "slot_start": 0,
           "slot_end": 32,
-          "clip": "clips/sentence-11.flac"
+          "clip": "clips/sentence-12.flac"
         }
       ]
     },
     {
-      "idx": 11,
+      "idx": 12,
       "text": "Lined up against the wall, there were long thin wires attached to metal spheres.",
-      "translation": "它们被排成一列，靠在墙上；每根细长的金属丝都连接着一个金属球。",
+      "translation": "靠墙排列着一些细长的金属丝，每根金属丝都连接着一个金属球。",
       "start_ms": 87640,
       "end_ms": 93560,
-      "clip": "clips/sentence-12.flac",
+      "clip": "clips/sentence-13.flac",
       "segments": [
         {
           "text": "Lined up against the wall, there were long thin wires attached to metal spheres.",
@@ -248,17 +267,17 @@
           "end_ms": 93560,
           "slot_start": 0,
           "slot_end": 65,
-          "clip": "clips/sentence-12.flac"
+          "clip": "clips/sentence-13.flac"
         }
       ]
     },
     {
-      "idx": 12,
+      "idx": 13,
       "text": "The spheres had been magnetized and attracted or repelled each other all the time.",
       "translation": "这些球体被磁化了，因此它们会不断地相互吸引或相互排斥。",
       "start_ms": 93840,
       "end_ms": 100500,
-      "clip": "clips/sentence-13.flac",
+      "clip": "clips/sentence-14.flac",
       "segments": [
         {
           "text": "The spheres had been magnetized and attracted or repelled each other all the time.",
@@ -267,17 +286,17 @@
           "end_ms": 100500,
           "slot_start": 0,
           "slot_end": 68,
-          "clip": "clips/sentence-13.flac"
+          "clip": "clips/sentence-14.flac"
         }
       ]
     },
     {
-      "idx": 13,
+      "idx": 14,
       "text": "In the centre of the hall, there were a number of tall structures which contained coloured lights.",
-      "translation": "在大厅的中央，有许多高大的结构物，里面装有彩色的灯光。",
+      "translation": "大厅中央有许多高大的结构，里面装有彩色的灯。",
       "start_ms": 100656,
       "end_ms": 107180,
-      "clip": "clips/sentence-14.flac",
+      "clip": "clips/sentence-15.flac",
       "segments": [
         {
           "text": "In the centre of the hall,",
@@ -286,7 +305,7 @@
           "end_ms": 102658,
           "slot_start": 0,
           "slot_end": 20,
-          "clip": "clips/sentence-14-1.flac"
+          "clip": "clips/sentence-15-1.flac"
         },
         {
           "text": "there were a number of tall structures which contained coloured lights.",
@@ -295,17 +314,17 @@
           "end_ms": 107180,
           "slot_start": 20,
           "slot_end": 80,
-          "clip": "clips/sentence-14-2.flac"
+          "clip": "clips/sentence-15-2.flac"
         }
       ]
     },
     {
-      "idx": 14,
+      "idx": 15,
       "text": "These lights flickered continuously like traffic lights which have gone mad.",
       "translation": "这些灯光不停地闪烁，就像那些失控的交通信号灯一样。",
       "start_ms": 107380,
       "end_ms": 113100,
-      "clip": "clips/sentence-15.flac",
+      "clip": "clips/sentence-16.flac",
       "segments": [
         {
           "text": "These lights flickered continuously like traffic lights which have gone mad.",
@@ -314,17 +333,17 @@
           "end_ms": 113100,
           "slot_start": 0,
           "slot_end": 65,
-          "clip": "clips/sentence-15.flac"
+          "clip": "clips/sentence-16.flac"
         }
       ]
     },
     {
-      "idx": 15,
+      "idx": 16,
       "text": "Sparks were emitted from small black boxes and red lamps flashed on and off angrily.",
-      "translation": "从小巧的黑色盒子中迸发出火花；红色的灯则愤怒地闪烁着，忽明忽暗。",
+      "translation": "小黑盒子里迸发出火花，红灯愤怒地忽亮忽灭。",
       "start_ms": 114120,
       "end_ms": 120640,
-      "clip": "clips/sentence-16.flac",
+      "clip": "clips/sentence-17.flac",
       "segments": [
         {
           "text": "Sparks were emitted from small black boxes and red lamps flashed on and off angrily.",
@@ -333,17 +352,17 @@
           "end_ms": 120640,
           "slot_start": 0,
           "slot_end": 69,
-          "clip": "clips/sentence-16.flac"
+          "clip": "clips/sentence-17.flac"
         }
       ]
     },
     {
-      "idx": 16,
+      "idx": 17,
       "text": "It was rather like an exhibition of prehistoric electronic equipment.",
       "translation": "这有点像一场展示史前电子设备的展览。",
       "start_ms": 120880,
       "end_ms": 126000,
-      "clip": "clips/sentence-17.flac",
+      "clip": "clips/sentence-18.flac",
       "segments": [
         {
           "text": "It was rather like an exhibition of prehistoric electronic equipment.",
@@ -352,17 +371,17 @@
           "end_ms": 126000,
           "slot_start": 0,
           "slot_end": 59,
-          "clip": "clips/sentence-17.flac"
+          "clip": "clips/sentence-18.flac"
         }
       ]
     },
     {
-      "idx": 17,
+      "idx": 18,
       "text": "These peculiar forms not only seemed designed to shock people emotionally, but to give them electric shocks as well!",
-      "translation": "这些奇特的形态似乎不仅是为了在情感上震撼人们，而且也是为了给人电击而设计的！",
+      "translation": "这些奇特的造型似乎不仅旨在从情感上震撼人们，而且还要给人电击！",
       "start_ms": 126576,
       "end_ms": 135660,
-      "clip": "clips/sentence-18.flac",
+      "clip": "clips/sentence-19.flac",
       "segments": [
         {
           "text": "These peculiar forms not only seemed designed to shock people emotionally,",
@@ -371,7 +390,7 @@
           "end_ms": 132260,
           "slot_start": 0,
           "slot_end": 63,
-          "clip": "clips/sentence-18-1.flac"
+          "clip": "clips/sentence-19-1.flac"
         },
         {
           "text": "but to give them electric shocks as well!",
@@ -380,7 +399,7 @@
           "end_ms": 135660,
           "slot_start": 63,
           "slot_end": 96,
-          "clip": "clips/sentence-18-2.flac"
+          "clip": "clips/sentence-19-2.flac"
         }
       ]
     }

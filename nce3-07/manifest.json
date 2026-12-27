@@ -47,7 +47,7 @@
     {
       "idx": 2,
       "text": "When you rescued your trousers, did you find the note was whiter than white?",
-      "translation": "当你把裤子取出来时，发现那张钞票已经变得雪白一片了吗？",
+      "translation": "当你把裤子取出来时，有没有发现那张钞票已经白得不能再白了？",
       "start_ms": 23024,
       "end_ms": 28300,
       "clip": "clips/sentence-03.flac",
@@ -66,7 +66,7 @@
     {
       "idx": 3,
       "text": "People who live in Britain needn't despair when they make mistakes like this (and a lot of people do)!",
-      "translation": "生活在英国的人们遇到这种错误时不必绝望（其实很多人都遇到过这种情况！）",
+      "translation": "生活在英国的人们犯这种错误时不必绝望（很多人都犯过这种错误）！",
       "start_ms": 28784,
       "end_ms": 36020,
       "clip": "clips/sentence-04.flac",
@@ -85,7 +85,7 @@
     {
       "idx": 4,
       "text": "Fortunately for them, the Bank of England has a team called Mutilated Ladies which deals with claims from people who fed their money to a machine or to their dog.",
-      "translation": "幸运的是，英格兰银行有一个专门处理此类问题的部门，名为“Mutilated Ladies”（意为“被损坏的钞票处理小组”）。这个部门负责处理那些把钱喂给机器或喂给自己的狗的人提出的索赔。",
+      "translation": "幸运的是，英格兰银行有一个名为“被损坏的钞票”处理小组的团队，专门处理那些把钱塞进机器或喂给狗的人提出的索赔。",
       "start_ms": 36300,
       "end_ms": 47960,
       "clip": "clips/sentence-05.flac",
@@ -113,7 +113,7 @@
     {
       "idx": 5,
       "text": "Dogs, it seems, love to chew up money!",
-      "translation": "看来，狗确实很喜欢咬钱啊！",
+      "translation": "看来，狗确实很喜欢把钱嚼烂！",
       "start_ms": 48740,
       "end_ms": 52000,
       "clip": "clips/sentence-06.flac",
@@ -150,14 +150,14 @@
     },
     {
       "idx": 7,
-      "text": "John had a very good day and put his wallet containing £3,000 into the microwave oven for safekeeping.",
-      "translation": "那天约翰过得很愉快，为了安全起见，他把装有3,000英镑的钱包放进了微波炉里“保管”。",
+      "text": "John had a very good day and put his wallet containing $3,000 into the microwave oven for safekeeping.",
+      "translation": "约翰那天生意很好，为了安全起见，他把装有3000美元的钱包放进了微波炉里。",
       "start_ms": 60760,
       "end_ms": 69140,
       "clip": "clips/sentence-08.flac",
       "segments": [
         {
-          "text": "John had a very good day and put his wallet containing £3,000 into the microwave oven for safekeeping.",
+          "text": "John had a very good day and put his wallet containing $3,000 into the microwave oven for safekeeping.",
           "translation": null,
           "start_ms": 60760,
           "end_ms": 69140,
@@ -189,7 +189,7 @@
     {
       "idx": 9,
       "text": "When they got home, Jane cooked their dinner in the microwave oven and without realizing it, cooked her fiancé's wallet as well.",
-      "translation": "当他们回到家后，简用微波炉为他们准备了晚餐；不知不觉中，她也把未婚夫的钱包给“煮”坏了（即钱包被微波炉的高温损坏了）。",
+      "translation": "他们回到家后，简用微波炉做晚饭，不知不觉中把未婚夫的钱包也一起“煮”了。",
       "start_ms": 72434,
       "end_ms": 82416,
       "clip": "clips/sentence-10.flac",
@@ -226,7 +226,7 @@
     {
       "idx": 10,
       "text": "Imagine their dismay when they found a beautifully-cooked wallet and notes turned to ash!",
-      "translation": "想象一下，当他们发现钱包被烤得恰到好处、钞票却化为灰烬时，他们有多沮丧吧！",
+      "translation": "想象一下，当他们发现钱包被烤得“恰到好处”、钞票却已化为灰烬时，该有多么惊愕！",
       "start_ms": 82980,
       "end_ms": 90020,
       "clip": "clips/sentence-11.flac",
@@ -245,7 +245,7 @@
     {
       "idx": 11,
       "text": "John went to see his bank manager who sent the remains of wallet and the money to the special department of the Bank of England in Newcastle: the Mutilated Ladies!",
-      "translation": "约翰去见了他的银行经理，银行经理把钱包的残骸和里面的钱送交给位于纽卡斯尔的英格兰银行特别部门——“被损坏的钞票处理小组”！",
+      "translation": "约翰去见了银行经理，经理把钱包和钱的残骸送到了纽卡斯尔的英格兰银行特别部门——“被损坏的钞票”处理小组！",
       "start_ms": 90880,
       "end_ms": 102040,
       "clip": "clips/sentence-12.flac",
@@ -273,7 +273,7 @@
     {
       "idx": 12,
       "text": "They examined the remains and John got all his money back.",
-      "translation": "他们检查了那些残骸，约翰也因此拿回了他所有的钱。",
+      "translation": "他们检查了残骸，约翰拿回了全部的钱。",
       "start_ms": 102480,
       "end_ms": 107460,
       "clip": "clips/sentence-13.flac",
@@ -292,7 +292,7 @@
     {
       "idx": 13,
       "text": "'So long as there's something to identify, we will give people their money back,' said a spokeswoman for the Bank.",
-      "translation": "“只要能够识别出相关对象或信息，我们就会把钱退还给客户，”该银行的一位女发言人说道。",
+      "translation": "“只要还有可供辨认的东西，我们就会把钱还给人们，”该银行的一位女发言人说道。",
       "start_ms": 107984,
       "end_ms": 116260,
       "clip": "clips/sentence-14.flac",
@@ -319,19 +319,19 @@
     },
     {
       "idx": 14,
-      "text": "'Last year, we paid £1.5 million on 21,000 claims.'",
-      "translation": "去年，我们为21,000起索赔支付了150万英镑。",
+      "text": "'Last year, we paid £1.5m on 21,000 claims.'",
+      "translation": "“去年，我们为21000起索赔支付了150万英镑。”",
       "start_ms": 116320,
       "end_ms": 123640,
       "clip": "clips/sentence-15.flac",
       "segments": [
         {
-          "text": "'Last year, we paid £1.5 million on 21,000 claims.'",
+          "text": "'Last year, we paid £1.5m on 21,000 claims.'",
           "translation": null,
           "start_ms": 116320,
           "end_ms": 123640,
           "slot_start": 0,
-          "slot_end": 36,
+          "slot_end": 30,
           "clip": "clips/sentence-15.flac"
         }
       ]

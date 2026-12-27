@@ -9,7 +9,7 @@
     {
       "idx": 0,
       "text": "The Great St. Bernard Pass connects Switzerland to Italy.",
-      "translation": "大圣伯纳德山口（Great St. Bernard Pass）将瑞士与意大利连接起来。",
+      "translation": "大圣伯纳德山口将瑞士与意大利连接起来。",
       "start_ms": 14672,
       "end_ms": 20100,
       "clip": "clips/sentence-01.flac",
@@ -28,7 +28,7 @@
     {
       "idx": 1,
       "text": "At 2,473 metres, it is the highest mountain pass in Europe.",
-      "translation": "海拔2,473米，它是欧洲最高的山口。",
+      "translation": "它海拔2,473米，是欧洲最高的山口。",
       "start_ms": 20208,
       "end_ms": 27540,
       "clip": "clips/sentence-02.flac",
@@ -46,14 +46,14 @@
     },
     {
       "idx": 2,
-      "text": "The famous monastery of St. Bernard, which was founded in the eleventh century, lies about a mile away.",
-      "translation": "著名的圣伯纳德修道院这座修道院建于十一世纪，距山口大约一英里远。",
+      "text": "The famous monastery of St.Bernard, which was founded in the eleventh century, lies about a mile away.",
+      "translation": "著名的圣伯纳德修道院始建于十一世纪，距离山口大约一英里。",
       "start_ms": 27856,
       "end_ms": 36440,
       "clip": "clips/sentence-03.flac",
       "segments": [
         {
-          "text": "The famous monastery of St. Bernard, which was founded in the eleventh century,",
+          "text": "The famous monastery of St.Bernard, which was founded in the eleventh century,",
           "translation": null,
           "start_ms": 27856,
           "end_ms": 34000,
@@ -74,8 +74,8 @@
     },
     {
       "idx": 3,
-      "text": "For hundreds of years, St. Bernard dogs have saved the lives of travellers crossing the dangerous Pass.",
-      "translation": "几个世纪以来，圣伯纳德犬一直拯救着那些穿越危险山口的旅行者的生命。",
+      "text": "For hundreds of years, St.Bernard dogs have saved the lives of travellers crossing the dangerous Pass.",
+      "translation": "数百年来，圣伯纳德犬一直拯救着那些穿越危险山口的旅行者的生命。",
       "start_ms": 36660,
       "end_ms": 43980,
       "clip": "clips/sentence-04.flac",
@@ -90,7 +90,7 @@
           "clip": "clips/sentence-04-1.flac"
         },
         {
-          "text": "St. Bernard dogs have saved the lives of travellers crossing the dangerous Pass.",
+          "text": "St.Bernard dogs have saved the lives of travellers crossing the dangerous Pass.",
           "translation": null,
           "start_ms": 38560,
           "end_ms": 43980,
@@ -103,7 +103,7 @@
     {
       "idx": 4,
       "text": "These friendly dogs, which were first brought from Asia, were used as watchdogs even in Roman times.",
-      "translation": "这些友好的狗狗最初是从亚洲引进的。即使在罗马时代，这些狗也被用作看门犬。",
+      "translation": "这些友好的狗最初是从亚洲引进的，甚至在罗马时代就被用作看门犬。",
       "start_ms": 44360,
       "end_ms": 52680,
       "clip": "clips/sentence-05.flac",
@@ -131,7 +131,7 @@
     {
       "idx": 5,
       "text": "Now that a tunnel has been built through the mountains, the Pass is less dangerous, but each year, the dogs are still sent out into the snow whenever a traveller is in difficulty.",
-      "translation": "既然已经修建了一条穿过山脉的隧道，这个山口就不那么危险了，但是每年，每当有旅行者遇到困难时，那些狗仍然会被派往雪地里去救援他们。",
+      "translation": "如今，一条穿过山脉的隧道已经建成，这个山口不那么危险了；但每年只要有旅行者遇到困难，这些狗仍然会被派到雪地里去。",
       "start_ms": 53040,
       "end_ms": 66000,
       "clip": "clips/sentence-06.flac",
@@ -168,7 +168,7 @@
     {
       "idx": 6,
       "text": "Despite the new tunnel, there are still a few people who rashly attempt to cross the Pass on foot.",
-      "translation": "尽管有了这条新隧道，仍然有一些人贸然尝试徒步穿越这个山口。",
+      "translation": "尽管有了新隧道，仍然有一些人贸然尝试徒步穿越山口。",
       "start_ms": 66000,
       "end_ms": 73340,
       "clip": "clips/sentence-07.flac",
@@ -196,7 +196,7 @@
     {
       "idx": 7,
       "text": "During the summer months, the monastery is very busy, for it is visited by thousands of people who cross the Pass in cars.",
-      "translation": "在夏季，这座修道院非常繁忙。因为这里有成千上万的人开车穿过山口前来参观。",
+      "translation": "在夏季的几个月里，修道院非常繁忙，因为成千上万的人开车穿过山口前来参观。",
       "start_ms": 74380,
       "end_ms": 83580,
       "clip": "clips/sentence-08.flac",
@@ -224,7 +224,7 @@
     {
       "idx": 8,
       "text": "As there are so many people about, the dogs have to be kept in a special enclosure.",
-      "translation": "由于周围有很多人，这些狗必须被关在一个特殊的围栏里。",
+      "translation": "由于周围有那么多人，这些狗不得不被关在一个专门的围栏里。",
       "start_ms": 83664,
       "end_ms": 89720,
       "clip": "clips/sentence-09.flac",
@@ -252,7 +252,7 @@
     {
       "idx": 9,
       "text": "In winter, however, life at the monastery is quite different.",
-      "translation": "然而，在冬天，修道院的生活却大不相同了。",
+      "translation": "然而，到了冬天，修道院的生活就大不相同了。",
       "start_ms": 89936,
       "end_ms": 95040,
       "clip": "clips/sentence-10.flac",
@@ -270,19 +270,19 @@
     },
     {
       "idx": 10,
-      "text": "The temperature drops to -30 degrees, and very few people attempt to cross the Pass.",
-      "translation": "气温降到了零下30度。而且，很少有人试图穿越这个山口。",
+      "text": "The temperature drops to -30 and very few people attempt to cross the Pass.",
+      "translation": "气温降到零下30度，很少有人试图穿越山口。",
       "start_ms": 95408,
       "end_ms": 102320,
       "clip": "clips/sentence-11.flac",
       "segments": [
         {
-          "text": "The temperature drops to -30 degrees, and very few people attempt to cross the Pass.",
+          "text": "The temperature drops to -30 and very few people attempt to cross the Pass.",
           "translation": null,
           "start_ms": 95408,
           "end_ms": 102320,
           "slot_start": 0,
-          "slot_end": 67,
+          "slot_end": 60,
           "clip": "clips/sentence-11.flac"
         }
       ]
@@ -290,7 +290,7 @@
     {
       "idx": 11,
       "text": "The monks prefer winter to summer for they have more privacy.",
-      "translation": "僧侣们更喜欢冬天而不是夏天，因为冬天他们有更多的隐私。",
+      "translation": "修道士们更喜欢冬天而不是夏天，因为他们在冬天有更多的清静。",
       "start_ms": 102416,
       "end_ms": 106880,
       "clip": "clips/sentence-12.flac",
@@ -309,7 +309,7 @@
     {
       "idx": 12,
       "text": "The dogs have greater freedom, too, for they are allowed to wander outside their enclosure.",
-      "translation": "这些狗也拥有更大的自由。因为它们被允许在围栏外自由活动。",
+      "translation": "这些狗也拥有更大的自由，因为它们可以在围栏外自由走动。",
       "start_ms": 107120,
       "end_ms": 113300,
       "clip": "clips/sentence-13.flac",
@@ -328,7 +328,7 @@
     {
       "idx": 13,
       "text": "The only regular visitors to the monastery in winter are parties of skiers who go there at Christmas and Easter.",
-      "translation": "冬天里，唯一经常造访这座修道院的人是一群滑雪者——他们会在圣诞节和复活节期间来到这里。",
+      "translation": "冬天里，修道院唯一的常客是一批批滑雪者，他们在圣诞节和复活节期间来到这里。",
       "start_ms": 113584,
       "end_ms": 121840,
       "clip": "clips/sentence-14.flac",
@@ -346,8 +346,8 @@
     },
     {
       "idx": 14,
-      "text": "These young people, who love the peace of the mountains, always receive a warm welcome at St. Bernard's monastery.",
-      "translation": "这些年轻人，他们热爱山间的宁静，在圣伯纳德修道院总是受到热情的欢迎。",
+      "text": "These young people, who love the peace of the mountains, always receive a warm welcome at St.Bernard's monastery.",
+      "translation": "这些热爱山间宁静的年轻人，在圣伯纳德修道院总是受到热情的欢迎。",
       "start_ms": 122000,
       "end_ms": 131120,
       "clip": "clips/sentence-15.flac",
@@ -362,7 +362,7 @@
           "clip": "clips/sentence-15-1.flac"
         },
         {
-          "text": "always receive a warm welcome at St. Bernard's monastery.",
+          "text": "always receive a warm welcome at St.Bernard's monastery.",
           "translation": null,
           "start_ms": 126030,
           "end_ms": 131120,

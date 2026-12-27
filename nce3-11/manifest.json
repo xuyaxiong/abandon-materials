@@ -37,7 +37,7 @@
     {
       "idx": 1,
       "text": "Even really honest people are often made to feel guilty.",
-      "translation": "即使是那些非常诚实的人，也常常会因此感到内疚。",
+      "translation": "即使是真正诚实的人，也常常会被弄得感到内疚。",
       "start_ms": 22640,
       "end_ms": 27080,
       "clip": "clips/sentence-02.flac",
@@ -56,7 +56,7 @@
     {
       "idx": 2,
       "text": "The hardened professional smuggler, on the other hand, is never troubled by such feelings, even if he has five hundred gold watches hidden in his suitcase.",
-      "translation": "而那些老练的走私者则完全不会受到这种情绪的困扰——即使他们的行李箱里藏着五百块金表。",
+      "translation": "而另一方面，老练的职业走私者从不会受到这种情绪的困扰，即使他的行李箱里藏着五百块金表。",
       "start_ms": 27216,
       "end_ms": 38000,
       "clip": "clips/sentence-03.flac",
@@ -169,7 +169,7 @@
     {
       "idx": 7,
       "text": "'Not at all,' I answered.",
-      "translation": "“一点也不，”我回答道。",
+      "translation": "“一点也不介意，”我回答道。",
       "start_ms": 61040,
       "end_ms": 63672,
       "clip": "clips/sentence-08.flac",
@@ -188,7 +188,7 @@
     {
       "idx": 8,
       "text": "The Officer went through the case with great care.",
-      "translation": "这位警官非常仔细地检查了行李箱。",
+      "translation": "那位海关官员非常仔细地检查了箱子。",
       "start_ms": 63672,
       "end_ms": 67240,
       "clip": "clips/sentence-09.flac",
@@ -226,7 +226,7 @@
     {
       "idx": 10,
       "text": "I felt sure I would never be able to close the case again.",
-      "translation": "我当时确信自己再也无法把行李箱合上了。",
+      "translation": "我当时确信自己再也无法把箱子合上了。",
       "start_ms": 73232,
       "end_ms": 77720,
       "clip": "clips/sentence-11.flac",
@@ -245,7 +245,7 @@
     {
       "idx": 11,
       "text": "Suddenly, I saw the Officer's face light up.",
-      "translation": "突然，我看到那位警官的脸上露出了笑容。",
+      "translation": "突然，我看到那位海关官员的脸上露出了喜色。",
       "start_ms": 78020,
       "end_ms": 82000,
       "clip": "clips/sentence-12.flac",
@@ -264,7 +264,7 @@
     {
       "idx": 12,
       "text": "He had spotted a tiny bottle at the bottom of my case and he pounced on it with delight.",
-      "translation": "他在我的行李箱底部发现了一个小瓶子。他高兴地抓住了它。",
+      "translation": "他在我的行李箱底部发现了一个小瓶子，便欣喜地一把抓起了它。",
       "start_ms": 82000,
       "end_ms": 88540,
       "clip": "clips/sentence-13.flac",
@@ -302,7 +302,7 @@
     {
       "idx": 14,
       "text": "'You should have declared that.",
-      "translation": "你本应该申报的。",
+      "translation": "“你本应该申报的。”",
       "start_ms": 94000,
       "end_ms": 96478,
       "clip": "clips/sentence-15.flac",
@@ -321,7 +321,7 @@
     {
       "idx": 15,
       "text": "Perfume is not exempt from import duty.'",
-      "translation": "香水同样需要缴纳进口关税。",
+      "translation": "“香水是不能免缴进口关税的。”",
       "start_ms": 96478,
       "end_ms": 100260,
       "clip": "clips/sentence-16.flac",
@@ -339,30 +339,49 @@
     },
     {
       "idx": 16,
-      "text": "'But it isn't perfume,' I said. 'It's hair gel.'",
-      "translation": "“但这不是香水，”我说，“这是发胶。”",
+      "text": "'But it isn't perfume,' I said.",
+      "translation": "“但这不是香水，”我说。",
       "start_ms": 101040,
-      "end_ms": 106440,
+      "end_ms": 104926,
       "clip": "clips/sentence-17.flac",
       "segments": [
         {
-          "text": "'But it isn't perfume,' I said. 'It's hair gel.'",
+          "text": "'But it isn't perfume,' I said.",
           "translation": null,
           "start_ms": 101040,
-          "end_ms": 106440,
+          "end_ms": 104926,
           "slot_start": 0,
-          "slot_end": 31,
+          "slot_end": 21,
           "clip": "clips/sentence-17.flac"
         }
       ]
     },
     {
       "idx": 17,
+      "text": "'It's hair gel.'",
+      "translation": "“这是发胶。”",
+      "start_ms": 104926,
+      "end_ms": 106440,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "'It's hair gel.'",
+          "translation": null,
+          "start_ms": 104926,
+          "end_ms": 106440,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
       "text": "Then I added with a smile, 'It's a strange mixture I make myself.'",
-      "translation": "然后我微笑着补充道：“这是我自制的某种奇怪混合物。”",
+      "translation": "然后我微笑着补充道：“这是我自己配制的一种奇怪混合物。”",
       "start_ms": 106640,
       "end_ms": 112500,
-      "clip": "clips/sentence-18.flac",
+      "clip": "clips/sentence-19.flac",
       "segments": [
         {
           "text": "Then I added with a smile, 'It's a strange mixture I make myself.'",
@@ -371,17 +390,17 @@
           "end_ms": 112500,
           "slot_start": 0,
           "slot_end": 49,
-          "clip": "clips/sentence-18.flac"
+          "clip": "clips/sentence-19.flac"
         }
       ]
     },
     {
-      "idx": 18,
+      "idx": 19,
       "text": "As I expected, he did not believe me.",
       "translation": "正如我所料，他根本不相信我的话。",
       "start_ms": 113040,
       "end_ms": 116660,
-      "clip": "clips/sentence-19.flac",
+      "clip": "clips/sentence-20.flac",
       "segments": [
         {
           "text": "As I expected, he did not believe me.",
@@ -390,17 +409,17 @@
           "end_ms": 116660,
           "slot_start": 0,
           "slot_end": 28,
-          "clip": "clips/sentence-19.flac"
+          "clip": "clips/sentence-20.flac"
         }
       ]
     },
     {
-      "idx": 19,
+      "idx": 20,
       "text": "'Try it!' I said encouragingly.",
       "translation": "“试试看吧！”我鼓励地说道。",
       "start_ms": 116976,
       "end_ms": 120360,
-      "clip": "clips/sentence-20.flac",
+      "clip": "clips/sentence-21.flac",
       "segments": [
         {
           "text": "'Try it!' I said encouragingly.",
@@ -409,17 +428,17 @@
           "end_ms": 120360,
           "slot_start": 0,
           "slot_end": 23,
-          "clip": "clips/sentence-20.flac"
+          "clip": "clips/sentence-21.flac"
         }
       ]
     },
     {
-      "idx": 20,
+      "idx": 21,
       "text": "The officer unscrewed the cap and put the bottle to his nostrils.",
-      "translation": "那位警官拧开了瓶盖，将瓶子靠近自己的鼻孔。",
+      "translation": "那位海关官员拧开了瓶盖，把瓶子凑到自己的鼻孔前。",
       "start_ms": 120624,
       "end_ms": 125148,
-      "clip": "clips/sentence-21.flac",
+      "clip": "clips/sentence-22.flac",
       "segments": [
         {
           "text": "The officer unscrewed the cap and put the bottle to his nostrils.",
@@ -428,17 +447,17 @@
           "end_ms": 125148,
           "slot_start": 0,
           "slot_end": 53,
-          "clip": "clips/sentence-21.flac"
+          "clip": "clips/sentence-22.flac"
         }
       ]
     },
     {
-      "idx": 21,
+      "idx": 22,
       "text": "He was greeted by an unpleasant smell which convinced him that I was telling the truth.",
       "translation": "一股难闻的气味扑面而来，这让他确信我说的是实话。",
       "start_ms": 125148,
       "end_ms": 131380,
-      "clip": "clips/sentence-22.flac",
+      "clip": "clips/sentence-23.flac",
       "segments": [
         {
           "text": "He was greeted by an unpleasant smell which convinced him that I was telling the truth.",
@@ -447,17 +466,17 @@
           "end_ms": 131380,
           "slot_start": 0,
           "slot_end": 71,
-          "clip": "clips/sentence-22.flac"
+          "clip": "clips/sentence-23.flac"
         }
       ]
     },
     {
-      "idx": 22,
+      "idx": 23,
       "text": "A few minutes later, I was able to hurry away with precious chalk marks on my baggage.",
-      "translation": "几分钟后，我终于带着行李匆匆离开了——我的行李上留下了那些珍贵的粉笔痕迹。",
+      "translation": "几分钟后，我终于带着行李匆匆离开了，行李上留着宝贵的粉笔标记。",
       "start_ms": 131632,
       "end_ms": 138240,
-      "clip": "clips/sentence-23.flac",
+      "clip": "clips/sentence-24.flac",
       "segments": [
         {
           "text": "A few minutes later,",
@@ -466,7 +485,7 @@
           "end_ms": 133244,
           "slot_start": 0,
           "slot_end": 16,
-          "clip": "clips/sentence-23-1.flac"
+          "clip": "clips/sentence-24-1.flac"
         },
         {
           "text": "I was able to hurry away with precious chalk marks on my baggage.",
@@ -475,7 +494,7 @@
           "end_ms": 138240,
           "slot_start": 16,
           "slot_end": 68,
-          "clip": "clips/sentence-23-2.flac"
+          "clip": "clips/sentence-24-2.flac"
         }
       ]
     }

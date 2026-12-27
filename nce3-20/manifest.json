@@ -9,7 +9,7 @@
     {
       "idx": 0,
       "text": "In 1908 Lord Northcliffe offered a prize of £1,000 to the first man who would fly across the English Channel.",
-      "translation": "1908年，诺斯克利夫勋爵（Lord Northcliffe）宣布设立一项奖金，金额为1,000英镑，奖励第一个成功飞越英吉利海峡的人。",
+      "translation": "1908年，诺斯克利夫勋爵宣布设立一项奖金，金额为1,000英镑，奖励第一个成功飞越英吉利海峡的人。",
       "start_ms": 15472,
       "end_ms": 26402,
       "clip": "clips/sentence-01.flac",
@@ -28,7 +28,7 @@
     {
       "idx": 1,
       "text": "Over a year passed before the first attempt was made.",
-      "translation": "过了一年多，才有人第一次尝试去做这件事。",
+      "translation": "一年多过去了，才有人第一次进行尝试。",
       "start_ms": 26402,
       "end_ms": 30720,
       "clip": "clips/sentence-02.flac",
@@ -46,8 +46,8 @@
     },
     {
       "idx": 2,
-      "text": "On July 19th, 1909, in the early morning, Hubert Latham took off from the French coast in his plane the 'Antoinette IV.'",
-      "translation": "1909年7月19日，清晨时分……休伯特·拉瑟姆驾驶他的飞机“安托瓦内特IV号”从法国海岸起飞了。",
+      "text": "On July 19th, 1909, in the early morning, Hubert Latham took off from the French coast in his plane the 'Antoinette IV'.",
+      "translation": "1909年7月19日清晨，休伯特·拉瑟姆驾驶他的飞机“安托瓦内特4号”从法国海岸起飞。",
       "start_ms": 30980,
       "end_ms": 42720,
       "clip": "clips/sentence-03.flac",
@@ -62,7 +62,7 @@
           "clip": "clips/sentence-03-1.flac"
         },
         {
-          "text": "Hubert Latham took off from the French coast in his plane the 'Antoinette IV.'",
+          "text": "Hubert Latham took off from the French coast in his plane the 'Antoinette IV'.",
           "translation": null,
           "start_ms": 36190,
           "end_ms": 42720,
@@ -75,7 +75,7 @@
     {
       "idx": 3,
       "text": "He had travelled only seven miles across the Channel when his engine failed and he was forced to land on the sea.",
-      "translation": "他刚刚飞越英吉利海峡七英里，引擎就发生了故障，他不得不迫降在海面上。",
+      "translation": "他飞越英吉利海峡仅七英里，引擎就发生了故障，他被迫降落在海面上。",
       "start_ms": 42800,
       "end_ms": 51800,
       "clip": "clips/sentence-04.flac",
@@ -112,14 +112,14 @@
     },
     {
       "idx": 5,
-      "text": "Two days later, Louis Bleriot arrived near Calais with a plane called 'No.XI'.",
-      "translation": "两天后，路易·布莱里奥驾驶着一架名为“No.XI”的飞机抵达了加莱附近。",
+      "text": "Two days later, Louis Bleriot arrived near Calais with a plane called 'No. XI'.",
+      "translation": "两天后，路易·布莱里奥带着一架名为“第11号”的飞机抵达了加莱附近。",
       "start_ms": 58920,
       "end_ms": 66280,
       "clip": "clips/sentence-06.flac",
       "segments": [
         {
-          "text": "Two days later, Louis Bleriot arrived near Calais with a plane called 'No.XI'.",
+          "text": "Two days later, Louis Bleriot arrived near Calais with a plane called 'No. XI'.",
           "translation": null,
           "start_ms": 58920,
           "end_ms": 66280,
@@ -132,7 +132,7 @@
     {
       "idx": 6,
       "text": "Bleriot had been making planes since 1905 and this was his latest model.",
-      "translation": "布莱里奥自1905年起就开始制造飞机，而这架飞机是他最新的设计作品。",
+      "translation": "布莱里奥自1905年起就开始制造飞机，而这架飞机是他最新的型号。",
       "start_ms": 67000,
       "end_ms": 73640,
       "clip": "clips/sentence-07.flac",
@@ -198,7 +198,7 @@
     {
       "idx": 9,
       "text": "He, too, arrived near Calais on the same day with a new 'Antoinette'.",
-      "translation": "他也在同一天，驾驶一架新的“安托瓦内特”号飞机，抵达了加莱附近。",
+      "translation": "他也在同一天带着一架新的“安托瓦内特”号飞机抵达了加莱附近。",
       "start_ms": 85392,
       "end_ms": 91220,
       "clip": "clips/sentence-10.flac",
@@ -236,7 +236,7 @@
     {
       "idx": 11,
       "text": "Both planes were going to take off on July 25th, but Latham failed to get up early enough.",
-      "translation": "这两架飞机都原定于7月25日起飞，但拉瑟姆没能早起。",
+      "translation": "这两架飞机都原定于7月25日起飞，但拉瑟姆没能起得足够早。",
       "start_ms": 96900,
       "end_ms": 104460,
       "clip": "clips/sentence-12.flac",
@@ -263,14 +263,14 @@
     },
     {
       "idx": 12,
-      "text": "After making a short test flight at 4.15 a.m., Bleriot set off half an hour later.",
-      "translation": "在凌晨4点15分进行了一次短暂的试飞后，布莱里奥于半小时后再次起飞了。",
+      "text": "After making a short test flight at 4:15 a.m., Bleriot set off half an hour later.",
+      "translation": "在凌晨4点15分进行了一次短暂的试飞后，布莱里奥于半小时后出发了。",
       "start_ms": 104944,
       "end_ms": 112812,
       "clip": "clips/sentence-13.flac",
       "segments": [
         {
-          "text": "After making a short test flight at 4.15 a.m.,",
+          "text": "After making a short test flight at 4:15 a.m.,",
           "translation": null,
           "start_ms": 104944,
           "end_ms": 110060,
@@ -292,7 +292,7 @@
     {
       "idx": 13,
       "text": "His great flight lasted thirty-seven minutes.",
-      "translation": "他的这次精彩飞行持续了三十七分钟。",
+      "translation": "他的这次伟大飞行持续了三十七分钟。",
       "start_ms": 112812,
       "end_ms": 116580,
       "clip": "clips/sentence-14.flac",
@@ -330,7 +330,7 @@
     {
       "idx": 15,
       "text": "Latham made another attempt a week later and got within half a mile of Dover, but he was unlucky again.",
-      "translation": "一周后，拉瑟姆再次尝试前进，最终距离多佛仅剩下半英里之遥。但他又一次运气不佳了。",
+      "translation": "一周后，拉瑟姆再次尝试，飞到了距离多佛不到半英里处，但他又一次运气不佳。",
       "start_ms": 123460,
       "end_ms": 131552,
       "clip": "clips/sentence-16.flac",

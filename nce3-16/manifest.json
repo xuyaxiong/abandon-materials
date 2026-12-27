@@ -142,7 +142,7 @@
     {
       "idx": 7,
       "text": "He knew it would not prove difficult in such a small village.",
-      "translation": "他知道，在这么一个小的村庄里，这件事应该不会很难解决。",
+      "translation": "他知道，在这么小的一个村庄里，这件事应该不会很难。",
       "start_ms": 58580,
       "end_ms": 62900,
       "clip": "clips/sentence-08.flac",
@@ -161,7 +161,7 @@
     {
       "idx": 8,
       "text": "After telling several of his friends about the theft, Dimitri found out that his neighbour, Aleko, had suddenly acquired a new lamb.",
-      "translation": "在向他的几个朋友讲述了这起盗窃事件之后，迪米特里发现他的邻居阿莱科突然有了一只新羊羔。",
+      "translation": "在向他的几个朋友讲述了这起盗窃事件之后，迪米特里发现他的邻居阿莱科突然多了一只小羊。",
       "start_ms": 63888,
       "end_ms": 74580,
       "clip": "clips/sentence-09.flac",
@@ -189,7 +189,7 @@
     {
       "idx": 9,
       "text": "Dimitri immediately went to Aleko's house and angrily accused him of stealing the lamb.",
-      "translation": "迪米特里立刻去了阿列科的家，愤怒地指责他偷了那只小羊。",
+      "translation": "迪米特里立刻去了阿莱科的家，愤怒地指责他偷了那只小羊。",
       "start_ms": 74896,
       "end_ms": 82140,
       "clip": "clips/sentence-10.flac",
@@ -208,7 +208,7 @@
     {
       "idx": 10,
       "text": "He told him he had better return it or he would call the police.",
-      "translation": "他告诉他最好把东西还回来，否则他就报警。",
+      "translation": "他告诉他最好把小羊还回来，否则他就报警。",
       "start_ms": 82340,
       "end_ms": 86920,
       "clip": "clips/sentence-11.flac",
@@ -227,7 +227,7 @@
     {
       "idx": 11,
       "text": "Aleko denied taking it and led Dimitri into his backyard.",
-      "translation": "阿列科否认自己拿走了那个东西，然后带着迪米特里去了他的后院。",
+      "translation": "阿莱科否认自己拿了小羊，然后领迪米特里进了他家的后院。",
       "start_ms": 87540,
       "end_ms": 92440,
       "clip": "clips/sentence-12.flac",
@@ -274,7 +274,7 @@
     {
       "idx": 13,
       "text": "Ashamed of having acted so rashly, Dimitri apologized to Aleko for having accused him.",
-      "translation": "由于自己的行为过于鲁莽，迪米特里向阿莱科道歉，为自己冤枉了他而感到羞愧。",
+      "translation": "迪米特里为自己如此鲁莽的行为感到羞愧，就冤枉阿莱科一事向他道了歉。",
       "start_ms": 100048,
       "end_ms": 107760,
       "clip": "clips/sentence-14.flac",
@@ -340,7 +340,7 @@
     {
       "idx": 16,
       "text": "Its wool, which had been dyed black, had been washed clean by the rain!",
-      "translation": "那块原本被染成黑色的羊毛，被雨水冲洗得干干净净了！",
+      "translation": "它那原本被染成黑色的羊毛，被雨水冲洗得干干净净了！",
       "start_ms": 125104,
       "end_ms": 131500,
       "clip": "clips/sentence-17.flac",

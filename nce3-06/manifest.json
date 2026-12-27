@@ -9,7 +9,7 @@
     {
       "idx": 0,
       "text": "The expensive shops in a famous arcade near Piccadilly were just opening.",
-      "translation": "位于皮卡迪利附近的一条著名商业街内的那些高档商店刚刚开门营业。",
+      "translation": "皮卡迪利附近一条著名拱廊街里的高档商店刚刚开门营业。",
       "start_ms": 13552,
       "end_ms": 19400,
       "clip": "clips/sentence-01.flac",
@@ -28,7 +28,7 @@
     {
       "idx": 1,
       "text": "At this time of the morning, the arcade was almost empty.",
-      "translation": "在这个清晨的时刻，拱廊里几乎空无一人。",
+      "translation": "清晨这个时候，拱廊街里几乎空无一人。",
       "start_ms": 19536,
       "end_ms": 24040,
       "clip": "clips/sentence-02.flac",
@@ -47,7 +47,7 @@
     {
       "idx": 2,
       "text": "Mr. Taylor, the owner of a jewellery shop was admiring a new window display.",
-      "translation": "泰勒先生是一家珠宝店的老板，他正在欣赏店内的新橱窗陈列。",
+      "translation": "泰勒先生是一家珠宝店的老板，他正在欣赏新布置的橱窗陈列。",
       "start_ms": 24208,
       "end_ms": 30340,
       "clip": "clips/sentence-03.flac",
@@ -66,7 +66,7 @@
     {
       "idx": 3,
       "text": "Two of his assistants had been working busily since eight o'clock and had only just finished.",
-      "translation": "他的两名助手从早上8点开始就一直在忙碌地工作，直到现在才刚刚完成工作。",
+      "translation": "他的两名助手从八点起就一直忙碌工作，刚刚才做完。",
       "start_ms": 30620,
       "end_ms": 37760,
       "clip": "clips/sentence-04.flac",
@@ -85,7 +85,7 @@
     {
       "idx": 4,
       "text": "Diamond necklaces and rings had been beautifully arranged on a background of black velvet.",
-      "translation": "钻石项链和戒指被精心地摆放在黑色天鹅绒的背景上。",
+      "translation": "钻石项链和戒指被精美地陈列在黑色天鹅绒背景上。",
       "start_ms": 38260,
       "end_ms": 44800,
       "clip": "clips/sentence-05.flac",
@@ -104,7 +104,7 @@
     {
       "idx": 5,
       "text": "After gazing at the display for several minutes, Mr. Taylor went back into his shop.",
-      "translation": "在盯着橱窗看了几分钟之后，泰勒先生回到了他的店里。",
+      "translation": "盯着橱窗陈列看了几分钟后，泰勒先生回到了自己的店里。",
       "start_ms": 45072,
       "end_ms": 51460,
       "clip": "clips/sentence-06.flac",
@@ -123,7 +123,7 @@
     {
       "idx": 6,
       "text": "The silence was suddenly broken when a large car, with its headlights on and its horn blaring, roared down the arcade.",
-      "translation": "突然，一片寂静被打破了——一辆大型汽车冲进了拱廊里，车灯亮着，喇叭声震耳欲聋。",
+      "translation": "突然，寂静被打破——一辆大汽车亮着车灯、喇叭长鸣，沿着拱廊街呼啸而过。",
       "start_ms": 51824,
       "end_ms": 61340,
       "clip": "clips/sentence-07.flac",
@@ -151,7 +151,7 @@
     {
       "idx": 7,
       "text": "It came to a stop outside the jeweller's.",
-      "translation": "它停在了珠宝店的外面。",
+      "translation": "车停在了珠宝店门外。",
       "start_ms": 61520,
       "end_ms": 64960,
       "clip": "clips/sentence-08.flac",
@@ -170,7 +170,7 @@
     {
       "idx": 8,
       "text": "One man stayed at the wheel while two others with black stockings over their faces jumped out and smashed the window of the shop with iron bars.",
-      "translation": "有一个人留在驾驶座上，另外两个人则戴着遮住脸部的黑色长袜，从车里跳了出来，用铁棍砸碎了商店的窗户。",
+      "translation": "一个人留在驾驶座上，另外两个人脸上套着黑色长袜跳下车，用铁棍砸碎了商店的窗户。",
       "start_ms": 65392,
       "end_ms": 76220,
       "clip": "clips/sentence-09.flac",
@@ -189,7 +189,7 @@
     {
       "idx": 9,
       "text": "While this was going on, Mr. Taylor was upstairs.",
-      "translation": "就在这件事发生的时候，泰勒先生正在楼上。",
+      "translation": "就在这期间，泰勒先生正在楼上。",
       "start_ms": 76560,
       "end_ms": 80820,
       "clip": "clips/sentence-10.flac",
@@ -208,7 +208,7 @@
     {
       "idx": 10,
       "text": "He and his staff began throwing furniture out of the window.",
-      "translation": "他和他的员工开始把家具从窗户扔出去。",
+      "translation": "他和员工开始把家具从窗户扔出去。",
       "start_ms": 81100,
       "end_ms": 85480,
       "clip": "clips/sentence-11.flac",
@@ -227,7 +227,7 @@
     {
       "idx": 11,
       "text": "Chairs and tables went flying into the arcade.",
-      "translation": "椅子和桌子都被抛飞到了拱廊里。",
+      "translation": "椅子和桌子纷纷飞落到拱廊街里。",
       "start_ms": 86020,
       "end_ms": 89980,
       "clip": "clips/sentence-12.flac",
@@ -246,7 +246,7 @@
     {
       "idx": 12,
       "text": "One of the thieves was struck by a heavy statue, but he was too busy helping himself to diamonds to notice any pain.",
-      "translation": "其中一个小偷被一座沉重的雕像砸中了。但他忙着为自己谋取钻石，根本没注意到任何疼痛。",
+      "translation": "其中一个小偷被一尊沉重的雕像砸中了，但他忙着抢钻石，根本顾不上疼痛。",
       "start_ms": 90300,
       "end_ms": 99640,
       "clip": "clips/sentence-13.flac",
@@ -274,7 +274,7 @@
     {
       "idx": 13,
       "text": "The raid was all over in three minutes, for the men scrambled back into the car and it moved off at a fantastic speed.",
-      "translation": "这次突袭在短短三分钟内就结束了；那些人纷纷跳回车上，车子随后以极快的速度离开了现场。",
+      "translation": "这次抢劫前后不过三分钟就结束了，因为那些人匆忙爬回车里，车子以惊人的速度开走了。",
       "start_ms": 100016,
       "end_ms": 109520,
       "clip": "clips/sentence-14.flac",
@@ -302,7 +302,7 @@
     {
       "idx": 14,
       "text": "Just as it was leaving, Mr. Taylor rushed out and ran after it throwing ashtrays and vases, but it was impossible to stop the thieves.",
-      "translation": "就在它即将离开的时候……泰勒先生冲了出去，追着那辆车扔烟灰缸和花瓶。但是，根本无法阻止那些小偷。",
+      "translation": "就在车要离开时，泰勒先生冲了出去，追着车扔烟灰缸和花瓶，但根本不可能拦住那些小偷。",
       "start_ms": 109872,
       "end_ms": 120640,
       "clip": "clips/sentence-15.flac",
@@ -339,7 +339,7 @@
     {
       "idx": 15,
       "text": "They had got away with thousands of pounds worth of diamonds.",
-      "translation": "他们成功偷走了价值数千英镑的钻石。",
+      "translation": "他们带着价值数千英镑的钻石逃走了。",
       "start_ms": 120680,
       "end_ms": 125620,
       "clip": "clips/sentence-16.flac",

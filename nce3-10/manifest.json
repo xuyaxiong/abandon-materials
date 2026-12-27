@@ -28,7 +28,7 @@
     {
       "idx": 1,
       "text": "She was carrying 1,316 passengers and a crew of 891.",
-      "translation": "她当时载有1,316名乘客和891名船员。",
+      "translation": "船上载有1,316名乘客和891名船员。",
       "start_ms": 26864,
       "end_ms": 34560,
       "clip": "clips/sentence-02.flac",
@@ -47,7 +47,7 @@
     {
       "idx": 2,
       "text": "Even by modern standards, the 46,000 ton Titanic was a colossal ship.",
-      "translation": "即便以现代的标准来看，这艘重达46,000吨的巨轮也堪称庞然大物。",
+      "translation": "即便以现代的标准来看，这艘重达46,000吨的泰坦尼克号也堪称庞然大物。",
       "start_ms": 34960,
       "end_ms": 42300,
       "clip": "clips/sentence-03.flac",
@@ -66,7 +66,7 @@
     {
       "idx": 3,
       "text": "At that time, however, she was not only the largest ship that had ever been built, but was regarded as unsinkable, for she had sixteen watertight compartments.",
-      "translation": "然而在当时，它不仅是人类建造过的最大船只，还被认为“永不沉没”——因为它配备了16个防水舱。",
+      "translation": "在当时，它不仅是人类有史以来建造的最大船只，还被认为“永不沉没”——因为它配备了16个防水舱，",
       "start_ms": 42384,
       "end_ms": 55140,
       "clip": "clips/sentence-04.flac",
@@ -122,7 +122,7 @@
     {
       "idx": 5,
       "text": "The tragic sinking of this great liner will always be remembered, for she went down on her first voyage with heavy loss of life.",
-      "translation": "这艘宏伟客轮的悲剧性沉没将永远被人们铭记，因为它在首航途中就导致了大量人员伤亡。",
+      "translation": "这艘宏伟客轮的悲剧性沉没将永远被人们铭记，因为它在首航途中就沉没了，造成了惨重的人员伤亡。",
       "start_ms": 60528,
       "end_ms": 70780,
       "clip": "clips/sentence-06.flac",
@@ -187,7 +187,7 @@
     {
       "idx": 7,
       "text": "After the alarm had been given, the great ship turned sharply to avoid a direct collision.",
-      "translation": "警报响起后，船只立即紧急转向，以避免与冰山直接碰撞。",
+      "translation": "警报发出后，这艘巨轮紧急转向，以避免直接碰撞。",
       "start_ms": 83536,
       "end_ms": 90420,
       "clip": "clips/sentence-08.flac",
@@ -215,7 +215,7 @@
     {
       "idx": 8,
       "text": "The Titanic turned just in time, narrowly missing the immense wall of ice which rose over 100 feet out of the water beside her.",
-      "translation": "泰坦尼克号及时改变了航向，勉强避开了那堵高达100多英尺的巨大冰墙——那冰墙就耸立在它的旁边、从水面伸出。",
+      "translation": "泰坦尼克号及时转向，勉强避开了那堵高达100多英尺的巨大冰墙——那冰墙就耸立在它的旁边、从水面伸出。",
       "start_ms": 90864,
       "end_ms": 101980,
       "clip": "clips/sentence-09.flac",
@@ -243,7 +243,7 @@
     {
       "idx": 9,
       "text": "Suddenly, there was a slight trembling sound from below, and the captain went down to see what had happened.",
-      "translation": "突然，从下方传来了一丝轻微的震动声。船长下去查看发生了什么。",
+      "translation": "突然，从下方传来一丝轻微的震动声，船长便下去查看发生了什么事。",
       "start_ms": 102400,
       "end_ms": 111060,
       "clip": "clips/sentence-10.flac",
@@ -271,7 +271,7 @@
     {
       "idx": 10,
       "text": "The noise had been so faint that no one thought that the ship had been damaged.",
-      "translation": "噪音非常微弱，以至于没有人认为那艘船受到了损坏。",
+      "translation": "那声音非常微弱，以至于没有人认为船已经受损。",
       "start_ms": 111408,
       "end_ms": 117000,
       "clip": "clips/sentence-11.flac",
@@ -290,7 +290,7 @@
     {
       "idx": 11,
       "text": "Below, the captain realized to his horror that the Titanic was sinking rapidly, for five of her sixteen watertight compartments had already been flooded!",
-      "translation": "下面，船长惊恐地发现泰坦尼克号正在迅速下沉。在她那总共十六个防水舱中，已经有五个被水淹没了！",
+      "translation": "在下面，船长惊恐地意识到泰坦尼克号正在迅速下沉，因为船上16个防水舱中已有5个被水淹没了！",
       "start_ms": 117440,
       "end_ms": 129520,
       "clip": "clips/sentence-12.flac",
@@ -318,7 +318,7 @@
     {
       "idx": 12,
       "text": "The order to abandon ship was given and hundreds of people plunged into the icy water.",
-      "translation": "弃船的命令被下达后，数百人纷纷跳入了冰冷的海水中。",
+      "translation": "弃船的命令下达后，数百人纷纷跳入了冰冷的海水中。",
       "start_ms": 129648,
       "end_ms": 136620,
       "clip": "clips/sentence-13.flac",
@@ -337,7 +337,7 @@
     {
       "idx": 13,
       "text": "As there were not enough lifeboats for everybody, 1,500 lives were lost.",
-      "translation": "由于救生艇的数量不足以容纳所有人，因此有 1,500 人失去了生命。",
+      "translation": "由于救生艇不够所有人使用，有1,500人丧生。",
       "start_ms": 136912,
       "end_ms": 144120,
       "clip": "clips/sentence-14.flac",

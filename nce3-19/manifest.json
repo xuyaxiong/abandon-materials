@@ -37,7 +37,7 @@
     {
       "idx": 1,
       "text": "Mrs. Eleanor Ramsay, a very wealthy old lady, has shared a flat with her cat, Rastus, for a great many years.",
-      "translation": "埃莉诺·拉姆齐夫人是一位非常富有的老太太，她多年来一直和她的猫拉斯特斯合住一套公寓。",
+      "translation": "埃莉诺·拉姆齐夫人是一位非常富有的老太太，多年来一直和她的猫拉斯特斯合住一套公寓。",
       "start_ms": 26032,
       "end_ms": 35780,
       "clip": "clips/sentence-02.flac",
@@ -65,7 +65,7 @@
     {
       "idx": 2,
       "text": "Rastus leads an orderly life.",
-      "translation": "拉斯特斯过着有条理的生活。",
+      "translation": "拉斯特斯的生活非常有条理。",
       "start_ms": 36016,
       "end_ms": 38580,
       "clip": "clips/sentence-03.flac",
@@ -84,7 +84,7 @@
     {
       "idx": 3,
       "text": "He usually takes a short walk in the evenings and is always home by seven o'clock.",
-      "translation": "他通常会在晚上散一会儿步，而且总是七点前回到家。",
+      "translation": "他通常会在晚上散一会儿步，而且总是在七点前回家。",
       "start_ms": 38580,
       "end_ms": 44860,
       "clip": "clips/sentence-04.flac",
@@ -103,7 +103,7 @@
     {
       "idx": 4,
       "text": "One evening, however, he failed to arrive.",
-      "translation": "然而有一天晚上，他却没有按时回家。",
+      "translation": "然而有一天晚上，他却没有回来。",
       "start_ms": 45264,
       "end_ms": 49060,
       "clip": "clips/sentence-05.flac",
@@ -141,7 +141,7 @@
     {
       "idx": 6,
       "text": "She looked everywhere for him but could not find him.",
-      "translation": "她到处寻找他，却找不到他。",
+      "translation": "她到处寻找他，却怎么也找不到。",
       "start_ms": 52154,
       "end_ms": 56656,
       "clip": "clips/sentence-07.flac",
@@ -160,7 +160,7 @@
     {
       "idx": 7,
       "text": "Three days after Rastus' disappearance, Mrs. Ramsay received an anonymous letter.",
-      "translation": "在拉斯特斯失踪三天后，她收到了一封匿名信。",
+      "translation": "在拉斯特斯失踪三天后，拉姆齐夫人收到了一封匿名信。",
       "start_ms": 56900,
       "end_ms": 63760,
       "clip": "clips/sentence-08.flac",
@@ -179,7 +179,7 @@
     {
       "idx": 8,
       "text": "The writer stated that Rastus was in safe hands and would be returned immediately if Mrs. Ramsay paid a ransom of £1,000.",
-      "translation": "信中写道，拉斯特斯现在安全无恙，但如果她支付1000英镑的赎金，拉斯特斯就会立刻被归还。",
+      "translation": "信中写道，拉斯特斯在可靠的人手里，只要拉姆齐夫人支付1000英镑赎金，就会立即把他送回。",
       "start_ms": 64016,
       "end_ms": 74200,
       "clip": "clips/sentence-09.flac",
@@ -198,7 +198,7 @@
     {
       "idx": 9,
       "text": "Mrs. Ramsay was instructed to place the money in a cardboard box and to leave it outside her door.",
-      "translation": "拉姆齐夫人被告知要把钱放在一个纸板箱里，然后放在她家门外。",
+      "translation": "拉姆齐夫人被告知要把钱放在一个纸板箱里，然后把它放在自家门外。",
       "start_ms": 75440,
       "end_ms": 81960,
       "clip": "clips/sentence-10.flac",
@@ -216,14 +216,14 @@
     },
     {
       "idx": 10,
-      "text": "At first she decided to go to the police, but fearing that she would never see Rastus again—the letter had made that quite clear—she changed her mind.",
-      "translation": "起初，她决定报警，但想到可能再也见不到拉斯特斯了——信里已经明确说明了这一点——她改变了主意。",
+      "text": "At first, she decided to go to the police, but fearing that she would never see Rastus again -- the letter had made that quite clear -- she changed her mind.",
+      "translation": "起初，她决定报警，但担心再也见不到拉斯特斯——信里已经明确说明了这一点——她改变了主意。",
       "start_ms": 82288,
       "end_ms": 95360,
       "clip": "clips/sentence-11.flac",
       "segments": [
         {
-          "text": "At first she decided to go to the police,",
+          "text": "At first, she decided to go to the police,",
           "translation": null,
           "start_ms": 82288,
           "end_ms": 86220,
@@ -232,7 +232,7 @@
           "clip": "clips/sentence-11-1.flac"
         },
         {
-          "text": "but fearing that she would never see Rastus again—",
+          "text": "but fearing that she would never see Rastus again --",
           "translation": null,
           "start_ms": 86416,
           "end_ms": 90060,
@@ -241,7 +241,7 @@
           "clip": "clips/sentence-11-2.flac"
         },
         {
-          "text": "the letter had made that quite clear—she changed her mind.",
+          "text": "the letter had made that quite clear -- she changed her mind.",
           "translation": null,
           "start_ms": 90256,
           "end_ms": 95360,
@@ -273,7 +273,7 @@
     {
       "idx": 12,
       "text": "The next morning, the box had disappeared but Mrs. Ramsay was sure that the kidnapper would keep his word.",
-      "translation": "第二天早上，那个纸板箱不见了，不过拉姆齐夫人确信绑匪会遵守他的承诺。",
+      "translation": "第二天早上，那个纸板箱不见了，不过拉姆齐夫人确信绑匪会信守诺言。",
       "start_ms": 101648,
       "end_ms": 109500,
       "clip": "clips/sentence-13.flac",
@@ -301,7 +301,7 @@
     {
       "idx": 13,
       "text": "Sure enough, Rastus arrived punctually at seven o'clock that evening.",
-      "translation": "果然，拉斯特斯在当晚七点准时出现了。",
+      "translation": "果然，拉斯特斯当晚七点准时回来了。",
       "start_ms": 109968,
       "end_ms": 115960,
       "clip": "clips/sentence-14.flac",
@@ -319,14 +319,14 @@
     },
     {
       "idx": 14,
-      "text": "He looked very well though he was rather thirsty, for he drank half a bottle of milk.",
-      "translation": "他看起来状态很好，只是相当渴，因为他喝了半瓶牛奶。",
+      "text": "He looked very well, though he was rather thirsty, for he drank half a bottle of milk.",
+      "translation": "他看起来很好，只是相当口渴，因为他喝了半瓶牛奶。",
       "start_ms": 116272,
       "end_ms": 123360,
       "clip": "clips/sentence-15.flac",
       "segments": [
         {
-          "text": "He looked very well though he was rather thirsty,",
+          "text": "He looked very well, though he was rather thirsty,",
           "translation": null,
           "start_ms": 116272,
           "end_ms": 120702,
@@ -348,7 +348,7 @@
     {
       "idx": 15,
       "text": "The police were astounded when Mrs. Ramsay told them what she had done.",
-      "translation": "当拉姆齐夫人向警方讲述自己的所作所为时，他们感到非常惊讶。",
+      "translation": "当拉姆齐夫人向警方讲述自己的所作所为时，他们感到非常震惊。",
       "start_ms": 123728,
       "end_ms": 128920,
       "clip": "clips/sentence-16.flac",
@@ -386,7 +386,7 @@
     {
       "idx": 17,
       "text": "Considering the amount she paid, he was dear in more ways than one!",
-      "translation": "考虑到她付出的代价，他的价值远不止金钱那么简单……",
+      "translation": "考虑到她付出的那笔钱，他在不止一个意义上都“很贵”！",
       "start_ms": 133040,
       "end_ms": 138860,
       "clip": "clips/sentence-18.flac",
