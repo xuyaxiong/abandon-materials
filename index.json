@@ -25,8 +25,8 @@
       "book": "nce3",
       "lesson": 2,
       "title": "Thirteen Equals One",
-      "sentence_count": 18,
-      "duration_ms": 95892
+      "sentence_count": 15,
+      "duration_ms": 96152
     },
     {
       "slug": "nce3-03",
@@ -97,7 +97,7 @@
       "book": "nce3",
       "lesson": 11,
       "title": "Not Guilty",
-      "sentence_count": 24,
+      "sentence_count": 23,
       "duration_ms": 118660
     },
     {
@@ -153,7 +153,7 @@
       "book": "nce3",
       "lesson": 18,
       "title": "Electric Currents in Modern Art",
-      "sentence_count": 19,
+      "sentence_count": 18,
       "duration_ms": 113628
     },
     {
@@ -185,7 +185,7 @@
       "book": "nce3",
       "lesson": 22,
       "title": "By Heart",
-      "sentence_count": 22,
+      "sentence_count": 20,
       "duration_ms": 148212
     },
     {
@@ -201,8 +201,8 @@
       "book": "nce3",
       "lesson": 24,
       "title": "A Skeleton in the Cupboard",
-      "sentence_count": 23,
-      "duration_ms": 141072
+      "sentence_count": 22,
+      "duration_ms": 141644
     },
     {
       "slug": "nce3-25",

@@ -9,7 +9,7 @@
     {
       "idx": 0,
       "text": "Whether we find a joke funny or not largely depends on where we have been brought up.",
-      "translation": "我们是否觉得某个笑话好笑，很大程度上取决于我们的成长环境。",
+      "translation": "我们是否觉得某个笑话好笑，很大程度上取决于我们在什么样的环境中长大。",
       "start_ms": 14160,
       "end_ms": 20656,
       "clip": "clips/sentence-01.flac",
@@ -47,7 +47,7 @@
     {
       "idx": 2,
       "text": "A Frenchman, for instance, might find it hard to laugh at a Russian joke.",
-      "translation": "例如，一个法国人可能会觉得很难对一个俄罗斯笑话发笑。",
+      "translation": "例如，一个法国人可能很难对一个俄罗斯笑话发笑。",
       "start_ms": 27248,
       "end_ms": 32766,
       "clip": "clips/sentence-03.flac",
@@ -66,7 +66,7 @@
     {
       "idx": 3,
       "text": "In the same way, a Russian might fail to see anything amusing in a joke which would make an Englishman laugh to tears.",
-      "translation": "同样地，一个俄罗斯人可能看不出某个笑话有什么好笑之处，而这个笑话却会让英国人笑出眼泪。",
+      "translation": "同样地，一个俄罗斯人可能看不出某个笑话有什么好笑的地方，而这个笑话却会让一个英国人笑出眼泪。",
       "start_ms": 32766,
       "end_ms": 41940,
       "clip": "clips/sentence-04.flac",
@@ -94,7 +94,7 @@
     {
       "idx": 4,
       "text": "Most funny stories are based on comic situations.",
-      "translation": "大多数有趣的故事都是基于滑稽的情境创作的。",
+      "translation": "大多数有趣的故事都基于滑稽的情境。",
       "start_ms": 43080,
       "end_ms": 47540,
       "clip": "clips/sentence-05.flac",
@@ -113,7 +113,7 @@
     {
       "idx": 5,
       "text": "In spite of national differences, certain funny situations have a universal appeal.",
-      "translation": "尽管存在民族差异，但某些有趣的情境却具有普遍的吸引力。",
+      "translation": "尽管存在民族差异，某些好笑的情境却具有普遍的吸引力。",
       "start_ms": 47632,
       "end_ms": 54140,
       "clip": "clips/sentence-06.flac",
@@ -132,7 +132,7 @@
     {
       "idx": 6,
       "text": "No matter where you live, you would find it difficult not to laugh at, say, Charlie Chaplin's early films.",
-      "translation": "无论你住在哪里，比方说，你都很难不对查理·卓别林的早期电影发笑。",
+      "translation": "无论你住在哪里，比如说，你都会觉得很难不对查理·卓别林早期的电影发笑。",
       "start_ms": 54224,
       "end_ms": 62800,
       "clip": "clips/sentence-07.flac",
@@ -207,7 +207,7 @@
     {
       "idx": 9,
       "text": "Comedians base their jokes on tragic situations like violent death or serious accidents.",
-      "translation": "喜剧演员把笑话建立在诸如暴力死亡或严重事故之类的悲剧性情境上。",
+      "translation": "喜剧演员的笑话往往以暴力死亡或严重事故之类的悲剧性情境为基础。",
       "start_ms": 74300,
       "end_ms": 82160,
       "clip": "clips/sentence-10.flac",
@@ -226,7 +226,7 @@
     {
       "idx": 10,
       "text": "Many people find this sort of joke distasteful.",
-      "translation": "很多人觉得这种类型的笑话很令人反感。",
+      "translation": "很多人觉得这类笑话令人反感。",
       "start_ms": 82352,
       "end_ms": 86860,
       "clip": "clips/sentence-11.flac",
@@ -245,7 +245,7 @@
     {
       "idx": 11,
       "text": "The following example of 'sick humour' will enable you to judge for yourself.",
-      "translation": "下面这个“病态幽默”的例子可以让你自己判断。",
+      "translation": "下面这个“病态幽默”的例子可以让你自己作出判断。",
       "start_ms": 86992,
       "end_ms": 92800,
       "clip": "clips/sentence-12.flac",
@@ -264,7 +264,7 @@
     {
       "idx": 12,
       "text": "A man who had broken his right leg was taken to hospital a few weeks before Christmas.",
-      "translation": "一名右腿骨折的男子在圣诞节前几周被送往医院。",
+      "translation": "一名右腿骨折的男子在圣诞节前几周被送进了医院。",
       "start_ms": 93620,
       "end_ms": 100040,
       "clip": "clips/sentence-13.flac",
@@ -283,7 +283,7 @@
     {
       "idx": 13,
       "text": "From the moment he arrived there, he kept on pestering his doctor to tell him when he would be able to go home.",
-      "translation": "从他到达那里的那一刻起，他就一直缠着医生，要医生告诉他什么时候能够回家。",
+      "translation": "从他到达医院的那一刻起，他就一直缠着医生，要医生告诉他什么时候能够回家。",
       "start_ms": 100272,
       "end_ms": 108440,
       "clip": "clips/sentence-14.flac",
@@ -311,7 +311,7 @@
     {
       "idx": 14,
       "text": "He dreaded having to spend Christmas in hospital.",
-      "translation": "他非常害怕不得不在医院里度过圣诞节。",
+      "translation": "他害怕不得不在医院里度过圣诞节。",
       "start_ms": 108496,
       "end_ms": 112280,
       "clip": "clips/sentence-15.flac",
@@ -330,7 +330,7 @@
     {
       "idx": 15,
       "text": "Though the doctor did his best, the patient's recovery was slow.",
-      "translation": "尽管医生尽了最大努力，患者的康复进程仍然很缓慢。",
+      "translation": "尽管医生尽了最大努力，病人的康复仍然很缓慢。",
       "start_ms": 112400,
       "end_ms": 117420,
       "clip": "clips/sentence-16.flac",
@@ -349,7 +349,7 @@
     {
       "idx": 16,
       "text": "On Christmas Day, the man still had his right leg in plaster.",
-      "translation": "在圣诞节那天，那个人的右腿仍然打着石膏。",
+      "translation": "圣诞节那天，那个人的右腿仍然打着石膏。",
       "start_ms": 117620,
       "end_ms": 122780,
       "clip": "clips/sentence-17.flac",
@@ -368,7 +368,7 @@
     {
       "idx": 17,
       "text": "He spent a miserable day in bed thinking of all the fun he was missing.",
-      "translation": "他在床上度过了痛苦的一天，一直在想着自己错过的所有乐趣。",
+      "translation": "他在床上度过了痛苦的一天，想着自己错过的所有乐趣。",
       "start_ms": 123376,
       "end_ms": 128840,
       "clip": "clips/sentence-18.flac",
@@ -387,7 +387,7 @@
     {
       "idx": 18,
       "text": "The following day, however, the doctor consoled him by telling him that his chances of being able to leave hospital in time for New Year celebrations were good.",
-      "translation": "然而，第二天医生安慰他说，他能够及时出院参加新年庆祝活动的可能性很大。",
+      "translation": "然而，第二天，医生安慰他说，他能够及时出院参加新年庆祝活动的可能性很大。",
       "start_ms": 129136,
       "end_ms": 140900,
       "clip": "clips/sentence-19.flac",
@@ -414,8 +414,8 @@
     },
     {
       "idx": 19,
-      "text": "The man took heart and, sure enough, on New Year's' Eve he was able to hobble along to a party.",
-      "translation": "那个人振作起来，果然在除夕夜一瘸一拐地赶去参加了一个聚会。",
+      "text": "The man took heart and, sure enough, on New Year's Eve he was able to hobble along to a party.",
+      "translation": "那个人振作起来，果然在除夕夜能够一瘸一拐地去参加聚会。",
       "start_ms": 141200,
       "end_ms": 149080,
       "clip": "clips/sentence-20.flac",
@@ -430,7 +430,7 @@
           "clip": "clips/sentence-20-1.flac"
         },
         {
-          "text": "on New Year's' Eve he was able to hobble along to a party.",
+          "text": "on New Year's Eve he was able to hobble along to a party.",
           "translation": null,
           "start_ms": 144368,
           "end_ms": 149080,
@@ -443,7 +443,7 @@
     {
       "idx": 20,
       "text": "To compensate for his unpleasant experiences in hospital, the man drank a little more than was good for him.",
-      "translation": "为了弥补他在医院里的不愉快经历，那个人喝得稍微多了一些，超出了对他有益的程度。",
+      "translation": "为了弥补他在医院里的不愉快经历，他喝得稍稍过了量。",
       "start_ms": 149360,
       "end_ms": 157780,
       "clip": "clips/sentence-21.flac",
@@ -471,7 +471,7 @@
     {
       "idx": 21,
       "text": "In the process, he enjoyed himself thoroughly and kept telling everybody how much he hated hospitals.",
-      "translation": "在这个过程中，他玩得非常开心，还不停地告诉所有人他有多讨厌医院。",
+      "translation": "在这个过程中，他玩得非常尽兴，还不停地告诉每个人他有多讨厌医院。",
       "start_ms": 157968,
       "end_ms": 166280,
       "clip": "clips/sentence-22.flac",
@@ -499,7 +499,7 @@
     {
       "idx": 22,
       "text": "He was still mumbling something about hospitals at the end of the party when he slipped on a piece of ice and broke his left leg.",
-      "translation": "派对结束时，他还在嘟囔着医院的事，这时他踩到一块冰滑倒，摔断了左腿。",
+      "translation": "派对结束时，他还在嘟囔着有关医院的事情，这时他踩到一块冰滑倒了，摔断了左腿。",
       "start_ms": 166832,
       "end_ms": 177120,
       "clip": "clips/sentence-23.flac",
