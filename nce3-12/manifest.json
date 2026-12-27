@@ -1,0 +1,396 @@
+{
+  "slug": "nce3-12",
+  "book": "nce3",
+  "lesson": 12,
+  "title": "Life on a Desert Island",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：xushengfeng/rmbw-book 新概念英语课文文本",
+  "duration_ms": 104624,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Most of us have formed an unrealistic picture of life on a desert island.",
+      "translation": "我们大多数人都对在荒岛上生活有着不切实际的想象。",
+      "start_ms": 15920,
+      "end_ms": 21500,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Most of us have formed an unrealistic picture of life on a desert island.",
+          "translation": null,
+          "start_ms": 15920,
+          "end_ms": 21500,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "We sometimes imagine a desert island to be a sort of paradise where the sun always shines.",
+      "translation": "我们有时会想象，荒岛是一种天堂般的地方——那里阳光永远明媚。",
+      "start_ms": 21872,
+      "end_ms": 29530,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "We sometimes imagine a desert island to be a sort of paradise where the sun always shines.",
+          "translation": null,
+          "start_ms": 21872,
+          "end_ms": 29530,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Life there is simple and good.",
+      "translation": "那里的生活简单而美好。",
+      "start_ms": 29530,
+      "end_ms": 32140,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Life there is simple and good.",
+          "translation": null,
+          "start_ms": 29530,
+          "end_ms": 32140,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Ripe fruit falls from the trees and you never have to work.",
+      "translation": "成熟的果实会从树上掉下来，你根本不需要费任何力气去采摘它们。",
+      "start_ms": 32320,
+      "end_ms": 37140,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Ripe fruit falls from the trees and you never have to work.",
+          "translation": null,
+          "start_ms": 32320,
+          "end_ms": 37140,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The other side of the picture is quite the opposite.",
+      "translation": "事情的另一面则完全相反。",
+      "start_ms": 37200,
+      "end_ms": 40740,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The other side of the picture is quite the opposite.",
+          "translation": null,
+          "start_ms": 37200,
+          "end_ms": 40740,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Life on a desert island is wretched.",
+      "translation": "在荒岛上生活是非常艰苦的。",
+      "start_ms": 40920,
+      "end_ms": 43624,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Life on a desert island is wretched.",
+          "translation": null,
+          "start_ms": 40920,
+          "end_ms": 43624,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "You either starve to death or live like Robinson Crusoe, waiting for a boat which never comes.",
+      "translation": "要么你饿死；要么你像鲁滨逊·克鲁索一样孤独地生活，等待着一艘永远都不会到来的船。",
+      "start_ms": 43624,
+      "end_ms": 51460,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "You either starve to death or live like Robinson Crusoe,",
+          "translation": null,
+          "start_ms": 43624,
+          "end_ms": 48630,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "waiting for a boat which never comes.",
+          "translation": null,
+          "start_ms": 48630,
+          "end_ms": 51460,
+          "slot_start": 46,
+          "slot_end": 76,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Perhaps there is an element of truth in both these pictures, but few of us have had the opportunity to find out.",
+      "translation": "也许这两种设想都包含一定的真相，但很少有人有机会去验证这一点。",
+      "start_ms": 52144,
+      "end_ms": 60048,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Perhaps there is an element of truth in both these pictures,",
+          "translation": null,
+          "start_ms": 52144,
+          "end_ms": 56294,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "but few of us have had the opportunity to find out.",
+          "translation": null,
+          "start_ms": 56294,
+          "end_ms": 60048,
+          "slot_start": 49,
+          "slot_end": 89,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Two men who recently spent five days on a coral island wished they had stayed there longer.",
+      "translation": "两名最近在珊瑚岛上度过了五天时间的男子，希望自己能多待一段时间。",
+      "start_ms": 60560,
+      "end_ms": 68180,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Two men who recently spent five days on a coral island",
+          "translation": null,
+          "start_ms": 60560,
+          "end_ms": 65670,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "wished they had stayed there longer.",
+          "translation": null,
+          "start_ms": 65670,
+          "end_ms": 68180,
+          "slot_start": 44,
+          "slot_end": 74,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "They were taking a badly damaged boat from the Virgin Islands to Miami to have it repaired.",
+      "translation": "他们正将一艘严重损坏的船只从维尔京群岛运往迈阿密进行修理。",
+      "start_ms": 68912,
+      "end_ms": 75420,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "They were taking a badly damaged boat from the Virgin Islands to Miami to have it repaired.",
+          "translation": null,
+          "start_ms": 68912,
+          "end_ms": 75420,
+          "slot_start": 0,
+          "slot_end": 74,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "During the journey, their boat began to sink.",
+      "translation": "在旅途中，他们的船开始下沉了。",
+      "start_ms": 75500,
+      "end_ms": 78960,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "During the journey, their boat began to sink.",
+          "translation": null,
+          "start_ms": 75500,
+          "end_ms": 78960,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "They quickly loaded a small rubber dinghy with food, matches, and cans of beer and rowed for a few miles across the Caribbean until they arrived at a tiny coral island.",
+      "translation": "他们迅速将食物、火柴和几罐啤酒装进了一艘小橡皮艇里，然后划船穿越了加勒比海，行驶了几英里，最终抵达了一个小小的珊瑚岛。",
+      "start_ms": 79792,
+      "end_ms": 92980,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "They quickly loaded a small rubber dinghy with food, matches,",
+          "translation": null,
+          "start_ms": 79792,
+          "end_ms": 84610,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "and cans of beer and rowed for a few miles across the Caribbean until they arrived at a tiny coral island.",
+          "translation": null,
+          "start_ms": 84610,
+          "end_ms": 92980,
+          "slot_start": 50,
+          "slot_end": 135,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "There were hardly any trees on the island and there was no water, but this did not prove to be a problem.",
+      "translation": "岛上几乎没有树木，也没有水源，但这并没有成为什么问题。",
+      "start_ms": 93280,
+      "end_ms": 100840,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "There were hardly any trees on the island and there was no water,",
+          "translation": null,
+          "start_ms": 93280,
+          "end_ms": 98058,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "but this did not prove to be a problem.",
+          "translation": null,
+          "start_ms": 98058,
+          "end_ms": 100840,
+          "slot_start": 52,
+          "slot_end": 82,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "The men collected rainwater in the rubber dinghy.",
+      "translation": "这两个人用橡皮艇收集雨水。",
+      "start_ms": 101232,
+      "end_ms": 104748,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "The men collected rainwater in the rubber dinghy.",
+          "translation": null,
+          "start_ms": 101232,
+          "end_ms": 104748,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "As they had brought a spear gun with them, they had plenty to eat.",
+      "translation": "因为他们随身携带了一把鱼叉枪，所以他们有足够的食物吃。",
+      "start_ms": 104748,
+      "end_ms": 109342,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "As they had brought a spear gun with them, they had plenty to eat.",
+          "translation": null,
+          "start_ms": 104748,
+          "end_ms": 109342,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "They caught lobster and fish every day, and, as one of them put it 'ate like kings'.",
+      "translation": "他们每天都会捕到龙虾和鱼，用其中一个人的话来说：“我们吃得像国王一样丰盛。”",
+      "start_ms": 109342,
+      "end_ms": 116640,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "They caught lobster and fish every day,",
+          "translation": null,
+          "start_ms": 109342,
+          "end_ms": 112540,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "and, as one of them put it 'ate like kings'.",
+          "translation": null,
+          "start_ms": 112540,
+          "end_ms": 116640,
+          "slot_start": 32,
+          "slot_end": 63,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "When a passing tanker rescued them five days later, both men were genuinely sorry that they had to leave.",
+      "translation": "五天后，当一艘路过的油轮救起了他们时，两名男子都真心感到遗憾——因为他们不得不离开那里。",
+      "start_ms": 116912,
+      "end_ms": 125140,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "When a passing tanker rescued them five days later,",
+          "translation": null,
+          "start_ms": 116912,
+          "end_ms": 120690,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "both men were genuinely sorry that they had to leave.",
+          "translation": null,
+          "start_ms": 120690,
+          "end_ms": 125140,
+          "slot_start": 42,
+          "slot_end": 85,
+          "clip": "clips/sentence-17-2.flac"
+        }
+      ]
+    }
+  ]
+}

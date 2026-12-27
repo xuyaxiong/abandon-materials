@@ -1,0 +1,368 @@
+{
+  "slug": "nce3-13",
+  "book": "nce3",
+  "lesson": 13,
+  "title": "It's Only Me",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：xushengfeng/rmbw-book 新概念英语课文文本",
+  "duration_ms": 95992,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "After her husband had gone to work, Mrs. Richards sent her children to school and went upstairs to her bedroom.",
+      "translation": "在她丈夫上班后，理查兹夫人送孩子们去了学校，然后上楼去了自己的卧室。",
+      "start_ms": 16080,
+      "end_ms": 24240,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "After her husband had gone to work,",
+          "translation": null,
+          "start_ms": 16080,
+          "end_ms": 18900,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "Mrs. Richards sent her children to school and went upstairs to her bedroom.",
+          "translation": null,
+          "start_ms": 19040,
+          "end_ms": 24240,
+          "slot_start": 28,
+          "slot_end": 89,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "She was too excited to do any housework that morning, for in the evening she would be going to a fancy-dress party with her husband.",
+      "translation": "那天早上她兴奋得根本无心做任何家务，因为晚上她要和丈夫一起去参加一个化装舞会。",
+      "start_ms": 24624,
+      "end_ms": 34060,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "She was too excited to do any housework that morning,",
+          "translation": null,
+          "start_ms": 24624,
+          "end_ms": 28530,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "for in the evening she would be going to a fancy-dress party with her husband.",
+          "translation": null,
+          "start_ms": 28530,
+          "end_ms": 34060,
+          "slot_start": 43,
+          "slot_end": 105,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "She intended to dress up as a ghost and as she had made her costume the night before, she was impatient to try it on.",
+      "translation": "她打算打扮成鬼的样子，由于她前一天晚上就已经做好了服装，因此迫不及待地想试穿它了。",
+      "start_ms": 34544,
+      "end_ms": 43020,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "She intended to dress up as a ghost and as she had made her costume the night before,",
+          "translation": null,
+          "start_ms": 34544,
+          "end_ms": 40392,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "she was impatient to try it on.",
+          "translation": null,
+          "start_ms": 40392,
+          "end_ms": 43020,
+          "slot_start": 67,
+          "slot_end": 91,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Though the costume consisted only of a sheet, it was very effective.",
+      "translation": "虽然这套服装只由一块床单制成，但效果非常好。",
+      "start_ms": 43888,
+      "end_ms": 49060,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Though the costume consisted only of a sheet, it was very effective.",
+          "translation": null,
+          "start_ms": 43888,
+          "end_ms": 49060,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "After putting it on, Mrs. Richards went downstairs.",
+      "translation": "穿上它之后，理查兹夫人下楼去了。",
+      "start_ms": 49328,
+      "end_ms": 53400,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "After putting it on, Mrs. Richards went downstairs.",
+          "translation": null,
+          "start_ms": 49328,
+          "end_ms": 53400,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "She wanted to find out whether it would be comfortable to wear.",
+      "translation": "她想知道穿起来是否舒适。",
+      "start_ms": 53584,
+      "end_ms": 57420,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "She wanted to find out whether it would be comfortable to wear.",
+          "translation": null,
+          "start_ms": 53584,
+          "end_ms": 57420,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Just as Mrs. Richards was entering the dining room, there was a knock on the front door.",
+      "translation": "就在理查兹夫人刚走进餐厅的时候，前门突然传来了敲门声。",
+      "start_ms": 57904,
+      "end_ms": 64040,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Just as Mrs. Richards was entering the dining room, there was a knock on the front door.",
+          "translation": null,
+          "start_ms": 57904,
+          "end_ms": 64040,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "She knew that it must be the baker.",
+      "translation": "她知道，那一定是面包师。",
+      "start_ms": 64496,
+      "end_ms": 67216,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "She knew that it must be the baker.",
+          "translation": null,
+          "start_ms": 64496,
+          "end_ms": 67216,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "She had told him to come straight in if ever she failed to open the door and to leave the bread on the kitchen table.",
+      "translation": "她曾告诉他：如果她没能打开门，就直接进来，并把面包放在厨房的桌子上。",
+      "start_ms": 67216,
+      "end_ms": 74000,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "She had told him to come straight in if ever she failed to open the door and to leave the bread on the kitchen table.",
+          "translation": null,
+          "start_ms": 67216,
+          "end_ms": 74000,
+          "slot_start": 0,
+          "slot_end": 92,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Not wanting to frighten the poor man, Mrs. Richards quickly hid in the small storeroom under the stairs.",
+      "translation": "为了不吓到那个可怜的人，理查兹夫人迅速躲进了楼梯下方的小储藏室里。",
+      "start_ms": 74096,
+      "end_ms": 81420,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Not wanting to frighten the poor man,",
+          "translation": null,
+          "start_ms": 74096,
+          "end_ms": 76940,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "Mrs. Richards quickly hid in the small storeroom under the stairs.",
+          "translation": null,
+          "start_ms": 77080,
+          "end_ms": 81420,
+          "slot_start": 30,
+          "slot_end": 84,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "She heard the front door open and heavy footsteps in the hall.",
+      "translation": "她听到前门被打开的声音，以及大厅里沉重的脚步声。",
+      "start_ms": 81776,
+      "end_ms": 86000,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "She heard the front door open and heavy footsteps in the hall.",
+          "translation": null,
+          "start_ms": 81776,
+          "end_ms": 86000,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Suddenly the door of the storeroom was opened and a man entered.",
+      "translation": "突然，储藏室的门被打开了，一个男人走了进来。",
+      "start_ms": 86704,
+      "end_ms": 90800,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Suddenly the door of the storeroom was opened and a man entered.",
+          "translation": null,
+          "start_ms": 86704,
+          "end_ms": 90800,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Mrs. Richards realized that it must be the man from the Electricity Board who had come to read the metre.",
+      "translation": "理查兹夫人意识到，来读取电表数据的肯定就是电力公司的工作人员。",
+      "start_ms": 91120,
+      "end_ms": 98260,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Mrs. Richards realized that it must be the man from the Electricity Board",
+          "translation": null,
+          "start_ms": 91120,
+          "end_ms": 96270,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "who had come to read the metre.",
+          "translation": null,
+          "start_ms": 96270,
+          "end_ms": 98260,
+          "slot_start": 60,
+          "slot_end": 84,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "She tried to explain the situation, saying 'It's only me', but it was too late.",
+      "translation": "她试图解释当时的情况，说道：“只是我一个人而已……”但为时已晚。",
+      "start_ms": 98448,
+      "end_ms": 106000,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "She tried to explain the situation, saying 'It's only me',",
+          "translation": null,
+          "start_ms": 98448,
+          "end_ms": 103380,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "but it was too late.",
+          "translation": null,
+          "start_ms": 103632,
+          "end_ms": 106000,
+          "slot_start": 44,
+          "slot_end": 59,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "The man let out a cry and jumped back several paces.",
+      "translation": "那个男人突然大叫一声，然后向后跳了几步。",
+      "start_ms": 106192,
+      "end_ms": 111040,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "The man let out a cry and jumped back several paces.",
+          "translation": null,
+          "start_ms": 106192,
+          "end_ms": 111040,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "When Mrs. Richards walked towards him, he fled, slamming the door behind him.",
+      "translation": "当理查兹夫人朝他走去时，他立刻逃跑了，并砰地关上了身后的门。",
+      "start_ms": 111504,
+      "end_ms": 117520,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "When Mrs. Richards walked towards him, he fled, slamming the door behind him.",
+          "translation": null,
+          "start_ms": 111504,
+          "end_ms": 117520,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    }
+  ]
+}

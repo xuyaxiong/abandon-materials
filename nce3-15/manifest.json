@@ -1,0 +1,386 @@
+{
+  "slug": "nce3-15",
+  "book": "nce3",
+  "lesson": 15,
+  "title": "Fifty Pence Worth of Trouble",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：xushengfeng/rmbw-book 新概念英语课文文本",
+  "duration_ms": 112324,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Children always appreciate small gifts of money.",
+      "translation": "孩子们总是很乐意接受小额的金钱礼物。",
+      "start_ms": 16336,
+      "end_ms": 20320,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Children always appreciate small gifts of money.",
+          "translation": null,
+          "start_ms": 16336,
+          "end_ms": 20320,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Mum or dad, of course, provides a regular supply of pocket money, but uncles and aunts are always a source of extra income.",
+      "translation": "当然，爸爸妈妈会定期给他们零花钱，但叔叔阿姨们也是他们额外的收入来源。",
+      "start_ms": 20380,
+      "end_ms": 30320,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Mum or dad, of course, provides a regular supply of pocket money,",
+          "translation": null,
+          "start_ms": 20380,
+          "end_ms": 25714,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "but uncles and aunts are always a source of extra income.",
+          "translation": null,
+          "start_ms": 25714,
+          "end_ms": 30320,
+          "slot_start": 51,
+          "slot_end": 97,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "With some children, small sums go a long way.",
+      "translation": "对一些孩子来说，这些小额的钱可以派上大用场。",
+      "start_ms": 30740,
+      "end_ms": 34640,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "With some children, small sums go a long way.",
+          "translation": null,
+          "start_ms": 30740,
+          "end_ms": 34640,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "If fifty pence pieces are not exchanged for sweets, they rattle for months inside money boxes.",
+      "translation": "如果五十便士硬币没有被用来买糖果，它们就会在他们的存钱罐里“叮当作响”好几个月。",
+      "start_ms": 34832,
+      "end_ms": 42460,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "If fifty pence pieces are not exchanged for sweets,",
+          "translation": null,
+          "start_ms": 34832,
+          "end_ms": 39040,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "they rattle for months inside money boxes.",
+          "translation": null,
+          "start_ms": 39040,
+          "end_ms": 42460,
+          "slot_start": 42,
+          "slot_end": 77,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Only very thrifty children manage to fill up a money box.",
+      "translation": "只有非常节俭的孩子才能真正把存钱罐填满。",
+      "start_ms": 42832,
+      "end_ms": 48120,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Only very thrifty children manage to fill up a money box.",
+          "translation": null,
+          "start_ms": 42832,
+          "end_ms": 48120,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "For most of them, fifty pence is a small price to pay for a nice big bar of chocolate.",
+      "translation": "对大多数孩子来说，五十便士不过是买一大块美味巧克力的小小代价罢了。",
+      "start_ms": 48272,
+      "end_ms": 55940,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "For most of them,",
+          "translation": null,
+          "start_ms": 48272,
+          "end_ms": 49950,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "fifty pence is a small price to pay for a nice big bar of chocolate.",
+          "translation": null,
+          "start_ms": 49950,
+          "end_ms": 55940,
+          "slot_start": 13,
+          "slot_end": 66,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "My nephew, George, has a money box but it is always empty.",
+      "translation": "我的侄子乔治有一个存钱罐，但里面总是空空如也。",
+      "start_ms": 56624,
+      "end_ms": 61920,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "My nephew, George, has a money box but it is always empty.",
+          "translation": null,
+          "start_ms": 56624,
+          "end_ms": 61920,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Very few of the fifty pence pieces and pound coins I have given him have found their way there.",
+      "translation": "我给他的那些五十便士硬币和一英镑硬币，几乎没有一个真正进了那个存钱罐。",
+      "start_ms": 62000,
+      "end_ms": 69260,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Very few of the fifty pence pieces and pound coins I have given him have found their way there.",
+          "translation": null,
+          "start_ms": 62000,
+          "end_ms": 69260,
+          "slot_start": 0,
+          "slot_end": 76,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "I gave him fifty pence yesterday and advised him to save it.",
+      "translation": "昨天我给了他五十便士，并建议他要把钱存起来。",
+      "start_ms": 69712,
+      "end_ms": 74288,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "I gave him fifty pence yesterday and advised him to save it.",
+          "translation": null,
+          "start_ms": 69712,
+          "end_ms": 74288,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Instead he bought himself fifty pence worth of trouble.",
+      "translation": "相反，他给自己买来了五十便士的麻烦。",
+      "start_ms": 74288,
+      "end_ms": 78800,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Instead he bought himself fifty pence worth of trouble.",
+          "translation": null,
+          "start_ms": 74288,
+          "end_ms": 78800,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "On his way to the sweet shop, he dropped his fifty pence and it bounced along the pavement and then disappeared down a drain.",
+      "translation": "在去糖果店的路上，他掉了那50便士硬币；硬币沿着人行道弹跳着滚去，最后掉进了下水道里不见了。",
+      "start_ms": 79216,
+      "end_ms": 88760,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "On his way to the sweet shop,",
+          "translation": null,
+          "start_ms": 79216,
+          "end_ms": 81350,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "he dropped his fifty pence and it bounced along the pavement and then disappeared down a drain.",
+          "translation": null,
+          "start_ms": 81350,
+          "end_ms": 88760,
+          "slot_start": 22,
+          "slot_end": 100,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "George took off his jacket, rolled up his sleeves and pushed his right arm through the drain cover.",
+      "translation": "乔治脱下了他的夹克。他卷起了袖子，然后将右臂伸进了排水口的盖子里。",
+      "start_ms": 89456,
+      "end_ms": 96840,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "George took off his jacket,",
+          "translation": null,
+          "start_ms": 89456,
+          "end_ms": 91640,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "rolled up his sleeves and pushed his right arm through the drain cover.",
+          "translation": null,
+          "start_ms": 92040,
+          "end_ms": 96840,
+          "slot_start": 22,
+          "slot_end": 80,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "He could not find his fifty pence piece anywhere, and what is more, he could not get his arm out.",
+      "translation": "他到处都找不到那枚50便士的硬币，更糟糕的是，他甚至无法将自己的手臂抽出来。",
+      "start_ms": 97200,
+      "end_ms": 105328,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "He could not find his fifty pence piece anywhere,",
+          "translation": null,
+          "start_ms": 97200,
+          "end_ms": 100800,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "and what is more, he could not get his arm out.",
+          "translation": null,
+          "start_ms": 100800,
+          "end_ms": 105328,
+          "slot_start": 40,
+          "slot_end": 75,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "A crowd of people gathered round him and a lady rubbed his arm with soap and butter, but George was firmly stuck.",
+      "translation": "一群人围了上来，一位女士用肥皂和黄油擦拭他的手臂，但乔治仍然牢牢地卡在那里动弹不得。",
+      "start_ms": 105520,
+      "end_ms": 114540,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "A crowd of people gathered round him and a lady rubbed his arm with soap and butter,",
+          "translation": null,
+          "start_ms": 105520,
+          "end_ms": 111180,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "but George was firmly stuck.",
+          "translation": null,
+          "start_ms": 111216,
+          "end_ms": 114540,
+          "slot_start": 67,
+          "slot_end": 90,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "The fire brigade was called and two fire fighters freed George using a special type of grease.",
+      "translation": "消防队被叫来了，两名消防员使用了一种特殊的润滑剂成功救出了乔治。",
+      "start_ms": 115024,
+      "end_ms": 121900,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "The fire brigade was called and two fire fighters freed George using a special type of grease.",
+          "translation": null,
+          "start_ms": 115024,
+          "end_ms": 121900,
+          "slot_start": 0,
+          "slot_end": 77,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "George was not too upset by his experience because the lady who owns the sweet shop heard about his troubles and rewarded him with a large box of chocolates.",
+      "translation": "乔治并没有因为自己的经历而太难过，因为那家糖果店的女老板听说了他的麻烦后，送了他一大盒巧克力作为奖励。",
+      "start_ms": 122440,
+      "end_ms": 133760,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "George was not too upset by his experience because the lady who owns the sweet shop",
+          "translation": null,
+          "start_ms": 122440,
+          "end_ms": 128256,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "heard about his troubles and rewarded him with a large box of chocolates.",
+          "translation": null,
+          "start_ms": 128256,
+          "end_ms": 133760,
+          "slot_start": 68,
+          "slot_end": 128,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    }
+  ]
+}

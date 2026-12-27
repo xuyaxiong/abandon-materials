@@ -1,0 +1,264 @@
+{
+  "slug": "nce3-14",
+  "book": "nce3",
+  "lesson": 14,
+  "title": "A Noble Gangster",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：xushengfeng/rmbw-book 新概念英语课文文本",
+  "duration_ms": 109900,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "There was a time when the owners of shops and businesses in Chicago had to pay large sums of money to gangsters in return for 'protection'.",
+      "translation": "曾经有一段时间，芝加哥的商店和企业的老板们不得不向黑帮支付巨额费用，以换取他们的“保护”。",
+      "start_ms": 14928,
+      "end_ms": 25520,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "There was a time when the owners of shops and businesses in Chicago had to pay large sums of money to gangsters in return for 'protection'.",
+          "translation": null,
+          "start_ms": 14928,
+          "end_ms": 25520,
+          "slot_start": 0,
+          "slot_end": 111,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "If the money was not paid promptly, the gangsters would quickly put a man out of business by destroying his shop.",
+      "translation": "如果钱没有及时支付，黑帮分子会迅速毁掉他的店铺，让他破产。",
+      "start_ms": 25936,
+      "end_ms": 34640,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "If the money was not paid promptly,",
+          "translation": null,
+          "start_ms": 25936,
+          "end_ms": 28720,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "the gangsters would quickly put a man out of business by destroying his shop.",
+          "translation": null,
+          "start_ms": 28720,
+          "end_ms": 34640,
+          "slot_start": 28,
+          "slot_end": 91,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Obtaining 'protection money' is not a modern crime.",
+      "translation": "收取“保护费”这种行为其实并非现代才有的犯罪行为。",
+      "start_ms": 35240,
+      "end_ms": 39300,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Obtaining 'protection money' is not a modern crime.",
+          "translation": null,
+          "start_ms": 35240,
+          "end_ms": 39300,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "As long ago as the fourteenth century, an Englishman, Sir John Hawkwood, made the remarkable discovery that people would rather pay large sums of money than have their life work destroyed by gangsters.",
+      "translation": "早在十四世纪，一位名叫约翰·霍克伍德（Sir John Hawkwood）的英国人就做出了一个惊人的发现：人们宁愿支付大笔金钱，也不愿自己的毕生心血被黑帮毁掉。",
+      "start_ms": 39344,
+      "end_ms": 55500,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "As long ago as the fourteenth century, an Englishman, Sir John Hawkwood,",
+          "translation": null,
+          "start_ms": 39344,
+          "end_ms": 45750,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "made the remarkable discovery that people would rather pay large sums of money than have their life work destroyed by gangsters.",
+          "translation": null,
+          "start_ms": 45750,
+          "end_ms": 55500,
+          "slot_start": 58,
+          "slot_end": 165,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Six hundred years ago, Sir John Hawkwood arrived in Italy with a band of soldiers and settled near Florence.",
+      "translation": "六百年前，约翰·霍克伍德带着一队士兵来到意大利，并在佛罗伦萨附近安顿下来。",
+      "start_ms": 56144,
+      "end_ms": 64980,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Six hundred years ago,",
+          "translation": null,
+          "start_ms": 56144,
+          "end_ms": 58430,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "Sir John Hawkwood arrived in Italy with a band of soldiers and settled near Florence.",
+          "translation": null,
+          "start_ms": 58430,
+          "end_ms": 64980,
+          "slot_start": 18,
+          "slot_end": 88,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "He soon made a name for himself and came to be known to the Italians as Giovanni Acuto.",
+      "translation": "他很快就声名鹊起，在意大利人中被称为乔瓦尼·阿库托（Giovanni Acuto）。",
+      "start_ms": 65040,
+      "end_ms": 72660,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "He soon made a name for himself and came to be known to the Italians as Giovanni Acuto.",
+          "translation": null,
+          "start_ms": 65040,
+          "end_ms": 72660,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Whenever the Italian city-states were at war with each other, Hawkwood used to hire his soldiers to princes who were willing to pay the high price he demanded.",
+      "translation": "每当意大利各城邦之间发生战争时，霍克伍德就会将自己的士兵雇佣给那些愿意支付他要求的巨额费用的王子们。",
+      "start_ms": 73104,
+      "end_ms": 84840,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Whenever the Italian city-states were at war with each other,",
+          "translation": null,
+          "start_ms": 73104,
+          "end_ms": 77710,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "Hawkwood used to hire his soldiers to princes who were willing to pay the high price he demanded.",
+          "translation": null,
+          "start_ms": 77710,
+          "end_ms": 84840,
+          "slot_start": 50,
+          "slot_end": 129,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "In times of peace, when business was bad, Hawkwood and his men would march into a city-state and, after burning down a few farms, would offer to go away if protection money was paid to them.",
+      "translation": "在和平时期，当生意不景气时，霍克伍德和他的手下们会进入某个城邦，烧毁一些农场，然后提出只要支付保护费，他们就会离开。",
+      "start_ms": 84944,
+      "end_ms": 99700,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "In times of peace, when business was bad, Hawkwood and his men would march into a city-state and,",
+          "translation": null,
+          "start_ms": 84944,
+          "end_ms": 92810,
+          "slot_start": 0,
+          "slot_end": 76,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "after burning down a few farms, would offer to go away if protection money was paid to them.",
+          "translation": null,
+          "start_ms": 92810,
+          "end_ms": 99700,
+          "slot_start": 76,
+          "slot_end": 149,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Hawkwood made large sums of money in this way.",
+      "translation": "霍克伍德就是通过这种方式赚到了大量的钱。",
+      "start_ms": 99952,
+      "end_ms": 103860,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Hawkwood made large sums of money in this way.",
+          "translation": null,
+          "start_ms": 99952,
+          "end_ms": 103860,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "In spite of this, the Italians regarded him as a sort of hero.",
+      "translation": "尽管如此，意大利人仍将他视为一位英雄。",
+      "start_ms": 104016,
+      "end_ms": 109400,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "In spite of this, the Italians regarded him as a sort of hero.",
+          "translation": null,
+          "start_ms": 104016,
+          "end_ms": 109400,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "When he died at the age of eighty, the Florentines gave him a state funeral and had a picture painted which was dedicated to the memory of 'the most valiant soldier and most notable leader, Signor Giovanni Haukodue'.",
+      "translation": "当他八十岁去世时，佛罗伦萨人为他举行了国葬，并委托画家创作了一幅画像，以纪念这位“最勇敢的战士、最杰出的领袖——乔瓦尼·霍克伍德先生”。",
+      "start_ms": 109552,
+      "end_ms": 127700,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "When he died at the age of eighty, the Florentines gave him a state funeral and had a picture painted which was dedicated to the memory of 'the most valiant soldier and most notable leader, Signor Giovanni Haukodue'.",
+          "translation": null,
+          "start_ms": 109552,
+          "end_ms": 127700,
+          "slot_start": 0,
+          "slot_end": 174,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    }
+  ]
+}

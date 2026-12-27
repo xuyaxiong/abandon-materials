@@ -1,0 +1,377 @@
+{
+  "slug": "nce3-17",
+  "book": "nce3",
+  "lesson": 17,
+  "title": "The Longest Suspension Bridge in the World",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：xushengfeng/rmbw-book 新概念英语课文文本",
+  "duration_ms": 126652,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Verrazano, an Italian about whom little is known, sailed into New York Harbour in 1524 and named it Angouleme.",
+      "translation": "维拉扎诺（Verrazano）是一位鲜为人知的意大利人。他在1524年航行至纽约港，并将其命名为“昂古莱姆”（Angouleme）。",
+      "start_ms": 16304,
+      "end_ms": 27660,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Verrazano, an Italian about whom little is known,",
+          "translation": null,
+          "start_ms": 16304,
+          "end_ms": 21058,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "sailed into New York Harbour in 1524 and named it Angouleme.",
+          "translation": null,
+          "start_ms": 21058,
+          "end_ms": 27660,
+          "slot_start": 40,
+          "slot_end": 89,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "He described it as 'a very agreeable situation located within two small hills in the midst of which flowed a great river.'",
+      "translation": "他将其描述为“一个非常宜人的地方，位于两座小山之间；这两座小山中间流淌着一条大河。”",
+      "start_ms": 28080,
+      "end_ms": 38580,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "He described it as 'a very agreeable situation",
+          "translation": null,
+          "start_ms": 28080,
+          "end_ms": 32668,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "located within two small hills in the midst of which flowed a great river.'",
+          "translation": null,
+          "start_ms": 32668,
+          "end_ms": 38580,
+          "slot_start": 38,
+          "slot_end": 98,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Though Verrazano is by no means considered to be a great explorer, his name will probably remain immortal, for on November 21st, 1964, the longest suspension bridge in the world was named after him.",
+      "translation": "虽然韦拉扎诺绝不能被视为一位伟大的探险家，但他的名字很可能会永垂不朽。因为在1964年11月21日，世界上最长的悬索桥被以他的名字命名。",
+      "start_ms": 39152,
+      "end_ms": 57440,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Though Verrazano is by no means considered to be a great explorer,",
+          "translation": null,
+          "start_ms": 39152,
+          "end_ms": 44380,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "his name will probably remain immortal, for on November 21st, 1964,",
+          "translation": null,
+          "start_ms": 44432,
+          "end_ms": 51780,
+          "slot_start": 54,
+          "slot_end": 108,
+          "clip": "clips/sentence-03-2.flac"
+        },
+        {
+          "text": "the longest suspension bridge in the world was named after him.",
+          "translation": null,
+          "start_ms": 51952,
+          "end_ms": 57440,
+          "slot_start": 108,
+          "slot_end": 160,
+          "clip": "clips/sentence-03-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The Verrazano Bridge, which was designed by Othmar Ammann, joins Brooklyn to Staten Island.",
+      "translation": "维拉扎诺大桥（Verrazano Bridge）由奥特马尔·阿曼（Othmar Ammann）设计，它连接了布鲁克林（Brooklyn）和斯塔滕岛（Staten Island）。",
+      "start_ms": 59056,
+      "end_ms": 67420,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The Verrazano Bridge, which was designed by Othmar Ammann,",
+          "translation": null,
+          "start_ms": 59056,
+          "end_ms": 64360,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "joins Brooklyn to Staten Island.",
+          "translation": null,
+          "start_ms": 64496,
+          "end_ms": 67420,
+          "slot_start": 48,
+          "slot_end": 75,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "It has a span of 4,260 feet.",
+      "translation": "它的跨度为 4,260 英尺。",
+      "start_ms": 67440,
+      "end_ms": 71888,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "It has a span of 4,260 feet.",
+          "translation": null,
+          "start_ms": 67440,
+          "end_ms": 71888,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The bridge is so long that the shape of the earth had to be taken into account by its designer.",
+      "translation": "这座桥非常长，以至于设计者在建造时必须考虑到地球的曲率（即地球的球形形状）。",
+      "start_ms": 72208,
+      "end_ms": 79140,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The bridge is so long that the shape of the earth had to be taken into account by its designer.",
+          "translation": null,
+          "start_ms": 72208,
+          "end_ms": 79140,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Two great towers support four huge cables.",
+      "translation": "两座高大的塔架支撑着四根巨大的缆绳。",
+      "start_ms": 79600,
+      "end_ms": 84700,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Two great towers support four huge cables.",
+          "translation": null,
+          "start_ms": 79600,
+          "end_ms": 84700,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "The towers are built on immense underwater platforms made of steel and concrete.",
+      "translation": "这些塔楼建在巨大的水下平台上，这些平台由钢铁和混凝土制成。",
+      "start_ms": 85264,
+      "end_ms": 91500,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "The towers are built on immense underwater platforms made of steel and concrete.",
+          "translation": null,
+          "start_ms": 85264,
+          "end_ms": 91500,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The platforms extend to a depth of over 100 feet under the sea.",
+      "translation": "这些平台延伸至海面下100英尺以上的深度。",
+      "start_ms": 91920,
+      "end_ms": 96980,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The platforms extend to a depth of over 100 feet under the sea.",
+          "translation": null,
+          "start_ms": 91920,
+          "end_ms": 96980,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "These alone took sixteen months to build.",
+      "translation": "仅这些部分的建设就花费了十六个月的时间。",
+      "start_ms": 97296,
+      "end_ms": 101060,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "These alone took sixteen months to build.",
+          "translation": null,
+          "start_ms": 97296,
+          "end_ms": 101060,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Above the surface of the water, the towers rise to a height of nearly 700 feet.",
+      "translation": "在水面之上，这些塔楼的高度接近700英尺。",
+      "start_ms": 101104,
+      "end_ms": 107520,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Above the surface of the water, the towers rise to a height of nearly 700 feet.",
+          "translation": null,
+          "start_ms": 101104,
+          "end_ms": 107520,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "They support the cables from which the bridge has been suspended.",
+      "translation": "这些结构用于支撑悬吊着桥梁的缆绳。",
+      "start_ms": 107920,
+      "end_ms": 112060,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "They support the cables from which the bridge has been suspended.",
+          "translation": null,
+          "start_ms": 107920,
+          "end_ms": 112060,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Each of the four cables contains 26,108 lengths of wire.",
+      "translation": "这四根钢缆中的每一根都包含 26,108 根钢丝。",
+      "start_ms": 112260,
+      "end_ms": 118920,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Each of the four cables contains 26,108 lengths of wire.",
+          "translation": null,
+          "start_ms": 112260,
+          "end_ms": 118920,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "It has been estimated that if the bridge were packed with cars, it would still only be carrying a third of its total capacity.",
+      "translation": "据估计，即使这座桥上挤满了汽车，它所承载的重量也仅相当于其总承载能力的三分之一。",
+      "start_ms": 119312,
+      "end_ms": 128540,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "It has been estimated that if the bridge were packed with cars,",
+          "translation": null,
+          "start_ms": 119312,
+          "end_ms": 123620,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "it would still only be carrying a third of its total capacity.",
+          "translation": null,
+          "start_ms": 123632,
+          "end_ms": 128540,
+          "slot_start": 51,
+          "slot_end": 101,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "However, size and strength are not the only important things about this bridge.",
+      "translation": "然而，这座桥的重要性并不仅仅体现在它的规模和承重能力上。",
+      "start_ms": 129392,
+      "end_ms": 135500,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "However, size and strength are not the only important things about this bridge.",
+          "translation": null,
+          "start_ms": 129392,
+          "end_ms": 135500,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Despite its immensity, it is both simple and elegant, fulfilling its designer's dream to create 'an enormous object drawn as faintly as possible'.",
+      "translation": "尽管它规模庞大，但它却既简洁又优雅。实现了设计师的梦想：创作出一个“尽可能轻淡地勾勒出的巨大物体”。",
+      "start_ms": 135568,
+      "end_ms": 149620,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Despite its immensity, it is both simple and elegant,",
+          "translation": null,
+          "start_ms": 135568,
+          "end_ms": 141000,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "fulfilling its designer's dream to create 'an enormous object drawn as faintly as possible'.",
+          "translation": null,
+          "start_ms": 141260,
+          "end_ms": 149620,
+          "slot_start": 43,
+          "slot_end": 118,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    }
+  ]
+}

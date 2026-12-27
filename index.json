@@ -91,6 +91,86 @@
       "title": "The Loss of the Titanic",
       "sentence_count": 14,
       "duration_ms": 120900
+    },
+    {
+      "slug": "nce3-11",
+      "book": "nce3",
+      "lesson": 11,
+      "title": "Not Guilty",
+      "sentence_count": 23,
+      "duration_ms": 118660
+    },
+    {
+      "slug": "nce3-12",
+      "book": "nce3",
+      "lesson": 12,
+      "title": "Life on a Desert Island",
+      "sentence_count": 17,
+      "duration_ms": 104624
+    },
+    {
+      "slug": "nce3-13",
+      "book": "nce3",
+      "lesson": 13,
+      "title": "It's Only Me",
+      "sentence_count": 16,
+      "duration_ms": 95992
+    },
+    {
+      "slug": "nce3-14",
+      "book": "nce3",
+      "lesson": 14,
+      "title": "A Noble Gangster",
+      "sentence_count": 11,
+      "duration_ms": 109900
+    },
+    {
+      "slug": "nce3-15",
+      "book": "nce3",
+      "lesson": 15,
+      "title": "Fifty Pence Worth of Trouble",
+      "sentence_count": 16,
+      "duration_ms": 112324
+    },
+    {
+      "slug": "nce3-16",
+      "book": "nce3",
+      "lesson": 16,
+      "title": "Mary Had a Little Lamb",
+      "sentence_count": 17,
+      "duration_ms": 109436
+    },
+    {
+      "slug": "nce3-17",
+      "book": "nce3",
+      "lesson": 17,
+      "title": "The Longest Suspension Bridge in the World",
+      "sentence_count": 16,
+      "duration_ms": 126652
+    },
+    {
+      "slug": "nce3-18",
+      "book": "nce3",
+      "lesson": 18,
+      "title": "Electric Currents in Modern Art",
+      "sentence_count": 18,
+      "duration_ms": 113628
+    },
+    {
+      "slug": "nce3-19",
+      "book": "nce3",
+      "lesson": 19,
+      "title": "A Very Dear Cat",
+      "sentence_count": 18,
+      "duration_ms": 116380
+    },
+    {
+      "slug": "nce3-20",
+      "book": "nce3",
+      "lesson": 20,
+      "title": "Pioneer Pilots",
+      "sentence_count": 17,
+      "duration_ms": 116276
     }
   ]
 }

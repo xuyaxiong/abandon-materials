@@ -1,0 +1,387 @@
+{
+  "slug": "nce3-20",
+  "book": "nce3",
+  "lesson": 20,
+  "title": "Pioneer Pilots",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：xushengfeng/rmbw-book 新概念英语课文文本",
+  "duration_ms": 116276,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "In 1908 Lord Northcliffe offered a prize of £1,000 to the first man who would fly across the English Channel.",
+      "translation": "1908年，诺斯克利夫勋爵（Lord Northcliffe）宣布设立一项奖金，金额为1,000英镑，奖励第一个成功飞越英吉利海峡的人。",
+      "start_ms": 15472,
+      "end_ms": 26402,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "In 1908 Lord Northcliffe offered a prize of £1,000",
+          "translation": null,
+          "start_ms": 15472,
+          "end_ms": 21540,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "to the first man who would fly across the English Channel.",
+          "translation": null,
+          "start_ms": 21540,
+          "end_ms": 26402,
+          "slot_start": 40,
+          "slot_end": 87,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Over a year passed before the first attempt was made.",
+      "translation": "过了一年多，才有人第一次尝试去做这件事。",
+      "start_ms": 26402,
+      "end_ms": 30720,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Over a year passed before the first attempt was made.",
+          "translation": null,
+          "start_ms": 26402,
+          "end_ms": 30720,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "On July 19th, 1909, in the early morning, Hubert Latham took off from the French coast in his plane the 'Antoinette IV.'",
+      "translation": "1909年7月19日，清晨时分……休伯特·拉瑟姆驾驶他的飞机“安托瓦内特IV号”从法国海岸起飞了。",
+      "start_ms": 30980,
+      "end_ms": 42720,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "On July 19th, 1909, in the early morning,",
+          "translation": null,
+          "start_ms": 30980,
+          "end_ms": 36190,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "Hubert Latham took off from the French coast in his plane the 'Antoinette IV.'",
+          "translation": null,
+          "start_ms": 36190,
+          "end_ms": 42720,
+          "slot_start": 31,
+          "slot_end": 93,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "He had travelled only seven miles across the Channel when his engine failed and he was forced to land on the sea.",
+      "translation": "他刚刚飞越英吉利海峡七英里，引擎就发生了故障，他不得不迫降在海面上。",
+      "start_ms": 42800,
+      "end_ms": 51800,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "He had travelled only seven miles across the Channel when his engine failed and he was forced to land on the sea.",
+          "translation": null,
+          "start_ms": 42800,
+          "end_ms": 51800,
+          "slot_start": 0,
+          "slot_end": 91,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The 'Antoinette' floated on the water until Latham was picked up by a ship.",
+      "translation": "“安托瓦内特”号漂浮在水面上，直到拉瑟姆被一艘船救起。",
+      "start_ms": 51920,
+      "end_ms": 57700,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The 'Antoinette' floated on the water until Latham was picked up by a ship.",
+          "translation": null,
+          "start_ms": 51920,
+          "end_ms": 57700,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Two days later, Louis Bleriot arrived near Calais with a plane called 'No.XI'.",
+      "translation": "两天后，路易·布莱里奥驾驶着一架名为“No.XI”的飞机抵达了加莱附近。",
+      "start_ms": 58920,
+      "end_ms": 66280,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Two days later,",
+          "translation": null,
+          "start_ms": 58920,
+          "end_ms": 60610,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "Louis Bleriot arrived near Calais with a plane called 'No.XI'.",
+          "translation": null,
+          "start_ms": 60610,
+          "end_ms": 66280,
+          "slot_start": 12,
+          "slot_end": 61,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Bleriot had been making planes since 1905 and this was his latest model.",
+      "translation": "布莱里奥自1905年起就开始制造飞机，而这架飞机是他最新的设计作品。",
+      "start_ms": 67000,
+      "end_ms": 73640,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Bleriot had been making planes since 1905 and this was his latest model.",
+          "translation": null,
+          "start_ms": 67000,
+          "end_ms": 73640,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "A week before, he had completed a successful overland flight during which he covered twenty-six miles.",
+      "translation": "一周前，他完成了一次成功的陆上飞行，飞行距离达到了26英里。",
+      "start_ms": 73968,
+      "end_ms": 82060,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "A week before,",
+          "translation": null,
+          "start_ms": 73968,
+          "end_ms": 75512,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "he had completed a successful overland flight during which he covered twenty-six miles.",
+          "translation": null,
+          "start_ms": 75512,
+          "end_ms": 82060,
+          "slot_start": 11,
+          "slot_end": 84,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Latham, however, did not give up easily.",
+      "translation": "然而，拉瑟姆并没有轻易放弃。",
+      "start_ms": 82420,
+      "end_ms": 85380,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Latham, however, did not give up easily.",
+          "translation": null,
+          "start_ms": 82420,
+          "end_ms": 85380,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "He, too, arrived near Calais on the same day with a new 'Antoinette'.",
+      "translation": "他也在同一天，驾驶一架新的“安托瓦内特”号飞机，抵达了加莱附近。",
+      "start_ms": 85392,
+      "end_ms": 91220,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "He, too, arrived near Calais on the same day with a new 'Antoinette'.",
+          "translation": null,
+          "start_ms": 85392,
+          "end_ms": 91220,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "It looked as if there would be an exciting race across the Channel.",
+      "translation": "看起来将会有一场跨越英吉利海峡的精彩比赛。",
+      "start_ms": 91728,
+      "end_ms": 96500,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "It looked as if there would be an exciting race across the Channel.",
+          "translation": null,
+          "start_ms": 91728,
+          "end_ms": 96500,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Both planes were going to take off on July 25th, but Latham failed to get up early enough.",
+      "translation": "这两架飞机都原定于7月25日起飞，但拉瑟姆没能早起。",
+      "start_ms": 96900,
+      "end_ms": 104460,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Both planes were going to take off on July 25th,",
+          "translation": null,
+          "start_ms": 96900,
+          "end_ms": 101160,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "but Latham failed to get up early enough.",
+          "translation": null,
+          "start_ms": 101264,
+          "end_ms": 104460,
+          "slot_start": 38,
+          "slot_end": 71,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "After making a short test flight at 4.15 a.m., Bleriot set off half an hour later.",
+      "translation": "在凌晨4点15分进行了一次短暂的试飞后，布莱里奥于半小时后再次起飞了。",
+      "start_ms": 104944,
+      "end_ms": 112812,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "After making a short test flight at 4.15 a.m., Bleriot set off half an hour later.",
+          "translation": null,
+          "start_ms": 104944,
+          "end_ms": 112812,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "His great flight lasted thirty-seven minutes.",
+      "translation": "他的这次精彩飞行持续了三十七分钟。",
+      "start_ms": 112812,
+      "end_ms": 116580,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "His great flight lasted thirty-seven minutes.",
+          "translation": null,
+          "start_ms": 112812,
+          "end_ms": 116580,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "When he landed near Dover, the first person to greet him was a local policeman.",
+      "translation": "当他降落在多佛附近时，第一个迎接他的是一名当地警察。",
+      "start_ms": 116580,
+      "end_ms": 122760,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "When he landed near Dover, the first person to greet him was a local policeman.",
+          "translation": null,
+          "start_ms": 116580,
+          "end_ms": 122760,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Latham made another attempt a week later and got within half a mile of Dover, but he was unlucky again.",
+      "translation": "一周后，拉瑟姆再次尝试前进，最终距离多佛仅剩下半英里之遥。但他又一次运气不佳了。",
+      "start_ms": 123460,
+      "end_ms": 131552,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Latham made another attempt a week later and got within half a mile of Dover,",
+          "translation": null,
+          "start_ms": 123460,
+          "end_ms": 129104,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "but he was unlucky again.",
+          "translation": null,
+          "start_ms": 129104,
+          "end_ms": 131552,
+          "slot_start": 62,
+          "slot_end": 82,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "His engine failed and he landed on the sea for the second time.",
+      "translation": "他的引擎发生了故障，他第二次降落在海面上。",
+      "start_ms": 131552,
+      "end_ms": 136940,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "His engine failed and he landed on the sea for the second time.",
+          "translation": null,
+          "start_ms": 131552,
+          "end_ms": 136940,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    }
+  ]
+}
