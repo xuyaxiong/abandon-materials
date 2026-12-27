@@ -119,22 +119,13 @@
       "clip": "clips/sentence-06.flac",
       "segments": [
         {
-          "text": "One of the things that fascinates us most about cats",
+          "text": "One of the things that fascinates us most about cats is the popular belief that they have nine lives.",
           "translation": null,
           "start_ms": 43664,
-          "end_ms": 47686,
-          "slot_start": 0,
-          "slot_end": 43,
-          "clip": "clips/sentence-06-1.flac"
-        },
-        {
-          "text": "is the popular belief that they have nine lives.",
-          "translation": null,
-          "start_ms": 47686,
           "end_ms": 51460,
-          "slot_start": 43,
+          "slot_start": 0,
           "slot_end": 82,
-          "clip": "clips/sentence-06-2.flac"
+          "clip": "clips/sentence-06.flac"
         }
       ]
     },
@@ -185,22 +176,13 @@
       "clip": "clips/sentence-09.flac",
       "segments": [
         {
-          "text": "Recently the New York Animal Medical Center made a study of 132 cats",
+          "text": "Recently the New York Animal Medical Center made a study of 132 cats over a period of five months.",
           "translation": null,
           "start_ms": 63300,
-          "end_ms": 70132,
-          "slot_start": 0,
-          "slot_end": 56,
-          "clip": "clips/sentence-09-1.flac"
-        },
-        {
-          "text": "over a period of five months.",
-          "translation": null,
-          "start_ms": 70132,
           "end_ms": 72540,
-          "slot_start": 56,
+          "slot_start": 0,
           "slot_end": 79,
-          "clip": "clips/sentence-09-2.flac"
+          "clip": "clips/sentence-09.flac"
         }
       ]
     },
@@ -213,20 +195,20 @@
       "clip": "clips/sentence-10.flac",
       "segments": [
         {
-          "text": "All these cats had one experience in common:",
+          "text": "All these cats had one experience in common: they had fallen off high buildings,",
           "translation": null,
           "start_ms": 72656,
-          "end_ms": 76540,
+          "end_ms": 79208,
           "slot_start": 0,
-          "slot_end": 36,
+          "slot_end": 65,
           "clip": "clips/sentence-10-1.flac"
         },
         {
-          "text": "they had fallen off high buildings, yet only eight of them died from shock or injuries.",
+          "text": "yet only eight of them died from shock or injuries.",
           "translation": null,
-          "start_ms": 76656,
+          "start_ms": 79208,
           "end_ms": 83320,
-          "slot_start": 36,
+          "slot_start": 65,
           "slot_end": 106,
           "clip": "clips/sentence-10-2.flac"
         }
@@ -288,22 +270,13 @@
       "clip": "clips/sentence-13.flac",
       "segments": [
         {
-          "text": "One cat, Sabrina, fell 32 storeys,",
+          "text": "One cat, Sabrina, fell 32 storeys, yet only suffered from a broken tooth.",
           "translation": null,
           "start_ms": 98192,
-          "end_ms": 103066,
-          "slot_start": 0,
-          "slot_end": 26,
-          "clip": "clips/sentence-13-1.flac"
-        },
-        {
-          "text": "yet only suffered from a broken tooth.",
-          "translation": null,
-          "start_ms": 103066,
           "end_ms": 105980,
-          "slot_start": 26,
+          "slot_start": 0,
           "slot_end": 57,
-          "clip": "clips/sentence-13-2.flac"
+          "clip": "clips/sentence-13.flac"
         }
       ]
     },
@@ -335,22 +308,13 @@
       "clip": "clips/sentence-15.flac",
       "segments": [
         {
-          "text": "It seems that the further cats fall,",
+          "text": "It seems that the further cats fall, the less they are likely to injure themselves.",
           "translation": null,
           "start_ms": 111824,
-          "end_ms": 115134,
-          "slot_start": 0,
-          "slot_end": 29,
-          "clip": "clips/sentence-15-1.flac"
-        },
-        {
-          "text": "the less they are likely to injure themselves.",
-          "translation": null,
-          "start_ms": 115134,
           "end_ms": 118680,
-          "slot_start": 29,
+          "slot_start": 0,
           "slot_end": 67,
-          "clip": "clips/sentence-15-2.flac"
+          "clip": "clips/sentence-15.flac"
         }
       ]
     },

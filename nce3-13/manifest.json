@@ -156,13 +156,22 @@
       "clip": "clips/sentence-07.flac",
       "segments": [
         {
-          "text": "Just as Mrs. Richards was entering the dining room, there was a knock on the front door.",
+          "text": "Just as Mrs. Richards was entering the dining room,",
           "translation": null,
           "start_ms": 57904,
-          "end_ms": 64040,
+          "end_ms": 61760,
           "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "there was a knock on the front door.",
+          "translation": null,
+          "start_ms": 61760,
+          "end_ms": 64040,
+          "slot_start": 41,
           "slot_end": 69,
-          "clip": "clips/sentence-07.flac"
+          "clip": "clips/sentence-07-2.flac"
         }
       ]
     },
@@ -279,22 +288,13 @@
       "clip": "clips/sentence-13.flac",
       "segments": [
         {
-          "text": "Mrs. Richards realized that it must be the man from the Electricity Board",
+          "text": "Mrs. Richards realized that it must be the man from the Electricity Board who had come to read the metre.",
           "translation": null,
           "start_ms": 91120,
-          "end_ms": 96270,
-          "slot_start": 0,
-          "slot_end": 60,
-          "clip": "clips/sentence-13-1.flac"
-        },
-        {
-          "text": "who had come to read the metre.",
-          "translation": null,
-          "start_ms": 96270,
           "end_ms": 98260,
-          "slot_start": 60,
+          "slot_start": 0,
           "slot_end": 84,
-          "clip": "clips/sentence-13-2.flac"
+          "clip": "clips/sentence-13.flac"
         }
       ]
     },
@@ -307,22 +307,13 @@
       "clip": "clips/sentence-14.flac",
       "segments": [
         {
-          "text": "She tried to explain the situation, saying 'It's only me',",
+          "text": "She tried to explain the situation, saying 'It's only me', but it was too late.",
           "translation": null,
           "start_ms": 98448,
-          "end_ms": 103380,
-          "slot_start": 0,
-          "slot_end": 44,
-          "clip": "clips/sentence-14-1.flac"
-        },
-        {
-          "text": "but it was too late.",
-          "translation": null,
-          "start_ms": 103632,
           "end_ms": 106000,
-          "slot_start": 44,
+          "slot_start": 0,
           "slot_end": 59,
-          "clip": "clips/sentence-14-2.flac"
+          "clip": "clips/sentence-14.flac"
         }
       ]
     },

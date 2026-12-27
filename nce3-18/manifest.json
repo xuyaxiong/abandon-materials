@@ -53,22 +53,13 @@
       "clip": "clips/sentence-03.flac",
       "segments": [
         {
-          "text": "Even people who take no interest in art",
+          "text": "Even people who take no interest in art cannot have failed to notice examples of modern sculpture on display in public places.",
           "translation": null,
           "start_ms": 25232,
-          "end_ms": 28730,
-          "slot_start": 0,
-          "slot_end": 32,
-          "clip": "clips/sentence-03-1.flac"
-        },
-        {
-          "text": "cannot have failed to notice examples of modern sculpture on display in public places.",
-          "translation": null,
-          "start_ms": 28730,
           "end_ms": 34760,
-          "slot_start": 32,
+          "slot_start": 0,
           "slot_end": 104,
-          "clip": "clips/sentence-03-2.flac"
+          "clip": "clips/sentence-03.flac"
         }
       ]
     },
@@ -213,22 +204,13 @@
       "clip": "clips/sentence-10.flac",
       "segments": [
         {
-          "text": "Oddly shaped forms that are suspended from the ceiling",
+          "text": "Oddly shaped forms that are suspended from the ceiling and move in response to a gust of wind are quite familiar to everybody.",
           "translation": null,
           "start_ms": 73808,
-          "end_ms": 77426,
-          "slot_start": 0,
-          "slot_end": 46,
-          "clip": "clips/sentence-10-1.flac"
-        },
-        {
-          "text": "and move in response to a gust of wind are quite familiar to everybody.",
-          "translation": null,
-          "start_ms": 77426,
           "end_ms": 83440,
-          "slot_start": 46,
+          "slot_start": 0,
           "slot_end": 103,
-          "clip": "clips/sentence-10-2.flac"
+          "clip": "clips/sentence-10.flac"
         }
       ]
     },
@@ -298,13 +280,22 @@
       "clip": "clips/sentence-14.flac",
       "segments": [
         {
-          "text": "In the centre of the hall, there were a number of tall structures which contained coloured lights.",
+          "text": "In the centre of the hall,",
           "translation": null,
           "start_ms": 100656,
-          "end_ms": 107180,
+          "end_ms": 102658,
           "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "there were a number of tall structures which contained coloured lights.",
+          "translation": null,
+          "start_ms": 102658,
+          "end_ms": 107180,
+          "slot_start": 20,
           "slot_end": 80,
-          "clip": "clips/sentence-14.flac"
+          "clip": "clips/sentence-14-2.flac"
         }
       ]
     },

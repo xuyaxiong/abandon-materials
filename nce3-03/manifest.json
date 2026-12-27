@@ -62,13 +62,22 @@
       "clip": "clips/sentence-03.flac",
       "segments": [
         {
-          "text": "The city at one time must have been prosperous, for it enjoyed a high level of civilization.",
+          "text": "The city at one time must have been prosperous,",
           "translation": null,
           "start_ms": 32400,
-          "end_ms": 38440,
+          "end_ms": 35326,
           "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "for it enjoyed a high level of civilization.",
+          "translation": null,
+          "start_ms": 35326,
+          "end_ms": 38440,
+          "slot_start": 38,
           "slot_end": 74,
-          "clip": "clips/sentence-03.flac"
+          "clip": "clips/sentence-03-2.flac"
         }
       ]
     },
@@ -147,22 +156,13 @@
       "clip": "clips/sentence-07.flac",
       "segments": [
         {
-          "text": "The temple which the archaeologists explored was used as a place of worship",
+          "text": "The temple which the archaeologists explored was used as a place of worship from the fifteenth century B.C. until Roman times.",
           "translation": null,
           "start_ms": 57136,
-          "end_ms": 62266,
-          "slot_start": 0,
-          "slot_end": 63,
-          "clip": "clips/sentence-07-1.flac"
-        },
-        {
-          "text": "from the fifteenth century B.C. until Roman times.",
-          "translation": null,
-          "start_ms": 62266,
           "end_ms": 66380,
-          "slot_start": 63,
+          "slot_start": 0,
           "slot_end": 103,
-          "clip": "clips/sentence-07-2.flac"
+          "clip": "clips/sentence-07.flac"
         }
       ]
     },
@@ -355,20 +355,20 @@
       "clip": "clips/sentence-17.flac",
       "segments": [
         {
-          "text": "Despite her great age, she was very graceful indeed,",
+          "text": "Despite her great age, she was very graceful indeed, but, so far,",
           "translation": null,
           "start_ms": 119632,
-          "end_ms": 123872,
+          "end_ms": 125870,
           "slot_start": 0,
-          "slot_end": 42,
+          "slot_end": 50,
           "clip": "clips/sentence-17-1.flac"
         },
         {
-          "text": "but, so far, the archaeologists have been unable to discover her identity.",
+          "text": "the archaeologists have been unable to discover her identity.",
           "translation": null,
-          "start_ms": 123872,
+          "start_ms": 125870,
           "end_ms": 130180,
-          "slot_start": 42,
+          "slot_start": 50,
           "slot_end": 102,
           "clip": "clips/sentence-17-2.flac"
         }

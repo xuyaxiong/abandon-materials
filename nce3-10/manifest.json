@@ -15,22 +15,13 @@
       "clip": "clips/sentence-01.flac",
       "segments": [
         {
-          "text": "The great ship, Titanic, sailed for New York from Southampton",
+          "text": "The great ship, Titanic, sailed for New York from Southampton on April 10th, 1912.",
           "translation": null,
           "start_ms": 18928,
-          "end_ms": 23880,
-          "slot_start": 0,
-          "slot_end": 50,
-          "clip": "clips/sentence-01-1.flac"
-        },
-        {
-          "text": "on April 10th, 1912.",
-          "translation": null,
-          "start_ms": 23880,
           "end_ms": 26640,
-          "slot_start": 50,
+          "slot_start": 0,
           "slot_end": 65,
-          "clip": "clips/sentence-01-2.flac"
+          "clip": "clips/sentence-01.flac"
         }
       ]
     },
@@ -62,22 +53,13 @@
       "clip": "clips/sentence-03.flac",
       "segments": [
         {
-          "text": "Even by modern standards,",
+          "text": "Even by modern standards, the 46,000 ton Titanic was a colossal ship.",
           "translation": null,
           "start_ms": 34960,
-          "end_ms": 37330,
-          "slot_start": 0,
-          "slot_end": 21,
-          "clip": "clips/sentence-03-1.flac"
-        },
-        {
-          "text": "the 46,000 ton Titanic was a colossal ship.",
-          "translation": null,
-          "start_ms": 37330,
           "end_ms": 42300,
-          "slot_start": 21,
+          "slot_start": 0,
           "slot_end": 55,
-          "clip": "clips/sentence-03-2.flac"
+          "clip": "clips/sentence-03.flac"
         }
       ]
     },
@@ -90,13 +72,22 @@
       "clip": "clips/sentence-04.flac",
       "segments": [
         {
-          "text": "At that time, however, she was not only the largest ship that had ever been built,",
+          "text": "At that time, however,",
           "translation": null,
           "start_ms": 42384,
-          "end_ms": 48250,
+          "end_ms": 44280,
           "slot_start": 0,
-          "slot_end": 64,
+          "slot_end": 17,
           "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "she was not only the largest ship that had ever been built,",
+          "translation": null,
+          "start_ms": 44280,
+          "end_ms": 48250,
+          "slot_start": 17,
+          "slot_end": 64,
+          "clip": "clips/sentence-04-2.flac"
         },
         {
           "text": "but was regarded as unsinkable, for she had sixteen watertight compartments.",
@@ -105,7 +96,7 @@
           "end_ms": 55140,
           "slot_start": 64,
           "slot_end": 128,
-          "clip": "clips/sentence-04-2.flac"
+          "clip": "clips/sentence-04-3.flac"
         }
       ]
     },
@@ -165,13 +156,22 @@
       "clip": "clips/sentence-07.flac",
       "segments": [
         {
-          "text": "Four days after setting out, while the Titanic was sailing across the icy waters of the North Atlantic,",
+          "text": "Four days after setting out,",
           "translation": null,
           "start_ms": 71504,
-          "end_ms": 78948,
+          "end_ms": 73760,
           "slot_start": 0,
-          "slot_end": 84,
+          "slot_end": 23,
           "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "while the Titanic was sailing across the icy waters of the North Atlantic,",
+          "translation": null,
+          "start_ms": 73760,
+          "end_ms": 78948,
+          "slot_start": 23,
+          "slot_end": 84,
+          "clip": "clips/sentence-07-2.flac"
         },
         {
           "text": "a huge iceberg was suddenly spotted by a lookout.",
@@ -180,7 +180,7 @@
           "end_ms": 83260,
           "slot_start": 84,
           "slot_end": 124,
-          "clip": "clips/sentence-07-2.flac"
+          "clip": "clips/sentence-07-3.flac"
         }
       ]
     },
@@ -324,22 +324,13 @@
       "clip": "clips/sentence-13.flac",
       "segments": [
         {
-          "text": "The order to abandon ship was given",
+          "text": "The order to abandon ship was given and hundreds of people plunged into the icy water.",
           "translation": null,
           "start_ms": 129648,
-          "end_ms": 132644,
-          "slot_start": 0,
-          "slot_end": 29,
-          "clip": "clips/sentence-13-1.flac"
-        },
-        {
-          "text": "and hundreds of people plunged into the icy water.",
-          "translation": null,
-          "start_ms": 132644,
           "end_ms": 136620,
-          "slot_start": 29,
+          "slot_start": 0,
           "slot_end": 70,
-          "clip": "clips/sentence-13-2.flac"
+          "clip": "clips/sentence-13.flac"
         }
       ]
     },
@@ -352,22 +343,13 @@
       "clip": "clips/sentence-14.flac",
       "segments": [
         {
-          "text": "As there were not enough lifeboats for everybody,",
+          "text": "As there were not enough lifeboats for everybody, 1,500 lives were lost.",
           "translation": null,
           "start_ms": 136912,
-          "end_ms": 140420,
-          "slot_start": 0,
-          "slot_end": 41,
-          "clip": "clips/sentence-14-1.flac"
-        },
-        {
-          "text": "1,500 lives were lost.",
-          "translation": null,
-          "start_ms": 140480,
           "end_ms": 144120,
-          "slot_start": 41,
+          "slot_start": 0,
           "slot_end": 58,
-          "clip": "clips/sentence-14-2.flac"
+          "clip": "clips/sentence-14.flac"
         }
       ]
     }

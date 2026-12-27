@@ -90,22 +90,13 @@
       "clip": "clips/sentence-04.flac",
       "segments": [
         {
-          "text": "The hunt for the puma began in a small village where a woman picking blackberries saw",
+          "text": "The hunt for the puma began in a small village where a woman picking blackberries saw 'a large cat' only five yards away from her.",
           "translation": null,
           "start_ms": 43536,
-          "end_ms": 49182,
-          "slot_start": 0,
-          "slot_end": 70,
-          "clip": "clips/sentence-04-1.flac"
-        },
-        {
-          "text": "'a large cat' only five yards away from her.",
-          "translation": null,
-          "start_ms": 49182,
           "end_ms": 53240,
-          "slot_start": 70,
+          "slot_start": 0,
           "slot_end": 103,
-          "clip": "clips/sentence-04-2.flac"
+          "clip": "clips/sentence-04.flac"
         }
       ]
     },
@@ -174,13 +165,22 @@
       "clip": "clips/sentence-07.flac",
       "segments": [
         {
-          "text": "Wherever it went, it left behind a trail of dead deer and small animals like rabbits.",
+          "text": "Wherever it went,",
           "translation": null,
           "start_ms": 72304,
-          "end_ms": 78140,
+          "end_ms": 73730,
           "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "it left behind a trail of dead deer and small animals like rabbits.",
+          "translation": null,
+          "start_ms": 73730,
+          "end_ms": 78140,
+          "slot_start": 14,
           "slot_end": 68,
-          "clip": "clips/sentence-07.flac"
+          "clip": "clips/sentence-07-2.flac"
         }
       ]
     },
@@ -212,22 +212,13 @@
       "clip": "clips/sentence-09.flac",
       "segments": [
         {
-          "text": "Several people complained of 'cat-like noises' at night",
+          "text": "Several people complained of 'cat-like noises' at night and a businessman on a fishing trip saw the puma up a tree.",
           "translation": null,
           "start_ms": 85120,
-          "end_ms": 89288,
-          "slot_start": 0,
-          "slot_end": 45,
-          "clip": "clips/sentence-09-1.flac"
-        },
-        {
-          "text": "and a businessman on a fishing trip saw the puma up a tree.",
-          "translation": null,
-          "start_ms": 89288,
           "end_ms": 93420,
-          "slot_start": 45,
+          "slot_start": 0,
           "slot_end": 91,
-          "clip": "clips/sentence-09-2.flac"
+          "clip": "clips/sentence-09.flac"
         }
       ]
     },
@@ -240,13 +231,22 @@
       "clip": "clips/sentence-10.flac",
       "segments": [
         {
-          "text": "The experts were now fully convinced that the animal was a puma, but where had it come from?",
+          "text": "The experts were now fully convinced that the animal was a puma,",
           "translation": null,
           "start_ms": 93904,
-          "end_ms": 100620,
+          "end_ms": 98558,
           "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "but where had it come from?",
+          "translation": null,
+          "start_ms": 98558,
+          "end_ms": 100620,
+          "slot_start": 52,
           "slot_end": 73,
-          "clip": "clips/sentence-10.flac"
+          "clip": "clips/sentence-10-2.flac"
         }
       ]
     },

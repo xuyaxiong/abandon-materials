@@ -34,22 +34,13 @@
       "clip": "clips/sentence-02.flac",
       "segments": [
         {
-          "text": "Have you ever put your trousers in the washing machine",
+          "text": "Have you ever put your trousers in the washing machine and then remembered there was a large bank note in your back pocket?",
           "translation": null,
           "start_ms": 14832,
-          "end_ms": 18332,
-          "slot_start": 0,
-          "slot_end": 45,
-          "clip": "clips/sentence-02-1.flac"
-        },
-        {
-          "text": "and then remembered there was a large bank note in your back pocket?",
-          "translation": null,
-          "start_ms": 18332,
           "end_ms": 22500,
-          "slot_start": 45,
+          "slot_start": 0,
           "slot_end": 100,
-          "clip": "clips/sentence-02-2.flac"
+          "clip": "clips/sentence-02.flac"
         }
       ]
     },
@@ -81,22 +72,13 @@
       "clip": "clips/sentence-04.flac",
       "segments": [
         {
-          "text": "People who live in Britain needn't despair when they make mistakes like this (",
+          "text": "People who live in Britain needn't despair when they make mistakes like this (and a lot of people do)!",
           "translation": null,
           "start_ms": 28784,
-          "end_ms": 33740,
-          "slot_start": 0,
-          "slot_end": 63,
-          "clip": "clips/sentence-04-1.flac"
-        },
-        {
-          "text": "and a lot of people do)!",
-          "translation": null,
-          "start_ms": 33840,
           "end_ms": 36020,
-          "slot_start": 63,
+          "slot_start": 0,
           "slot_end": 80,
-          "clip": "clips/sentence-04-2.flac"
+          "clip": "clips/sentence-04.flac"
         }
       ]
     },
@@ -109,20 +91,20 @@
       "clip": "clips/sentence-05.flac",
       "segments": [
         {
-          "text": "Fortunately for them, the Bank of England has a team called Mutilated Ladies",
+          "text": "Fortunately for them,",
           "translation": null,
           "start_ms": 36300,
-          "end_ms": 42110,
+          "end_ms": 38080,
           "slot_start": 0,
-          "slot_end": 63,
+          "slot_end": 18,
           "clip": "clips/sentence-05-1.flac"
         },
         {
-          "text": "which deals with claims from people who fed their money to a machine or to their dog.",
+          "text": "the Bank of England has a team called Mutilated Ladies which deals with claims from people who fed their money to a machine or to their dog.",
           "translation": null,
-          "start_ms": 42110,
+          "start_ms": 38080,
           "end_ms": 47960,
-          "slot_start": 63,
+          "slot_start": 18,
           "slot_end": 131,
           "clip": "clips/sentence-05-2.flac"
         }
@@ -156,22 +138,13 @@
       "clip": "clips/sentence-07.flac",
       "segments": [
         {
-          "text": "A recent case concerns Jane Butlin whose fiancé,",
+          "text": "A recent case concerns Jane Butlin whose fiancé, John, runs a successful furniture business.",
           "translation": null,
           "start_ms": 52592,
-          "end_ms": 56950,
-          "slot_start": 0,
-          "slot_end": 39,
-          "clip": "clips/sentence-07-1.flac"
-        },
-        {
-          "text": "John, runs a successful furniture business.",
-          "translation": null,
-          "start_ms": 56950,
           "end_ms": 60400,
-          "slot_start": 39,
+          "slot_start": 0,
           "slot_end": 75,
-          "clip": "clips/sentence-07-2.flac"
+          "clip": "clips/sentence-07.flac"
         }
       ]
     },
@@ -184,22 +157,13 @@
       "clip": "clips/sentence-08.flac",
       "segments": [
         {
-          "text": "John had a very good day and put his wallet containing £3,000",
+          "text": "John had a very good day and put his wallet containing £3,000 into the microwave oven for safekeeping.",
           "translation": null,
           "start_ms": 60760,
-          "end_ms": 65880,
-          "slot_start": 0,
-          "slot_end": 48,
-          "clip": "clips/sentence-08-1.flac"
-        },
-        {
-          "text": "into the microwave oven for safekeeping.",
-          "translation": null,
-          "start_ms": 66000,
           "end_ms": 69140,
-          "slot_start": 48,
+          "slot_start": 0,
           "slot_end": 82,
-          "clip": "clips/sentence-08-2.flac"
+          "clip": "clips/sentence-08.flac"
         }
       ]
     },
@@ -231,13 +195,22 @@
       "clip": "clips/sentence-10.flac",
       "segments": [
         {
-          "text": "When they got home, Jane cooked their dinner in the microwave oven and without realizing it,",
+          "text": "When they got home,",
           "translation": null,
           "start_ms": 72434,
-          "end_ms": 79150,
+          "end_ms": 74060,
           "slot_start": 0,
-          "slot_end": 75,
+          "slot_end": 15,
           "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "Jane cooked their dinner in the microwave oven and without realizing it,",
+          "translation": null,
+          "start_ms": 74160,
+          "end_ms": 79150,
+          "slot_start": 15,
+          "slot_end": 75,
+          "clip": "clips/sentence-10-2.flac"
         },
         {
           "text": "cooked her fiancé's wallet as well.",
@@ -246,7 +219,7 @@
           "end_ms": 82416,
           "slot_start": 75,
           "slot_end": 102,
-          "clip": "clips/sentence-10-2.flac"
+          "clip": "clips/sentence-10-3.flac"
         }
       ]
     },
@@ -259,22 +232,13 @@
       "clip": "clips/sentence-11.flac",
       "segments": [
         {
-          "text": "Imagine their dismay when they found a beautifully-cooked",
+          "text": "Imagine their dismay when they found a beautifully-cooked wallet and notes turned to ash!",
           "translation": null,
           "start_ms": 82980,
-          "end_ms": 86610,
-          "slot_start": 0,
-          "slot_end": 49,
-          "clip": "clips/sentence-11-1.flac"
-        },
-        {
-          "text": "wallet and notes turned to ash!",
-          "translation": null,
-          "start_ms": 86610,
           "end_ms": 90020,
-          "slot_start": 49,
+          "slot_start": 0,
           "slot_end": 74,
-          "clip": "clips/sentence-11-2.flac"
+          "clip": "clips/sentence-11.flac"
         }
       ]
     },
@@ -287,22 +251,13 @@
       "clip": "clips/sentence-12.flac",
       "segments": [
         {
-          "text": "John went to see his bank manager",
+          "text": "John went to see his bank manager who sent the remains of wallet and the money to the special department of the Bank of England in Newcastle:",
           "translation": null,
           "start_ms": 90880,
-          "end_ms": 93368,
-          "slot_start": 0,
-          "slot_end": 27,
-          "clip": "clips/sentence-12-1.flac"
-        },
-        {
-          "text": "who sent the remains of wallet and the money to the special department of the Bank of England in Newcastle:",
-          "translation": null,
-          "start_ms": 93368,
           "end_ms": 100120,
-          "slot_start": 27,
+          "slot_start": 0,
           "slot_end": 114,
-          "clip": "clips/sentence-12-2.flac"
+          "clip": "clips/sentence-12-1.flac"
         },
         {
           "text": "the Mutilated Ladies!",
@@ -311,7 +266,7 @@
           "end_ms": 102040,
           "slot_start": 114,
           "slot_end": 132,
-          "clip": "clips/sentence-12-3.flac"
+          "clip": "clips/sentence-12-2.flac"
         }
       ]
     },
@@ -343,20 +298,20 @@
       "clip": "clips/sentence-14.flac",
       "segments": [
         {
-          "text": "'So long as there's something to identify,",
+          "text": "'So long as there's something to identify, we will give people their money back,",
           "translation": null,
           "start_ms": 107984,
-          "end_ms": 111240,
+          "end_ms": 113984,
           "slot_start": 0,
-          "slot_end": 33,
+          "slot_end": 63,
           "clip": "clips/sentence-14-1.flac"
         },
         {
-          "text": "we will give people their money back,' said a spokeswoman for the Bank.",
+          "text": "said a spokeswoman for the Bank.",
           "translation": null,
-          "start_ms": 111376,
+          "start_ms": 113984,
           "end_ms": 116260,
-          "slot_start": 33,
+          "slot_start": 63,
           "slot_end": 89,
           "clip": "clips/sentence-14-2.flac"
         }

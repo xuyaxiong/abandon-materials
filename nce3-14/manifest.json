@@ -184,22 +184,40 @@
       "clip": "clips/sentence-08.flac",
       "segments": [
         {
-          "text": "In times of peace, when business was bad, Hawkwood and his men would march into a city-state and,",
+          "text": "In times of peace, when business was bad,",
           "translation": null,
           "start_ms": 84944,
-          "end_ms": 92810,
+          "end_ms": 88390,
           "slot_start": 0,
-          "slot_end": 76,
+          "slot_end": 32,
           "clip": "clips/sentence-08-1.flac"
         },
         {
-          "text": "after burning down a few farms, would offer to go away if protection money was paid to them.",
+          "text": "Hawkwood and his men would march into a city-state and,",
+          "translation": null,
+          "start_ms": 88390,
+          "end_ms": 92810,
+          "slot_start": 32,
+          "slot_end": 76,
+          "clip": "clips/sentence-08-2.flac"
+        },
+        {
+          "text": "after burning down a few farms,",
           "translation": null,
           "start_ms": 92810,
-          "end_ms": 99700,
+          "end_ms": 95160,
           "slot_start": 76,
+          "slot_end": 101,
+          "clip": "clips/sentence-08-3.flac"
+        },
+        {
+          "text": "would offer to go away if protection money was paid to them.",
+          "translation": null,
+          "start_ms": 95160,
+          "end_ms": 99700,
+          "slot_start": 101,
           "slot_end": 149,
-          "clip": "clips/sentence-08-2.flac"
+          "clip": "clips/sentence-08-4.flac"
         }
       ]
     },
@@ -250,13 +268,31 @@
       "clip": "clips/sentence-11.flac",
       "segments": [
         {
-          "text": "When he died at the age of eighty, the Florentines gave him a state funeral and had a picture painted which was dedicated to the memory of 'the most valiant soldier and most notable leader, Signor Giovanni Haukodue'.",
+          "text": "When he died at the age of eighty,",
           "translation": null,
           "start_ms": 109552,
-          "end_ms": 127700,
+          "end_ms": 112390,
           "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "the Florentines gave him a state funeral and had a picture painted which was dedicated to the memory of 'the most valiant soldier and most notable leader,",
+          "translation": null,
+          "start_ms": 112390,
+          "end_ms": 124380,
+          "slot_start": 26,
+          "slot_end": 152,
+          "clip": "clips/sentence-11-2.flac"
+        },
+        {
+          "text": "Signor Giovanni Haukodue'.",
+          "translation": null,
+          "start_ms": 124380,
+          "end_ms": 127700,
+          "slot_start": 152,
           "slot_end": 174,
-          "clip": "clips/sentence-11.flac"
+          "clip": "clips/sentence-11-3.flac"
         }
       ]
     }

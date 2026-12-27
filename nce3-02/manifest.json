@@ -62,13 +62,22 @@
       "clip": "clips/sentence-03.flac",
       "segments": [
         {
-          "text": "One night, however, our vicar woke up with a start: the clock was striking the hours!",
+          "text": "One night, however, our vicar woke up with a start:",
           "translation": null,
           "start_ms": 36100,
-          "end_ms": 42880,
+          "end_ms": 40346,
           "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "the clock was striking the hours!",
+          "translation": null,
+          "start_ms": 40346,
+          "end_ms": 42880,
+          "slot_start": 39,
           "slot_end": 66,
-          "clip": "clips/sentence-03.flac"
+          "clip": "clips/sentence-03-2.flac"
         }
       ]
     },
@@ -109,13 +118,22 @@
       "clip": "clips/sentence-05.flac",
       "segments": [
         {
-          "text": "Armed with a torch, the vicar went up into the clock tower to see what was going on.",
+          "text": "Armed with a torch,",
           "translation": null,
           "start_ms": 51568,
-          "end_ms": 57690,
+          "end_ms": 53270,
           "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "the vicar went up into the clock tower to see what was going on.",
+          "translation": null,
+          "start_ms": 53270,
+          "end_ms": 57690,
+          "slot_start": 15,
           "slot_end": 65,
-          "clip": "clips/sentence-05.flac"
+          "clip": "clips/sentence-05-2.flac"
         }
       ]
     },
@@ -128,13 +146,22 @@
       "clip": "clips/sentence-06.flac",
       "segments": [
         {
-          "text": "In the torchlight, he caught sight of a figure whom he immediately recognized as Bill Wilkins,",
+          "text": "In the torchlight,",
           "translation": null,
           "start_ms": 57690,
-          "end_ms": 64040,
+          "end_ms": 59130,
           "slot_start": 0,
-          "slot_end": 77,
+          "slot_end": 15,
           "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "he caught sight of a figure whom he immediately recognized as Bill Wilkins,",
+          "translation": null,
+          "start_ms": 59130,
+          "end_ms": 64040,
+          "slot_start": 15,
+          "slot_end": 77,
+          "clip": "clips/sentence-06-2.flac"
         },
         {
           "text": "our local grocer.",
@@ -143,7 +170,7 @@
           "end_ms": 65720,
           "slot_start": 77,
           "slot_end": 91,
-          "clip": "clips/sentence-06-2.flac"
+          "clip": "clips/sentence-06-3.flac"
         }
       ]
     },

@@ -34,22 +34,13 @@
       "clip": "clips/sentence-02.flac",
       "segments": [
         {
-          "text": "At 2,473 metres,",
+          "text": "At 2,473 metres, it is the highest mountain pass in Europe.",
           "translation": null,
           "start_ms": 20208,
-          "end_ms": 24340,
-          "slot_start": 0,
-          "slot_end": 12,
-          "clip": "clips/sentence-02-1.flac"
-        },
-        {
-          "text": "it is the highest mountain pass in Europe.",
-          "translation": null,
-          "start_ms": 24340,
           "end_ms": 27540,
-          "slot_start": 12,
+          "slot_start": 0,
           "slot_end": 46,
-          "clip": "clips/sentence-02-2.flac"
+          "clip": "clips/sentence-02.flac"
         }
       ]
     },
@@ -62,20 +53,20 @@
       "clip": "clips/sentence-03.flac",
       "segments": [
         {
-          "text": "The famous monastery of St. Bernard,",
+          "text": "The famous monastery of St. Bernard, which was founded in the eleventh century,",
           "translation": null,
           "start_ms": 27856,
-          "end_ms": 31050,
+          "end_ms": 34000,
           "slot_start": 0,
-          "slot_end": 29,
+          "slot_end": 64,
           "clip": "clips/sentence-03-1.flac"
         },
         {
-          "text": "which was founded in the eleventh century, lies about a mile away.",
+          "text": "lies about a mile away.",
           "translation": null,
-          "start_ms": 31050,
+          "start_ms": 34000,
           "end_ms": 36440,
-          "slot_start": 29,
+          "slot_start": 64,
           "slot_end": 82,
           "clip": "clips/sentence-03-2.flac"
         }
@@ -155,13 +146,22 @@
           "clip": "clips/sentence-06-1.flac"
         },
         {
-          "text": "but each year, the dogs are still sent out into the snow whenever a traveller is in difficulty.",
+          "text": "but each year,",
           "translation": null,
           "start_ms": 58880,
-          "end_ms": 66000,
+          "end_ms": 60336,
           "slot_start": 67,
-          "slot_end": 143,
+          "slot_end": 78,
           "clip": "clips/sentence-06-2.flac"
+        },
+        {
+          "text": "the dogs are still sent out into the snow whenever a traveller is in difficulty.",
+          "translation": null,
+          "start_ms": 60336,
+          "end_ms": 66000,
+          "slot_start": 78,
+          "slot_end": 143,
+          "clip": "clips/sentence-06-3.flac"
         }
       ]
     },
@@ -230,13 +230,22 @@
       "clip": "clips/sentence-09.flac",
       "segments": [
         {
-          "text": "As there are so many people about, the dogs have to be kept in a special enclosure.",
+          "text": "As there are so many people about,",
           "translation": null,
           "start_ms": 83664,
-          "end_ms": 89720,
+          "end_ms": 86240,
           "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "the dogs have to be kept in a special enclosure.",
+          "translation": null,
+          "start_ms": 86240,
+          "end_ms": 89720,
+          "slot_start": 27,
           "slot_end": 65,
-          "clip": "clips/sentence-09.flac"
+          "clip": "clips/sentence-09-2.flac"
         }
       ]
     },
@@ -268,22 +277,13 @@
       "clip": "clips/sentence-11.flac",
       "segments": [
         {
-          "text": "The temperature drops to -30 degrees,",
+          "text": "The temperature drops to -30 degrees, and very few people attempt to cross the Pass.",
           "translation": null,
           "start_ms": 95408,
-          "end_ms": 98684,
-          "slot_start": 0,
-          "slot_end": 30,
-          "clip": "clips/sentence-11-1.flac"
-        },
-        {
-          "text": "and very few people attempt to cross the Pass.",
-          "translation": null,
-          "start_ms": 98684,
           "end_ms": 102320,
-          "slot_start": 30,
+          "slot_start": 0,
           "slot_end": 67,
-          "clip": "clips/sentence-11-2.flac"
+          "clip": "clips/sentence-11.flac"
         }
       ]
     },

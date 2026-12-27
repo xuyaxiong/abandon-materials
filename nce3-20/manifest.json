@@ -15,22 +15,13 @@
       "clip": "clips/sentence-01.flac",
       "segments": [
         {
-          "text": "In 1908 Lord Northcliffe offered a prize of £1,000",
+          "text": "In 1908 Lord Northcliffe offered a prize of £1,000 to the first man who would fly across the English Channel.",
           "translation": null,
           "start_ms": 15472,
-          "end_ms": 21540,
-          "slot_start": 0,
-          "slot_end": 40,
-          "clip": "clips/sentence-01-1.flac"
-        },
-        {
-          "text": "to the first man who would fly across the English Channel.",
-          "translation": null,
-          "start_ms": 21540,
           "end_ms": 26402,
-          "slot_start": 40,
+          "slot_start": 0,
           "slot_end": 87,
-          "clip": "clips/sentence-01-2.flac"
+          "clip": "clips/sentence-01.flac"
         }
       ]
     },
@@ -128,22 +119,13 @@
       "clip": "clips/sentence-06.flac",
       "segments": [
         {
-          "text": "Two days later,",
+          "text": "Two days later, Louis Bleriot arrived near Calais with a plane called 'No.XI'.",
           "translation": null,
           "start_ms": 58920,
-          "end_ms": 60610,
-          "slot_start": 0,
-          "slot_end": 12,
-          "clip": "clips/sentence-06-1.flac"
-        },
-        {
-          "text": "Louis Bleriot arrived near Calais with a plane called 'No.XI'.",
-          "translation": null,
-          "start_ms": 60610,
           "end_ms": 66280,
-          "slot_start": 12,
+          "slot_start": 0,
           "slot_end": 61,
-          "clip": "clips/sentence-06-2.flac"
+          "clip": "clips/sentence-06.flac"
         }
       ]
     },
@@ -288,13 +270,22 @@
       "clip": "clips/sentence-13.flac",
       "segments": [
         {
-          "text": "After making a short test flight at 4.15 a.m., Bleriot set off half an hour later.",
+          "text": "After making a short test flight at 4.15 a.m.,",
           "translation": null,
           "start_ms": 104944,
-          "end_ms": 112812,
+          "end_ms": 110060,
           "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "Bleriot set off half an hour later.",
+          "translation": null,
+          "start_ms": 110060,
+          "end_ms": 112812,
+          "slot_start": 34,
           "slot_end": 62,
-          "clip": "clips/sentence-13.flac"
+          "clip": "clips/sentence-13-2.flac"
         }
       ]
     },

@@ -176,22 +176,13 @@
       "clip": "clips/sentence-09.flac",
       "segments": [
         {
-          "text": "One man stayed at the wheel while two others with black stockings over their faces",
+          "text": "One man stayed at the wheel while two others with black stockings over their faces jumped out and smashed the window of the shop with iron bars.",
           "translation": null,
           "start_ms": 65392,
-          "end_ms": 71482,
-          "slot_start": 0,
-          "slot_end": 68,
-          "clip": "clips/sentence-09-1.flac"
-        },
-        {
-          "text": "jumped out and smashed the window of the shop with iron bars.",
-          "translation": null,
-          "start_ms": 71482,
           "end_ms": 76220,
-          "slot_start": 68,
+          "slot_start": 0,
           "slot_end": 117,
-          "clip": "clips/sentence-09-2.flac"
+          "clip": "clips/sentence-09.flac"
         }
       ]
     },
@@ -317,13 +308,22 @@
       "clip": "clips/sentence-15.flac",
       "segments": [
         {
-          "text": "Just as it was leaving, Mr. Taylor rushed out and ran after it throwing ashtrays and vases,",
+          "text": "Just as it was leaving,",
           "translation": null,
           "start_ms": 109872,
-          "end_ms": 117580,
+          "end_ms": 111780,
           "slot_start": 0,
-          "slot_end": 72,
+          "slot_end": 18,
           "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "Mr. Taylor rushed out and ran after it throwing ashtrays and vases,",
+          "translation": null,
+          "start_ms": 111780,
+          "end_ms": 117580,
+          "slot_start": 18,
+          "slot_end": 72,
+          "clip": "clips/sentence-15-2.flac"
         },
         {
           "text": "but it was impossible to stop the thieves.",
@@ -332,7 +332,7 @@
           "end_ms": 120640,
           "slot_start": 72,
           "slot_end": 106,
-          "clip": "clips/sentence-15-2.flac"
+          "clip": "clips/sentence-15-3.flac"
         }
       ]
     },

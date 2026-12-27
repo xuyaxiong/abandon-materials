@@ -43,20 +43,20 @@
       "clip": "clips/sentence-02.flac",
       "segments": [
         {
-          "text": "Mrs. Eleanor Ramsay, a very wealthy old lady,",
+          "text": "Mrs. Eleanor Ramsay, a very wealthy old lady, has shared a flat with her cat,",
           "translation": null,
           "start_ms": 26032,
-          "end_ms": 30428,
+          "end_ms": 32930,
           "slot_start": 0,
-          "slot_end": 35,
+          "slot_end": 59,
           "clip": "clips/sentence-02-1.flac"
         },
         {
-          "text": "has shared a flat with her cat, Rastus, for a great many years.",
+          "text": "Rastus, for a great many years.",
           "translation": null,
-          "start_ms": 30428,
+          "start_ms": 32930,
           "end_ms": 35780,
-          "slot_start": 35,
+          "slot_start": 59,
           "slot_end": 83,
           "clip": "clips/sentence-02-2.flac"
         }
@@ -185,22 +185,13 @@
       "clip": "clips/sentence-09.flac",
       "segments": [
         {
-          "text": "The writer stated that Rastus was in safe hands",
+          "text": "The writer stated that Rastus was in safe hands and would be returned immediately if Mrs. Ramsay paid a ransom of £1,000.",
           "translation": null,
           "start_ms": 64016,
-          "end_ms": 67860,
-          "slot_start": 0,
-          "slot_end": 39,
-          "clip": "clips/sentence-09-1.flac"
-        },
-        {
-          "text": "and would be returned immediately if Mrs. Ramsay paid a ransom of £1,000.",
-          "translation": null,
-          "start_ms": 67860,
           "end_ms": 74200,
-          "slot_start": 39,
+          "slot_start": 0,
           "slot_end": 96,
-          "clip": "clips/sentence-09-2.flac"
+          "clip": "clips/sentence-09.flac"
         }
       ]
     },
@@ -232,13 +223,22 @@
       "clip": "clips/sentence-11.flac",
       "segments": [
         {
-          "text": "At first she decided to go to the police, but fearing that she would never see Rastus again—",
+          "text": "At first she decided to go to the police,",
           "translation": null,
           "start_ms": 82288,
-          "end_ms": 90060,
+          "end_ms": 86220,
           "slot_start": 0,
-          "slot_end": 73,
+          "slot_end": 32,
           "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "but fearing that she would never see Rastus again—",
+          "translation": null,
+          "start_ms": 86416,
+          "end_ms": 90060,
+          "slot_start": 32,
+          "slot_end": 73,
+          "clip": "clips/sentence-11-2.flac"
         },
         {
           "text": "the letter had made that quite clear—she changed her mind.",
@@ -247,7 +247,7 @@
           "end_ms": 95360,
           "slot_start": 73,
           "slot_end": 120,
-          "clip": "clips/sentence-11-2.flac"
+          "clip": "clips/sentence-11-3.flac"
         }
       ]
     },
@@ -279,20 +279,20 @@
       "clip": "clips/sentence-13.flac",
       "segments": [
         {
-          "text": "The next morning, the box had disappeared",
+          "text": "The next morning,",
           "translation": null,
           "start_ms": 101648,
-          "end_ms": 104860,
+          "end_ms": 103010,
           "slot_start": 0,
-          "slot_end": 34,
+          "slot_end": 14,
           "clip": "clips/sentence-13-1.flac"
         },
         {
-          "text": "but Mrs. Ramsay was sure that the kidnapper would keep his word.",
+          "text": "the box had disappeared but Mrs. Ramsay was sure that the kidnapper would keep his word.",
           "translation": null,
-          "start_ms": 104880,
+          "start_ms": 103010,
           "end_ms": 109500,
-          "slot_start": 34,
+          "slot_start": 14,
           "slot_end": 85,
           "clip": "clips/sentence-13-2.flac"
         }

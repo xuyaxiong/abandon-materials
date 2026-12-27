@@ -185,22 +185,13 @@
       "clip": "clips/sentence-09.flac",
       "segments": [
         {
-          "text": "Two men who recently spent five days on a coral island",
+          "text": "Two men who recently spent five days on a coral island wished they had stayed there longer.",
           "translation": null,
           "start_ms": 60560,
-          "end_ms": 65670,
-          "slot_start": 0,
-          "slot_end": 44,
-          "clip": "clips/sentence-09-1.flac"
-        },
-        {
-          "text": "wished they had stayed there longer.",
-          "translation": null,
-          "start_ms": 65670,
           "end_ms": 68180,
-          "slot_start": 44,
+          "slot_start": 0,
           "slot_end": 74,
-          "clip": "clips/sentence-09-2.flac"
+          "clip": "clips/sentence-09.flac"
         }
       ]
     },
@@ -345,20 +336,20 @@
       "clip": "clips/sentence-16.flac",
       "segments": [
         {
-          "text": "They caught lobster and fish every day,",
+          "text": "They caught lobster and fish every day, and,",
           "translation": null,
           "start_ms": 109342,
-          "end_ms": 112540,
+          "end_ms": 113240,
           "slot_start": 0,
-          "slot_end": 32,
+          "slot_end": 35,
           "clip": "clips/sentence-16-1.flac"
         },
         {
-          "text": "and, as one of them put it 'ate like kings'.",
+          "text": "as one of them put it 'ate like kings'.",
           "translation": null,
-          "start_ms": 112540,
+          "start_ms": 113240,
           "end_ms": 116640,
-          "slot_start": 32,
+          "slot_start": 35,
           "slot_end": 63,
           "clip": "clips/sentence-16-2.flac"
         }

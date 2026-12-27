@@ -288,20 +288,20 @@
       "clip": "clips/sentence-13.flac",
       "segments": [
         {
-          "text": "He could not find his fifty pence piece anywhere,",
+          "text": "He could not find his fifty pence piece anywhere, and what is more,",
           "translation": null,
           "start_ms": 97200,
-          "end_ms": 100800,
+          "end_ms": 102478,
           "slot_start": 0,
-          "slot_end": 40,
+          "slot_end": 53,
           "clip": "clips/sentence-13-1.flac"
         },
         {
-          "text": "and what is more, he could not get his arm out.",
+          "text": "he could not get his arm out.",
           "translation": null,
-          "start_ms": 100800,
+          "start_ms": 102478,
           "end_ms": 105328,
-          "slot_start": 40,
+          "slot_start": 53,
           "slot_end": 75,
           "clip": "clips/sentence-13-2.flac"
         }
@@ -363,22 +363,13 @@
       "clip": "clips/sentence-16.flac",
       "segments": [
         {
-          "text": "George was not too upset by his experience because the lady who owns the sweet shop",
+          "text": "George was not too upset by his experience because the lady who owns the sweet shop heard about his troubles and rewarded him with a large box of chocolates.",
           "translation": null,
           "start_ms": 122440,
-          "end_ms": 128256,
-          "slot_start": 0,
-          "slot_end": 68,
-          "clip": "clips/sentence-16-1.flac"
-        },
-        {
-          "text": "heard about his troubles and rewarded him with a large box of chocolates.",
-          "translation": null,
-          "start_ms": 128256,
           "end_ms": 133760,
-          "slot_start": 68,
+          "slot_start": 0,
           "slot_end": 128,
-          "clip": "clips/sentence-16-2.flac"
+          "clip": "clips/sentence-16.flac"
         }
       ]
     }

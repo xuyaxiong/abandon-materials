@@ -460,13 +460,22 @@
       "clip": "clips/sentence-23.flac",
       "segments": [
         {
-          "text": "A few minutes later, I was able to hurry away with precious chalk marks on my baggage.",
+          "text": "A few minutes later,",
           "translation": null,
           "start_ms": 131632,
-          "end_ms": 138240,
+          "end_ms": 133244,
           "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-23-1.flac"
+        },
+        {
+          "text": "I was able to hurry away with precious chalk marks on my baggage.",
+          "translation": null,
+          "start_ms": 133244,
+          "end_ms": 138240,
+          "slot_start": 16,
           "slot_end": 68,
-          "clip": "clips/sentence-23.flac"
+          "clip": "clips/sentence-23-2.flac"
         }
       ]
     }

@@ -15,13 +15,22 @@
       "clip": "clips/sentence-01.flac",
       "segments": [
         {
-          "text": "These days, people who do manual work often receive far more money than people who work in offices.",
+          "text": "These days,",
           "translation": null,
           "start_ms": 16464,
-          "end_ms": 24100,
+          "end_ms": 17870,
           "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "people who do manual work often receive far more money than people who work in offices.",
+          "translation": null,
+          "start_ms": 17870,
+          "end_ms": 24100,
+          "slot_start": 9,
           "slot_end": 80,
-          "clip": "clips/sentence-01.flac"
+          "clip": "clips/sentence-01-2.flac"
         }
       ]
     },
@@ -34,22 +43,13 @@
       "clip": "clips/sentence-02.flac",
       "segments": [
         {
-          "text": "People who work in offices are frequently referred to as",
+          "text": "People who work in offices are frequently referred to as 'white-collar workers' for the simple reason that they usually wear a collar and tie to go to work.",
           "translation": null,
           "start_ms": 24432,
-          "end_ms": 28910,
-          "slot_start": 0,
-          "slot_end": 47,
-          "clip": "clips/sentence-02-1.flac"
-        },
-        {
-          "text": "'white-collar workers' for the simple reason that they usually wear a collar and tie to go to work.",
-          "translation": null,
-          "start_ms": 28910,
           "end_ms": 36272,
-          "slot_start": 47,
+          "slot_start": 0,
           "slot_end": 125,
-          "clip": "clips/sentence-02-2.flac"
+          "clip": "clips/sentence-02.flac"
         }
       ]
     },
@@ -62,20 +62,20 @@
       "clip": "clips/sentence-03.flac",
       "segments": [
         {
-          "text": "Such is human nature, that a great many people are often willing to sacrifice",
+          "text": "Such is human nature,",
           "translation": null,
           "start_ms": 36400,
-          "end_ms": 42588,
+          "end_ms": 38260,
           "slot_start": 0,
-          "slot_end": 63,
+          "slot_end": 17,
           "clip": "clips/sentence-03-1.flac"
         },
         {
-          "text": "higher pay for the privilege of becoming white-collar workers.",
+          "text": "that a great many people are often willing to sacrifice higher pay for the privilege of becoming white-collar workers.",
           "translation": null,
-          "start_ms": 42588,
+          "start_ms": 38260,
           "end_ms": 47660,
-          "slot_start": 63,
+          "slot_start": 17,
           "slot_end": 115,
           "clip": "clips/sentence-03-2.flac"
         }
@@ -118,13 +118,22 @@
       "clip": "clips/sentence-05.flac",
       "segments": [
         {
-          "text": "When he got married, Alf was too embarrassed to say anything to his wife about his job.",
+          "text": "When he got married,",
           "translation": null,
           "start_ms": 60540,
-          "end_ms": 67220,
+          "end_ms": 62330,
           "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "Alf was too embarrassed to say anything to his wife about his job.",
+          "translation": null,
+          "start_ms": 62330,
+          "end_ms": 67220,
+          "slot_start": 16,
           "slot_end": 69,
-          "clip": "clips/sentence-05.flac"
+          "clip": "clips/sentence-05-2.flac"
         }
       ]
     },
@@ -316,13 +325,22 @@
           "clip": "clips/sentence-14-1.flac"
         },
         {
-          "text": "he will wear a suit all day and others will call him 'Mr. Bloggs', not 'Alf'.",
+          "text": "he will wear a suit all day and others will call him 'Mr. Bloggs',",
           "translation": null,
           "start_ms": 118180,
-          "end_ms": 125660,
+          "end_ms": 124330,
           "slot_start": 9,
-          "slot_end": 64,
+          "slot_end": 58,
           "clip": "clips/sentence-14-2.flac"
+        },
+        {
+          "text": "not 'Alf'.",
+          "translation": null,
+          "start_ms": 124330,
+          "end_ms": 125660,
+          "slot_start": 58,
+          "slot_end": 64,
+          "clip": "clips/sentence-14-3.flac"
         }
       ]
     }

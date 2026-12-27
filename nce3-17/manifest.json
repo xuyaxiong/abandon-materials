@@ -43,22 +43,13 @@
       "clip": "clips/sentence-02.flac",
       "segments": [
         {
-          "text": "He described it as 'a very agreeable situation",
+          "text": "He described it as 'a very agreeable situation located within two small hills in the midst of which flowed a great river.'",
           "translation": null,
           "start_ms": 28080,
-          "end_ms": 32668,
-          "slot_start": 0,
-          "slot_end": 38,
-          "clip": "clips/sentence-02-1.flac"
-        },
-        {
-          "text": "located within two small hills in the midst of which flowed a great river.'",
-          "translation": null,
-          "start_ms": 32668,
           "end_ms": 38580,
-          "slot_start": 38,
+          "slot_start": 0,
           "slot_end": 98,
-          "clip": "clips/sentence-02-2.flac"
+          "clip": "clips/sentence-02.flac"
         }
       ]
     },
@@ -108,22 +99,13 @@
       "clip": "clips/sentence-04.flac",
       "segments": [
         {
-          "text": "The Verrazano Bridge, which was designed by Othmar Ammann,",
+          "text": "The Verrazano Bridge, which was designed by Othmar Ammann, joins Brooklyn to Staten Island.",
           "translation": null,
           "start_ms": 59056,
-          "end_ms": 64360,
-          "slot_start": 0,
-          "slot_end": 48,
-          "clip": "clips/sentence-04-1.flac"
-        },
-        {
-          "text": "joins Brooklyn to Staten Island.",
-          "translation": null,
-          "start_ms": 64496,
           "end_ms": 67420,
-          "slot_start": 48,
+          "slot_start": 0,
           "slot_end": 75,
-          "clip": "clips/sentence-04-2.flac"
+          "clip": "clips/sentence-04.flac"
         }
       ]
     },
@@ -250,13 +232,22 @@
       "clip": "clips/sentence-11.flac",
       "segments": [
         {
-          "text": "Above the surface of the water, the towers rise to a height of nearly 700 feet.",
+          "text": "Above the surface of the water,",
           "translation": null,
           "start_ms": 101104,
-          "end_ms": 107520,
+          "end_ms": 103340,
           "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "the towers rise to a height of nearly 700 feet.",
+          "translation": null,
+          "start_ms": 103340,
+          "end_ms": 107520,
+          "slot_start": 25,
           "slot_end": 62,
-          "clip": "clips/sentence-11.flac"
+          "clip": "clips/sentence-11-2.flac"
         }
       ]
     },

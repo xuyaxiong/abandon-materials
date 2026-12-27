@@ -53,22 +53,13 @@
       "clip": "clips/sentence-03.flac",
       "segments": [
         {
-          "text": "She kept it tied to a tree in a field during the day",
+          "text": "She kept it tied to a tree in a field during the day and went to fetch it every evening.",
           "translation": null,
           "start_ms": 31526,
-          "end_ms": 35892,
-          "slot_start": 0,
-          "slot_end": 40,
-          "clip": "clips/sentence-03-1.flac"
-        },
-        {
-          "text": "and went to fetch it every evening.",
-          "translation": null,
-          "start_ms": 35892,
           "end_ms": 38800,
-          "slot_start": 40,
+          "slot_start": 0,
           "slot_end": 68,
-          "clip": "clips/sentence-03-2.flac"
+          "clip": "clips/sentence-03.flac"
         }
       ]
     },
@@ -176,20 +167,20 @@
       "clip": "clips/sentence-09.flac",
       "segments": [
         {
-          "text": "After telling several of his friends about the theft,",
+          "text": "After telling several of his friends about the theft, Dimitri found out that his neighbour,",
           "translation": null,
           "start_ms": 63888,
-          "end_ms": 67610,
+          "end_ms": 70550,
           "slot_start": 0,
-          "slot_end": 44,
+          "slot_end": 75,
           "clip": "clips/sentence-09-1.flac"
         },
         {
-          "text": "Dimitri found out that his neighbour, Aleko, had suddenly acquired a new lamb.",
+          "text": "Aleko, had suddenly acquired a new lamb.",
           "translation": null,
-          "start_ms": 67610,
+          "start_ms": 70550,
           "end_ms": 74580,
-          "slot_start": 44,
+          "slot_start": 75,
           "slot_end": 107,
           "clip": "clips/sentence-09-2.flac"
         }
@@ -261,13 +252,22 @@
       "clip": "clips/sentence-13.flac",
       "segments": [
         {
-          "text": "It was true that he had just bought a lamb, he explained, but his lamb was black.",
+          "text": "It was true that he had just bought a lamb, he explained,",
           "translation": null,
           "start_ms": 92660,
-          "end_ms": 99400,
+          "end_ms": 96960,
           "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "but his lamb was black.",
+          "translation": null,
+          "start_ms": 96960,
+          "end_ms": 99400,
+          "slot_start": 44,
           "slot_end": 62,
-          "clip": "clips/sentence-13.flac"
+          "clip": "clips/sentence-13-2.flac"
         }
       ]
     },
@@ -280,22 +280,13 @@
       "clip": "clips/sentence-14.flac",
       "segments": [
         {
-          "text": "Ashamed of having acted so rashly,",
+          "text": "Ashamed of having acted so rashly, Dimitri apologized to Aleko for having accused him.",
           "translation": null,
           "start_ms": 100048,
-          "end_ms": 103310,
-          "slot_start": 0,
-          "slot_end": 28,
-          "clip": "clips/sentence-14-1.flac"
-        },
-        {
-          "text": "Dimitri apologized to Aleko for having accused him.",
-          "translation": null,
-          "start_ms": 103310,
           "end_ms": 107760,
-          "slot_start": 28,
+          "slot_start": 0,
           "slot_end": 71,
-          "clip": "clips/sentence-14-2.flac"
+          "clip": "clips/sentence-14.flac"
         }
       ]
     },
@@ -308,22 +299,13 @@
       "clip": "clips/sentence-15.flac",
       "segments": [
         {
-          "text": "While they were talking it began to rain",
+          "text": "While they were talking it began to rain and Dimitri stayed in Aleko's house until the rain stopped.",
           "translation": null,
           "start_ms": 107960,
-          "end_ms": 111220,
-          "slot_start": 0,
-          "slot_end": 33,
-          "clip": "clips/sentence-15-1.flac"
-        },
-        {
-          "text": "and Dimitri stayed in Aleko's house until the rain stopped.",
-          "translation": null,
-          "start_ms": 111220,
           "end_ms": 115832,
-          "slot_start": 33,
+          "slot_start": 0,
           "slot_end": 81,
-          "clip": "clips/sentence-15-2.flac"
+          "clip": "clips/sentence-15.flac"
         }
       ]
     },

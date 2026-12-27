@@ -109,22 +109,13 @@
       "clip": "clips/sentence-05.flac",
       "segments": [
         {
-          "text": "The editor at once",
+          "text": "The editor at once sent the journalist a fax instructing him to find out the exact number of steps and the height of the wall.",
           "translation": null,
           "start_ms": 49904,
-          "end_ms": 51904,
-          "slot_start": 0,
-          "slot_end": 15,
-          "clip": "clips/sentence-05-1.flac"
-        },
-        {
-          "text": "sent the journalist a fax instructing him to find out the exact number of steps and the height of the wall.",
-          "translation": null,
-          "start_ms": 51904,
           "end_ms": 59680,
-          "slot_start": 15,
+          "slot_start": 0,
           "slot_end": 101,
-          "clip": "clips/sentence-05-2.flac"
+          "clip": "clips/sentence-05.flac"
         }
       ]
     },
@@ -203,22 +194,13 @@
       "clip": "clips/sentence-09.flac",
       "segments": [
         {
-          "text": "He sent yet another fax",
+          "text": "He sent yet another fax informing the journalist that if he did not reply soon he would be fired.",
           "translation": null,
           "start_ms": 79120,
-          "end_ms": 81408,
-          "slot_start": 0,
-          "slot_end": 19,
-          "clip": "clips/sentence-09-1.flac"
-        },
-        {
-          "text": "informing the journalist that if he did not reply soon he would be fired.",
-          "translation": null,
-          "start_ms": 81408,
           "end_ms": 86100,
-          "slot_start": 19,
+          "slot_start": 0,
           "slot_end": 78,
-          "clip": "clips/sentence-09-2.flac"
+          "clip": "clips/sentence-09.flac"
         }
       ]
     },
@@ -278,13 +260,22 @@
       "clip": "clips/sentence-12.flac",
       "segments": [
         {
-          "text": "Not only had the poor man been arrested, but he had been sent to prison as well.",
+          "text": "Not only had the poor man been arrested,",
           "translation": null,
           "start_ms": 100656,
-          "end_ms": 106780,
+          "end_ms": 103640,
           "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "but he had been sent to prison as well.",
+          "translation": null,
+          "start_ms": 103728,
+          "end_ms": 106780,
+          "slot_start": 32,
           "slot_end": 62,
-          "clip": "clips/sentence-12.flac"
+          "clip": "clips/sentence-12-2.flac"
         }
       ]
     },
@@ -297,31 +288,22 @@
       "clip": "clips/sentence-13.flac",
       "segments": [
         {
-          "text": "However, he had at last been allowed to send a fax",
+          "text": "However,",
           "translation": null,
           "start_ms": 106864,
-          "end_ms": 111700,
+          "end_ms": 108020,
           "slot_start": 0,
-          "slot_end": 39,
+          "slot_end": 7,
           "clip": "clips/sentence-13-1.flac"
         },
         {
-          "text": "in which he informed the editor that he had been arrested while counting the 1,084 steps",
+          "text": "he had at last been allowed to send a fax in which he informed the editor that he had been arrested while counting the 1,084 steps leading to the fifteen-foot wall which surrounded the president's palace.",
           "translation": null,
-          "start_ms": 111760,
-          "end_ms": 119410,
-          "slot_start": 39,
-          "slot_end": 111,
-          "clip": "clips/sentence-13-2.flac"
-        },
-        {
-          "text": "leading to the fifteen-foot wall which surrounded the president's palace.",
-          "translation": null,
-          "start_ms": 119410,
+          "start_ms": 108048,
           "end_ms": 124300,
-          "slot_start": 111,
+          "slot_start": 7,
           "slot_end": 172,
-          "clip": "clips/sentence-13-3.flac"
+          "clip": "clips/sentence-13-2.flac"
         }
       ]
     }
