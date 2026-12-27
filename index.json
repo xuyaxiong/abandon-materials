@@ -18,7 +18,39 @@
       "lesson": 1,
       "title": "A Puma at Large",
       "sentence_count": 13,
-      "duration_ms": 110048
+      "duration_ms": 104904
+    },
+    {
+      "slug": "nce3-02",
+      "book": "nce3",
+      "lesson": 2,
+      "title": "Thirteen Equals One",
+      "sentence_count": 17,
+      "duration_ms": 95892
+    },
+    {
+      "slug": "nce3-03",
+      "book": "nce3",
+      "lesson": 3,
+      "title": "An Unknown Goddess",
+      "sentence_count": 17,
+      "duration_ms": 108500
+    },
+    {
+      "slug": "nce3-04",
+      "book": "nce3",
+      "lesson": 4,
+      "title": "The Double Life of Alfred Bloggs",
+      "sentence_count": 14,
+      "duration_ms": 105924
+    },
+    {
+      "slug": "nce3-05",
+      "book": "nce3",
+      "lesson": 5,
+      "title": "The Facts",
+      "sentence_count": 13,
+      "duration_ms": 103408
     }
   ]
 }

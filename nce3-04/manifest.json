@@ -1,0 +1,276 @@
+{
+  "slug": "nce3-04",
+  "book": "nce3",
+  "lesson": 4,
+  "title": "The Double Life of Alfred Bloggs",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 105924,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "These days, people who do manual work often receive far more money than people who work in offices.",
+      "translation": "如今，从事体力劳动的人赚的钱往往比在办公室工作的人多得多。",
+      "start_ms": 16464,
+      "end_ms": 24100,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "These days, people who do manual work often receive far more money than people who work in offices.",
+          "translation": "如今，从事体力劳动的人赚的钱往往比在办公室工作的人多得多。",
+          "start_ms": 16464,
+          "end_ms": 24100,
+          "slot_start": 0,
+          "slot_end": 80,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "People who work in offices are frequently referred to as 'white-collar workers' for the simple reason that they usually wear a collar and tie to go to work.",
+      "translation": "在办公室工作的人通常被称为“白领工人”，原因很简单：他们上班时通常需要穿着衬衫和领带。",
+      "start_ms": 24432,
+      "end_ms": 36272,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "People who work in offices are frequently referred to as 'white-collar workers' for the simple reason that they usually wear a collar and tie to go to work.",
+          "translation": "在办公室工作的人通常被称为“白领工人”，原因很简单：他们上班时通常需要穿着衬衫和领带。",
+          "start_ms": 24432,
+          "end_ms": 36272,
+          "slot_start": 0,
+          "slot_end": 125,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Such is human nature, that a great many people are often willing to sacrifice higher pay for the privilege of becoming white-collar workers.",
+      "translation": "人类的天性就是这样：很多人往往愿意放弃更高的薪资，只为获得成为白领员工的特权。",
+      "start_ms": 36400,
+      "end_ms": 47660,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Such is human nature, that a great many people are often willing to sacrifice higher pay for the privilege of becoming white-collar workers.",
+          "translation": "人类的天性就是这样：很多人往往愿意放弃更高的薪资，只为获得成为白领员工的特权。",
+          "start_ms": 36400,
+          "end_ms": 47660,
+          "slot_start": 0,
+          "slot_end": 115,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "This can give rise to curious situations, as it did in the case of Alfred Bloggs who worked as a dustman for the Ellesmere Corporation.",
+      "translation": "这可能会引发一些有趣（或奇怪）的情况，就像阿尔弗雷德·布洛格斯（Alfred Bloggs）的经历一样。他曾为埃尔斯米尔公司（Ellesmere Corporation）担任清洁工。",
+      "start_ms": 47920,
+      "end_ms": 59480,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "This can give rise to curious situations, as it did in the case of Alfred Bloggs who worked as a dustman for the Ellesmere Corporation.",
+          "translation": "这可能会引发一些有趣（或奇怪）的情况，就像阿尔弗雷德·布洛格斯（Alfred Bloggs）的经历一样。他曾为埃尔斯米尔公司（Ellesmere Corporation）担任清洁工。",
+          "start_ms": 47920,
+          "end_ms": 59480,
+          "slot_start": 0,
+          "slot_end": 109,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "When he got married, Alf was too embarrassed to say anything to his wife about his job.",
+      "translation": "当他结婚的时候，阿尔夫太尴尬了，以至于什么都没敢跟妻子说起自己的工作。",
+      "start_ms": 60540,
+      "end_ms": 67220,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "When he got married, Alf was too embarrassed to say anything to his wife about his job.",
+          "translation": "当他结婚的时候，阿尔夫太尴尬了，以至于什么都没敢跟妻子说起自己的工作。",
+          "start_ms": 60540,
+          "end_ms": 67220,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "He simply told her that he worked for the Corporation.",
+      "translation": "他只是简单地告诉她，自己为那家公司工作。",
+      "start_ms": 67312,
+      "end_ms": 70900,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "He simply told her that he worked for the Corporation.",
+          "translation": "他只是简单地告诉她，自己为那家公司工作。",
+          "start_ms": 67312,
+          "end_ms": 70900,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Every morning, he left home dressed in a smart black suit.",
+      "translation": "每天早上，他都会穿着一套整洁的黑色西装离开家。",
+      "start_ms": 71248,
+      "end_ms": 76024,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Every morning, he left home dressed in a smart black suit.",
+          "translation": "每天早上，他都会穿着一套整洁的黑色西装离开家。",
+          "start_ms": 71248,
+          "end_ms": 76024,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "He then changed into overalls and spent the next eight hours as a dustman.",
+      "translation": "然后他换上了工作服，接下来的八个小时里一直从事清洁工作（也就是当清洁工）。",
+      "start_ms": 76024,
+      "end_ms": 82100,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "He then changed into overalls and spent the next eight hours as a dustman.",
+          "translation": "然后他换上了工作服，接下来的八个小时里一直从事清洁工作（也就是当清洁工）。",
+          "start_ms": 76024,
+          "end_ms": 82100,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Before returning home at night, he took a shower and changed back into his suit.",
+      "translation": "在晚上回家之前，他洗了个澡，然后换回了西装。",
+      "start_ms": 82544,
+      "end_ms": 88560,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Before returning home at night, he took a shower and changed back into his suit.",
+          "translation": "在晚上回家之前，他洗了个澡，然后换回了西装。",
+          "start_ms": 82544,
+          "end_ms": 88560,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Alf did this for over two years and his fellow dustmen kept his secret.",
+      "translation": "阿尔夫从事这份工作已经两年多了，他的同事们一直保守着他的秘密。",
+      "start_ms": 88720,
+      "end_ms": 95260,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Alf did this for over two years and his fellow dustmen kept his secret.",
+          "translation": "阿尔夫从事这份工作已经两年多了，他的同事们一直保守着他的秘密。",
+          "start_ms": 88720,
+          "end_ms": 95260,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Alf's wife has never discovered that she married a dustman and she never will, for Alf has just found another job.",
+      "translation": "阿尔夫的妻子从未发现她嫁给了一个清洁工，而且永远也不会发现——因为阿尔夫刚刚找到了另一份工作。",
+      "start_ms": 95440,
+      "end_ms": 104166,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Alf's wife has never discovered that she married a dustman and she never will, for Alf has just found another job.",
+          "translation": "阿尔夫的妻子从未发现她嫁给了一个清洁工，而且永远也不会发现——因为阿尔夫刚刚找到了另一份工作。",
+          "start_ms": 95440,
+          "end_ms": 104166,
+          "slot_start": 0,
+          "slot_end": 91,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "He will soon be working in an office.",
+      "translation": "他很快就会在办公室里工作了。",
+      "start_ms": 104166,
+      "end_ms": 107020,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "He will soon be working in an office.",
+          "translation": "他很快就会在办公室里工作了。",
+          "start_ms": 104166,
+          "end_ms": 107020,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "He will be earning only half as much as he used to, but he feels that his rise in status is well worth the loss of money.",
+      "translation": "虽然他的收入将只有以前的二分之一，但他觉得这种地位的提升完全值得他在金钱上所受的损失。",
+      "start_ms": 107248,
+      "end_ms": 116640,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "He will be earning only half as much as he used to, but he feels that his rise in status is well worth the loss of money.",
+          "translation": "虽然他的收入将只有以前的二分之一，但他觉得这种地位的提升完全值得他在金钱上所受的损失。",
+          "start_ms": 107248,
+          "end_ms": 116640,
+          "slot_start": 0,
+          "slot_end": 93,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "From now on, he will wear a suit all day and others will call him 'Mr. Bloggs', not 'Alf'.",
+      "translation": "从现在开始，他整天都会穿着西装，别人会称呼他为“布洛格斯先生”，而不再是“阿尔夫”。",
+      "start_ms": 116680,
+      "end_ms": 125660,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "From now on, he will wear a suit all day and others will call him 'Mr. Bloggs', not 'Alf'.",
+          "translation": "从现在开始，他整天都会穿着西装，别人会称呼他为“布洛格斯先生”，而不再是“阿尔夫”。",
+          "start_ms": 116680,
+          "end_ms": 125660,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    }
+  ]
+}

@@ -4,21 +4,21 @@
   "lesson": 1,
   "title": "A Puma at Large",
   "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
-  "duration_ms": 110048,
+  "duration_ms": 104904,
   "sentences": [
     {
       "idx": 0,
       "text": "Pumas are large, cat-like animals which are found in America.",
       "translation": "美洲狮是一种体型较大的、类似猫的动物，它们生活在美洲地区。",
       "start_ms": 14192,
-      "end_ms": 18832,
+      "end_ms": 18540,
       "clip": "clips/sentence-01.flac",
       "segments": [
         {
           "text": "Pumas are large, cat-like animals which are found in America.",
           "translation": "美洲狮是一种体型较大的、类似猫的动物，它们生活在美洲地区。",
           "start_ms": 14192,
-          "end_ms": 18832,
+          "end_ms": 18540,
           "slot_start": 0,
           "slot_end": 49,
           "clip": "clips/sentence-01.flac"
@@ -28,25 +28,25 @@
     {
       "idx": 1,
       "text": "When reports came into London Zoo that a wild puma had been spotted forty-five miles south of London, they were not taken seriously.",
-      "translation": "当伦敦动物园接到报告称在伦敦以南45英里处发现了一只野生美洲狮时……他们没有受到重视（或：他们的意见没有被认真对待）。",
-      "start_ms": 18832,
-      "end_ms": 28784,
+      "translation": "当伦敦动物园接到报告称在伦敦以南45英里处发现了一只野生美洲狮时……这些报告没有受到重视。",
+      "start_ms": 18864,
+      "end_ms": 28500,
       "clip": "clips/sentence-02.flac",
       "segments": [
         {
           "text": "When reports came into London Zoo that a wild puma had been spotted forty-five miles south of London,",
           "translation": "当伦敦动物园接到报告称在伦敦以南45英里处发现了一只野生美洲狮时……",
-          "start_ms": 18832,
-          "end_ms": 26096,
+          "start_ms": 18864,
+          "end_ms": 26028,
           "slot_start": 0,
           "slot_end": 82,
           "clip": "clips/sentence-02-1.flac"
         },
         {
           "text": "they were not taken seriously.",
-          "translation": "他们没有受到重视（或：他们的意见没有被认真对待）。",
-          "start_ms": 26096,
-          "end_ms": 28784,
+          "translation": "这些报告没有受到重视。",
+          "start_ms": 26028,
+          "end_ms": 28500,
           "slot_start": 82,
           "slot_end": 107,
           "clip": "clips/sentence-02-2.flac"
@@ -57,15 +57,15 @@
       "idx": 2,
       "text": "However, as the evidence began to accumulate, experts from the Zoo felt obliged to investigate, for the descriptions given by people who claimed to have seen the puma were extraordinarily similar.",
       "translation": "然而，随着证据的不断积累……动物园的专家们觉得有责任对此事进行调查。那些声称见过美洲狮的人所提供的描述非常相似。",
-      "start_ms": 28784,
-      "end_ms": 43472,
+      "start_ms": 28848,
+      "end_ms": 43280,
       "clip": "clips/sentence-03.flac",
       "segments": [
         {
           "text": "However, as the evidence began to accumulate,",
           "translation": "然而，随着证据的不断积累……",
-          "start_ms": 28784,
-          "end_ms": 33040,
+          "start_ms": 28848,
+          "end_ms": 33020,
           "slot_start": 0,
           "slot_end": 37,
           "clip": "clips/sentence-03-1.flac"
@@ -73,8 +73,8 @@
         {
           "text": "experts from the Zoo felt obliged to investigate,",
           "translation": "动物园的专家们觉得有责任对此事进行调查。",
-          "start_ms": 33040,
-          "end_ms": 36880,
+          "start_ms": 33020,
+          "end_ms": 36818,
           "slot_start": 37,
           "slot_end": 78,
           "clip": "clips/sentence-03-2.flac"
@@ -82,8 +82,8 @@
         {
           "text": "for the descriptions given by people who claimed to have seen the puma were extraordinarily similar.",
           "translation": "那些声称见过美洲狮的人所提供的描述非常相似。",
-          "start_ms": 36880,
-          "end_ms": 43472,
+          "start_ms": 36818,
+          "end_ms": 43280,
           "slot_start": 78,
           "slot_end": 162,
           "clip": "clips/sentence-03-3.flac"
@@ -93,16 +93,16 @@
     {
       "idx": 3,
       "text": "The hunt for the puma began in a small village where a woman picking blackberries saw 'a large cat' only five yards away from her.",
-      "translation": "对这只美洲狮的搜寻始于一个小镇。在那里，一位正在采摘黑莓的女子发现了一只“大型猫科动物”，它就站在离她仅五码远的地方。",
-      "start_ms": 43472,
-      "end_ms": 53312,
+      "translation": "对这只美洲狮的搜寻始于一个小村庄。在那里，一位正在采摘黑莓的女子发现了一只“大型猫科动物”，它就站在离她仅五码远的地方。",
+      "start_ms": 43536,
+      "end_ms": 53240,
       "clip": "clips/sentence-04.flac",
       "segments": [
         {
           "text": "The hunt for the puma began in a small village where a woman picking blackberries saw 'a large cat' only five yards away from her.",
-          "translation": "对这只美洲狮的搜寻始于一个小镇。在那里，一位正在采摘黑莓的女子发现了一只“大型猫科动物”，它就站在离她仅五码远的地方。",
-          "start_ms": 43472,
-          "end_ms": 53312,
+          "translation": "对这只美洲狮的搜寻始于一个小村庄。在那里，一位正在采摘黑莓的女子发现了一只“大型猫科动物”，它就站在离她仅五码远的地方。",
+          "start_ms": 43536,
+          "end_ms": 53240,
           "slot_start": 0,
           "slot_end": 103,
           "clip": "clips/sentence-04.flac"
@@ -112,16 +112,16 @@
     {
       "idx": 4,
       "text": "It immediately ran away when she saw it, and experts confirmed that a puma will not attack a human being unless it is cornered.",
-      "translation": "她一看到它，立刻就跑开了。专家们证实，美洲狮只有在被逼入绝境时才会攻击人类。",
-      "start_ms": 53312,
-      "end_ms": 62544,
+      "translation": "她看到它时，它立刻就跑开了。专家们证实，美洲狮只有在被逼入绝境时才会攻击人类。",
+      "start_ms": 53296,
+      "end_ms": 62300,
       "clip": "clips/sentence-05.flac",
       "segments": [
         {
           "text": "It immediately ran away when she saw it,",
-          "translation": "她一看到它，立刻就跑开了。",
-          "start_ms": 53312,
-          "end_ms": 56272,
+          "translation": "她看到它时，它立刻就跑开了。",
+          "start_ms": 53296,
+          "end_ms": 56308,
           "slot_start": 0,
           "slot_end": 32,
           "clip": "clips/sentence-05-1.flac"
@@ -129,8 +129,8 @@
         {
           "text": "and experts confirmed that a puma will not attack a human being unless it is cornered.",
           "translation": "专家们证实，美洲狮只有在被逼入绝境时才会攻击人类。",
-          "start_ms": 56272,
-          "end_ms": 62544,
+          "start_ms": 56308,
+          "end_ms": 62300,
           "slot_start": 32,
           "slot_end": 102,
           "clip": "clips/sentence-05-2.flac"
@@ -141,15 +141,15 @@
       "idx": 5,
       "text": "The search proved difficult, for the puma was often observed at one place in the morning and at another place twenty miles away in the evening.",
       "translation": "这次搜索工作非常困难。人们经常在早晨看到那只美洲狮出现在一个地方，而到了晚上，它却出现在二十英里外的另一个地方。",
-      "start_ms": 62544,
-      "end_ms": 72192,
+      "start_ms": 62640,
+      "end_ms": 71960,
       "clip": "clips/sentence-06.flac",
       "segments": [
         {
           "text": "The search proved difficult,",
           "translation": "这次搜索工作非常困难。",
-          "start_ms": 62544,
-          "end_ms": 64992,
+          "start_ms": 62640,
+          "end_ms": 64880,
           "slot_start": 0,
           "slot_end": 24,
           "clip": "clips/sentence-06-1.flac"
@@ -157,8 +157,8 @@
         {
           "text": "for the puma was often observed at one place in the morning and at another place twenty miles away in the evening.",
           "translation": "人们经常在早晨看到那只美洲狮出现在一个地方，而到了晚上，它却出现在二十英里外的另一个地方。",
-          "start_ms": 64992,
-          "end_ms": 72192,
+          "start_ms": 64880,
+          "end_ms": 71960,
           "slot_start": 24,
           "slot_end": 116,
           "clip": "clips/sentence-06-2.flac"
@@ -169,15 +169,15 @@
       "idx": 6,
       "text": "Wherever it went, it left behind a trail of dead deer and small animals like rabbits.",
       "translation": "无论它去了哪里，都会留下死鹿以及兔子等小型动物的尸体作为痕迹。",
-      "start_ms": 72192,
-      "end_ms": 78736,
+      "start_ms": 72304,
+      "end_ms": 78140,
       "clip": "clips/sentence-07.flac",
       "segments": [
         {
           "text": "Wherever it went, it left behind a trail of dead deer and small animals like rabbits.",
           "translation": "无论它去了哪里，都会留下死鹿以及兔子等小型动物的尸体作为痕迹。",
-          "start_ms": 72192,
-          "end_ms": 78736,
+          "start_ms": 72304,
+          "end_ms": 78140,
           "slot_start": 0,
           "slot_end": 68,
           "clip": "clips/sentence-07.flac"
@@ -188,15 +188,15 @@
       "idx": 7,
       "text": "Paw prints were seen in a number of places and puma fur was found clinging to bushes.",
       "translation": "在多个地方都发现了爪印，同时还发现了一些美洲狮的毛发粘在灌木丛上。",
-      "start_ms": 78736,
-      "end_ms": 85040,
+      "start_ms": 79056,
+      "end_ms": 84740,
       "clip": "clips/sentence-08.flac",
       "segments": [
         {
           "text": "Paw prints were seen in a number of places and puma fur was found clinging to bushes.",
           "translation": "在多个地方都发现了爪印，同时还发现了一些美洲狮的毛发粘在灌木丛上。",
-          "start_ms": 78736,
-          "end_ms": 85040,
+          "start_ms": 79056,
+          "end_ms": 84740,
           "slot_start": 0,
           "slot_end": 68,
           "clip": "clips/sentence-08.flac"
@@ -207,15 +207,15 @@
       "idx": 8,
       "text": "Several people complained of 'cat-like noises' at night and a businessman on a fishing trip saw the puma up a tree.",
       "translation": "有几个人抱怨晚上听到了类似猫叫声的声音；一位正在钓鱼的商人还看到一只美洲狮爬在树上。",
-      "start_ms": 85040,
-      "end_ms": 93744,
+      "start_ms": 85120,
+      "end_ms": 93420,
       "clip": "clips/sentence-09.flac",
       "segments": [
         {
           "text": "Several people complained of 'cat-like noises' at night and a businessman on a fishing trip saw the puma up a tree.",
           "translation": "有几个人抱怨晚上听到了类似猫叫声的声音；一位正在钓鱼的商人还看到一只美洲狮爬在树上。",
-          "start_ms": 85040,
-          "end_ms": 93744,
+          "start_ms": 85120,
+          "end_ms": 93420,
           "slot_start": 0,
           "slot_end": 91,
           "clip": "clips/sentence-09.flac"
@@ -226,15 +226,15 @@
       "idx": 9,
       "text": "The experts were now fully convinced that the animal was a puma, but where had it come from?",
       "translation": "专家们现在完全确信这种动物是一只美洲狮。但是，它究竟是从哪里来的呢？",
-      "start_ms": 93744,
-      "end_ms": 100832,
+      "start_ms": 93904,
+      "end_ms": 100620,
       "clip": "clips/sentence-10.flac",
       "segments": [
         {
           "text": "The experts were now fully convinced that the animal was a puma,",
           "translation": "专家们现在完全确信这种动物是一只美洲狮。",
-          "start_ms": 93744,
-          "end_ms": 98624,
+          "start_ms": 93904,
+          "end_ms": 98558,
           "slot_start": 0,
           "slot_end": 52,
           "clip": "clips/sentence-10-1.flac"
@@ -242,8 +242,8 @@
         {
           "text": "but where had it come from?",
           "translation": "但是，它究竟是从哪里来的呢？",
-          "start_ms": 98624,
-          "end_ms": 100832,
+          "start_ms": 98558,
+          "end_ms": 100620,
           "slot_start": 52,
           "slot_end": 73,
           "clip": "clips/sentence-10-2.flac"
@@ -253,25 +253,25 @@
     {
       "idx": 10,
       "text": "As no pumas had been reported missing from any zoo in the country, this one must have been in the possession of a private collector and somehow managed to escape.",
-      "translation": "由于该国没有任何动物园报告有美洲狮失踪的情况，这件藏品肯定曾经属于某个私人收藏家，后来不知怎么地流落到了外面（即从收藏家的手中流失了）。",
-      "start_ms": 100832,
-      "end_ms": 111776,
+      "translation": "由于该国没有任何动物园报告有美洲狮失踪的情况，这只美洲狮肯定曾经属于某位私人收藏家，后来不知怎么地逃了出来。",
+      "start_ms": 100944,
+      "end_ms": 111540,
       "clip": "clips/sentence-11.flac",
       "segments": [
         {
           "text": "As no pumas had been reported missing from any zoo in the country,",
           "translation": "由于该国没有任何动物园报告有美洲狮失踪的情况，",
-          "start_ms": 100832,
-          "end_ms": 105376,
+          "start_ms": 100944,
+          "end_ms": 105316,
           "slot_start": 0,
           "slot_end": 53,
           "clip": "clips/sentence-11-1.flac"
         },
         {
           "text": "this one must have been in the possession of a private collector and somehow managed to escape.",
-          "translation": "这件藏品肯定曾经属于某个私人收藏家，后来不知怎么地流落到了外面（即从收藏家的手中流失了）。",
-          "start_ms": 105376,
-          "end_ms": 111776,
+          "translation": "这只美洲狮肯定曾经属于某位私人收藏家，后来不知怎么地逃了出来。",
+          "start_ms": 105316,
+          "end_ms": 111540,
           "slot_start": 53,
           "slot_end": 131,
           "clip": "clips/sentence-11-2.flac"
@@ -282,15 +282,15 @@
       "idx": 11,
       "text": "The hunt went on for several weeks, but the puma was not caught.",
       "translation": "这次搜寻持续了好几周。但是那只美洲狮没有被抓住。",
-      "start_ms": 111776,
-      "end_ms": 116960,
+      "start_ms": 111888,
+      "end_ms": 116560,
       "clip": "clips/sentence-12.flac",
       "segments": [
         {
           "text": "The hunt went on for several weeks, but the puma was not caught.",
           "translation": "这次搜寻持续了好几周。但是那只美洲狮没有被抓住。",
-          "start_ms": 111776,
-          "end_ms": 116960,
+          "start_ms": 111888,
+          "end_ms": 116560,
           "slot_start": 0,
           "slot_end": 50,
           "clip": "clips/sentence-12.flac"
@@ -301,15 +301,15 @@
       "idx": 12,
       "text": "It is disturbing to think that a dangerous wild animal is still at large in the quiet countryside.",
       "translation": "想到有一只危险的野生动物仍然在宁静的乡村里自由活动，实在令人不安。",
-      "start_ms": 116960,
-      "end_ms": 124240,
+      "start_ms": 117104,
+      "end_ms": 123760,
       "clip": "clips/sentence-13.flac",
       "segments": [
         {
           "text": "It is disturbing to think that a dangerous wild animal is still at large in the quiet countryside.",
           "translation": "想到有一只危险的野生动物仍然在宁静的乡村里自由活动，实在令人不安。",
-          "start_ms": 116960,
-          "end_ms": 124240,
+          "start_ms": 117104,
+          "end_ms": 123760,
           "slot_start": 0,
           "slot_end": 80,
           "clip": "clips/sentence-13.flac"
