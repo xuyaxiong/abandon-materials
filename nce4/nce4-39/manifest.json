@@ -1,0 +1,466 @@
+{
+  "slug": "nce4-39",
+  "book": "nce4",
+  "lesson": 39,
+  "title": "What Every Writer Wants",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 194460,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "I have known very few writers, but those I have known and whom I respect, confess at once that they have little idea where they are going when they first set pen to paper.",
+      "translation": "我认识的作家其实很少，但我认识且尊敬的作家都会坦承：他们第一次动笔时，几乎不知道自己将往何处去。",
+      "start_ms": 21200,
+      "end_ms": 35440,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "I have known very few writers, but those I have known and whom I respect,",
+          "translation": null,
+          "start_ms": 21200,
+          "end_ms": 28208,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "confess at once that they have little idea where they are going when they first set pen to paper.",
+          "translation": null,
+          "start_ms": 28304,
+          "end_ms": 35440,
+          "slot_start": 57,
+          "slot_end": 135,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "They have a character, perhaps two; they are in that condition of eager discomfort which passes for inspiration all admit radical changes of destination once the journey has begun; one, to my certain knowledge, spent nine months on a novel about Kashmir, then reset the whole thing in the Scottish Highlands.",
+      "translation": "他们有一个角色，也许有两个；他们处于一种急切不安的状态，这种状态被误当作灵感；所有人都承认，一旦旅程开始，目的地就会发生根本性的变化。据我所知，有一个人花了九个月写一部关于克什米尔的小说，随后又把整个故事的发生地改到了苏格兰高地。",
+      "start_ms": 35792,
+      "end_ms": 60720,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "They have a character, perhaps two;",
+          "translation": null,
+          "start_ms": 35792,
+          "end_ms": 38640,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "they are in that condition of eager discomfort which passes for inspiration all admit radical changes of destination once the journey has begun;",
+          "translation": null,
+          "start_ms": 38800,
+          "end_ms": 50180,
+          "slot_start": 28,
+          "slot_end": 149,
+          "clip": "clips/sentence-02-2.flac"
+        },
+        {
+          "text": "one, to my certain knowledge, spent nine months on a novel about Kashmir,",
+          "translation": null,
+          "start_ms": 50320,
+          "end_ms": 57020,
+          "slot_start": 149,
+          "slot_end": 207,
+          "clip": "clips/sentence-02-3.flac"
+        },
+        {
+          "text": "then reset the whole thing in the Scottish Highlands.",
+          "translation": null,
+          "start_ms": 57264,
+          "end_ms": 60720,
+          "slot_start": 207,
+          "slot_end": 251,
+          "clip": "clips/sentence-02-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "I never heard of anyone making a 'skeleton', as we were taught at school.",
+      "translation": "我从未听说过有人会先搭“骨架”，而我们在学校里被教的正是要这样做。",
+      "start_ms": 61040,
+      "end_ms": 66520,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "I never heard of anyone making a 'skeleton', as we were taught at school.",
+          "translation": null,
+          "start_ms": 61040,
+          "end_ms": 66520,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "In the breaking and remaking, in the timing interweaving, beginning afresh, the writer comes to discern things in his material which were not consciously in his mind when he began.",
+      "translation": "在破坏与重建中，在时机的交织中，在一次次的重新开始中，作家渐渐从素材中辨认出那些他动笔时并未自觉意识到的东西。",
+      "start_ms": 67056,
+      "end_ms": 82060,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "In the breaking and remaking, in the timing interweaving, beginning afresh,",
+          "translation": null,
+          "start_ms": 67056,
+          "end_ms": 74400,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "the writer comes to discern things in his material which were not consciously in his mind when he began.",
+          "translation": null,
+          "start_ms": 74480,
+          "end_ms": 82060,
+          "slot_start": 62,
+          "slot_end": 147,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "This organic process, often leading to moments of extraordinary self-discovery, is of an indescribable fascination.",
+      "translation": "这种自然发生的过程常常会带来令人惊叹的自我发现时刻，其魅力实在难以用语言形容。",
+      "start_ms": 82480,
+      "end_ms": 93060,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "This organic process, often leading to moments of extraordinary self-discovery, is of an indescribable fascination.",
+          "translation": null,
+          "start_ms": 82480,
+          "end_ms": 93060,
+          "slot_start": 0,
+          "slot_end": 97,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "A blurred image appears; he adds a brushstroke and another and it is gone but something was there, and he will not rest till he has captured it.",
+      "translation": "一个模糊的形象出现了；他加了一笔，又加了一笔，它却消失了；但那里确实有什么东西，他不把它捕捉住就不会罢休。",
+      "start_ms": 93648,
+      "end_ms": 106320,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "A blurred image appears;",
+          "translation": null,
+          "start_ms": 93648,
+          "end_ms": 96200,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "he adds a brushstroke and another and it is gone but something was there,",
+          "translation": null,
+          "start_ms": 96240,
+          "end_ms": 102746,
+          "slot_start": 20,
+          "slot_end": 79,
+          "clip": "clips/sentence-06-2.flac"
+        },
+        {
+          "text": "and he will not rest till he has captured it.",
+          "translation": null,
+          "start_ms": 102746,
+          "end_ms": 106320,
+          "slot_start": 79,
+          "slot_end": 114,
+          "clip": "clips/sentence-06-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Sometimes the yeast within a writer outlives a book he has written.",
+      "translation": "有时候，作家内心的创作活力会比他写出的某本书存续得更久。",
+      "start_ms": 106352,
+      "end_ms": 111560,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Sometimes the yeast within a writer outlives a book he has written.",
+          "translation": null,
+          "start_ms": 106352,
+          "end_ms": 111560,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "I have heard of writers who read nothing but their own books; like adolescents they stand before the mirror, and still cannot fathom the exact outline of the vision before them.",
+      "translation": "我听说过有些作家只读自己写的书；他们像青少年一样站在镜子前，却仍然无法看清眼前形象的确切轮廓。",
+      "start_ms": 112400,
+      "end_ms": 125480,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "I have heard of writers who read nothing but their own books;",
+          "translation": null,
+          "start_ms": 112400,
+          "end_ms": 116620,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "like adolescents they stand before the mirror,",
+          "translation": null,
+          "start_ms": 116688,
+          "end_ms": 120152,
+          "slot_start": 49,
+          "slot_end": 88,
+          "clip": "clips/sentence-08-2.flac"
+        },
+        {
+          "text": "and still cannot fathom the exact outline of the vision before them.",
+          "translation": null,
+          "start_ms": 120152,
+          "end_ms": 125480,
+          "slot_start": 88,
+          "slot_end": 144,
+          "clip": "clips/sentence-08-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "For the same reason, writers talk interminably about their own books, winkling out hidden meanings, super-imposing new ones, begging response from those around them.",
+      "translation": "出于同样的原因，作家们总是没完没了地谈论自己的书，挖出隐藏的含义，再叠加新的含义，向周围的人乞求回应。",
+      "start_ms": 125808,
+      "end_ms": 139952,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "For the same reason, writers talk interminably about their own books, winkling out hidden meanings,",
+          "translation": null,
+          "start_ms": 125808,
+          "end_ms": 134580,
+          "slot_start": 0,
+          "slot_end": 82,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "super-imposing new ones, begging response from those around them.",
+          "translation": null,
+          "start_ms": 134620,
+          "end_ms": 139952,
+          "slot_start": 82,
+          "slot_end": 136,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Of course a writer doing this is misunderstood: he might as well try to explain a crime or a love affair.",
+      "translation": "当然，这样做的作家会被人误解：他这样做无异于试图解释一桩罪行或一段恋情。",
+      "start_ms": 140208,
+      "end_ms": 147680,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Of course a writer doing this is misunderstood:",
+          "translation": null,
+          "start_ms": 140208,
+          "end_ms": 143796,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "he might as well try to explain a crime or a love affair.",
+          "translation": null,
+          "start_ms": 143796,
+          "end_ms": 147680,
+          "slot_start": 39,
+          "slot_end": 83,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "He is also, incidentally, an unforgivable bore.",
+      "translation": "顺便说一句，他还是个不可原谅的乏味之人。",
+      "start_ms": 147824,
+      "end_ms": 153460,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "He is also, incidentally, an unforgivable bore.",
+          "translation": null,
+          "start_ms": 147824,
+          "end_ms": 153460,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "This temptation to cover the distance between himself and the reader, to study his image in the sight of those who do not know him, can be his undoing: he has begun to write to please.",
+      "translation": "这种想要拉近自己与读者之间距离的诱惑，这种想要在素不相识者眼中审视自己形象的诱惑，可能毁了他：他已经开始为取悦他人而写作。",
+      "start_ms": 154288,
+      "end_ms": 170360,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "This temptation to cover the distance between himself and the reader,",
+          "translation": null,
+          "start_ms": 154288,
+          "end_ms": 159040,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "to study his image in the sight of those who do not know him,",
+          "translation": null,
+          "start_ms": 159312,
+          "end_ms": 164336,
+          "slot_start": 58,
+          "slot_end": 105,
+          "clip": "clips/sentence-12-2.flac"
+        },
+        {
+          "text": "can be his undoing: he has begun to write to please.",
+          "translation": null,
+          "start_ms": 164336,
+          "end_ms": 170360,
+          "slot_start": 105,
+          "slot_end": 145,
+          "clip": "clips/sentence-12-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "A young English writer made the pertinent observation a year or two back that the talent goes into the first draft, and the art into the drafts that follow.",
+      "translation": "一两年前，一位年轻的英国作家提出过一个中肯的见解：才华体现在初稿中，而艺术则体现在后续的修改稿中。",
+      "start_ms": 171312,
+      "end_ms": 183260,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "A young English writer made the pertinent observation a year or two back that the talent goes into the first draft,",
+          "translation": null,
+          "start_ms": 171312,
+          "end_ms": 179872,
+          "slot_start": 0,
+          "slot_end": 94,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "and the art into the drafts that follow.",
+          "translation": null,
+          "start_ms": 179872,
+          "end_ms": 183260,
+          "slot_start": 94,
+          "slot_end": 126,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "For this reason also the writer, like any other artist, has no resting place, no crowd or movement in which he may take comfort, no judgment from outside which can replace the judgment from within.",
+      "translation": "也正因如此，作家和其他艺术家一样，没有安息之处，没有可以让他获得慰藉的群体或潮流，也没有任何外部评判能取代他内心的判断。",
+      "start_ms": 183280,
+      "end_ms": 199940,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "For this reason also the writer, like any other artist, has no resting place,",
+          "translation": null,
+          "start_ms": 183280,
+          "end_ms": 190080,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "no crowd or movement in which he may take comfort,",
+          "translation": null,
+          "start_ms": 190256,
+          "end_ms": 194620,
+          "slot_start": 61,
+          "slot_end": 101,
+          "clip": "clips/sentence-14-2.flac"
+        },
+        {
+          "text": "no judgment from outside which can replace the judgment from within.",
+          "translation": null,
+          "start_ms": 194864,
+          "end_ms": 199940,
+          "slot_start": 101,
+          "slot_end": 158,
+          "clip": "clips/sentence-14-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "A writer makes order out of the anarchy of his heart; he submits himself to a more ruthless discipline than any critic dreamed of, and when he flirts with fame, he is taking time off from living within himself, from the search for what his world contains at its inmost point.",
+      "translation": "作家从内心的混乱无序中创造出秩序；他让自己服从一种比任何批评家所能梦想的都更无情的纪律；而当他与名望调情时，他是在从与自己内心共处的生活中抽身，从探索自己的世界最深处究竟蕴含着什么这件事中抽身。",
+      "start_ms": 200304,
+      "end_ms": 221640,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "A writer makes order out of the anarchy of his heart;",
+          "translation": null,
+          "start_ms": 200304,
+          "end_ms": 204432,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "he submits himself to a more ruthless discipline than any critic dreamed of,",
+          "translation": null,
+          "start_ms": 204432,
+          "end_ms": 210392,
+          "slot_start": 42,
+          "slot_end": 105,
+          "clip": "clips/sentence-15-2.flac"
+        },
+        {
+          "text": "and when he flirts with fame, he is taking time off from living within himself,",
+          "translation": null,
+          "start_ms": 210392,
+          "end_ms": 216220,
+          "slot_start": 105,
+          "slot_end": 168,
+          "clip": "clips/sentence-15-3.flac"
+        },
+        {
+          "text": "from the search for what his world contains at its inmost point.",
+          "translation": null,
+          "start_ms": 216400,
+          "end_ms": 221640,
+          "slot_start": 168,
+          "slot_end": 220,
+          "clip": "clips/sentence-15-4.flac"
+        }
+      ]
+    }
+  ]
+}

@@ -1845,6 +1845,390 @@
       "title": "Too Early and Too Late",
       "sentence_count": 30,
       "duration_ms": 242044
+    },
+    {
+      "slug": "nce4-01",
+      "book": "nce4",
+      "lesson": 1,
+      "title": "Finding Fossil Man",
+      "sentence_count": 11,
+      "duration_ms": 102416
+    },
+    {
+      "slug": "nce4-02",
+      "book": "nce4",
+      "lesson": 2,
+      "title": "Spare That Spider",
+      "sentence_count": 12,
+      "duration_ms": 111868
+    },
+    {
+      "slug": "nce4-03",
+      "book": "nce4",
+      "lesson": 3,
+      "title": "Matterhorn Man",
+      "sentence_count": 12,
+      "duration_ms": 128820
+    },
+    {
+      "slug": "nce4-04",
+      "book": "nce4",
+      "lesson": 4,
+      "title": "Seeing Hands",
+      "sentence_count": 10,
+      "duration_ms": 105632
+    },
+    {
+      "slug": "nce4-05",
+      "book": "nce4",
+      "lesson": 5,
+      "title": "Youth",
+      "sentence_count": 14,
+      "duration_ms": 128428
+    },
+    {
+      "slug": "nce4-06",
+      "book": "nce4",
+      "lesson": 6,
+      "title": "The Sporting Spirit",
+      "sentence_count": 8,
+      "duration_ms": 96796
+    },
+    {
+      "slug": "nce4-07",
+      "book": "nce4",
+      "lesson": 7,
+      "title": "Bats",
+      "sentence_count": 12,
+      "duration_ms": 119252
+    },
+    {
+      "slug": "nce4-08",
+      "book": "nce4",
+      "lesson": 8,
+      "title": "Trading Standards",
+      "sentence_count": 13,
+      "duration_ms": 112676
+    },
+    {
+      "slug": "nce4-09",
+      "book": "nce4",
+      "lesson": 9,
+      "title": "Royal Espionage",
+      "sentence_count": 17,
+      "duration_ms": 124376
+    },
+    {
+      "slug": "nce4-10",
+      "book": "nce4",
+      "lesson": 10,
+      "title": "Silicon Valley",
+      "sentence_count": 11,
+      "duration_ms": 127172
+    },
+    {
+      "slug": "nce4-11",
+      "book": "nce4",
+      "lesson": 11,
+      "title": "How to Grow Old",
+      "sentence_count": 10,
+      "duration_ms": 124132
+    },
+    {
+      "slug": "nce4-12",
+      "book": "nce4",
+      "lesson": 12,
+      "title": "Banks and Their Customers",
+      "sentence_count": 10,
+      "duration_ms": 97852
+    },
+    {
+      "slug": "nce4-13",
+      "book": "nce4",
+      "lesson": 13,
+      "title": "The Search for Oil",
+      "sentence_count": 12,
+      "duration_ms": 108280
+    },
+    {
+      "slug": "nce4-14",
+      "book": "nce4",
+      "lesson": 14,
+      "title": "The Butterfly Effect",
+      "sentence_count": 12,
+      "duration_ms": 119488
+    },
+    {
+      "slug": "nce4-15",
+      "book": "nce4",
+      "lesson": 15,
+      "title": "Secrecy in Industry",
+      "sentence_count": 10,
+      "duration_ms": 114888
+    },
+    {
+      "slug": "nce4-16",
+      "book": "nce4",
+      "lesson": 16,
+      "title": "The Modern City",
+      "sentence_count": 10,
+      "duration_ms": 101752
+    },
+    {
+      "slug": "nce4-17",
+      "book": "nce4",
+      "lesson": 17,
+      "title": "A Man-made Disease",
+      "sentence_count": 16,
+      "duration_ms": 146454
+    },
+    {
+      "slug": "nce4-18",
+      "book": "nce4",
+      "lesson": 18,
+      "title": "Porpoises",
+      "sentence_count": 18,
+      "duration_ms": 148652
+    },
+    {
+      "slug": "nce4-19",
+      "book": "nce4",
+      "lesson": 19,
+      "title": "The Stuff of Dreams",
+      "sentence_count": 15,
+      "duration_ms": 158080
+    },
+    {
+      "slug": "nce4-20",
+      "book": "nce4",
+      "lesson": 20,
+      "title": "Snake Poison",
+      "sentence_count": 18,
+      "duration_ms": 143652
+    },
+    {
+      "slug": "nce4-21",
+      "book": "nce4",
+      "lesson": 21,
+      "title": "William S. Hart and the Early Western Film",
+      "sentence_count": 9,
+      "duration_ms": 156288
+    },
+    {
+      "slug": "nce4-22",
+      "book": "nce4",
+      "lesson": 22,
+      "title": "Knowledge and Progress",
+      "sentence_count": 16,
+      "duration_ms": 135816
+    },
+    {
+      "slug": "nce4-23",
+      "book": "nce4",
+      "lesson": 23,
+      "title": "Bird Flight",
+      "sentence_count": 12,
+      "duration_ms": 141928
+    },
+    {
+      "slug": "nce4-24",
+      "book": "nce4",
+      "lesson": 24,
+      "title": "Beauty",
+      "sentence_count": 8,
+      "duration_ms": 130740
+    },
+    {
+      "slug": "nce4-25",
+      "book": "nce4",
+      "lesson": 25,
+      "title": "Non-Auditory Effects of Noise",
+      "sentence_count": 15,
+      "duration_ms": 189520
+    },
+    {
+      "slug": "nce4-26",
+      "book": "nce4",
+      "lesson": 26,
+      "title": "The Past Life of the Earth",
+      "sentence_count": 14,
+      "duration_ms": 174244
+    },
+    {
+      "slug": "nce4-27",
+      "book": "nce4",
+      "lesson": 27,
+      "title": "The vasa",
+      "sentence_count": 18,
+      "duration_ms": 204356
+    },
+    {
+      "slug": "nce4-28",
+      "book": "nce4",
+      "lesson": 28,
+      "title": "Patients and Doctors",
+      "sentence_count": 10,
+      "duration_ms": 160528
+    },
+    {
+      "slug": "nce4-29",
+      "book": "nce4",
+      "lesson": 29,
+      "title": "The Hovercraft",
+      "sentence_count": 13,
+      "duration_ms": 168016
+    },
+    {
+      "slug": "nce4-30",
+      "book": "nce4",
+      "lesson": 30,
+      "title": "Exploring the Sea-Floor",
+      "sentence_count": 12,
+      "duration_ms": 180084
+    },
+    {
+      "slug": "nce4-31",
+      "book": "nce4",
+      "lesson": 31,
+      "title": "The Sculptor Speaks",
+      "sentence_count": 15,
+      "duration_ms": 174316
+    },
+    {
+      "slug": "nce4-32",
+      "book": "nce4",
+      "lesson": 32,
+      "title": "Galileo Reborn",
+      "sentence_count": 13,
+      "duration_ms": 181268
+    },
+    {
+      "slug": "nce4-33",
+      "book": "nce4",
+      "lesson": 33,
+      "title": "Education",
+      "sentence_count": 17,
+      "duration_ms": 202896
+    },
+    {
+      "slug": "nce4-34",
+      "book": "nce4",
+      "lesson": 34,
+      "title": "Adolescence",
+      "sentence_count": 13,
+      "duration_ms": 163024
+    },
+    {
+      "slug": "nce4-35",
+      "book": "nce4",
+      "lesson": 35,
+      "title": "Space Odyssey",
+      "sentence_count": 18,
+      "duration_ms": 170412
+    },
+    {
+      "slug": "nce4-36",
+      "book": "nce4",
+      "lesson": 36,
+      "title": "The Cost of Government",
+      "sentence_count": 17,
+      "duration_ms": 162856
+    },
+    {
+      "slug": "nce4-37",
+      "book": "nce4",
+      "lesson": 37,
+      "title": "The Process of Ageing",
+      "sentence_count": 18,
+      "duration_ms": 235712
+    },
+    {
+      "slug": "nce4-38",
+      "book": "nce4",
+      "lesson": 38,
+      "title": "Water and the Traveller",
+      "sentence_count": 19,
+      "duration_ms": 155388
+    },
+    {
+      "slug": "nce4-39",
+      "book": "nce4",
+      "lesson": 39,
+      "title": "What Every Writer Wants",
+      "sentence_count": 15,
+      "duration_ms": 194460
+    },
+    {
+      "slug": "nce4-40",
+      "book": "nce4",
+      "lesson": 40,
+      "title": "Waves",
+      "sentence_count": 12,
+      "duration_ms": 143076
+    },
+    {
+      "slug": "nce4-41",
+      "book": "nce4",
+      "lesson": 41,
+      "title": "Training Elephants",
+      "sentence_count": 21,
+      "duration_ms": 252444
+    },
+    {
+      "slug": "nce4-42",
+      "book": "nce4",
+      "lesson": 42,
+      "title": "Recording an Earthquake",
+      "sentence_count": 37,
+      "duration_ms": 257200
+    },
+    {
+      "slug": "nce4-43",
+      "book": "nce4",
+      "lesson": 43,
+      "title": "Are There Strangers in Space",
+      "sentence_count": 21,
+      "duration_ms": 291444
+    },
+    {
+      "slug": "nce4-44",
+      "book": "nce4",
+      "lesson": 44,
+      "title": "Patterns of Culture",
+      "sentence_count": 25,
+      "duration_ms": 272720
+    },
+    {
+      "slug": "nce4-45",
+      "book": "nce4",
+      "lesson": 45,
+      "title": "Of Men and Galaxies",
+      "sentence_count": 27,
+      "duration_ms": 252248
+    },
+    {
+      "slug": "nce4-46",
+      "book": "nce4",
+      "lesson": 46,
+      "title": "Hobbies",
+      "sentence_count": 29,
+      "duration_ms": 252828
+    },
+    {
+      "slug": "nce4-47",
+      "book": "nce4",
+      "lesson": 47,
+      "title": "The Great Escape",
+      "sentence_count": 31,
+      "duration_ms": 305164
+    },
+    {
+      "slug": "nce4-48",
+      "book": "nce4",
+      "lesson": 48,
+      "title": "Planning a Share Portfolio",
+      "sentence_count": 18,
+      "duration_ms": 157024
     }
   ]
 }

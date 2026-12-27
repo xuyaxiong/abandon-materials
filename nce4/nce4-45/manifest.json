@@ -1,0 +1,685 @@
+{
+  "slug": "nce4-45",
+  "book": "nce4",
+  "lesson": 45,
+  "title": "Of Men and Galaxies",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 252248,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "In man's early days, competition with other creatures must have been critical.",
+      "translation": "在人类早期，与其他生物的竞争肯定至关重要。",
+      "start_ms": 18448,
+      "end_ms": 24560,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "In man's early days, competition with other creatures must have been critical.",
+          "translation": null,
+          "start_ms": 18448,
+          "end_ms": 24560,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "But this phase of our development is now finished.",
+      "translation": "但我们发展的这个阶段现在已经结束了。",
+      "start_ms": 24944,
+      "end_ms": 28460,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "But this phase of our development is now finished.",
+          "translation": null,
+          "start_ms": 24944,
+          "end_ms": 28460,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Indeed, we lack practice and experience nowadays in dealing with primitive conditions.",
+      "translation": "确实，如今我们在应对原始条件时缺乏实践和经验。",
+      "start_ms": 28560,
+      "end_ms": 34860,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Indeed, we lack practice and experience nowadays in dealing with primitive conditions.",
+          "translation": null,
+          "start_ms": 28560,
+          "end_ms": 34860,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "I am sure that, without modern weapons, I would make a very poor show of disputing the ownership of a cave with a bear, and in this I do not think that I stand alone.",
+      "translation": "我确信，如果没有现代武器，要是让我和一只熊争夺一个洞穴的所有权，我会表现得很糟糕；在这方面，我认为自己并非个例。",
+      "start_ms": 35632,
+      "end_ms": 48820,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "I am sure that, without modern weapons,",
+          "translation": null,
+          "start_ms": 35632,
+          "end_ms": 38680,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "I would make a very poor show of disputing the ownership of a cave with a bear,",
+          "translation": null,
+          "start_ms": 38704,
+          "end_ms": 44720,
+          "slot_start": 31,
+          "slot_end": 93,
+          "clip": "clips/sentence-04-2.flac"
+        },
+        {
+          "text": "and in this I do not think that I stand alone.",
+          "translation": null,
+          "start_ms": 45040,
+          "end_ms": 48820,
+          "slot_start": 93,
+          "slot_end": 128,
+          "clip": "clips/sentence-04-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The last creature to compete with man was the mosquito.",
+      "translation": "最后一种与人类竞争的生物是蚊子。",
+      "start_ms": 49328,
+      "end_ms": 53380,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The last creature to compete with man was the mosquito.",
+          "translation": null,
+          "start_ms": 49328,
+          "end_ms": 53380,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "But even the mosquito has been subdued by attention to drainage and by chemical sprays.",
+      "translation": "不过，就连蚊子也因人们重视排水和使用化学喷雾而被制服了。",
+      "start_ms": 53648,
+      "end_ms": 60420,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "But even the mosquito has been subdued by attention to drainage and by chemical sprays.",
+          "translation": null,
+          "start_ms": 53648,
+          "end_ms": 60420,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Competition between ourselves, person against person, community against community, still persists, however; and it is as fierce as it ever was.",
+      "translation": "然而，我们彼此之间的竞争——人与人之间、群体与群体之间——依然存在，而且和以往一样激烈。",
+      "start_ms": 61720,
+      "end_ms": 73340,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Competition between ourselves, person against person, community against community, still persists, however;",
+          "translation": null,
+          "start_ms": 61720,
+          "end_ms": 69830,
+          "slot_start": 0,
+          "slot_end": 91,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "and it is as fierce as it ever was.",
+          "translation": null,
+          "start_ms": 69830,
+          "end_ms": 73340,
+          "slot_start": 91,
+          "slot_end": 117,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "But the competition of man against man is not the simple process envisioned in biology.",
+      "translation": "但是人与人之间的竞争，并不是生物学中所设想的那种简单过程。",
+      "start_ms": 74224,
+      "end_ms": 80980,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "But the competition of man against man is not the simple process envisioned in biology.",
+          "translation": null,
+          "start_ms": 74224,
+          "end_ms": 80980,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "It is not a simple competition for a fixed amount of food determined by the physical environment, because the environment that determines our evolution is no longer essentially physical.",
+      "translation": "这并不是为了争夺由物质环境决定的一定数量的食物而进行的简单竞争，因为决定我们进化的环境在本质上已不再是物质环境。",
+      "start_ms": 81392,
+      "end_ms": 94720,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "It is not a simple competition for a fixed amount of food determined by the physical environment,",
+          "translation": null,
+          "start_ms": 81392,
+          "end_ms": 88100,
+          "slot_start": 0,
+          "slot_end": 80,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "because the environment that determines our evolution is no longer essentially physical.",
+          "translation": null,
+          "start_ms": 88208,
+          "end_ms": 94720,
+          "slot_start": 80,
+          "slot_end": 156,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Our environment is chiefly conditioned by the things we believe.",
+      "translation": "我们的环境主要取决于我们所相信的事物。",
+      "start_ms": 95376,
+      "end_ms": 100420,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Our environment is chiefly conditioned by the things we believe.",
+          "translation": null,
+          "start_ms": 95376,
+          "end_ms": 100420,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Morocco and California are bits of the Earth in very similar latitudes, both on the west coasts of continents with similar climates, and probably with rather similar natural resources.",
+      "translation": "摩洛哥和加利福尼亚位于地球上纬度非常相似的地带，两者都处于大陆西海岸，气候相似，自然资源可能也相当相似。",
+      "start_ms": 101328,
+      "end_ms": 115538,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Morocco and California are bits of the Earth in very similar latitudes,",
+          "translation": null,
+          "start_ms": 101328,
+          "end_ms": 107156,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "both on the west coasts of continents with similar climates,",
+          "translation": null,
+          "start_ms": 107156,
+          "end_ms": 111440,
+          "slot_start": 59,
+          "slot_end": 109,
+          "clip": "clips/sentence-11-2.flac"
+        },
+        {
+          "text": "and probably with rather similar natural resources.",
+          "translation": null,
+          "start_ms": 111560,
+          "end_ms": 115538,
+          "slot_start": 109,
+          "slot_end": 153,
+          "clip": "clips/sentence-11-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Yet their present development is wholly different, not so much because of different people even, but because of the different thoughts that exist in the minds of their inhabitants.",
+      "translation": "然而，它们目前的发展状况截然不同，这与其说是因为居民不同，倒不如说是因为居民头脑中存在的思想不同。",
+      "start_ms": 115538,
+      "end_ms": 128500,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Yet their present development is wholly different, not so much because of different people even,",
+          "translation": null,
+          "start_ms": 115538,
+          "end_ms": 123226,
+          "slot_start": 0,
+          "slot_end": 80,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "but because of the different thoughts that exist in the minds of their inhabitants.",
+          "translation": null,
+          "start_ms": 123226,
+          "end_ms": 128500,
+          "slot_start": 80,
+          "slot_end": 149,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "This is the point I wish to emphasize.",
+      "translation": "这就是我想强调的重点。",
+      "start_ms": 129168,
+      "end_ms": 131780,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "This is the point I wish to emphasize.",
+          "translation": null,
+          "start_ms": 129168,
+          "end_ms": 131780,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "The most important factor in our environment is the state of our own minds.",
+      "translation": "我们环境中最重要的因素，就是我们自己头脑的状态。",
+      "start_ms": 132112,
+      "end_ms": 138000,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "The most important factor in our environment is the state of our own minds.",
+          "translation": null,
+          "start_ms": 132112,
+          "end_ms": 138000,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "It is well known that where the white man has invaded a primitive culture, the most destructive effects have come not from physical weapons but from ideas.",
+      "translation": "众所周知，在白人侵入原始文化的地方，最具破坏性的影响并非来自实体武器，而是来自思想。",
+      "start_ms": 138704,
+      "end_ms": 150080,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "It is well known that where the white man has invaded a primitive culture,",
+          "translation": null,
+          "start_ms": 138704,
+          "end_ms": 143720,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "the most destructive effects have come not from physical weapons but from ideas.",
+          "translation": null,
+          "start_ms": 143760,
+          "end_ms": 150080,
+          "slot_start": 60,
+          "slot_end": 127,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Ideas are dangerous.",
+      "translation": "思想是危险的。",
+      "start_ms": 151140,
+      "end_ms": 153600,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Ideas are dangerous.",
+          "translation": null,
+          "start_ms": 151140,
+          "end_ms": 153600,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "The Holy Office knew this full well when it caused heretics to be burned in days gone by.",
+      "translation": "在过去的岁月里，当宗教裁判所将异端分子处以火刑时，他们对此再清楚不过了。",
+      "start_ms": 154000,
+      "end_ms": 160540,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "The Holy Office knew this full well when it caused heretics to be burned in days gone by.",
+          "translation": null,
+          "start_ms": 154000,
+          "end_ms": 160540,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Indeed, the concept of free speech only exists in our modern society because when you are inside a community, you are conditioned by the conventions of the community to such a degree that it is very difficult to conceive of anything really destructive.",
+      "translation": "的确，言论自由的概念只存在于我们的现代社会中，因为当你身处一个群体之中时，你会深受该群体习俗的制约，以至于很难想象出任何真正具有破坏性的事物。",
+      "start_ms": 160816,
+      "end_ms": 179940,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Indeed,",
+          "translation": null,
+          "start_ms": 160816,
+          "end_ms": 161900,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "the concept of free speech only exists in our modern society because when you are inside a community,",
+          "translation": null,
+          "start_ms": 161900,
+          "end_ms": 169840,
+          "slot_start": 6,
+          "slot_end": 89,
+          "clip": "clips/sentence-18-2.flac"
+        },
+        {
+          "text": "you are conditioned by the conventions of the community to such a degree that it is very difficult to conceive of anything really destructive.",
+          "translation": null,
+          "start_ms": 169904,
+          "end_ms": 179940,
+          "slot_start": 89,
+          "slot_end": 207,
+          "clip": "clips/sentence-18-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "It is only someone looking on from outside that can inject the dangerous thoughts.",
+      "translation": "只有从外部旁观的人，才能灌输那些危险的思想。",
+      "start_ms": 180464,
+      "end_ms": 186672,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "It is only someone looking on from outside that can inject the dangerous thoughts.",
+          "translation": null,
+          "start_ms": 180464,
+          "end_ms": 186672,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "I do not doubt that it would be possible to inject ideas into the modern world that would utterly destroy us.",
+      "translation": "我毫不怀疑，有可能向现代世界注入一些会将我们彻底毁灭的思想。",
+      "start_ms": 186992,
+      "end_ms": 194400,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "I do not doubt that it would be possible to inject ideas into the modern world that would utterly destroy us.",
+          "translation": null,
+          "start_ms": 186992,
+          "end_ms": 194400,
+          "slot_start": 0,
+          "slot_end": 88,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "I would like to give you an example, but fortunately I cannot do so.",
+      "translation": "我想给你举个例子，但幸运的是，我无法做到这一点。",
+      "start_ms": 194704,
+      "end_ms": 200740,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "I would like to give you an example, but fortunately I cannot do so.",
+          "translation": null,
+          "start_ms": 194704,
+          "end_ms": 200740,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "Perhaps it will suffice to mention the nuclear bomb.",
+      "translation": "或许只需提到核弹就足够了。",
+      "start_ms": 200860,
+      "end_ms": 204580,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "Perhaps it will suffice to mention the nuclear bomb.",
+          "translation": null,
+          "start_ms": 200860,
+          "end_ms": 204580,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "Imagine the effect on a reasonably advanced technological society, one that still does not possess the bomb, of making it aware of the possibility, of supplying sufficient details to enable the thing to be constructed.",
+      "translation": "想象一下，对一个技术相当先进但尚未拥有这种炸弹的社会，让它意识到这种可能性，并向它提供足以制造出这种装置的详细资料，会产生怎样的影响。",
+      "start_ms": 204940,
+      "end_ms": 221380,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "Imagine the effect on a reasonably advanced technological society,",
+          "translation": null,
+          "start_ms": 204940,
+          "end_ms": 210560,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-23-1.flac"
+        },
+        {
+          "text": "one that still does not possess the bomb, of making it aware of the possibility,",
+          "translation": null,
+          "start_ms": 210704,
+          "end_ms": 216240,
+          "slot_start": 57,
+          "slot_end": 121,
+          "clip": "clips/sentence-23-2.flac"
+        },
+        {
+          "text": "of supplying sufficient details to enable the thing to be constructed.",
+          "translation": null,
+          "start_ms": 216368,
+          "end_ms": 221380,
+          "slot_start": 121,
+          "slot_end": 180,
+          "clip": "clips/sentence-23-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "20 or 30 pages of information handed to any of the major world powers around the year 1925, would have been sufficient to change the course of world history.",
+      "translation": "在1925年前后，只要把二三十页的信息资料交给任何一个世界主要强国，就足以改变世界历史的进程。",
+      "start_ms": 221776,
+      "end_ms": 233880,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "20 or 30 pages of information handed to any of the major world powers around the year 1925,",
+          "translation": null,
+          "start_ms": 221776,
+          "end_ms": 229580,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-24-1.flac"
+        },
+        {
+          "text": "would have been sufficient to change the course of world history.",
+          "translation": null,
+          "start_ms": 229776,
+          "end_ms": 233880,
+          "slot_start": 73,
+          "slot_end": 127,
+          "clip": "clips/sentence-24-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 24,
+      "text": "It is a strange thought, but I believe a correct one, that twenty or thirty pages of ideas and information would be capable of turning the present-day world upside down, or even destroying it.",
+      "translation": "这是一个奇怪的想法，但我相信它是正确的：二三十页的思想和信息，就有可能把当今世界搅得天翻地覆，甚至将其摧毁。",
+      "start_ms": 234416,
+      "end_ms": 251632,
+      "clip": "clips/sentence-25.flac",
+      "segments": [
+        {
+          "text": "It is a strange thought, but I believe a correct one,",
+          "translation": null,
+          "start_ms": 234416,
+          "end_ms": 239040,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-25-1.flac"
+        },
+        {
+          "text": "that twenty or thirty pages of ideas and information would be capable of turning the present-day world upside down,",
+          "translation": null,
+          "start_ms": 239088,
+          "end_ms": 248482,
+          "slot_start": 41,
+          "slot_end": 136,
+          "clip": "clips/sentence-25-2.flac"
+        },
+        {
+          "text": "or even destroying it.",
+          "translation": null,
+          "start_ms": 248482,
+          "end_ms": 251632,
+          "slot_start": 136,
+          "slot_end": 154,
+          "clip": "clips/sentence-25-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 25,
+      "text": "I have often tried to conceive of what those pages might contain, but of course I cannot do so because I am a prisoner of the present-day world, just as all of you are.",
+      "translation": "我常常试图想象那些书页上可能包含什么内容，但当然，我无法做到，因为我和你们所有人一样，都是当今世界的囚徒。",
+      "start_ms": 252304,
+      "end_ms": 266606,
+      "clip": "clips/sentence-26.flac",
+      "segments": [
+        {
+          "text": "I have often tried to conceive of what those pages might contain,",
+          "translation": null,
+          "start_ms": 252304,
+          "end_ms": 257780,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-26-1.flac"
+        },
+        {
+          "text": "but of course I cannot do so because I am a prisoner of the present-day world,",
+          "translation": null,
+          "start_ms": 257872,
+          "end_ms": 264668,
+          "slot_start": 53,
+          "slot_end": 114,
+          "clip": "clips/sentence-26-2.flac"
+        },
+        {
+          "text": "just as all of you are.",
+          "translation": null,
+          "start_ms": 264668,
+          "end_ms": 266606,
+          "slot_start": 114,
+          "slot_end": 131,
+          "clip": "clips/sentence-26-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 26,
+      "text": "We cannot think outside the particular patterns that our brains are conditioned to, or, to be more accurate we can think only a very little way outside and then only if we are very original.",
+      "translation": "我们无法跳出大脑所习惯的特定思维模式去思考；或者，更准确地说，我们只能稍微超出一点，而且只有我们非常有独创性时才能做到。",
+      "start_ms": 266606,
+      "end_ms": 283560,
+      "clip": "clips/sentence-27.flac",
+      "segments": [
+        {
+          "text": "We cannot think outside the particular patterns that our brains are conditioned to, or,",
+          "translation": null,
+          "start_ms": 266606,
+          "end_ms": 273420,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-27-1.flac"
+        },
+        {
+          "text": "to be more accurate we can think only a very little way outside and then only if we are very original.",
+          "translation": null,
+          "start_ms": 273520,
+          "end_ms": 283560,
+          "slot_start": 72,
+          "slot_end": 153,
+          "clip": "clips/sentence-27-2.flac"
+        }
+      ]
+    }
+  ]
+}

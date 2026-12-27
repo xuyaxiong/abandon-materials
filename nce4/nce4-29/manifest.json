@@ -1,0 +1,392 @@
+{
+  "slug": "nce4-29",
+  "book": "nce4",
+  "lesson": 29,
+  "title": "The Hovercraft",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 168016,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Many strange new means of transport have been developed in our century, the strangest of them being perhaps the hovercraft.",
+      "translation": "在我们这个世纪，许多奇特的新型交通工具相继问世，其中最奇特的或许要数气垫船了。",
+      "start_ms": 16208,
+      "end_ms": 26320,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Many strange new means of transport have been developed in our century,",
+          "translation": null,
+          "start_ms": 16208,
+          "end_ms": 21780,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "the strangest of them being perhaps the hovercraft.",
+          "translation": null,
+          "start_ms": 22000,
+          "end_ms": 26320,
+          "slot_start": 59,
+          "slot_end": 102,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "In 1953, a former electronics engineer in his fifties, Christopher Cockerell, who had turned to boat-building on the Norfolk Broads, suggested an idea on which he had been working for many years to the British Government and industrial circles.",
+      "translation": "1953年，一位五十多岁的前电子工程师克里斯托弗·科克雷尔——他已在诺福克湖区改行从事造船业——向英国政府和工业界提出了一项自己多年来一直在研究的想法。",
+      "start_ms": 26960,
+      "end_ms": 46900,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "In 1953, a former electronics engineer in his fifties, Christopher Cockerell,",
+          "translation": null,
+          "start_ms": 26960,
+          "end_ms": 35104,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "who had turned to boat-building on the Norfolk Broads,",
+          "translation": null,
+          "start_ms": 35104,
+          "end_ms": 39200,
+          "slot_start": 64,
+          "slot_end": 108,
+          "clip": "clips/sentence-02-2.flac"
+        },
+        {
+          "text": "suggested an idea on which he had been working for many years to the British Government and industrial circles.",
+          "translation": null,
+          "start_ms": 39360,
+          "end_ms": 46900,
+          "slot_start": 108,
+          "slot_end": 200,
+          "clip": "clips/sentence-02-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "It was the idea of supporting a craft on a 'pad', or cushion, of low-pressure air, ringed with a curtain of higher pressure air.",
+      "translation": "这个想法就是用一层低压空气作“垫子”或气垫来托起航行器，其四周由一圈压力较高的空气帘环绕。",
+      "start_ms": 47824,
+      "end_ms": 59260,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "It was the idea of supporting a craft on a 'pad', or cushion,",
+          "translation": null,
+          "start_ms": 47824,
+          "end_ms": 53220,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "of low-pressure air, ringed with a curtain of higher pressure air.",
+          "translation": null,
+          "start_ms": 53220,
+          "end_ms": 59260,
+          "slot_start": 45,
+          "slot_end": 98,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Ever since, people have had difficulty in deciding whether the craft should be ranged among ships, planes, or land vehicles--for it is something in between a boat and an aircraft.",
+      "translation": "从那以后，人们一直难以确定这种交通工具应归入船舶、飞机还是陆地交通工具——因为它介于船和飞机之间。",
+      "start_ms": 59856,
+      "end_ms": 76624,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Ever since,",
+          "translation": null,
+          "start_ms": 59856,
+          "end_ms": 61280,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "people have had difficulty in deciding whether the craft should be ranged among ships, planes,",
+          "translation": null,
+          "start_ms": 61420,
+          "end_ms": 69060,
+          "slot_start": 9,
+          "slot_end": 87,
+          "clip": "clips/sentence-04-2.flac"
+        },
+        {
+          "text": "or land vehicles--for it is something in between a boat and an aircraft.",
+          "translation": null,
+          "start_ms": 69180,
+          "end_ms": 76624,
+          "slot_start": 87,
+          "slot_end": 144,
+          "clip": "clips/sentence-04-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "As a shipbuilder, Cockerell was trying to find a solution to the problem of the wave resistance which wastes a good deal of a surface ship's power and limits its speed.",
+      "translation": "作为一名造船工程师，科克雷尔一直在设法解决水面船舶的波浪阻力问题——这种阻力会浪费船舶大量动力并限制其速度。",
+      "start_ms": 77232,
+      "end_ms": 90920,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "As a shipbuilder,",
+          "translation": null,
+          "start_ms": 77232,
+          "end_ms": 79100,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "Cockerell was trying to find a solution to the problem of the wave resistance which wastes a good deal of a surface ship's power and limits its speed.",
+          "translation": null,
+          "start_ms": 79500,
+          "end_ms": 90920,
+          "slot_start": 14,
+          "slot_end": 135,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "His answer was to lift the vessel out of the water by making it ride on a cushion of air, no more than one or two feet thick.",
+      "translation": "他的解决办法是让船依靠一层不超过一两英尺厚的空气垫行驶，从而把它托离水面。",
+      "start_ms": 91200,
+      "end_ms": 101700,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "His answer was to lift the vessel out of the water by making it ride on a cushion of air,",
+          "translation": null,
+          "start_ms": 91200,
+          "end_ms": 98660,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "no more than one or two feet thick.",
+          "translation": null,
+          "start_ms": 98704,
+          "end_ms": 101700,
+          "slot_start": 69,
+          "slot_end": 96,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "This is done by a great number of ring-shaped air jets on the bottom of the craft.",
+      "translation": "这是通过船底大量环形喷气口来实现的。",
+      "start_ms": 102288,
+      "end_ms": 109248,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "This is done by a great number of ring-shaped air jets on the bottom of the craft.",
+          "translation": null,
+          "start_ms": 102288,
+          "end_ms": 109248,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "It 'flies', therefore, but it cannot fly higher--its action depends on the surface, water or ground, over which it rides.",
+      "translation": "因此，它“飞”了起来，但不能飞得更高——它的运行取决于它所驶过的表面，无论是水面还是地面。",
+      "start_ms": 109248,
+      "end_ms": 120800,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "It 'flies', therefore, but it cannot fly higher--its action depends on the surface,",
+          "translation": null,
+          "start_ms": 109248,
+          "end_ms": 117560,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "water or ground, over which it rides.",
+          "translation": null,
+          "start_ms": 117580,
+          "end_ms": 120800,
+          "slot_start": 64,
+          "slot_end": 93,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The first tests on the Solent in 1959 caused a sensation.",
+      "translation": "1959年在索伦特海峡进行的首次试验引起了轰动。",
+      "start_ms": 122000,
+      "end_ms": 127720,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The first tests on the Solent in 1959 caused a sensation.",
+          "translation": null,
+          "start_ms": 122000,
+          "end_ms": 127720,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "The hovercraft travelled first over the water, then mounted the beach, climbed up the dunes, and sat down on a road.",
+      "translation": "气垫船先在水面上行驶，随后驶上海滩，爬上沙丘，最后停在一条道路上。",
+      "start_ms": 128272,
+      "end_ms": 138400,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "The hovercraft travelled first over the water, then mounted the beach, climbed up the dunes,",
+          "translation": null,
+          "start_ms": 128272,
+          "end_ms": 135940,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "and sat down on a road.",
+          "translation": null,
+          "start_ms": 135952,
+          "end_ms": 138400,
+          "slot_start": 75,
+          "slot_end": 92,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Later it crossed the Channel, riding smoothly over the waves, which presented no problem.",
+      "translation": "后来它横渡英吉利海峡，平稳地掠过海浪，毫无问题。",
+      "start_ms": 139248,
+      "end_ms": 147140,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Later it crossed the Channel, riding smoothly over the waves, which presented no problem.",
+          "translation": null,
+          "start_ms": 139248,
+          "end_ms": 147140,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Since that time, various types of hovercraft have appeared and taken up regular service.",
+      "translation": "从那时起，各种类型的气垫船相继出现并投入定期运营。",
+      "start_ms": 148560,
+      "end_ms": 155740,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Since that time, various types of hovercraft have appeared and taken up regular service.",
+          "translation": null,
+          "start_ms": 148560,
+          "end_ms": 155740,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "The hovercraft is particularly useful in large areas with poor communications such as Africa or Australia; it can become a 'flying fruit-bowl', carrying bananas from the plantations to the ports; giant hovercraft liners could span the Atlantic; and the railway of the future may well be the 'hovertrain', riding on its air cushion over a single rail, which it never touches, at speeds, up to 300 m.p.h.--the possibilities appear unlimited.",
+      "translation": "气垫船在非洲或澳大利亚等交通不便的广大地区尤其有用；它可以成为“会飞的果盘”，把香蕉从种植园运到港口；巨型气垫客轮可以横跨大西洋；而未来的铁路很可能就是“气垫列车”——它靠气垫在单根轨道上行驶，从不接触轨道，时速可达300英里——各种可能性似乎无穷无尽。",
+      "start_ms": 156040,
+      "end_ms": 192180,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "The hovercraft is particularly useful in large areas with poor communications such as Africa or Australia;",
+          "translation": null,
+          "start_ms": 156040,
+          "end_ms": 164360,
+          "slot_start": 0,
+          "slot_end": 90,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "it can become a 'flying fruit-bowl', carrying bananas from the plantations to the ports;",
+          "translation": null,
+          "start_ms": 164520,
+          "end_ms": 171220,
+          "slot_start": 90,
+          "slot_end": 160,
+          "clip": "clips/sentence-13-2.flac"
+        },
+        {
+          "text": "giant hovercraft liners could span the Atlantic;",
+          "translation": null,
+          "start_ms": 171700,
+          "end_ms": 175320,
+          "slot_start": 160,
+          "slot_end": 201,
+          "clip": "clips/sentence-13-3.flac"
+        },
+        {
+          "text": "and the railway of the future may well be the 'hovertrain',",
+          "translation": null,
+          "start_ms": 175344,
+          "end_ms": 179320,
+          "slot_start": 201,
+          "slot_end": 247,
+          "clip": "clips/sentence-13-4.flac"
+        },
+        {
+          "text": "riding on its air cushion over a single rail, which it never touches, at speeds,",
+          "translation": null,
+          "start_ms": 179664,
+          "end_ms": 186400,
+          "slot_start": 247,
+          "slot_end": 310,
+          "clip": "clips/sentence-13-5.flac"
+        },
+        {
+          "text": "up to 300 m.p.h.--the possibilities appear unlimited.",
+          "translation": null,
+          "start_ms": 186400,
+          "end_ms": 192180,
+          "slot_start": 310,
+          "slot_end": 351,
+          "clip": "clips/sentence-13-6.flac"
+        }
+      ]
+    }
+  ]
+}

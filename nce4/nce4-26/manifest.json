@@ -1,0 +1,438 @@
+{
+  "slug": "nce4-26",
+  "book": "nce4",
+  "lesson": 26,
+  "title": "The Past Life of the Earth",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 174244,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "It is animals and plants which lived in or near water whose remains are most likely to be preserved, for one of the necessary conditions of preservation is quick burial, and it is only in the seas and rivers, and sometimes lakes, where mud and silt have been continuously deposited, that bodies and the like can be rapidly covered over and preserved.",
+      "translation": "最有可能被保存下来的是那些生活在水中或水边的动植物遗骸，因为保存的必要条件之一就是迅速掩埋；而只有在海洋、河流，有时还有湖泊这些泥沙不断沉积的地方，尸体之类的东西才能被迅速覆盖并保存下来。",
+      "start_ms": 17264,
+      "end_ms": 43360,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "It is animals and plants which lived in or near water whose remains are most likely to be preserved,",
+          "translation": null,
+          "start_ms": 17264,
+          "end_ms": 24178,
+          "slot_start": 0,
+          "slot_end": 81,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "for one of the necessary conditions of preservation is quick burial,",
+          "translation": null,
+          "start_ms": 24178,
+          "end_ms": 30040,
+          "slot_start": 81,
+          "slot_end": 138,
+          "clip": "clips/sentence-01-2.flac"
+        },
+        {
+          "text": "and it is only in the seas and rivers, and sometimes lakes,",
+          "translation": null,
+          "start_ms": 30080,
+          "end_ms": 34462,
+          "slot_start": 138,
+          "slot_end": 184,
+          "clip": "clips/sentence-01-3.flac"
+        },
+        {
+          "text": "where mud and silt have been continuously deposited,",
+          "translation": null,
+          "start_ms": 34462,
+          "end_ms": 38488,
+          "slot_start": 184,
+          "slot_end": 228,
+          "clip": "clips/sentence-01-4.flac"
+        },
+        {
+          "text": "that bodies and the like can be rapidly covered over and preserved.",
+          "translation": null,
+          "start_ms": 38488,
+          "end_ms": 43360,
+          "slot_start": 228,
+          "slot_end": 283,
+          "clip": "clips/sentence-01-5.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "But even in the most favourable circumstances only a small fraction of the creatures that die are preserved in this way before decay sets in or, even more likely, before scavengers eat them.",
+      "translation": "但即使在最有利的条件下，也只有极小一部分死去的生物能在腐烂开始之前，或者更可能是在被食腐动物吃掉之前，以这种方式被保存下来。",
+      "start_ms": 43856,
+      "end_ms": 58680,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "But even in the most favourable circumstances only a small fraction of the creatures that die are preserved in this way before decay sets in or,",
+          "translation": null,
+          "start_ms": 43856,
+          "end_ms": 54890,
+          "slot_start": 0,
+          "slot_end": 118,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "even more likely, before scavengers eat them.",
+          "translation": null,
+          "start_ms": 54890,
+          "end_ms": 58680,
+          "slot_start": 118,
+          "slot_end": 155,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "After all, all living creatures live by feeding on something else, whether it be plant or animal, dead or alive, and it is only by chance that such a fate is avoided.",
+      "translation": "毕竟，所有生物都靠以别的东西为食而生存，不管那是植物还是动物，死的还是活的；而能逃过这种命运纯属偶然。",
+      "start_ms": 58680,
+      "end_ms": 71060,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "After all, all living creatures live by feeding on something else,",
+          "translation": null,
+          "start_ms": 58680,
+          "end_ms": 63550,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "whether it be plant or animal, dead or alive,",
+          "translation": null,
+          "start_ms": 63550,
+          "end_ms": 67218,
+          "slot_start": 54,
+          "slot_end": 89,
+          "clip": "clips/sentence-03-2.flac"
+        },
+        {
+          "text": "and it is only by chance that such a fate is avoided.",
+          "translation": null,
+          "start_ms": 67218,
+          "end_ms": 71060,
+          "slot_start": 89,
+          "slot_end": 130,
+          "clip": "clips/sentence-03-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The remains of plants and animals that lived on land are much more rarely preserved, for there is seldom anything to cover them over.",
+      "translation": "生活在陆地上的动植物遗骸被保存下来的情况要少得多，因为很少有东西能把它们覆盖起来。",
+      "start_ms": 71344,
+      "end_ms": 80100,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The remains of plants and animals that lived on land are much more rarely preserved,",
+          "translation": null,
+          "start_ms": 71344,
+          "end_ms": 77080,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "for there is seldom anything to cover them over.",
+          "translation": null,
+          "start_ms": 77080,
+          "end_ms": 80100,
+          "slot_start": 69,
+          "slot_end": 108,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "When you think of the innumerable birds that one sees flying about, not to mention the equally numerous small animals like field mice and voles which you do not see, it is very rarely that one comes across a dead body, except, of course, on the roads.",
+      "translation": "当你想到那些到处飞来飞去的无数鸟类时，更不用说那些数量同样众多、你却看不见的小动物，比如田鼠和野鼠，人们很少会碰到一具尸体——当然，在公路上除外。",
+      "start_ms": 80432,
+      "end_ms": 98780,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "When you think of the innumerable birds that one sees flying about,",
+          "translation": null,
+          "start_ms": 80432,
+          "end_ms": 85330,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "not to mention the equally numerous small animals like field mice and voles which you do not see,",
+          "translation": null,
+          "start_ms": 85330,
+          "end_ms": 92300,
+          "slot_start": 55,
+          "slot_end": 134,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "it is very rarely that one comes across a dead body, except, of course,",
+          "translation": null,
+          "start_ms": 92432,
+          "end_ms": 97570,
+          "slot_start": 134,
+          "slot_end": 189,
+          "clip": "clips/sentence-05-3.flac"
+        },
+        {
+          "text": "on the roads.",
+          "translation": null,
+          "start_ms": 97570,
+          "end_ms": 98780,
+          "slot_start": 189,
+          "slot_end": 199,
+          "clip": "clips/sentence-05-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "They decompose and are quickly destroyed by the weather or eaten by some other creature.",
+      "translation": "它们会腐烂，很快被日晒雨淋毁掉，或者被别的动物吃掉。",
+      "start_ms": 98800,
+      "end_ms": 105540,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "They decompose and are quickly destroyed by the weather or eaten by some other creature.",
+          "translation": null,
+          "start_ms": 98800,
+          "end_ms": 105540,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "It is almost always due to some very special circumstances that traces of land animals survive, as by falling into inaccessible caves, or into an ice crevasse, like the Siberian mammoths, when the whole animal is sometimes preserved, as in a refrigerator.",
+      "translation": "陆地动物的痕迹能保存下来，几乎总是由于某些非常特殊的情况，比如掉进难以进入的洞穴，或掉进冰裂隙——就像西伯利亚猛犸象那样；有时整个动物都能被保存下来，就像放在冰箱里一样。",
+      "start_ms": 105880,
+      "end_ms": 125900,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "It is almost always due to some very special circumstances that traces of land animals survive,",
+          "translation": null,
+          "start_ms": 105880,
+          "end_ms": 113420,
+          "slot_start": 0,
+          "slot_end": 79,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "as by falling into inaccessible caves, or into an ice crevasse, like the Siberian mammoths,",
+          "translation": null,
+          "start_ms": 113420,
+          "end_ms": 121268,
+          "slot_start": 79,
+          "slot_end": 153,
+          "clip": "clips/sentence-07-2.flac"
+        },
+        {
+          "text": "when the whole animal is sometimes preserved, as in a refrigerator.",
+          "translation": null,
+          "start_ms": 121268,
+          "end_ms": 125900,
+          "slot_start": 153,
+          "slot_end": 208,
+          "clip": "clips/sentence-07-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "This is what happened to the famous Beresovka mammoth which was found preserved and in good condition.",
+      "translation": "这就是著名的贝列索夫卡猛犸象的遭遇：它被发现时保存完好，状况良好。",
+      "start_ms": 126288,
+      "end_ms": 133060,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "This is what happened to the famous Beresovka mammoth which was found preserved and in good condition.",
+          "translation": null,
+          "start_ms": 126288,
+          "end_ms": 133060,
+          "slot_start": 0,
+          "slot_end": 85,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "In his mouth were the remains of fir trees--the last meal that he had before he fell into the crevasse and broke his back.",
+      "translation": "它嘴里残留着冷杉的枝叶——那是它掉进裂隙、摔断脊背之前的最后一餐。",
+      "start_ms": 133392,
+      "end_ms": 142898,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "In his mouth were the remains of fir trees--the last meal that he had before he fell into the crevasse and broke his back.",
+          "translation": null,
+          "start_ms": 133392,
+          "end_ms": 142898,
+          "slot_start": 0,
+          "slot_end": 96,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "The mammoth has now been restored in the Palaeontological Museum in St. Petersburg.",
+      "translation": "这头猛犸象现已被修复，陈列在圣彼得堡的古生物博物馆中。",
+      "start_ms": 142898,
+      "end_ms": 149256,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "The mammoth has now been restored in the Palaeontological Museum in St. Petersburg.",
+          "translation": null,
+          "start_ms": 142898,
+          "end_ms": 149256,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Other animals were trapped in tar pits, like the elephants, sabre-toothed cats, and numerous other creatures that are found at Rancho la Brea, which is now just a suburb of Los Angeles.",
+      "translation": "其他动物则被困在沥青坑里，比如大象、剑齿虎，以及在拉布雷亚牧场发现的数量众多的其他生物；拉布雷亚牧场如今只是洛杉矶的一个郊区。",
+      "start_ms": 149256,
+      "end_ms": 162560,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Other animals were trapped in tar pits, like the elephants, sabre-toothed cats,",
+          "translation": null,
+          "start_ms": 149256,
+          "end_ms": 155190,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "and numerous other creatures that are found at Rancho la Brea,",
+          "translation": null,
+          "start_ms": 155190,
+          "end_ms": 159632,
+          "slot_start": 64,
+          "slot_end": 115,
+          "clip": "clips/sentence-11-2.flac"
+        },
+        {
+          "text": "which is now just a suburb of Los Angeles.",
+          "translation": null,
+          "start_ms": 159632,
+          "end_ms": 162560,
+          "slot_start": 115,
+          "slot_end": 148,
+          "clip": "clips/sentence-11-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Apparently what happened was that water collected on these tar pits and the bigger animals like the elephants ventured out on to the apparently firm surface to drink, and were promptly bogged in the tar.",
+      "translation": "显然，实际情况是，水在这些沥青坑里积聚起来，像大象这样体型较大的动物冒险走到那看似坚实的地面上喝水，随即陷入沥青中。",
+      "start_ms": 162940,
+      "end_ms": 178220,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Apparently what happened was that water collected on these tar pits and the bigger animals like the elephants ventured out on to the apparently firm surface to drink,",
+          "translation": null,
+          "start_ms": 162940,
+          "end_ms": 175484,
+          "slot_start": 0,
+          "slot_end": 138,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "and were promptly bogged in the tar.",
+          "translation": null,
+          "start_ms": 175484,
+          "end_ms": 178220,
+          "slot_start": 138,
+          "slot_end": 167,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "And then, when they were dead, the carnivores, like the sabretoothed cats and the giant wolves, came out to feed and suffered exactly the same fate.",
+      "translation": "然后，当它们死去后，像剑齿虎和巨狼这样的食肉动物出来觅食，也遭遇了完全相同的命运。",
+      "start_ms": 178220,
+      "end_ms": 190064,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "And then, when they were dead, the carnivores,",
+          "translation": null,
+          "start_ms": 178220,
+          "end_ms": 181920,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "like the sabretoothed cats and the giant wolves,",
+          "translation": null,
+          "start_ms": 181920,
+          "end_ms": 185200,
+          "slot_start": 36,
+          "slot_end": 76,
+          "clip": "clips/sentence-13-2.flac"
+        },
+        {
+          "text": "came out to feed and suffered exactly the same fate.",
+          "translation": null,
+          "start_ms": 185200,
+          "end_ms": 190064,
+          "slot_start": 76,
+          "slot_end": 118,
+          "clip": "clips/sentence-13-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "There are also endless numbers of birds in the tar as well.",
+      "translation": "沥青里还有数不清的鸟儿。",
+      "start_ms": 190384,
+      "end_ms": 194400,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "There are also endless numbers of birds in the tar as well.",
+          "translation": null,
+          "start_ms": 190384,
+          "end_ms": 194400,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    }
+  ]
+}

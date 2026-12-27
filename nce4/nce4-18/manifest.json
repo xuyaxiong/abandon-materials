@@ -1,0 +1,433 @@
+{
+  "slug": "nce4-18",
+  "book": "nce4",
+  "lesson": 18,
+  "title": "Porpoises",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 148652,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "There has long been a superstition among mariners that porpoises will save drowning men by pushing them to the surface, or protect them from sharks by surrounding them in defensive formation.",
+      "translation": "长期以来，水手们一直有一种迷信：海豚会通过把溺水者推向水面来拯救他们，或者组成防御阵型将他们围住，保护他们免受鲨鱼攻击。",
+      "start_ms": 15312,
+      "end_ms": 28440,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "There has long been a superstition among mariners that porpoises will save drowning men by pushing them to the surface,",
+          "translation": null,
+          "start_ms": 15312,
+          "end_ms": 23284,
+          "slot_start": 0,
+          "slot_end": 99,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "or protect them from sharks by surrounding them in defensive formation.",
+          "translation": null,
+          "start_ms": 23284,
+          "end_ms": 28440,
+          "slot_start": 99,
+          "slot_end": 159,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Marine Studio biologists have pointed out that, however intelligent they may be, it is probably a mistake to credit dolphins with any motive of life-saving.",
+      "translation": "海洋生物研究室的生物学家指出，无论它们多么聪明，认为海豚有救人的动机，很可能都是错误的。",
+      "start_ms": 28816,
+      "end_ms": 40060,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Marine Studio biologists have pointed out that, however intelligent they may be,",
+          "translation": null,
+          "start_ms": 28816,
+          "end_ms": 34620,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "it is probably a mistake to credit dolphins with any motive of life-saving.",
+          "translation": null,
+          "start_ms": 34620,
+          "end_ms": 40060,
+          "slot_start": 67,
+          "slot_end": 128,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "On the occasions when they have pushed to shore an unconscious human being they have much more likely done it out of curiosity or for sport, as in riding the bow waves of a ship.",
+      "translation": "当它们把失去意识的人推到岸边时，更可能是出于好奇心或为了嬉戏，就像乘着船头掀起的波浪一样。",
+      "start_ms": 40280,
+      "end_ms": 52300,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "On the occasions when they have pushed to shore an unconscious human being they have much more likely done it out of curiosity or for sport,",
+          "translation": null,
+          "start_ms": 40280,
+          "end_ms": 49474,
+          "slot_start": 0,
+          "slot_end": 114,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "as in riding the bow waves of a ship.",
+          "translation": null,
+          "start_ms": 49474,
+          "end_ms": 52300,
+          "slot_start": 114,
+          "slot_end": 142,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "In 1928 some porpoises were photographed working like beavers to push ashore a waterlogged mattress.",
+      "translation": "1928年，有人拍到了一些海豚像海狸一样辛勤工作，将一个被水浸透的床垫推上岸。",
+      "start_ms": 53136,
+      "end_ms": 60940,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "In 1928 some porpoises were photographed working like beavers to push ashore a waterlogged mattress.",
+          "translation": null,
+          "start_ms": 53136,
+          "end_ms": 60940,
+          "slot_start": 0,
+          "slot_end": 85,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "If, as has been reported, they have protected humans from sharks, it may have been because curiosity attracted them and because the scent of a possible meal attracted the sharks.",
+      "translation": "如果正如报道所说，它们确实保护了人类免受鲨鱼攻击，那可能是因为好奇心吸引了它们，也可能是因为潜在猎物的气味吸引了鲨鱼。",
+      "start_ms": 61400,
+      "end_ms": 73560,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "If, as has been reported, they have protected humans from sharks,",
+          "translation": null,
+          "start_ms": 61400,
+          "end_ms": 66398,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "it may have been because curiosity attracted them and because the scent of a possible meal attracted the sharks.",
+          "translation": null,
+          "start_ms": 66398,
+          "end_ms": 73560,
+          "slot_start": 52,
+          "slot_end": 145,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Porpoises and sharks are natural enemies.",
+      "translation": "海豚和鲨鱼是天生的敌人。",
+      "start_ms": 73860,
+      "end_ms": 76920,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Porpoises and sharks are natural enemies.",
+          "translation": null,
+          "start_ms": 73860,
+          "end_ms": 76920,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "It is possible that upon such an occasion a battle ensued, with the sharks being driven away or killed.",
+      "translation": "在那种情况下，可能随后发生了一场战斗，鲨鱼被赶走或杀死。",
+      "start_ms": 76976,
+      "end_ms": 84300,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "It is possible that upon such an occasion a battle ensued,",
+          "translation": null,
+          "start_ms": 76976,
+          "end_ms": 81350,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "with the sharks being driven away or killed.",
+          "translation": null,
+          "start_ms": 81350,
+          "end_ms": 84300,
+          "slot_start": 47,
+          "slot_end": 83,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Whether it be bird, fish or beast, the porpoise is intrigued with anything that is alive.",
+      "translation": "无论是鸟、鱼还是兽类，海豚都对任何有生命的东西充满好奇。",
+      "start_ms": 84680,
+      "end_ms": 91548,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Whether it be bird, fish or beast,",
+          "translation": null,
+          "start_ms": 84680,
+          "end_ms": 87694,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "the porpoise is intrigued with anything that is alive.",
+          "translation": null,
+          "start_ms": 87694,
+          "end_ms": 91548,
+          "slot_start": 26,
+          "slot_end": 71,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "They are constantly after the turtles, who peacefully submit to all sorts of indignities.",
+      "translation": "它们总是追逐那些海龟，而海龟则温顺地忍受着各种屈辱。",
+      "start_ms": 91548,
+      "end_ms": 97514,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "They are constantly after the turtles, who peacefully submit to all sorts of indignities.",
+          "translation": null,
+          "start_ms": 91548,
+          "end_ms": 97514,
+          "slot_start": 0,
+          "slot_end": 74,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "One young calf especially enjoyed raising a turtle to the surface with his snout, and then shoving him across the tank like an aquaplane.",
+      "translation": "有一只小海豚特别喜欢用吻部把海龟顶到水面，然后像推水上滑板一样把它推过水池。",
+      "start_ms": 97514,
+      "end_ms": 107760,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "One young calf especially enjoyed raising a turtle to the surface with his snout,",
+          "translation": null,
+          "start_ms": 97514,
+          "end_ms": 103384,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "and then shoving him across the tank like an aquaplane.",
+          "translation": null,
+          "start_ms": 103384,
+          "end_ms": 107760,
+          "slot_start": 67,
+          "slot_end": 112,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Almost any day a young porpoise may be seen trying to turn a 300-pound sea turtle over by sticking his snout under the edge of his shell and pushing up for dear life.",
+      "translation": "几乎每天都能看到一只小海豚试图把一只300磅重的海龟翻过来：它把吻部伸到龟壳边缘下方，拼命向上推。",
+      "start_ms": 108016,
+      "end_ms": 120480,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Almost any day a young porpoise may be seen trying to turn a 300-pound sea turtle over by sticking his snout under the edge of his shell and pushing up for dear life.",
+          "translation": null,
+          "start_ms": 108016,
+          "end_ms": 120480,
+          "slot_start": 0,
+          "slot_end": 132,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "This is not easy, and may require two porpoises working together.",
+      "translation": "这并不容易，可能需要两只海豚一起合作。",
+      "start_ms": 120560,
+      "end_ms": 125740,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "This is not easy, and may require two porpoises working together.",
+          "translation": null,
+          "start_ms": 120560,
+          "end_ms": 125740,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "In another game, as the turtle swims across the oceanarium, the first porpoise swoops down from above and butts his shell with his belly.",
+      "translation": "在另一个游戏中，当海龟游过水族池时，第一只海豚从上方俯冲下来，用腹部撞击它的壳。",
+      "start_ms": 126020,
+      "end_ms": 136152,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "In another game, as the turtle swims across the oceanarium,",
+          "translation": null,
+          "start_ms": 126020,
+          "end_ms": 130730,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "the first porpoise swoops down from above and butts his shell with his belly.",
+          "translation": null,
+          "start_ms": 130730,
+          "end_ms": 136152,
+          "slot_start": 48,
+          "slot_end": 111,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "This knocks the turtle down several feet.",
+      "translation": "这一下把海龟撞得下沉了好几英尺。",
+      "start_ms": 136152,
+      "end_ms": 139352,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "This knocks the turtle down several feet.",
+          "translation": null,
+          "start_ms": 136152,
+          "end_ms": 139352,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "He no sooner recovers his equilibrium than the next porpoise comes along and hits him another crack.",
+      "translation": "它刚恢复平衡，下一只海豚就游过来又撞了它一下。",
+      "start_ms": 139352,
+      "end_ms": 146978,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "He no sooner recovers his equilibrium than the next porpoise comes along and hits him another crack.",
+          "translation": null,
+          "start_ms": 139352,
+          "end_ms": 146978,
+          "slot_start": 0,
+          "slot_end": 83,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Eventually the turtle has been butted all the way down to the floor of the tank.",
+      "translation": "最终，海龟被一路顶到了水池底部。",
+      "start_ms": 146978,
+      "end_ms": 152640,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Eventually the turtle has been butted all the way down to the floor of the tank.",
+          "translation": null,
+          "start_ms": 146978,
+          "end_ms": 152640,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "He is now satisfied merely to try to stand up, but as soon as he does so a porpoise knocks him flat.",
+      "translation": "现在它只求能试着站起来就满足了，但它刚这么做，一只海豚就把它撞倒了。",
+      "start_ms": 152752,
+      "end_ms": 160944,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "He is now satisfied merely to try to stand up,",
+          "translation": null,
+          "start_ms": 152752,
+          "end_ms": 156656,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "but as soon as he does so a porpoise knocks him flat.",
+          "translation": null,
+          "start_ms": 156656,
+          "end_ms": 160944,
+          "slot_start": 36,
+          "slot_end": 77,
+          "clip": "clips/sentence-17-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "The turtle at last gives up by pulling his feet under his shell and the game is over.",
+      "translation": "最后，海龟放弃了，把脚缩进壳里，游戏也就结束了。",
+      "start_ms": 160944,
+      "end_ms": 167320,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "The turtle at last gives up by pulling his feet under his shell and the game is over.",
+          "translation": null,
+          "start_ms": 160944,
+          "end_ms": 167320,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    }
+  ]
+}

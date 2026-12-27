@@ -1,0 +1,450 @@
+{
+  "slug": "nce4-36",
+  "book": "nce4",
+  "lesson": 36,
+  "title": "The Cost of Government",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 162856,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "If a nation is essentially disunited, it is left to the government to hold it together.",
+      "translation": "如果一个国家本质上处于分裂状态，那么维持国家的统一就只能依靠政府的力量了。",
+      "start_ms": 21232,
+      "end_ms": 27460,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "If a nation is essentially disunited,",
+          "translation": null,
+          "start_ms": 21232,
+          "end_ms": 24090,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "it is left to the government to hold it together.",
+          "translation": null,
+          "start_ms": 24090,
+          "end_ms": 27460,
+          "slot_start": 31,
+          "slot_end": 70,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "This increases the expense of government, and reduces correspondingly the amount of economic resources that could be used for developing the country.",
+      "translation": "这增加了政府的开支，相应地减少了可用于国家发展的经济资源。",
+      "start_ms": 27664,
+      "end_ms": 38880,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "This increases the expense of government,",
+          "translation": null,
+          "start_ms": 27664,
+          "end_ms": 30480,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "and reduces correspondingly the amount of economic resources that could be used for developing the country.",
+          "translation": null,
+          "start_ms": 30480,
+          "end_ms": 38880,
+          "slot_start": 35,
+          "slot_end": 126,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "And it should not be forgotten how small those resources are in a poor and backward country.",
+      "translation": "而且不应忘记，在一个贫穷落后的国家里，这些资源是多么有限。",
+      "start_ms": 39056,
+      "end_ms": 45340,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "And it should not be forgotten how small those resources are in a poor and backward country.",
+          "translation": null,
+          "start_ms": 39056,
+          "end_ms": 45340,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Where the cost of government is high, resources for development are correspondingly low.",
+      "translation": "在政府开支高的地方，用于发展的资源相应地就少。",
+      "start_ms": 45424,
+      "end_ms": 52020,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Where the cost of government is high, resources for development are correspondingly low.",
+          "translation": null,
+          "start_ms": 45424,
+          "end_ms": 52020,
+          "slot_start": 0,
+          "slot_end": 74,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "This may be illustrated by comparing the position of a nation with that of a private business enterprise.",
+      "translation": "这可以通过将一个国家的情况与一家私营企业的情况进行比较来说明。",
+      "start_ms": 52368,
+      "end_ms": 59400,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "This may be illustrated by comparing the position of a nation with that of a private business enterprise.",
+          "translation": null,
+          "start_ms": 52368,
+          "end_ms": 59400,
+          "slot_start": 0,
+          "slot_end": 87,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "An enterprise has to incur certain costs and expenses in order to stay in business.",
+      "translation": "企业必须承担一定的成本和开支，才能维持自身的运营。",
+      "start_ms": 59580,
+      "end_ms": 66300,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "An enterprise has to incur certain costs and expenses in order to stay in business.",
+          "translation": null,
+          "start_ms": 59580,
+          "end_ms": 66300,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "For our purposes, we are concerned only with one kind of cost--the cost of managing and administering the business.",
+      "translation": "就我们的目的而言，我们只关注一种成本——即管理和运营企业的成本。",
+      "start_ms": 66544,
+      "end_ms": 74680,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "For our purposes,",
+          "translation": null,
+          "start_ms": 66544,
+          "end_ms": 67920,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "we are concerned only with one kind of cost--the cost of managing and administering the business.",
+          "translation": null,
+          "start_ms": 67920,
+          "end_ms": 74680,
+          "slot_start": 14,
+          "slot_end": 93,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Such administrative overheads in a business are analogous to the cost of government in a nation.",
+      "translation": "在企业中，这些行政开销就相当于一个国家中的政府开支。",
+      "start_ms": 75056,
+      "end_ms": 82000,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Such administrative overheads in a business are analogous to the cost of government in a nation.",
+          "translation": null,
+          "start_ms": 75056,
+          "end_ms": 82000,
+          "slot_start": 0,
+          "slot_end": 80,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The administrative overheads of a business are low to the extent that everyone working in the business can be trusted to behave in a way that best promotes the interests of the firm.",
+      "translation": "企业中的每个人越能被信任以最有利于公司利益的方式行事，企业的行政开销就越低。",
+      "start_ms": 82220,
+      "end_ms": 93580,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The administrative overheads of a business are low to the extent that everyone working in the business can be trusted to behave in a way that best promotes the interests of the firm.",
+          "translation": null,
+          "start_ms": 82220,
+          "end_ms": 93580,
+          "slot_start": 0,
+          "slot_end": 149,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "If they can each be trusted to take such responsibilities, and to exercise such initiative as falls within their sphere, then administrative overheads will be low.",
+      "translation": "如果每个人都能被信任承担这样的责任，并在自己的职责范围内发挥主动性，那么行政开销就会很低。",
+      "start_ms": 93712,
+      "end_ms": 105260,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "If they can each be trusted to take such responsibilities,",
+          "translation": null,
+          "start_ms": 93712,
+          "end_ms": 97240,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "and to exercise such initiative as falls within their sphere,",
+          "translation": null,
+          "start_ms": 97328,
+          "end_ms": 101920,
+          "slot_start": 48,
+          "slot_end": 99,
+          "clip": "clips/sentence-10-2.flac"
+        },
+        {
+          "text": "then administrative overheads will be low.",
+          "translation": null,
+          "start_ms": 101980,
+          "end_ms": 105260,
+          "slot_start": 99,
+          "slot_end": 135,
+          "clip": "clips/sentence-10-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "It will be low because it will be necessary to have only one man looking after each job without having another man to check upon what he is doing, keep him in line, and report on him to someone else.",
+      "translation": "行政开销会低，因为每项工作只需要一个人照管，不需要另一个人检查他在做什么、约束他守规矩，并向其他人汇报他的情况。",
+      "start_ms": 106096,
+      "end_ms": 119920,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "It will be low because it will be necessary to have only one man looking after each job without having another man to check upon what he is doing,",
+          "translation": null,
+          "start_ms": 106096,
+          "end_ms": 115930,
+          "slot_start": 0,
+          "slot_end": 117,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "keep him in line, and report on him to someone else.",
+          "translation": null,
+          "start_ms": 115930,
+          "end_ms": 119920,
+          "slot_start": 117,
+          "slot_end": 157,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "But if no one can be trusted to act in a loyal and responsible manner towards his job, then the business will require armies of administrators, checkers and foremen and administrative overheads will rise correspondingly.",
+      "translation": "但如果没有人能够被信任以忠诚、负责的态度对待自己的工作，那么企业就需要大批管理人员、检查人员和工头，行政开销也会相应上升。",
+      "start_ms": 120272,
+      "end_ms": 136060,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "But if no one can be trusted to act in a loyal and responsible manner towards his job,",
+          "translation": null,
+          "start_ms": 120272,
+          "end_ms": 126654,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "then the business will require armies of administrators,",
+          "translation": null,
+          "start_ms": 126654,
+          "end_ms": 130460,
+          "slot_start": 68,
+          "slot_end": 116,
+          "clip": "clips/sentence-12-2.flac"
+        },
+        {
+          "text": "checkers and foremen and administrative overheads will rise correspondingly.",
+          "translation": null,
+          "start_ms": 130460,
+          "end_ms": 136060,
+          "slot_start": 116,
+          "slot_end": 183,
+          "clip": "clips/sentence-12-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "As administrative overheads rise, so the earnings of the business after meeting the expense of administration, will fall; and the business will have less money to distribute as dividends or invest directly in its future progress and development.",
+      "translation": "随着行政开销上升，企业在支付行政费用后的收益也会下降；企业可用于分配股息或直接投资于其未来进步与发展的资金也会减少。",
+      "start_ms": 136336,
+      "end_ms": 152464,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "As administrative overheads rise,",
+          "translation": null,
+          "start_ms": 136336,
+          "end_ms": 139080,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "so the earnings of the business after meeting the expense of administration, will fall;",
+          "translation": null,
+          "start_ms": 139080,
+          "end_ms": 144450,
+          "slot_start": 29,
+          "slot_end": 101,
+          "clip": "clips/sentence-13-2.flac"
+        },
+        {
+          "text": "and the business will have less money to distribute as dividends or invest directly in its future progress and development.",
+          "translation": null,
+          "start_ms": 144450,
+          "end_ms": 152464,
+          "slot_start": 101,
+          "slot_end": 204,
+          "clip": "clips/sentence-13-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "It is precisely the same with a nation.",
+      "translation": "一个国家的情况也恰恰如此。",
+      "start_ms": 152496,
+      "end_ms": 155600,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "It is precisely the same with a nation.",
+          "translation": null,
+          "start_ms": 152496,
+          "end_ms": 155600,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "To the extent that the people can be relied upon to behave in a loyal and responsible manner, the government does not require armies of police and civil servants to keep them in order.",
+      "translation": "只要人民能够被信赖，以忠诚和负责任的方式行事，政府就不需要大批警察和公务员来维持秩序。",
+      "start_ms": 155728,
+      "end_ms": 168100,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "To the extent that the people can be relied upon to behave in a loyal and responsible manner,",
+          "translation": null,
+          "start_ms": 155728,
+          "end_ms": 161950,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "the government does not require armies of police and civil servants to keep them in order.",
+          "translation": null,
+          "start_ms": 161950,
+          "end_ms": 168100,
+          "slot_start": 75,
+          "slot_end": 149,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "But if a nation is disunited, the government cannot be sure that the actions of the people will be in the interests of the nation; and it will have to watch, check, and control the people accordingly.",
+      "translation": "但如果一个国家处于分裂状态，政府就无法确保人民的行为符合国家利益，因而将不得不相应地监视、检查和控制人民。",
+      "start_ms": 168304,
+      "end_ms": 181540,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "But if a nation is disunited,",
+          "translation": null,
+          "start_ms": 168304,
+          "end_ms": 170916,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "the government cannot be sure that the actions of the people will be in the interests of the nation;",
+          "translation": null,
+          "start_ms": 170916,
+          "end_ms": 176960,
+          "slot_start": 23,
+          "slot_end": 104,
+          "clip": "clips/sentence-16-2.flac"
+        },
+        {
+          "text": "and it will have to watch, check, and control the people accordingly.",
+          "translation": null,
+          "start_ms": 176960,
+          "end_ms": 181540,
+          "slot_start": 104,
+          "slot_end": 159,
+          "clip": "clips/sentence-16-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "A disunited nation therefore has to incur unduly high costs of government.",
+      "translation": "因此，一个分裂的国家不得不承担过高的政府开支。",
+      "start_ms": 182000,
+      "end_ms": 188340,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "A disunited nation therefore has to incur unduly high costs of government.",
+          "translation": null,
+          "start_ms": 182000,
+          "end_ms": 188340,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    }
+  ]
+}

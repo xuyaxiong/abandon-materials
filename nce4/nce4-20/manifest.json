@@ -1,0 +1,469 @@
+{
+  "slug": "nce4-20",
+  "book": "nce4",
+  "lesson": 20,
+  "title": "Snake Poison",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 143652,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "How it came about that snakes manufactured poison is a mystery.",
+      "translation": "蛇是如何产生毒液的，这至今仍是个谜。",
+      "start_ms": 15024,
+      "end_ms": 19500,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "How it came about that snakes manufactured poison is a mystery.",
+          "translation": null,
+          "start_ms": 15024,
+          "end_ms": 19500,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Over the periods their saliva, a mild, digestive juice like our own, was converted into a poison that defies analysis even today.",
+      "translation": "随着时间的推移，它们唾液——原本是类似我们自身消化液的温和液体——逐渐变成了至今仍难以解析的毒液。",
+      "start_ms": 19984,
+      "end_ms": 29840,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Over the periods their saliva, a mild, digestive juice like our own,",
+          "translation": null,
+          "start_ms": 19984,
+          "end_ms": 25090,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "was converted into a poison that defies analysis even today.",
+          "translation": null,
+          "start_ms": 25090,
+          "end_ms": 29840,
+          "slot_start": 54,
+          "slot_end": 104,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "It was not forced upon them by the survival competition; they could have caught and lived on prey without using poison, just as the thousands of non-poisonous snakes still do.",
+      "translation": "这种毒液并非生存竞争所迫；它们本可以不用毒液就捕到猎物并以之为生，就像如今数以千计的无毒蛇仍然如此。",
+      "start_ms": 30240,
+      "end_ms": 42224,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "It was not forced upon them by the survival competition;",
+          "translation": null,
+          "start_ms": 30240,
+          "end_ms": 34190,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "they could have caught and lived on prey without using poison,",
+          "translation": null,
+          "start_ms": 34190,
+          "end_ms": 38006,
+          "slot_start": 46,
+          "slot_end": 97,
+          "clip": "clips/sentence-03-2.flac"
+        },
+        {
+          "text": "just as the thousands of non-poisonous snakes still do.",
+          "translation": null,
+          "start_ms": 38006,
+          "end_ms": 42224,
+          "slot_start": 97,
+          "slot_end": 142,
+          "clip": "clips/sentence-03-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Poison to a snake is merely a luxury; it enables it to get its food with very little effort, no more effort than one bite.",
+      "translation": "对蛇来说，毒液仅仅是一种奢侈品；它使蛇能够毫不费力地获取食物，所费的力气不过咬一口而已。",
+      "start_ms": 42560,
+      "end_ms": 52848,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Poison to a snake is merely a luxury;",
+          "translation": null,
+          "start_ms": 42560,
+          "end_ms": 45938,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "it enables it to get its food with very little effort,",
+          "translation": null,
+          "start_ms": 45938,
+          "end_ms": 49840,
+          "slot_start": 29,
+          "slot_end": 72,
+          "clip": "clips/sentence-04-2.flac"
+        },
+        {
+          "text": "no more effort than one bite.",
+          "translation": null,
+          "start_ms": 49840,
+          "end_ms": 52848,
+          "slot_start": 72,
+          "slot_end": 95,
+          "clip": "clips/sentence-04-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "And why only snakes?",
+      "translation": "那么，为什么只有蛇有呢？",
+      "start_ms": 52848,
+      "end_ms": 55040,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "And why only snakes?",
+          "translation": null,
+          "start_ms": 52848,
+          "end_ms": 55040,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Cats, for instance, would be greatly helped; no running fights with large, fierce rats or tussles with grown rabbits--just a bite and no more effort needed.",
+      "translation": "以猫为例，毒液对它们会大有帮助：不必再与又大又凶的老鼠追逐搏斗，也不必与成年兔子扭打——只需咬一口，无需再费力气。",
+      "start_ms": 55520,
+      "end_ms": 66312,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Cats, for instance, would be greatly helped; no running fights with large,",
+          "translation": null,
+          "start_ms": 55520,
+          "end_ms": 60240,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "fierce rats or tussles with grown rabbits--just a bite and no more effort needed.",
+          "translation": null,
+          "start_ms": 60240,
+          "end_ms": 66312,
+          "slot_start": 59,
+          "slot_end": 124,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "In fact, it would be an assistance to all carnivores though it would be a two-edged weapon when they fought each other.",
+      "translation": "事实上，这对所有食肉动物都会是一种帮助；不过当它们互相争斗时，这也会成为一把双刃剑。",
+      "start_ms": 66312,
+      "end_ms": 73720,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "In fact,",
+          "translation": null,
+          "start_ms": 66312,
+          "end_ms": 67328,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "it would be an assistance to all carnivores though it would be a two-edged weapon when they fought each other.",
+          "translation": null,
+          "start_ms": 67328,
+          "end_ms": 73720,
+          "slot_start": 6,
+          "slot_end": 95,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "But, of the vertebrates unpredictable Nature selected only snakes (and one lizard).",
+      "translation": "但是，在脊椎动物中，变幻莫测的大自然只选中了蛇（以及一种蜥蜴）。",
+      "start_ms": 73936,
+      "end_ms": 80340,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "But, of the vertebrates unpredictable Nature selected only snakes (and one lizard).",
+          "translation": null,
+          "start_ms": 73936,
+          "end_ms": 80340,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "One wonders also why Nature, with some snakes concocted poison of such extreme potency.",
+      "translation": "人们也不禁想知道：大自然为什么会在某些蛇身上制造出毒性如此猛烈的毒液？",
+      "start_ms": 80560,
+      "end_ms": 87140,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "One wonders also why Nature, with some snakes concocted poison of such extreme potency.",
+          "translation": null,
+          "start_ms": 80560,
+          "end_ms": 87140,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "In the conversion of saliva into poison, one might suppose that a fixed process took place. It did not; some snakes manufactured a poison different in every respect from that of others, as different as arsenic is from strychnine, and having different effects.",
+      "translation": "在唾液转化为毒液的过程中，人们可能会以为存在一个固定不变的过程。事实并非如此；有些蛇产生的毒液与其他蛇的毒液在各方面都不同，其差异就像砷与士的宁的差异一样，而且产生的效果也各不相同。",
+      "start_ms": 87792,
+      "end_ms": 106832,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "In the conversion of saliva into poison,",
+          "translation": null,
+          "start_ms": 87792,
+          "end_ms": 90860,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "one might suppose that a fixed process took place. It did not;",
+          "translation": null,
+          "start_ms": 90860,
+          "end_ms": 95820,
+          "slot_start": 33,
+          "slot_end": 82,
+          "clip": "clips/sentence-10-2.flac"
+        },
+        {
+          "text": "some snakes manufactured a poison different in every respect from that of others,",
+          "translation": null,
+          "start_ms": 95820,
+          "end_ms": 101170,
+          "slot_start": 82,
+          "slot_end": 150,
+          "clip": "clips/sentence-10-3.flac"
+        },
+        {
+          "text": "as different as arsenic is from strychnine, and having different effects.",
+          "translation": null,
+          "start_ms": 101170,
+          "end_ms": 106832,
+          "slot_start": 150,
+          "slot_end": 211,
+          "clip": "clips/sentence-10-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "One poison acts on the nerves, the other on the blood.",
+      "translation": "一种毒液作用于神经系统，另一种则作用于血液。",
+      "start_ms": 106832,
+      "end_ms": 110820,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "One poison acts on the nerves, the other on the blood.",
+          "translation": null,
+          "start_ms": 106832,
+          "end_ms": 110820,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "The makers of the nerve poison include the mambas and the cobras and their venom is called neurotoxic.",
+      "translation": "产生神经毒液的蛇包括曼巴蛇和眼镜蛇，它们的毒液被称为神经毒素。",
+      "start_ms": 111184,
+      "end_ms": 118520,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "The makers of the nerve poison include the mambas and the cobras and their venom is called neurotoxic.",
+          "translation": null,
+          "start_ms": 111184,
+          "end_ms": 118520,
+          "slot_start": 0,
+          "slot_end": 84,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Vipers (adders) and rattlesnakes manufacture the blood poison, which is known as haemolytic.",
+      "translation": "蝰蛇和响尾蛇会产生血液毒素，这种毒素被称为溶血毒素。",
+      "start_ms": 118928,
+      "end_ms": 126750,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Vipers (adders) and rattlesnakes manufacture the blood poison, which is known as haemolytic.",
+          "translation": null,
+          "start_ms": 118928,
+          "end_ms": 126750,
+          "slot_start": 0,
+          "slot_end": 76,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Both poisons are unpleasant, but by far the more unpleasant is the blood poison.",
+      "translation": "两种毒液都令人不适，但相比之下，血液毒素要令人不适得多。",
+      "start_ms": 126750,
+      "end_ms": 132336,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Both poisons are unpleasant, but by far the more unpleasant is the blood poison.",
+          "translation": null,
+          "start_ms": 126750,
+          "end_ms": 132336,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "It is said that the nerve poison is the more primitive of the two, that the blood poison is, so to speak, a newer product from an improved formula.",
+      "translation": "据说，神经毒素是两者中较为原始的一种；而血液毒素则可以说是经过改良配方后产生的新产品。",
+      "start_ms": 132336,
+      "end_ms": 141580,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "It is said that the nerve poison is the more primitive of the two,",
+          "translation": null,
+          "start_ms": 132336,
+          "end_ms": 136370,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "that the blood poison is, so to speak, a newer product from an improved formula.",
+          "translation": null,
+          "start_ms": 136370,
+          "end_ms": 141580,
+          "slot_start": 52,
+          "slot_end": 115,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Be that as it may, the nerve poison does its business with man far more quickly than the blood poison.",
+      "translation": "尽管如此，神经毒素在人身上发挥作用的速度远比血液毒素快。",
+      "start_ms": 141744,
+      "end_ms": 148180,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Be that as it may,",
+          "translation": null,
+          "start_ms": 141744,
+          "end_ms": 143326,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "the nerve poison does its business with man far more quickly than the blood poison.",
+          "translation": null,
+          "start_ms": 143326,
+          "end_ms": 148180,
+          "slot_start": 13,
+          "slot_end": 81,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "This, however, means nothing.",
+      "translation": "然而，这其实说明不了什么。",
+      "start_ms": 148180,
+      "end_ms": 150420,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "This, however, means nothing.",
+          "translation": null,
+          "start_ms": 148180,
+          "end_ms": 150420,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Snakes did not acquire their poison for use against man but for use against prey such as rats and mice, and the effects on these of viperine poison is almost immediate.",
+      "translation": "蛇获得毒液并不是为了用来对付人类，而是为了对付老鼠之类的猎物；而蝰蛇毒液对这些猎物的作用几乎是立竿见影的。",
+      "start_ms": 150720,
+      "end_ms": 162700,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Snakes did not acquire their poison for use against man but for use against prey such as rats and mice,",
+          "translation": null,
+          "start_ms": 150720,
+          "end_ms": 157910,
+          "slot_start": 0,
+          "slot_end": 83,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "and the effects on these of viperine poison is almost immediate.",
+          "translation": null,
+          "start_ms": 157910,
+          "end_ms": 162700,
+          "slot_start": 83,
+          "slot_end": 136,
+          "clip": "clips/sentence-18-2.flac"
+        }
+      ]
+    }
+  ]
+}

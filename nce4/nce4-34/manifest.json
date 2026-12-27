@@ -1,0 +1,419 @@
+{
+  "slug": "nce4-34",
+  "book": "nce4",
+  "lesson": 34,
+  "title": "Adolescence",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 163024,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Parents are often upset when their children praise the homes of their friends and regard it as a slur on their own cooking, or cleaning, or furniture, and often are foolish enough to let the adolescents see that they are annoyed.",
+      "translation": "当孩子们夸赞朋友家的环境时，父母往往会感到不满，认为这是对自己烹饪水平、清洁工作或家具的贬低，而且常常愚蠢到让青少年看出他们很恼火。",
+      "start_ms": 15856,
+      "end_ms": 31500,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Parents are often upset when their children praise the homes of their friends and regard it as a slur on their own cooking,",
+          "translation": null,
+          "start_ms": 15856,
+          "end_ms": 23880,
+          "slot_start": 0,
+          "slot_end": 100,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "or cleaning, or furniture,",
+          "translation": null,
+          "start_ms": 23880,
+          "end_ms": 26386,
+          "slot_start": 100,
+          "slot_end": 121,
+          "clip": "clips/sentence-01-2.flac"
+        },
+        {
+          "text": "and often are foolish enough to let the adolescents see that they are annoyed.",
+          "translation": null,
+          "start_ms": 26386,
+          "end_ms": 31500,
+          "slot_start": 121,
+          "slot_end": 185,
+          "clip": "clips/sentence-01-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "They may even accuse them of disloyalty, or make some spiteful remark about the friends' parents.",
+      "translation": "他们甚至可能指责孩子不忠，或者对孩子朋友的父母说些刻薄的话。",
+      "start_ms": 31920,
+      "end_ms": 38960,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "They may even accuse them of disloyalty,",
+          "translation": null,
+          "start_ms": 31920,
+          "end_ms": 35116,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "or make some spiteful remark about the friends' parents.",
+          "translation": null,
+          "start_ms": 35116,
+          "end_ms": 38960,
+          "slot_start": 33,
+          "slot_end": 79,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Such a loss of dignity and descent into childish behaviour on the part of the adults deeply shocks the adolescents, and makes them resolve that in future they will not talk to their parents about the places or people they visit.",
+      "translation": "成年人这种丧失尊严、行为变得孩子气的现象，令青少年深感震惊，也使他们下定决心：以后不再和父母谈论自己去过的地方或见过的人。",
+      "start_ms": 39280,
+      "end_ms": 55400,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Such a loss of dignity and descent into childish behaviour on the part of the adults deeply shocks the adolescents,",
+          "translation": null,
+          "start_ms": 39280,
+          "end_ms": 47732,
+          "slot_start": 0,
+          "slot_end": 95,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "and makes them resolve that in future they will not talk to their parents about the places or people they visit.",
+          "translation": null,
+          "start_ms": 47732,
+          "end_ms": 55400,
+          "slot_start": 95,
+          "slot_end": 186,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Before very long the parents will be complaining that the child is so secretive and never tells them anything, but they seldom realize that they have brought this on themselves.",
+      "translation": "用不了多久，父母就会抱怨孩子过于保密、什么事都不告诉他们，但他们很少意识到这一切都是自己造成的。",
+      "start_ms": 55600,
+      "end_ms": 67500,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Before very long the parents will be complaining that the child is so secretive and never tells them anything,",
+          "translation": null,
+          "start_ms": 55600,
+          "end_ms": 62922,
+          "slot_start": 0,
+          "slot_end": 91,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "but they seldom realize that they have brought this on themselves.",
+          "translation": null,
+          "start_ms": 62922,
+          "end_ms": 67500,
+          "slot_start": 91,
+          "slot_end": 146,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Disillusionment with the parents, however good and adequate they may be both as parents and as individuals, is to some degree inevitable.",
+      "translation": "无论作为父母还是作为个人，他们多么优秀、多么称职，对父母的幻灭感在某种程度上都是不可避免的。",
+      "start_ms": 68480,
+      "end_ms": 78640,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Disillusionment with the parents,",
+          "translation": null,
+          "start_ms": 68480,
+          "end_ms": 70742,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "however good and adequate they may be both as parents and as individuals,",
+          "translation": null,
+          "start_ms": 70742,
+          "end_ms": 75944,
+          "slot_start": 29,
+          "slot_end": 89,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "is to some degree inevitable.",
+          "translation": null,
+          "start_ms": 75944,
+          "end_ms": 78640,
+          "slot_start": 89,
+          "slot_end": 113,
+          "clip": "clips/sentence-05-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Most children have such a high ideal of their parents, unless the parents themselves have been unsatisfactory, that it can hardly hope to stand up to a realistic evaluation.",
+      "translation": "大多数孩子对父母都怀有极高的理想化期待——除非父母本身不尽如人意——以至于这种期待几乎不可能经得起现实的检验。",
+      "start_ms": 79632,
+      "end_ms": 91140,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Most children have such a high ideal of their parents,",
+          "translation": null,
+          "start_ms": 79632,
+          "end_ms": 83750,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "unless the parents themselves have been unsatisfactory,",
+          "translation": null,
+          "start_ms": 83750,
+          "end_ms": 86640,
+          "slot_start": 44,
+          "slot_end": 92,
+          "clip": "clips/sentence-06-2.flac"
+        },
+        {
+          "text": "that it can hardly hope to stand up to a realistic evaluation.",
+          "translation": null,
+          "start_ms": 87152,
+          "end_ms": 91140,
+          "slot_start": 92,
+          "slot_end": 142,
+          "clip": "clips/sentence-06-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Parents would be greatly surprised and deeply touched if they realized how much belief their children usually have in their character and infallibility, and how much this faith means to a child.",
+      "translation": "如果父母意识到孩子通常多么信任他们的品格和“绝对正确”，以及这种信任对孩子来说意味着什么，他们一定会大为惊讶并深受感动。",
+      "start_ms": 91580,
+      "end_ms": 106040,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Parents would be greatly surprised and deeply touched if they realized how much belief their children usually have in their character and infallibility,",
+          "translation": null,
+          "start_ms": 91580,
+          "end_ms": 101640,
+          "slot_start": 0,
+          "slot_end": 129,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "and how much this faith means to a child.",
+          "translation": null,
+          "start_ms": 102640,
+          "end_ms": 106040,
+          "slot_start": 129,
+          "slot_end": 161,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "If parents were prepared for this adolescent reaction, and realized that it was a sign that the child was growing up and developing valuable powers of observation and independent judgment, they would not be so hurt, and therefore would not drive the child into opposition by resenting and resisting it.",
+      "translation": "如果父母对青少年的这种反应有所准备，并意识到这是孩子正在成长、正在培养宝贵观察力和独立判断力的迹象，他们就不会那么受伤，也就不会因为怨恨和抗拒这种反应而把孩子逼到对立面。",
+      "start_ms": 106224,
+      "end_ms": 128020,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "If parents were prepared for this adolescent reaction,",
+          "translation": null,
+          "start_ms": 106224,
+          "end_ms": 110142,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "and realized that it was a sign that the child was growing up and developing valuable powers of observation and independent judgment,",
+          "translation": null,
+          "start_ms": 110142,
+          "end_ms": 119400,
+          "slot_start": 46,
+          "slot_end": 157,
+          "clip": "clips/sentence-08-2.flac"
+        },
+        {
+          "text": "they would not be so hurt,",
+          "translation": null,
+          "start_ms": 119460,
+          "end_ms": 121506,
+          "slot_start": 157,
+          "slot_end": 177,
+          "clip": "clips/sentence-08-3.flac"
+        },
+        {
+          "text": "and therefore would not drive the child into opposition by resenting and resisting it.",
+          "translation": null,
+          "start_ms": 121506,
+          "end_ms": 128020,
+          "slot_start": 177,
+          "slot_end": 249,
+          "clip": "clips/sentence-08-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The adolescent, with his passion for sincerity, always respects a parent who admits that he is wrong, or ignorant, or even that he has been unfair or unjust.",
+      "translation": "热爱真诚的青少年总是尊重这样的父母：他们承认自己错了、无知，甚至承认自己曾不公平或不公正。",
+      "start_ms": 128400,
+      "end_ms": 140980,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The adolescent, with his passion for sincerity,",
+          "translation": null,
+          "start_ms": 128400,
+          "end_ms": 132580,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "always respects a parent who admits that he is wrong, or ignorant,",
+          "translation": null,
+          "start_ms": 132680,
+          "end_ms": 137690,
+          "slot_start": 39,
+          "slot_end": 92,
+          "clip": "clips/sentence-09-2.flac"
+        },
+        {
+          "text": "or even that he has been unfair or unjust.",
+          "translation": null,
+          "start_ms": 137690,
+          "end_ms": 140980,
+          "slot_start": 92,
+          "slot_end": 125,
+          "clip": "clips/sentence-09-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "What the child cannot forgive is the parents' refusal to admit these charges if the child knows them to be true.",
+      "translation": "孩子无法原谅的是：即使孩子知道这些指责属实，父母却拒绝承认。",
+      "start_ms": 141104,
+      "end_ms": 149640,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "What the child cannot forgive is the parents' refusal to admit these charges if the child knows them to be true.",
+          "translation": null,
+          "start_ms": 141104,
+          "end_ms": 149640,
+          "slot_start": 0,
+          "slot_end": 90,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Victorian parents believed that they kept their dignity by retreating behind an unreasoning authoritarian attitude in fact they did nothing of the kind, but children were then too cowed to let them know how they really felt.",
+      "translation": "维多利亚时代的父母以为，躲在不讲道理的专制态度背后就能维护尊严；事实上他们根本做不到这一点，只是那时的孩子过于畏缩，不敢让他们知道自己真实的感受。",
+      "start_ms": 150672,
+      "end_ms": 166656,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Victorian parents believed that they kept their dignity by retreating behind an unreasoning authoritarian attitude in fact they did nothing of the kind,",
+          "translation": null,
+          "start_ms": 150672,
+          "end_ms": 161726,
+          "slot_start": 0,
+          "slot_end": 129,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "but children were then too cowed to let them know how they really felt.",
+          "translation": null,
+          "start_ms": 161726,
+          "end_ms": 166656,
+          "slot_start": 129,
+          "slot_end": 186,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Today we tend to go to the other extreme, but on the whole this is a healthier attitude both for the child and the parent.",
+      "translation": "如今我们往往走向另一个极端，但总的来说，无论对孩子还是对父母而言，这都是更健康的态度。",
+      "start_ms": 166656,
+      "end_ms": 176180,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Today we tend to go to the other extreme,",
+          "translation": null,
+          "start_ms": 166656,
+          "end_ms": 170070,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "but on the whole this is a healthier attitude both for the child and the parent.",
+          "translation": null,
+          "start_ms": 170070,
+          "end_ms": 176180,
+          "slot_start": 32,
+          "slot_end": 96,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "It is always wiser and safer to face up to reality, however painful it may be at the moment.",
+      "translation": "无论此刻的现实多么痛苦，直面现实总是更明智、也更安全的做法。",
+      "start_ms": 176208,
+      "end_ms": 183980,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "It is always wiser and safer to face up to reality,",
+          "translation": null,
+          "start_ms": 176208,
+          "end_ms": 181130,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "however painful it may be at the moment.",
+          "translation": null,
+          "start_ms": 181130,
+          "end_ms": 183980,
+          "slot_start": 40,
+          "slot_end": 72,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    }
+  ]
+}

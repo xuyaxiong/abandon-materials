@@ -1,0 +1,375 @@
+{
+  "slug": "nce4-05",
+  "book": "nce4",
+  "lesson": 5,
+  "title": "Youth",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 128428,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "People are always talking about 'the problem of youth'.",
+      "translation": "人们总是谈论“年轻人的问题”。",
+      "start_ms": 14160,
+      "end_ms": 19220,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "People are always talking about 'the problem of youth'.",
+          "translation": null,
+          "start_ms": 14160,
+          "end_ms": 19220,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "If there is one -- which I take leave to doubt -- then it is older people who create it, not the young themselves.",
+      "translation": "如果真有这么个问题（不过我对此表示怀疑），那么创造它的是老年人，而不是年轻人自己。",
+      "start_ms": 19888,
+      "end_ms": 29260,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "If there is one -- which I take leave to doubt --",
+          "translation": null,
+          "start_ms": 19888,
+          "end_ms": 23920,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "then it is older people who create it, not the young themselves.",
+          "translation": null,
+          "start_ms": 23952,
+          "end_ms": 29260,
+          "slot_start": 34,
+          "slot_end": 85,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Let us get down to fundamentals and agree that the young are after all human beings -- people just like their elders.",
+      "translation": "让我们回到根本问题上来，承认年轻人终究是人——和他们的长辈一样的人。",
+      "start_ms": 29680,
+      "end_ms": 38840,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Let us get down to fundamentals and agree that the young are after all human beings --",
+          "translation": null,
+          "start_ms": 29680,
+          "end_ms": 36360,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "people just like their elders.",
+          "translation": null,
+          "start_ms": 36432,
+          "end_ms": 38840,
+          "slot_start": 68,
+          "slot_end": 93,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "There is only one difference between an old man and a young one: the young man has a glorious future before him and the old one has a splendid future behind him: and maybe that is where the rub is.",
+      "translation": "老人和年轻人之间只有一个区别：年轻人面前是光辉灿烂的前途，而老年人辉煌的未来却在他身后；也许问题就出在这里。",
+      "start_ms": 39280,
+      "end_ms": 56080,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "There is only one difference between an old man and a young one:",
+          "translation": null,
+          "start_ms": 39280,
+          "end_ms": 44360,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "the young man has a glorious future before him and the old one has a splendid future behind him:",
+          "translation": null,
+          "start_ms": 44688,
+          "end_ms": 53434,
+          "slot_start": 51,
+          "slot_end": 128,
+          "clip": "clips/sentence-04-2.flac"
+        },
+        {
+          "text": "and maybe that is where the rub is.",
+          "translation": null,
+          "start_ms": 53434,
+          "end_ms": 56080,
+          "slot_start": 128,
+          "slot_end": 155,
+          "clip": "clips/sentence-04-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "When I was a teenager, I felt that I was just young and uncertain -- that I was a new boy in a huge school, and I would have been very pleased to be regarded as something so interesting as a problem.",
+      "translation": "当我还是个十几岁的少年时，我觉得自己只是年轻而又不自信——是偌大学校里的一名新生，要是能被看作像“问题”这样有趣的东西，我会非常高兴的。",
+      "start_ms": 56816,
+      "end_ms": 73160,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "When I was a teenager, I felt that I was just young and uncertain --",
+          "translation": null,
+          "start_ms": 56816,
+          "end_ms": 62800,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "that I was a new boy in a huge school,",
+          "translation": null,
+          "start_ms": 63120,
+          "end_ms": 66396,
+          "slot_start": 51,
+          "slot_end": 79,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "and I would have been very pleased to be regarded as something so interesting as a problem.",
+          "translation": null,
+          "start_ms": 66396,
+          "end_ms": 73160,
+          "slot_start": 79,
+          "slot_end": 153,
+          "clip": "clips/sentence-05-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "For one thing, being a problem gives you a certain identity, and that is one of the things the young are busily engaged in seeking.",
+      "translation": "首先，成为一个“问题”会给你某种特定的身份，而这正是年轻人正在积极寻求的东西之一。",
+      "start_ms": 73296,
+      "end_ms": 83800,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "For one thing, being a problem gives you a certain identity,",
+          "translation": null,
+          "start_ms": 73296,
+          "end_ms": 78460,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "and that is one of the things the young are busily engaged in seeking.",
+          "translation": null,
+          "start_ms": 78608,
+          "end_ms": 83800,
+          "slot_start": 48,
+          "slot_end": 104,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "I find young people exciting.",
+      "translation": "我觉得年轻人令人非常兴奋。",
+      "start_ms": 83856,
+      "end_ms": 86640,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "I find young people exciting.",
+          "translation": null,
+          "start_ms": 83856,
+          "end_ms": 86640,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "They have an air of freedom, and they have not a dreary commitment to mean ambitions or love of comfort.",
+      "translation": "他们身上带着一种自由的气息，没有对卑劣野心的乏味执着，也不贪图安逸舒适。",
+      "start_ms": 86768,
+      "end_ms": 94840,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "They have an air of freedom,",
+          "translation": null,
+          "start_ms": 86768,
+          "end_ms": 89020,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "and they have not a dreary commitment to mean ambitions or love of comfort.",
+          "translation": null,
+          "start_ms": 89072,
+          "end_ms": 94840,
+          "slot_start": 22,
+          "slot_end": 83,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "They are not anxious social climbers, and they have no devotion to material things.",
+      "translation": "他们不是那种急于向上爬的人，对物质财富也没有执着。",
+      "start_ms": 95184,
+      "end_ms": 101880,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "They are not anxious social climbers, and they have no devotion to material things.",
+          "translation": null,
+          "start_ms": 95184,
+          "end_ms": 101880,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "All this seems to me to link them with life and the origins of things.",
+      "translation": "在我看来，这一切似乎把他们同生命和万物的本源联系在了一起。",
+      "start_ms": 102672,
+      "end_ms": 108760,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "All this seems to me to link them with life and the origins of things.",
+          "translation": null,
+          "start_ms": 102672,
+          "end_ms": 108760,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "It's as if they were in some sense cosmic beings in violent and lovely contrast with us suburban creatures.",
+      "translation": "他们仿佛在某种意义上是一些宇宙性的存在，同我们这些郊区生物形成了强烈而可爱的对比。",
+      "start_ms": 109328,
+      "end_ms": 118920,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "It's as if they were in some sense cosmic beings in violent and lovely contrast with us suburban creatures.",
+          "translation": null,
+          "start_ms": 109328,
+          "end_ms": 118920,
+          "slot_start": 0,
+          "slot_end": 87,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "All that is in my mind when I meet a young person.",
+      "translation": "每当我遇到一个年轻人时，我脑海中想到的就是这些。",
+      "start_ms": 119280,
+      "end_ms": 123240,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "All that is in my mind when I meet a young person.",
+          "translation": null,
+          "start_ms": 119280,
+          "end_ms": 123240,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "He may be conceited, ill-mannered, presumptuous or fatuous, but I do not turn for protection to dreary cliches about respect for elders -- as if mere age were a reason for respect.",
+      "translation": "他或许自负、举止粗鲁、傲慢无礼，或者愚蠢至极；但我绝不会求助于那些关于“尊敬长辈”的陈腐套话来寻求保护——仿佛年龄本身就能成为值得尊重的理由似的。",
+      "start_ms": 124016,
+      "end_ms": 140400,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "He may be conceited, ill-mannered, presumptuous or fatuous,",
+          "translation": null,
+          "start_ms": 124016,
+          "end_ms": 129800,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "but I do not turn for protection to dreary cliches about respect for elders --",
+          "translation": null,
+          "start_ms": 129872,
+          "end_ms": 135960,
+          "slot_start": 48,
+          "slot_end": 110,
+          "clip": "clips/sentence-13-2.flac"
+        },
+        {
+          "text": "as if mere age were a reason for respect.",
+          "translation": null,
+          "start_ms": 136464,
+          "end_ms": 140400,
+          "slot_start": 110,
+          "slot_end": 142,
+          "clip": "clips/sentence-13-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "I accept that we are equals, and I will argue with him, as an equal, if I think he is wrong.",
+      "translation": "我承认我们彼此平等；如果我认为他错了，我会以平等的身份与他争论。",
+      "start_ms": 141008,
+      "end_ms": 148620,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "I accept that we are equals, and I will argue with him, as an equal,",
+          "translation": null,
+          "start_ms": 141008,
+          "end_ms": 146582,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "if I think he is wrong.",
+          "translation": null,
+          "start_ms": 146582,
+          "end_ms": 148620,
+          "slot_start": 51,
+          "slot_end": 68,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    }
+  ]
+}

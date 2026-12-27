@@ -1,0 +1,795 @@
+{
+  "slug": "nce4-46",
+  "book": "nce4",
+  "lesson": 46,
+  "title": "Hobbies",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 252828,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "A gifted American psychologist has said, 'Worry is a spasm of the emotion; the mind catches hold of something and will not let it go.'",
+      "translation": "一位才华横溢的美国心理学家曾说过：“忧虑是情绪的一阵痉挛；头脑一旦抓住某件事物，就不肯放手。”",
+      "start_ms": 16272,
+      "end_ms": 26760,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "A gifted American psychologist has said, 'Worry is a spasm of the emotion;",
+          "translation": null,
+          "start_ms": 16272,
+          "end_ms": 22660,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "the mind catches hold of something and will not let it go.'",
+          "translation": null,
+          "start_ms": 22672,
+          "end_ms": 26760,
+          "slot_start": 59,
+          "slot_end": 105,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "It is useless to argue with the mind in this condition.",
+      "translation": "在这种状态下，同自己的头脑争辩是毫无用处的。",
+      "start_ms": 27120,
+      "end_ms": 30618,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "It is useless to argue with the mind in this condition.",
+          "translation": null,
+          "start_ms": 27120,
+          "end_ms": 30618,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The stronger the will, the more futile the task.",
+      "translation": "意志越坚强，这件事就越徒劳无功。",
+      "start_ms": 30618,
+      "end_ms": 34252,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The stronger the will, the more futile the task.",
+          "translation": null,
+          "start_ms": 30618,
+          "end_ms": 34252,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "One can only gently insinuate something else into its convulsive grasp.",
+      "translation": "人们只能温和地把别的东西悄悄引入它那痉挛般的紧抓之中。",
+      "start_ms": 34252,
+      "end_ms": 39520,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "One can only gently insinuate something else into its convulsive grasp.",
+          "translation": null,
+          "start_ms": 34252,
+          "end_ms": 39520,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "And if this something else is rightly chosen, if it is really attended by the illumination of another field of interest, gradually, and often quite swiftly, the old undue grip relaxes and the process of recuperation and repair begins.",
+      "translation": "而且，如果这个别的东西选择得当，如果它确实伴随着另一个兴趣领域的启迪，那么渐渐地——而且往往相当迅速——那种旧有的过度紧抓就会放松，恢复和修复的过程也就开始了。",
+      "start_ms": 39640,
+      "end_ms": 58380,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "And if this something else is rightly chosen,",
+          "translation": null,
+          "start_ms": 39640,
+          "end_ms": 42922,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "if it is really attended by the illumination of another field of interest, gradually,",
+          "translation": null,
+          "start_ms": 42922,
+          "end_ms": 49220,
+          "slot_start": 37,
+          "slot_end": 107,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "and often quite swiftly,",
+          "translation": null,
+          "start_ms": 49220,
+          "end_ms": 54384,
+          "slot_start": 107,
+          "slot_end": 127,
+          "clip": "clips/sentence-05-3.flac"
+        },
+        {
+          "text": "the old undue grip relaxes and the process of recuperation and repair begins.",
+          "translation": null,
+          "start_ms": 54384,
+          "end_ms": 58380,
+          "slot_start": 127,
+          "slot_end": 191,
+          "clip": "clips/sentence-05-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The cultivation of a hobby and new forms of interest is therefore a policy of the first importance to a public man.",
+      "translation": "因此，培养一种爱好和新的兴趣形式，对一位公众人物来说是一项头等重要的大事。",
+      "start_ms": 59020,
+      "end_ms": 67460,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The cultivation of a hobby and new forms of interest is therefore a policy of the first importance to a public man.",
+          "translation": null,
+          "start_ms": 59020,
+          "end_ms": 67460,
+          "slot_start": 0,
+          "slot_end": 93,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "But this is not a business that can be undertaken in a day or swiftly improvised by a mere command of the will.",
+      "translation": "但这件事不是一天就能做成的，也不是仅凭意志的命令就能迅速临时拼凑出来的。",
+      "start_ms": 67568,
+      "end_ms": 75120,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "But this is not a business that can be undertaken in a day or swiftly improvised by a mere command of the will.",
+          "translation": null,
+          "start_ms": 67568,
+          "end_ms": 75120,
+          "slot_start": 0,
+          "slot_end": 88,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "The growth of alternative mental interests is a long process.",
+      "translation": "培养其他精神兴趣是一个漫长的过程。",
+      "start_ms": 75408,
+      "end_ms": 80220,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "The growth of alternative mental interests is a long process.",
+          "translation": null,
+          "start_ms": 75408,
+          "end_ms": 80220,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The seeds must be carefully chosen; they must fall on good ground; they must be sedulously tended, if the vivifying fruits are to be at hand when needed.",
+      "translation": "种子必须精心挑选；必须落在肥沃的土壤里；必须勤勉照料，这样在需要时才能有使人焕发生机的果实可供享用。",
+      "start_ms": 80368,
+      "end_ms": 91400,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The seeds must be carefully chosen; they must fall on good ground;",
+          "translation": null,
+          "start_ms": 80368,
+          "end_ms": 85208,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "they must be sedulously tended,",
+          "translation": null,
+          "start_ms": 85208,
+          "end_ms": 87622,
+          "slot_start": 53,
+          "slot_end": 79,
+          "clip": "clips/sentence-09-2.flac"
+        },
+        {
+          "text": "if the vivifying fruits are to be at hand when needed.",
+          "translation": null,
+          "start_ms": 87622,
+          "end_ms": 91400,
+          "slot_start": 79,
+          "slot_end": 122,
+          "clip": "clips/sentence-09-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "To be really happy and really safe, one ought to have at least two or three hobbies, and they must all be real.",
+      "translation": "要想真正幸福、真正安稳，一个人至少应该有两三个爱好，而且这些爱好都必须是真正的爱好。",
+      "start_ms": 92304,
+      "end_ms": 100580,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "To be really happy and really safe,",
+          "translation": null,
+          "start_ms": 92304,
+          "end_ms": 95492,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "one ought to have at least two or three hobbies,",
+          "translation": null,
+          "start_ms": 95492,
+          "end_ms": 98436,
+          "slot_start": 28,
+          "slot_end": 66,
+          "clip": "clips/sentence-10-2.flac"
+        },
+        {
+          "text": "and they must all be real.",
+          "translation": null,
+          "start_ms": 98436,
+          "end_ms": 100580,
+          "slot_start": 66,
+          "slot_end": 86,
+          "clip": "clips/sentence-10-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "It is no use starting late in life to say: 'I will take an interest in this or that.'",
+      "translation": "到了晚年才开始说“我要对这件事或那件事产生兴趣”，是没有用的。",
+      "start_ms": 100592,
+      "end_ms": 106416,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "It is no use starting late in life to say:",
+          "translation": null,
+          "start_ms": 100592,
+          "end_ms": 103650,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "'I will take an interest in this or that.'",
+          "translation": null,
+          "start_ms": 103650,
+          "end_ms": 106416,
+          "slot_start": 32,
+          "slot_end": 63,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Such an attempt only aggravates the strain of mental effort.",
+      "translation": "这种尝试只会加重精神上的紧张。",
+      "start_ms": 106416,
+      "end_ms": 110896,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Such an attempt only aggravates the strain of mental effort.",
+          "translation": null,
+          "start_ms": 106416,
+          "end_ms": 110896,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "A man may acquire great knowledge of topics unconnected with his daily work, and yet get hardly any benefit or relief.",
+      "translation": "一个人可能获得大量与日常工作无关的知识，却几乎得不到任何益处或放松。",
+      "start_ms": 110992,
+      "end_ms": 119580,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "A man may acquire great knowledge of topics unconnected with his daily work,",
+          "translation": null,
+          "start_ms": 110992,
+          "end_ms": 116050,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "and yet get hardly any benefit or relief.",
+          "translation": null,
+          "start_ms": 116050,
+          "end_ms": 119580,
+          "slot_start": 63,
+          "slot_end": 96,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "It is no use doing what you like; you have got to like what you do.",
+      "translation": "光做自己喜欢的事是没有用的；你必须喜欢自己所做的事。",
+      "start_ms": 119792,
+      "end_ms": 124446,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "It is no use doing what you like;",
+          "translation": null,
+          "start_ms": 119792,
+          "end_ms": 122080,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "you have got to like what you do.",
+          "translation": null,
+          "start_ms": 122080,
+          "end_ms": 124446,
+          "slot_start": 25,
+          "slot_end": 50,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Broadly speaking, human beings may be divided into three classes: those who are toiled to death, those who are worried to death, and those who are bored to death.",
+      "translation": "大体而言，人可以分为三类：劳碌而死的人、忧虑而死的人，以及无聊而死的人。",
+      "start_ms": 124446,
+      "end_ms": 138140,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Broadly speaking, human beings may be divided into three classes:",
+          "translation": null,
+          "start_ms": 124446,
+          "end_ms": 130524,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "those who are toiled to death, those who are worried to death,",
+          "translation": null,
+          "start_ms": 130524,
+          "end_ms": 135266,
+          "slot_start": 54,
+          "slot_end": 103,
+          "clip": "clips/sentence-15-2.flac"
+        },
+        {
+          "text": "and those who are bored to death.",
+          "translation": null,
+          "start_ms": 135266,
+          "end_ms": 138140,
+          "slot_start": 103,
+          "slot_end": 129,
+          "clip": "clips/sentence-15-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "It is no use offering the manual labourer, tired out with a hard week's sweat and effort the chance of playing a game of football or baseball on Saturday afternoon.",
+      "translation": "向经过一周辛苦流汗、劳累不堪的体力劳动者提供周六下午踢一场足球或棒球的机会，是没有用的。",
+      "start_ms": 138160,
+      "end_ms": 149560,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "It is no use offering the manual labourer,",
+          "translation": null,
+          "start_ms": 138160,
+          "end_ms": 141380,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "tired out with a hard week's sweat and effort the chance of playing a game of football or baseball on Saturday afternoon.",
+          "translation": null,
+          "start_ms": 141776,
+          "end_ms": 149560,
+          "slot_start": 34,
+          "slot_end": 132,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "It is no use inviting the politician or the professional or business man, who has been working or worrying about serious things for six days, to work or worry about trifling things at the weekend.",
+      "translation": "请那位六天来一直为严肃事务工作或操心的政客、专业人士或商人，在周末再去为琐碎小事工作或操心，是没有用的。",
+      "start_ms": 149616,
+      "end_ms": 163400,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "It is no use inviting the politician or the professional or business man,",
+          "translation": null,
+          "start_ms": 149616,
+          "end_ms": 154864,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "who has been working or worrying about serious things for six days,",
+          "translation": null,
+          "start_ms": 154864,
+          "end_ms": 159558,
+          "slot_start": 60,
+          "slot_end": 115,
+          "clip": "clips/sentence-17-2.flac"
+        },
+        {
+          "text": "to work or worry about trifling things at the weekend.",
+          "translation": null,
+          "start_ms": 159558,
+          "end_ms": 163400,
+          "slot_start": 115,
+          "slot_end": 159,
+          "clip": "clips/sentence-17-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "As for the unfortunate people who can command everything they want, who can gratify every caprice and lay their hands on almost every object of desire--for them a new pleasure a new excitement is only an additional satiation.",
+      "translation": "至于那些不幸的人——他们能支配自己想要的一切，能满足每一个任性的念头，几乎能把手伸向任何渴望之物——对他们来说，一种新的快乐、一种新的刺激，只不过是额外的饱足而已。",
+      "start_ms": 164432,
+      "end_ms": 182086,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "As for the unfortunate people who can command everything they want,",
+          "translation": null,
+          "start_ms": 164432,
+          "end_ms": 169140,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "who can gratify every caprice and lay their hands on almost every object of desire--for them a new pleasure a new excitement is only an additional satiation.",
+          "translation": null,
+          "start_ms": 169180,
+          "end_ms": 182086,
+          "slot_start": 56,
+          "slot_end": 184,
+          "clip": "clips/sentence-18-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "In vain they rush frantically round from place to place, trying to escape from avenging boredom by mere clatter and motion.",
+      "translation": "他们徒劳地发狂般四处奔波，想仅靠喧闹和活动来逃避那报复性的无聊。",
+      "start_ms": 182086,
+      "end_ms": 191380,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "In vain they rush frantically round from place to place,",
+          "translation": null,
+          "start_ms": 182086,
+          "end_ms": 186530,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "trying to escape from avenging boredom by mere clatter and motion.",
+          "translation": null,
+          "start_ms": 186530,
+          "end_ms": 191380,
+          "slot_start": 46,
+          "slot_end": 101,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "For them discipline in one form or another is the most hopeful path.",
+      "translation": "对他们来说，某种形式的纪律是最有希望的道路。",
+      "start_ms": 191536,
+      "end_ms": 197260,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "For them discipline in one form or another is the most hopeful path.",
+          "translation": null,
+          "start_ms": 191536,
+          "end_ms": 197260,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "It may also be said that rational, industrious, useful human beings are divided into two classes: first, those whose work is work and whose pleasure is pleasure; and secondly, those whose work and pleasure are one.",
+      "translation": "也可以说，理性、勤奋、有用的人可以分为两类：第一类，工作就是工作、娱乐就是娱乐的人；第二类，工作与娱乐融为一体的人。",
+      "start_ms": 198128,
+      "end_ms": 215000,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "It may also be said that rational, industrious,",
+          "translation": null,
+          "start_ms": 198128,
+          "end_ms": 201820,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-21-1.flac"
+        },
+        {
+          "text": "useful human beings are divided into two classes: first,",
+          "translation": null,
+          "start_ms": 201820,
+          "end_ms": 206870,
+          "slot_start": 38,
+          "slot_end": 84,
+          "clip": "clips/sentence-21-2.flac"
+        },
+        {
+          "text": "those whose work is work and whose pleasure is pleasure; and secondly,",
+          "translation": null,
+          "start_ms": 206870,
+          "end_ms": 212312,
+          "slot_start": 84,
+          "slot_end": 141,
+          "clip": "clips/sentence-21-3.flac"
+        },
+        {
+          "text": "those whose work and pleasure are one.",
+          "translation": null,
+          "start_ms": 212312,
+          "end_ms": 215000,
+          "slot_start": 141,
+          "slot_end": 172,
+          "clip": "clips/sentence-21-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "Of these the former are the majority. They have their compensations.",
+      "translation": "其中前者占大多数。他们也有自己的补偿。",
+      "start_ms": 215152,
+      "end_ms": 220162,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "Of these the former are the majority. They have their compensations.",
+          "translation": null,
+          "start_ms": 215152,
+          "end_ms": 220162,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "The long hours in the office or the factory bring with them as their reward, not only the means of sustenance, but a keen appetite for pleasure even in its simplest and most modest forms.",
+      "translation": "在办公室或工厂里长时间工作，带来的回报不仅是维持生计的手段，还有对乐趣的强烈渴望——哪怕这些乐趣是最简单、最朴素的。",
+      "start_ms": 220162,
+      "end_ms": 233380,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "The long hours in the office or the factory bring with them as their reward,",
+          "translation": null,
+          "start_ms": 220162,
+          "end_ms": 225192,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-23-1.flac"
+        },
+        {
+          "text": "not only the means of sustenance,",
+          "translation": null,
+          "start_ms": 225192,
+          "end_ms": 227634,
+          "slot_start": 61,
+          "slot_end": 88,
+          "clip": "clips/sentence-23-2.flac"
+        },
+        {
+          "text": "but a keen appetite for pleasure even in its simplest and most modest forms.",
+          "translation": null,
+          "start_ms": 227634,
+          "end_ms": 233380,
+          "slot_start": 88,
+          "slot_end": 150,
+          "clip": "clips/sentence-23-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "But Fortune's favoured children belong to the second class.",
+      "translation": "但命运的宠儿属于第二类。",
+      "start_ms": 233488,
+      "end_ms": 237660,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "But Fortune's favoured children belong to the second class.",
+          "translation": null,
+          "start_ms": 233488,
+          "end_ms": 237660,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-24.flac"
+        }
+      ]
+    },
+    {
+      "idx": 24,
+      "text": "Their life is a natural harmony.",
+      "translation": "他们的生活是一种自然的和谐。",
+      "start_ms": 237820,
+      "end_ms": 240880,
+      "clip": "clips/sentence-25.flac",
+      "segments": [
+        {
+          "text": "Their life is a natural harmony.",
+          "translation": null,
+          "start_ms": 237820,
+          "end_ms": 240880,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-25.flac"
+        }
+      ]
+    },
+    {
+      "idx": 25,
+      "text": "For them the working hours are never long enough.",
+      "translation": "对他们来说，工作时间永远不够长。",
+      "start_ms": 240944,
+      "end_ms": 244544,
+      "clip": "clips/sentence-26.flac",
+      "segments": [
+        {
+          "text": "For them the working hours are never long enough.",
+          "translation": null,
+          "start_ms": 240944,
+          "end_ms": 244544,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-26.flac"
+        }
+      ]
+    },
+    {
+      "idx": 26,
+      "text": "Each day is a holiday, and ordinary holidays, when they come, are grudged as enforced interruptions in an absorbing vocation.",
+      "translation": "每一天都是假日，而普通假日到来时，他们却会不满地把它看作是对一项令人着迷的事业的强行打断。",
+      "start_ms": 244544,
+      "end_ms": 254760,
+      "clip": "clips/sentence-27.flac",
+      "segments": [
+        {
+          "text": "Each day is a holiday, and ordinary holidays, when they come,",
+          "translation": null,
+          "start_ms": 244544,
+          "end_ms": 249718,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-27-1.flac"
+        },
+        {
+          "text": "are grudged as enforced interruptions in an absorbing vocation.",
+          "translation": null,
+          "start_ms": 249718,
+          "end_ms": 254760,
+          "slot_start": 48,
+          "slot_end": 102,
+          "clip": "clips/sentence-27-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 27,
+      "text": "Yet to both classes, the need of an alternative outlook, of a change of atmosphere of a diversion of effort, is essential.",
+      "translation": "然而，对这两类人来说，另一种视角、氛围的改变、精力的转移，都是必不可少的。",
+      "start_ms": 254896,
+      "end_ms": 264860,
+      "clip": "clips/sentence-28.flac",
+      "segments": [
+        {
+          "text": "Yet to both classes, the need of an alternative outlook,",
+          "translation": null,
+          "start_ms": 254896,
+          "end_ms": 259410,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-28-1.flac"
+        },
+        {
+          "text": "of a change of atmosphere of a diversion of effort, is essential.",
+          "translation": null,
+          "start_ms": 259410,
+          "end_ms": 264860,
+          "slot_start": 45,
+          "slot_end": 97,
+          "clip": "clips/sentence-28-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 28,
+      "text": "Indeed, it may well be that those whose work is their pleasure are those who most need the means of banishing it at intervals from their minds.",
+      "translation": "事实上，那些以工作为乐的人，或许正是最需要偶尔将工作从脑海中驱开的人。",
+      "start_ms": 264880,
+      "end_ms": 274760,
+      "clip": "clips/sentence-29.flac",
+      "segments": [
+        {
+          "text": "Indeed,",
+          "translation": null,
+          "start_ms": 264880,
+          "end_ms": 265840,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-29-1.flac"
+        },
+        {
+          "text": "it may well be that those whose work is their pleasure are those who most need the means of banishing it at intervals from their minds.",
+          "translation": null,
+          "start_ms": 265840,
+          "end_ms": 274760,
+          "slot_start": 6,
+          "slot_end": 115,
+          "clip": "clips/sentence-29-2.flac"
+        }
+      ]
+    }
+  ]
+}

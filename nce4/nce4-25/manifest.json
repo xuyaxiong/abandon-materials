@@ -1,0 +1,457 @@
+{
+  "slug": "nce4-25",
+  "book": "nce4",
+  "lesson": 25,
+  "title": "Non-Auditory Effects of Noise",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 189520,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Many people in industry and the Services, who have practical experience of noise, regard any investigation of this question as a waste of time; they are not prepared even to admit the possibility that noise affects people.",
+      "translation": "工业界和服务行业中许多对噪声有实际经验的人，认为对这个问题进行任何调查都是浪费时间；他们甚至不愿意承认噪声会影响人这一可能性。",
+      "start_ms": 20624,
+      "end_ms": 39284,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Many people in industry and the Services, who have practical experience of noise,",
+          "translation": null,
+          "start_ms": 20624,
+          "end_ms": 27826,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "regard any investigation of this question as a waste of time;",
+          "translation": null,
+          "start_ms": 27826,
+          "end_ms": 32960,
+          "slot_start": 67,
+          "slot_end": 117,
+          "clip": "clips/sentence-01-2.flac"
+        },
+        {
+          "text": "they are not prepared even to admit the possibility that noise affects people.",
+          "translation": null,
+          "start_ms": 33220,
+          "end_ms": 39284,
+          "slot_start": 117,
+          "slot_end": 182,
+          "clip": "clips/sentence-01-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "On the other hand, those who dislike noise will sometimes use most inadequate evidence to support their pleas for a quieter society.",
+      "translation": "另一方面，那些不喜欢噪声的人，有时会使用极其不充分的证据来支持他们营造一个更安静社会的诉求。",
+      "start_ms": 39284,
+      "end_ms": 49600,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "On the other hand,",
+          "translation": null,
+          "start_ms": 39284,
+          "end_ms": 40930,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "those who dislike noise will sometimes use most inadequate evidence to support their pleas for a quieter society.",
+          "translation": null,
+          "start_ms": 40930,
+          "end_ms": 49600,
+          "slot_start": 14,
+          "slot_end": 109,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "This is a pity, because noise abatement really is a good cause, and it is likely to be discredited if it gets to be associated with bad science.",
+      "translation": "这很遗憾，因为减少噪声确实是一项有益的事业，但如果它与糟糕的科学联系在一起，就很可能会失去可信度。",
+      "start_ms": 50960,
+      "end_ms": 63200,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "This is a pity, because noise abatement really is a good cause,",
+          "translation": null,
+          "start_ms": 50960,
+          "end_ms": 56760,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "and it is likely to be discredited if it gets to be associated with bad science.",
+          "translation": null,
+          "start_ms": 56944,
+          "end_ms": 63200,
+          "slot_start": 50,
+          "slot_end": 114,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "One allegation often made is that noise produces mental illness.",
+      "translation": "一个常见的指控是：噪声会导致精神疾病。",
+      "start_ms": 63792,
+      "end_ms": 69200,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "One allegation often made is that noise produces mental illness.",
+          "translation": null,
+          "start_ms": 63792,
+          "end_ms": 69200,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "A recent article in a weekly newspaper, for instance, was headed with a striking illustration of a lady in a state of considerable distress, with the caption 'She was yet another victim, reduced to a screaming wreck'.",
+      "translation": "例如，最近某周刊的一篇文章配有一幅引人注目的插图，画的是一位处于极度痛苦中的女士，配文写道：“她只是又一个受害者，被折磨得痛苦不堪、尖叫连连。”",
+      "start_ms": 69424,
+      "end_ms": 87408,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "A recent article in a weekly newspaper, for instance,",
+          "translation": null,
+          "start_ms": 69424,
+          "end_ms": 73640,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "was headed with a striking illustration of a lady in a state of considerable distress,",
+          "translation": null,
+          "start_ms": 73780,
+          "end_ms": 80374,
+          "slot_start": 43,
+          "slot_end": 114,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "with the caption 'She was yet another victim, reduced to a screaming wreck'.",
+          "translation": null,
+          "start_ms": 80374,
+          "end_ms": 87408,
+          "slot_start": 114,
+          "slot_end": 174,
+          "clip": "clips/sentence-05-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "On turning eagerly to the text, one learns that the lady was a typist who found the sound of office typewriters worried her more and more until eventually she had to go into a mental hospital.",
+      "translation": "人们急切地翻到正文，才得知这位女士是一名打字员，她觉得办公室打字机的声音让她越来越烦恼，直到最后她不得不进了精神病院。",
+      "start_ms": 87856,
+      "end_ms": 102160,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "On turning eagerly to the text,",
+          "translation": null,
+          "start_ms": 87856,
+          "end_ms": 90700,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "one learns that the lady was a typist who found the sound of office typewriters worried her more and more until eventually she had to go into a mental hospital.",
+          "translation": null,
+          "start_ms": 90840,
+          "end_ms": 102160,
+          "slot_start": 25,
+          "slot_end": 155,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Now the snag in this sort of anecdote is of course that one cannot distinguish cause and effect.",
+      "translation": "当然，这类轶事的问题在于，人们无法区分其中的因果。",
+      "start_ms": 102352,
+      "end_ms": 110128,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Now the snag in this sort of anecdote is of course that one cannot distinguish cause and effect.",
+          "translation": null,
+          "start_ms": 102352,
+          "end_ms": 110128,
+          "slot_start": 0,
+          "slot_end": 78,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Was the noise a cause of the illness, or were the complaints about noise merely a symptom?",
+      "translation": "是噪声导致了疾病，还是对噪声的抱怨仅仅是疾病的一个症状？",
+      "start_ms": 110128,
+      "end_ms": 116720,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Was the noise a cause of the illness,",
+          "translation": null,
+          "start_ms": 110128,
+          "end_ms": 112884,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "or were the complaints about noise merely a symptom?",
+          "translation": null,
+          "start_ms": 112884,
+          "end_ms": 116720,
+          "slot_start": 29,
+          "slot_end": 72,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Another patient might equally well complain that her neighbours were combining to slander her and persecute her, and yet one might be cautious about believing this statement.",
+      "translation": "另一位病人也完全可能抱怨说，她的邻居们联合起来诽谤她、迫害她，然而人们对这一说法还是应当持谨慎态度。",
+      "start_ms": 117168,
+      "end_ms": 128720,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Another patient might equally well complain that her neighbours were combining to slander her and persecute her,",
+          "translation": null,
+          "start_ms": 117168,
+          "end_ms": 124688,
+          "slot_start": 0,
+          "slot_end": 95,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "and yet one might be cautious about believing this statement.",
+          "translation": null,
+          "start_ms": 124688,
+          "end_ms": 128720,
+          "slot_start": 95,
+          "slot_end": 146,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "What is needed in the case of noise is a study of large numbers of people living under noisy conditions, to discover whether they are mentally ill more often than other people are.",
+      "translation": "就噪声问题而言，所需要的是对大量生活在噪声环境中的人进行研究，以查明他们患精神疾病的频率是否高于其他人。",
+      "start_ms": 129392,
+      "end_ms": 142040,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "What is needed in the case of noise is a study of large numbers of people living under noisy conditions,",
+          "translation": null,
+          "start_ms": 129392,
+          "end_ms": 136884,
+          "slot_start": 0,
+          "slot_end": 84,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "to discover whether they are mentally ill more often than other people are.",
+          "translation": null,
+          "start_ms": 136884,
+          "end_ms": 142040,
+          "slot_start": 84,
+          "slot_end": 146,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Some time ago the United States Navy, for instance, examined a very large number of men working on aircraft carriers: the study was known as Project Anehin.",
+      "translation": "例如，不久前美国海军对大量在航空母舰上工作的人员进行了检查：这项研究被称为“Anehin计划”。",
+      "start_ms": 142340,
+      "end_ms": 155440,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Some time ago the United States Navy, for instance,",
+          "translation": null,
+          "start_ms": 142340,
+          "end_ms": 146610,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "examined a very large number of men working on aircraft carriers:",
+          "translation": null,
+          "start_ms": 146610,
+          "end_ms": 151300,
+          "slot_start": 41,
+          "slot_end": 95,
+          "clip": "clips/sentence-11-2.flac"
+        },
+        {
+          "text": "the study was known as Project Anehin.",
+          "translation": null,
+          "start_ms": 151664,
+          "end_ms": 155440,
+          "slot_start": 95,
+          "slot_end": 126,
+          "clip": "clips/sentence-11-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "It can be unpleasant to live even several miles from an aerodrome; if you think what it must be like to share the deck of a ship with several squadrons of jet aircraft, you will realize that a modern navy is a good place to study noise.",
+      "translation": "即使住在离机场几英里远的地方，生活也可能令人不快；如果你想一想，与几个中队的喷气式飞机共处一艘船的甲板会是什么情形，你就会明白，现代海军是研究噪声的好地方。",
+      "start_ms": 156080,
+      "end_ms": 173840,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "It can be unpleasant to live even several miles from an aerodrome;",
+          "translation": null,
+          "start_ms": 156080,
+          "end_ms": 161000,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "if you think what it must be like to share the deck of a ship with several squadrons of jet aircraft,",
+          "translation": null,
+          "start_ms": 161360,
+          "end_ms": 168120,
+          "slot_start": 54,
+          "slot_end": 134,
+          "clip": "clips/sentence-12-2.flac"
+        },
+        {
+          "text": "you will realize that a modern navy is a good place to study noise.",
+          "translation": null,
+          "start_ms": 168272,
+          "end_ms": 173840,
+          "slot_start": 134,
+          "slot_end": 187,
+          "clip": "clips/sentence-12-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "But neither psychiatric interviews nor objective tests were able to show any effects upon these American sailors.",
+      "translation": "但是，无论是精神科访谈还是客观测试，都没能显示出对这些美国水手有任何影响。",
+      "start_ms": 174640,
+      "end_ms": 183600,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "But neither psychiatric interviews nor objective tests were able to show any effects upon these American sailors.",
+          "translation": null,
+          "start_ms": 174640,
+          "end_ms": 183600,
+          "slot_start": 0,
+          "slot_end": 96,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "This result merely confirms earlier American and British studies: if there is any effect of noise upon mental health, it must be so small that present methods of psychiatric diagnosis cannot find it.",
+      "translation": "这一结果只是证实了此前美国和英国的研究：如果说噪声对心理健康有任何影响，那影响也一定非常微小，以至于现有的精神疾病诊断方法无法发现它。",
+      "start_ms": 184112,
+      "end_ms": 201648,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "This result merely confirms earlier American and British studies:",
+          "translation": null,
+          "start_ms": 184112,
+          "end_ms": 189380,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "if there is any effect of noise upon mental health,",
+          "translation": null,
+          "start_ms": 189680,
+          "end_ms": 193672,
+          "slot_start": 56,
+          "slot_end": 97,
+          "clip": "clips/sentence-14-2.flac"
+        },
+        {
+          "text": "it must be so small that present methods of psychiatric diagnosis cannot find it.",
+          "translation": null,
+          "start_ms": 193672,
+          "end_ms": 201648,
+          "slot_start": 97,
+          "slot_end": 164,
+          "clip": "clips/sentence-14-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "That does not prove that it does not exist; but it does mean that noise is less dangerous than, say being brought up in an orphanage --which really is a mental health hazard.",
+      "translation": "这并不能证明它不存在；但这确实意味着，噪声的危险性不如比如说在孤儿院长大——后者才真正是心理健康的危害。",
+      "start_ms": 202256,
+      "end_ms": 216940,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "That does not prove that it does not exist;",
+          "translation": null,
+          "start_ms": 202256,
+          "end_ms": 205720,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "but it does mean that noise is less dangerous than,",
+          "translation": null,
+          "start_ms": 205840,
+          "end_ms": 209740,
+          "slot_start": 34,
+          "slot_end": 75,
+          "clip": "clips/sentence-15-2.flac"
+        },
+        {
+          "text": "say being brought up in an orphanage --which really is a mental health hazard.",
+          "translation": null,
+          "start_ms": 209740,
+          "end_ms": 216940,
+          "slot_start": 75,
+          "slot_end": 137,
+          "clip": "clips/sentence-15-3.flac"
+        }
+      ]
+    }
+  ]
+}

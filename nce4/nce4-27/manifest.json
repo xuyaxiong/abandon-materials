@@ -1,0 +1,478 @@
+{
+  "slug": "nce4-27",
+  "book": "nce4",
+  "lesson": 27,
+  "title": "The vasa",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 204356,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "From the seventeenth-century empire of Sweden, the story of a galleon that sank at the start of her maiden voyage in 1628 must be one of the strangest tales of the sea.",
+      "translation": "从十七世纪的瑞典帝国说起，这艘在1628年首航伊始便沉没的加莱昂帆船的故事，堪称海洋史上最离奇的传说之一。",
+      "start_ms": 20240,
+      "end_ms": 34200,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "From the seventeenth-century empire of Sweden,",
+          "translation": null,
+          "start_ms": 20240,
+          "end_ms": 23840,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "the story of a galleon that sank at the start of her maiden voyage in 1628 must be one of the strangest tales of the sea.",
+          "translation": null,
+          "start_ms": 24016,
+          "end_ms": 34200,
+          "slot_start": 39,
+          "slot_end": 134,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "For nearly three and a half centuries she lay at the bottom of Stockholm harbour until her discovery in 1956.",
+      "translation": "在将近三个半世纪的时间里，这艘船一直沉躺在斯德哥尔摩港的底部，直到1956年才被发现。",
+      "start_ms": 34512,
+      "end_ms": 43280,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "For nearly three and a half centuries she lay at the bottom of Stockholm harbour until her discovery in 1956.",
+          "translation": null,
+          "start_ms": 34512,
+          "end_ms": 43280,
+          "slot_start": 0,
+          "slot_end": 89,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "This was the Vasa, royal flagship of the great imperial fleet.",
+      "translation": "这艘船就是“瓦萨号”，是伟大帝国舰队的皇家旗舰。",
+      "start_ms": 44020,
+      "end_ms": 50128,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "This was the Vasa, royal flagship of the great imperial fleet.",
+          "translation": null,
+          "start_ms": 44020,
+          "end_ms": 50128,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "King Gustavus Adolphus 'The Northern Hurricane', then at the height of his military success in the 'Thirty Years' War, had dictated her measurements and armament.",
+      "translation": "古斯塔夫·阿道夫国王——“北方飓风”——当时正处于他在“三十年战争”中军事胜利的巅峰，亲自规定了她的大小尺寸和武器装备。",
+      "start_ms": 51184,
+      "end_ms": 64720,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "King Gustavus Adolphus 'The Northern Hurricane',",
+          "translation": null,
+          "start_ms": 51184,
+          "end_ms": 55860,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "then at the height of his military success in the 'Thirty Years' War,",
+          "translation": null,
+          "start_ms": 55888,
+          "end_ms": 61038,
+          "slot_start": 40,
+          "slot_end": 94,
+          "clip": "clips/sentence-04-2.flac"
+        },
+        {
+          "text": "had dictated her measurements and armament.",
+          "translation": null,
+          "start_ms": 61038,
+          "end_ms": 64720,
+          "slot_start": 94,
+          "slot_end": 131,
+          "clip": "clips/sentence-04-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Triple gun-decks mounted sixty-four bronze cannon.",
+      "translation": "三层炮甲板上安装了六十四门青铜大炮。",
+      "start_ms": 65220,
+      "end_ms": 69940,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Triple gun-decks mounted sixty-four bronze cannon.",
+          "translation": null,
+          "start_ms": 65220,
+          "end_ms": 69940,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "She was intended to play a leading role in the growing might of Sweden.",
+      "translation": "她本应在瑞典日益壮大的国力中发挥主导作用。",
+      "start_ms": 70384,
+      "end_ms": 75580,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "She was intended to play a leading role in the growing might of Sweden.",
+          "translation": null,
+          "start_ms": 70384,
+          "end_ms": 75580,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "As she was prepared for her maiden voyage on August 10, 1628, Stockholm was in a ferment.",
+      "translation": "1628年8月10日，当人们为她的首航做准备时，斯德哥尔摩全城一片沸腾。",
+      "start_ms": 76496,
+      "end_ms": 86360,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "As she was prepared for her maiden voyage on August 10, 1628,",
+          "translation": null,
+          "start_ms": 76496,
+          "end_ms": 83260,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "Stockholm was in a ferment.",
+          "translation": null,
+          "start_ms": 83720,
+          "end_ms": 86360,
+          "slot_start": 48,
+          "slot_end": 70,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "From the Skeppsbron and surrounding islands the people watched this thing of beauty begin to spread her sails and catch the wind.",
+      "translation": "斯凯普斯布隆和周边岛屿上的人们看着这件美丽的造物开始张开船帆、迎风启航。",
+      "start_ms": 87280,
+      "end_ms": 96940,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "From the Skeppsbron and surrounding islands the people watched this thing of beauty begin to spread her sails and catch the wind.",
+          "translation": null,
+          "start_ms": 87280,
+          "end_ms": 96940,
+          "slot_start": 0,
+          "slot_end": 107,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "They had laboured for three years to produce this floating work of art; she was more richly carved and ornamented than any previous ship.",
+      "translation": "他们花了三年时间才造出这件漂浮的艺术品；她的雕刻和装饰比以往任何一艘船都更加精美繁复。",
+      "start_ms": 97488,
+      "end_ms": 109648,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "They had laboured for three years to produce this floating work of art;",
+          "translation": null,
+          "start_ms": 97488,
+          "end_ms": 103440,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "she was more richly carved and ornamented than any previous ship.",
+          "translation": null,
+          "start_ms": 103824,
+          "end_ms": 109648,
+          "slot_start": 58,
+          "slot_end": 112,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "The high stern castle was a riot of carved gods, demons, knights, kings, warriors, mermaids, cherubs; and zoomorphic animal shapes ablaze with red and gold and blue, symbols of courage, power, and cruelty, were portrayed to stir the imaginations of the superstitious sailors of the day.",
+      "translation": "高耸的船尾楼雕满了神祇、恶魔、骑士、国王、战士、美人鱼和小天使；那些以红、金、蓝三色装点得绚丽夺目的兽形图案——象征着勇气、力量与残酷——也被刻画出来，以激发当时迷信水手的想象力。",
+      "start_ms": 109808,
+      "end_ms": 135880,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "The high stern castle was a riot of carved gods, demons, knights, kings, warriors, mermaids,",
+          "translation": null,
+          "start_ms": 109808,
+          "end_ms": 119812,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "cherubs; and zoomorphic animal shapes ablaze with red and gold and blue, symbols of courage,",
+          "translation": null,
+          "start_ms": 119812,
+          "end_ms": 127980,
+          "slot_start": 72,
+          "slot_end": 147,
+          "clip": "clips/sentence-10-2.flac"
+        },
+        {
+          "text": "power, and cruelty,",
+          "translation": null,
+          "start_ms": 127980,
+          "end_ms": 130328,
+          "slot_start": 147,
+          "slot_end": 162,
+          "clip": "clips/sentence-10-3.flac"
+        },
+        {
+          "text": "were portrayed to stir the imaginations of the superstitious sailors of the day.",
+          "translation": null,
+          "start_ms": 130328,
+          "end_ms": 135880,
+          "slot_start": 162,
+          "slot_end": 229,
+          "clip": "clips/sentence-10-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Then the cannons of the anchored warships thundered a salute to which the Vasa fired in reply.",
+      "translation": "随后，停泊的战舰鸣响礼炮致敬，瓦萨号也开炮回敬。",
+      "start_ms": 136880,
+      "end_ms": 144920,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Then the cannons of the anchored warships thundered a salute to which the Vasa fired in reply.",
+          "translation": null,
+          "start_ms": 136880,
+          "end_ms": 144920,
+          "slot_start": 0,
+          "slot_end": 77,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "As she emerged from her drifting cloud of gun smoke with the water churned to foam beneath her bow, her flags flying, pennants waving, sails filling in the breeze, and the red and gold of her superstructure ablaze with colour, she presented a more majestic spectacle than Stockholmers had ever seen before.",
+      "translation": "当她从飘散的炮烟中驶出，船头下的海水被搅成一片泡沫，旗帜飘扬，三角旗招展，船帆在微风中鼓起，上层建筑的红金两色光彩夺目时，她呈现出斯德哥尔摩人前所未见的壮丽景象。",
+      "start_ms": 145296,
+      "end_ms": 170820,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "As she emerged from her drifting cloud of gun smoke with the water churned to foam beneath her bow,",
+          "translation": null,
+          "start_ms": 145296,
+          "end_ms": 152620,
+          "slot_start": 0,
+          "slot_end": 80,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "her flags flying, pennants waving, sails filling in the breeze,",
+          "translation": null,
+          "start_ms": 152620,
+          "end_ms": 159080,
+          "slot_start": 80,
+          "slot_end": 131,
+          "clip": "clips/sentence-12-2.flac"
+        },
+        {
+          "text": "and the red and gold of her superstructure ablaze with colour,",
+          "translation": null,
+          "start_ms": 159216,
+          "end_ms": 164300,
+          "slot_start": 131,
+          "slot_end": 182,
+          "clip": "clips/sentence-12-3.flac"
+        },
+        {
+          "text": "she presented a more majestic spectacle than Stockholmers had ever seen before.",
+          "translation": null,
+          "start_ms": 164592,
+          "end_ms": 170820,
+          "slot_start": 182,
+          "slot_end": 249,
+          "clip": "clips/sentence-12-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "All gun-ports were open and the muzzles peeped wickedly from them.",
+      "translation": "所有炮门都敞开着，炮口从中不怀好意地探出来。",
+      "start_ms": 171152,
+      "end_ms": 176620,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "All gun-ports were open and the muzzles peeped wickedly from them.",
+          "translation": null,
+          "start_ms": 171152,
+          "end_ms": 176620,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "As the wind freshened there came a sudden squall and the ship made a strange movement, listing to port.",
+      "translation": "风势渐强，突然刮起一阵狂风，船身出现异常晃动，向左舷倾斜。",
+      "start_ms": 177776,
+      "end_ms": 185584,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "As the wind freshened there came a sudden squall and the ship made a strange movement,",
+          "translation": null,
+          "start_ms": 177776,
+          "end_ms": 183894,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "listing to port.",
+          "translation": null,
+          "start_ms": 183894,
+          "end_ms": 185584,
+          "slot_start": 70,
+          "slot_end": 83,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "The Ordnance officer ordered all the port cannon to be heaved to starboard to counteract the list but the steepening angle of the decks increased.",
+      "translation": "军械官命令把所有左舷火炮搬到右舷，以抵消倾斜，但甲板的倾斜角度却越来越大。",
+      "start_ms": 185808,
+      "end_ms": 197080,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "The Ordnance officer ordered all the port cannon to be heaved to starboard to counteract the list but the steepening angle of the decks increased.",
+          "translation": null,
+          "start_ms": 185808,
+          "end_ms": 197080,
+          "slot_start": 0,
+          "slot_end": 121,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Then the sound of rumbling thunder reached the watchers on the shore, as cargo, ballast, ammunition and 400 people went sliding and crashing down to the port side of the steeply listing ship.",
+      "translation": "接着，雷鸣般的轰隆声传到岸边观望者耳中：货物、压舱物、弹药和400人一起滑落、撞向严重倾斜的船的左舷。",
+      "start_ms": 198000,
+      "end_ms": 213712,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Then the sound of rumbling thunder reached the watchers on the shore, as cargo, ballast,",
+          "translation": null,
+          "start_ms": 198000,
+          "end_ms": 205280,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "ammunition and 400 people went sliding and crashing down to the port side of the steeply listing ship.",
+          "translation": null,
+          "start_ms": 205280,
+          "end_ms": 213712,
+          "slot_start": 71,
+          "slot_end": 155,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "The lower gun-ports were now below water and the inrush sealed the ship's fate.",
+      "translation": "下层炮门此时已没入水中，涌入的海水注定了这艘船的命运。",
+      "start_ms": 213712,
+      "end_ms": 220768,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "The lower gun-ports were now below water and the inrush sealed the ship's fate.",
+          "translation": null,
+          "start_ms": 213712,
+          "end_ms": 220768,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "In that first glorious hour, the mighty Vasa, which was intended to rule the Baltic, sank with all flags flying--in the harbour of her birth.",
+      "translation": "在那个辉煌的最初时刻，那艘本应统治波罗的海的巨舰“瓦萨号”，所有旗帜依然飘扬，却在她的诞生之港沉没了。",
+      "start_ms": 220768,
+      "end_ms": 234200,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "In that first glorious hour, the mighty Vasa, which was intended to rule the Baltic,",
+          "translation": null,
+          "start_ms": 220768,
+          "end_ms": 228320,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "sank with all flags flying--in the harbour of her birth.",
+          "translation": null,
+          "start_ms": 228700,
+          "end_ms": 234200,
+          "slot_start": 67,
+          "slot_end": 111,
+          "clip": "clips/sentence-18-2.flac"
+        }
+      ]
+    }
+  ]
+}

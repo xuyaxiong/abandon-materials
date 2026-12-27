@@ -1,0 +1,309 @@
+{
+  "slug": "nce4-10",
+  "book": "nce4",
+  "lesson": 10,
+  "title": "Silicon Valley",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 127172,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Technology trends may push Silicon Valley back to the future.",
+      "translation": "科技趋势可能会把硅谷推回未来。",
+      "start_ms": 14288,
+      "end_ms": 18560,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Technology trends may push Silicon Valley back to the future.",
+          "translation": null,
+          "start_ms": 14288,
+          "end_ms": 18560,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Carver Mead, a pioneer in integrated circuits and a professor of computer science at the California Institute of Technology, notes there are now workstations that enable engineers to design, test and produce chips right on their desks, much the way an editor creates a newsletter on a Macintosh.",
+      "translation": "卡弗·米德是集成电路领域的先驱、加州理工学院计算机科学教授。他指出，如今已有工作站能让工程师在自己的办公桌上直接设计、测试和生产芯片，就像编辑在麦金塔电脑上制作新闻简报一样。",
+      "start_ms": 18920,
+      "end_ms": 41100,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Carver Mead,",
+          "translation": null,
+          "start_ms": 18920,
+          "end_ms": 20040,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "a pioneer in integrated circuits and a professor of computer science at the California Institute of Technology,",
+          "translation": null,
+          "start_ms": 20040,
+          "end_ms": 28040,
+          "slot_start": 10,
+          "slot_end": 104,
+          "clip": "clips/sentence-02-2.flac"
+        },
+        {
+          "text": "notes there are now workstations that enable engineers to design,",
+          "translation": null,
+          "start_ms": 28040,
+          "end_ms": 33348,
+          "slot_start": 104,
+          "slot_end": 159,
+          "clip": "clips/sentence-02-3.flac"
+        },
+        {
+          "text": "test and produce chips right on their desks,",
+          "translation": null,
+          "start_ms": 33348,
+          "end_ms": 36992,
+          "slot_start": 159,
+          "slot_end": 195,
+          "clip": "clips/sentence-02-4.flac"
+        },
+        {
+          "text": "much the way an editor creates a newsletter on a Macintosh.",
+          "translation": null,
+          "start_ms": 36992,
+          "end_ms": 41100,
+          "slot_start": 195,
+          "slot_end": 243,
+          "clip": "clips/sentence-02-5.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "As the time and cost of making a chip drop to a few days and a few hundred dollars, engineers may soon be free to let their imaginations soar without being penalized by expensive failures.",
+      "translation": "随着制造芯片的时间和成本降至几天和几百美元，工程师们可能很快就能自由发挥想象力，而不必因代价高昂的失败而受罚。",
+      "start_ms": 41552,
+      "end_ms": 54736,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "As the time and cost of making a chip drop to a few days and a few hundred dollars,",
+          "translation": null,
+          "start_ms": 41552,
+          "end_ms": 47330,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "engineers may soon be free to let their imaginations soar without being penalized by expensive failures.",
+          "translation": null,
+          "start_ms": 47330,
+          "end_ms": 54736,
+          "slot_start": 64,
+          "slot_end": 152,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Mead predicts that inventors will be able to perfect powerful customized chips over a weekend at the office -- spawning a new generation of garage start-ups and giving the U. S. a jump on its foreign rivals in getting new products to market fast.",
+      "translation": "米德预测，发明者将能够利用一个周末在办公室完善功能强大的定制芯片——催生新一代车库创业公司，并使美国在快速将新产品推向市场方面领先于外国竞争对手。",
+      "start_ms": 54736,
+      "end_ms": 72360,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Mead predicts that inventors will be able to perfect powerful customized chips over a weekend at the office --",
+          "translation": null,
+          "start_ms": 54736,
+          "end_ms": 62146,
+          "slot_start": 0,
+          "slot_end": 90,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "spawning a new generation of garage start-ups and giving the U. S. a jump on its foreign rivals in getting new products to market fast.",
+          "translation": null,
+          "start_ms": 62146,
+          "end_ms": 72360,
+          "slot_start": 90,
+          "slot_end": 197,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "'We've got more garages with smart people,' Mead observes. 'We really thrive on anarchy. '",
+      "translation": "“我们有更多里面有聪明人的车库，”米德指出，“我们确实靠无序状态蓬勃发展。”",
+      "start_ms": 72860,
+      "end_ms": 79880,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "'We've got more garages with smart people,' Mead observes. 'We really thrive on anarchy. '",
+          "translation": null,
+          "start_ms": 72860,
+          "end_ms": 79880,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "And on Asians. Already, orientals and Asian Americans constitute the majority of the engineering staffs at many Valley firms.",
+      "translation": "还靠亚洲人。在许多硅谷公司的工程人员中，东方人和亚裔美国人已经占大多数。",
+      "start_ms": 80592,
+      "end_ms": 90824,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "And on Asians. Already,",
+          "translation": null,
+          "start_ms": 80592,
+          "end_ms": 83400,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "orientals and Asian Americans constitute the majority of the engineering staffs at many Valley firms.",
+          "translation": null,
+          "start_ms": 83400,
+          "end_ms": 90824,
+          "slot_start": 18,
+          "slot_end": 104,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "And Chinese, Korean, Filipino and Indian engineers are graduating in droves from California's colleges.",
+      "translation": "中国、韩国、菲律宾和印度的工程师正大批从加利福尼亚的大学毕业。",
+      "start_ms": 90824,
+      "end_ms": 99420,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "And Chinese, Korean, Filipino and Indian engineers are graduating in droves from California's colleges.",
+          "translation": null,
+          "start_ms": 90824,
+          "end_ms": 99420,
+          "slot_start": 0,
+          "slot_end": 86,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "As the heads of next-generation start-ups, these Asian innovators can draw on customs and languages to forge tighter links with crucial Pacific Rim markets.",
+      "translation": "作为下一代初创企业的负责人，这些亚洲创新者可以利用习俗和语言，与关键的环太平洋市场建立更紧密的联系。",
+      "start_ms": 99792,
+      "end_ms": 111740,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "As the heads of next-generation start-ups,",
+          "translation": null,
+          "start_ms": 99792,
+          "end_ms": 102666,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "these Asian innovators can draw on customs and languages to forge tighter links with crucial Pacific Rim markets.",
+          "translation": null,
+          "start_ms": 102666,
+          "end_ms": 111740,
+          "slot_start": 34,
+          "slot_end": 129,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "For instance, Alex Au, a Stanford Ph. D. from Hong Kong, has set up a Taiwan factory to challenge Japan's near lock on the memory-chip market.",
+      "translation": "例如，来自香港的斯坦福大学博士亚历克斯·欧在台湾建立了一家工厂，以挑战日本对内存芯片市场近乎垄断的地位。",
+      "start_ms": 111824,
+      "end_ms": 124020,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "For instance, Alex Au, a Stanford Ph. D. from Hong Kong,",
+          "translation": null,
+          "start_ms": 111824,
+          "end_ms": 117256,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "has set up a Taiwan factory to challenge Japan's near lock on the memory-chip market.",
+          "translation": null,
+          "start_ms": 117256,
+          "end_ms": 124020,
+          "slot_start": 41,
+          "slot_end": 109,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "India-born N. Damodar Reddy's tiny California company reopened an AT&T chip plant in Kansas City last spring with financing from the state of Missouri.",
+      "translation": "出生于印度的N·达莫达尔·雷迪在加利福尼亚创办的小公司，去年春天在密苏里州政府的资助下，重新启用了美国电话电报公司位于堪萨斯城的一家芯片工厂。",
+      "start_ms": 124176,
+      "end_ms": 136760,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "India-born N. Damodar Reddy's tiny California company reopened an AT&T chip plant in Kansas City last spring with financing from the state of Missouri.",
+          "translation": null,
+          "start_ms": 124176,
+          "end_ms": 136760,
+          "slot_start": 0,
+          "slot_end": 123,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Before it becomes a retirement village, Silicon Valley may prove a classroom for building a global business.",
+      "translation": "在变成养老社区之前，硅谷或许会成为建设全球企业的课堂。",
+      "start_ms": 136944,
+      "end_ms": 144280,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Before it becomes a retirement village,",
+          "translation": null,
+          "start_ms": 136944,
+          "end_ms": 139700,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "Silicon Valley may prove a classroom for building a global business.",
+          "translation": null,
+          "start_ms": 139700,
+          "end_ms": 144280,
+          "slot_start": 33,
+          "slot_end": 90,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,571 @@
+{
+  "slug": "nce4-41",
+  "book": "nce4",
+  "lesson": 41,
+  "title": "Training Elephants",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 252444,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Two main techniques have been used for training elephants, which we may call respectively the tough and the gentle.",
+      "translation": "训练大象主要采用过两种方法，我们可以分别称之为“强硬型”和“温和型”。",
+      "start_ms": 17424,
+      "end_ms": 26360,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Two main techniques have been used for training elephants,",
+          "translation": null,
+          "start_ms": 17424,
+          "end_ms": 21580,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "which we may call respectively the tough and the gentle.",
+          "translation": null,
+          "start_ms": 21580,
+          "end_ms": 26360,
+          "slot_start": 49,
+          "slot_end": 95,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "The former method simply consists of setting an elephant to work and beating him until he does what is expected of him.",
+      "translation": "前一种方法很简单：就是让大象干活，然后不停地抽打它，直到它按要求去做为止。",
+      "start_ms": 26928,
+      "end_ms": 36240,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "The former method simply consists of setting an elephant to work and beating him until he does what is expected of him.",
+          "translation": null,
+          "start_ms": 26928,
+          "end_ms": 36240,
+          "slot_start": 0,
+          "slot_end": 97,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Apart from any moral considerations this is a stupid method of training, for it produces a resentful animal who at a later stage may well turn man-killer.",
+      "translation": "抛开任何道德方面的考虑不谈，这种训练方法实在愚蠢，因为它会造就一头满怀怨恨的动物，而这头动物日后很可能变成杀人的凶兽。",
+      "start_ms": 36320,
+      "end_ms": 48940,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Apart from any moral considerations this is a stupid method of training,",
+          "translation": null,
+          "start_ms": 36320,
+          "end_ms": 41700,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "for it produces a resentful animal who at a later stage may well turn man-killer.",
+          "translation": null,
+          "start_ms": 42000,
+          "end_ms": 48940,
+          "slot_start": 60,
+          "slot_end": 125,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The gentle method requires more patience in the early stages, but produces a cheerful good-tempered elephant who will give many years of loyal service.",
+      "translation": "温和的方法在初期需要更多的耐心，但会养出一头性格开朗、脾气温和的大象，它将忠心耿耿地服务多年。",
+      "start_ms": 48976,
+      "end_ms": 60500,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The gentle method requires more patience in the early stages,",
+          "translation": null,
+          "start_ms": 48976,
+          "end_ms": 53320,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "but produces a cheerful good-tempered elephant who will give many years of loyal service.",
+          "translation": null,
+          "start_ms": 53424,
+          "end_ms": 60500,
+          "slot_start": 51,
+          "slot_end": 125,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The first essential in elephant training is to assign to the animal a single mahout who will be entirely responsible for the job.",
+      "translation": "训练大象的首要一点，是为这头大象指定一名专门的驯象师，由他完全负责这项工作。",
+      "start_ms": 61552,
+      "end_ms": 71460,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The first essential in elephant training is to assign to the animal a single mahout who will be entirely responsible for the job.",
+          "translation": null,
+          "start_ms": 61552,
+          "end_ms": 71460,
+          "slot_start": 0,
+          "slot_end": 106,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Elephants like to have one master just as dogs do, and are capable of a considerable degree of personal affection.",
+      "translation": "大象和狗一样，喜欢只有一个主人，并且能够产生相当深厚的感情。",
+      "start_ms": 71696,
+      "end_ms": 80840,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Elephants like to have one master just as dogs do,",
+          "translation": null,
+          "start_ms": 71696,
+          "end_ms": 75860,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "and are capable of a considerable degree of personal affection.",
+          "translation": null,
+          "start_ms": 75984,
+          "end_ms": 80840,
+          "slot_start": 40,
+          "slot_end": 93,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "There are even stories of half-trained elephant calves who have refused to feed and pined to death when by some unavoidable circumstance they have been deprived of their own trainer.",
+      "translation": "甚至还有这样的故事：一些训练到一半的小象，在因某种无法避免的情况而失去自己的驯养员时，会拒绝进食，最终因思念而憔悴死去。",
+      "start_ms": 81360,
+      "end_ms": 96880,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "There are even stories of half-trained elephant calves who have refused to feed and pined to death when by some unavoidable circumstance they have been deprived of their own trainer.",
+          "translation": null,
+          "start_ms": 81360,
+          "end_ms": 96880,
+          "slot_start": 0,
+          "slot_end": 151,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Such extreme cases must probably be taken with a grain of salt, but they do underline the general principle that the relationship between elephant and mahout is the key to successful training.",
+      "translation": "这类极端案例我们或许应当打个折扣，但它们确实凸显了一个基本原则：大象与驯象师之间的关系是训练成功的关键。",
+      "start_ms": 98064,
+      "end_ms": 113100,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Such extreme cases must probably be taken with a grain of salt,",
+          "translation": null,
+          "start_ms": 98064,
+          "end_ms": 103040,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "but they do underline the general principle that the relationship between elephant and mahout is the key to successful training.",
+          "translation": null,
+          "start_ms": 103040,
+          "end_ms": 113100,
+          "slot_start": 51,
+          "slot_end": 159,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The most economical age to capture an elephant for training is between 15 and 20 years, for it is then almost ready to undertake heavy work and can begin to earn its keep straight away.",
+      "translation": "捕捉大象用于训练最划算的年龄是15到20岁之间，因为这时它差不多已能承担繁重的工作，可以马上开始挣得自己的口粮。",
+      "start_ms": 113904,
+      "end_ms": 128740,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The most economical age to capture an elephant for training is between 15 and 20 years,",
+          "translation": null,
+          "start_ms": 113904,
+          "end_ms": 120820,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "for it is then almost ready to undertake heavy work and can begin to earn its keep straight away.",
+          "translation": null,
+          "start_ms": 121200,
+          "end_ms": 128740,
+          "slot_start": 71,
+          "slot_end": 149,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "But animals of this age do not easily become subservient to man, and a very firm hand must be employed in the early stages.",
+      "translation": "但这个年龄的大象不容易屈服于人，初期阶段必须采取非常强硬的手段。",
+      "start_ms": 128976,
+      "end_ms": 138700,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "But animals of this age do not easily become subservient to man,",
+          "translation": null,
+          "start_ms": 128976,
+          "end_ms": 134460,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "and a very firm hand must be employed in the early stages.",
+          "translation": null,
+          "start_ms": 134576,
+          "end_ms": 138700,
+          "slot_start": 52,
+          "slot_end": 98,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "The captive elephant, still roped to a tree, plunges and screams every time a man approaches, and for several days will probably refuse all food through anger and fear.",
+      "translation": "被捕获的大象仍被绳子拴在树上，每当有人靠近，它就猛冲乱撞、尖声叫喊，而且可能因为愤怒和恐惧连续几天拒绝进食。",
+      "start_ms": 139056,
+      "end_ms": 153200,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "The captive elephant, still roped to a tree,",
+          "translation": null,
+          "start_ms": 139056,
+          "end_ms": 142720,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "plunges and screams every time a man approaches,",
+          "translation": null,
+          "start_ms": 142720,
+          "end_ms": 146840,
+          "slot_start": 35,
+          "slot_end": 75,
+          "clip": "clips/sentence-11-2.flac"
+        },
+        {
+          "text": "and for several days will probably refuse all food through anger and fear.",
+          "translation": null,
+          "start_ms": 147056,
+          "end_ms": 153200,
+          "slot_start": 75,
+          "slot_end": 136,
+          "clip": "clips/sentence-11-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Sometimes a tame elephant is tethered nearby to give the wild one confidence, and in most cases the captive gradually quietens down and begins to accept its food.",
+      "translation": "有时人们会把一头驯服的大象拴在附近，给这头野象壮胆；多数情况下，被捕获的大象会逐渐安静下来，开始进食。",
+      "start_ms": 153968,
+      "end_ms": 167260,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Sometimes a tame elephant is tethered nearby to give the wild one confidence,",
+          "translation": null,
+          "start_ms": 153968,
+          "end_ms": 159440,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "and in most cases the captive gradually quietens down and begins to accept its food.",
+          "translation": null,
+          "start_ms": 159984,
+          "end_ms": 167260,
+          "slot_start": 64,
+          "slot_end": 133,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "The next stage is to get the elephant to the training establishment, a ticklish business which is achieved with the aid of two tame elephants roped to the captive on either side.",
+      "translation": "下一阶段是把大象送到训练场所，这是一件棘手的事，需要借助两头驯服的大象，用绳子分别拴在被捕大象的两侧才能完成。",
+      "start_ms": 167472,
+      "end_ms": 179360,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "The next stage is to get the elephant to the training establishment,",
+          "translation": null,
+          "start_ms": 167472,
+          "end_ms": 171562,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "a ticklish business which is achieved with the aid of two tame elephants roped to the captive on either side.",
+          "translation": null,
+          "start_ms": 171562,
+          "end_ms": 179360,
+          "slot_start": 56,
+          "slot_end": 145,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "When several elephants are being trained at one time, it is customary for the new arrival to be placed between the stalls of two captives whose training is already well advanced.",
+      "translation": "当同时训练几头大象时，按照惯例，新来的大象会被安排在两头训练已经相当有素的大象的栏位之间。",
+      "start_ms": 179664,
+      "end_ms": 193000,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "When several elephants are being trained at one time,",
+          "translation": null,
+          "start_ms": 179664,
+          "end_ms": 183620,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "it is customary for the new arrival to be placed between the stalls of two captives whose training is already well advanced.",
+          "translation": null,
+          "start_ms": 183728,
+          "end_ms": 193000,
+          "slot_start": 44,
+          "slot_end": 146,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "It is then left completely undisturbed with plenty of food and water so that it can absorb the atmosphere of its new home and see that nothing particularly alarming is happening to its companions.",
+      "translation": "然后让它完全不受打扰，并备有充足的食物和水，这样它就能感受新环境的气氛，并看到同伴们并没有遇到什么特别可怕的事。",
+      "start_ms": 193552,
+      "end_ms": 207300,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "It is then left completely undisturbed with plenty of food and water so that it can absorb the atmosphere of its new home and see that nothing particularly alarming is happening to its companions.",
+          "translation": null,
+          "start_ms": 193552,
+          "end_ms": 207300,
+          "slot_start": 0,
+          "slot_end": 162,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "When it is eating normally, its own training begins.",
+      "translation": "当它进食正常时，对它的训练就开始了。",
+      "start_ms": 208112,
+      "end_ms": 212320,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "When it is eating normally, its own training begins.",
+          "translation": null,
+          "start_ms": 208112,
+          "end_ms": 212320,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "The trainer stands in front of the elephant holding a long stick with a sharp metal point.",
+      "translation": "驯象师站在大象面前，手里拿着一根带锋利金属尖头的长棍。",
+      "start_ms": 212944,
+      "end_ms": 219088,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "The trainer stands in front of the elephant holding a long stick with a sharp metal point.",
+          "translation": null,
+          "start_ms": 212944,
+          "end_ms": 219088,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Two assistants, mounted on tame elephants, control the captive from either side, while others rub their hands over his skin to the accompaniment of a monotonous and soothing chant.",
+      "translation": "两名助手骑在驯服的大象背上，从两侧控制着被捕获的大象，而其他人则一边唱着单调而舒缓的歌谣，一边用手抚摸它的皮肤。",
+      "start_ms": 219344,
+      "end_ms": 234448,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Two assistants, mounted on tame elephants, control the captive from either side,",
+          "translation": null,
+          "start_ms": 219344,
+          "end_ms": 226220,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "while others rub their hands over his skin to the accompaniment of a monotonous and soothing chant.",
+          "translation": null,
+          "start_ms": 226352,
+          "end_ms": 234448,
+          "slot_start": 66,
+          "slot_end": 148,
+          "clip": "clips/sentence-18-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "This is supposed to induce pleasurable sensations in the elephant, and its effects are reinforced by the use of endearing epithets, such as 'ho! my son', or 'ho! my father', or 'my mother', according to the age and sex of the captive.",
+      "translation": "这被认为能让大象产生愉悦的感觉，而使用亲切的称呼会加强这种效果，比如“嗬！我的儿子”，或“嗬！我的父亲”，或“我的母亲”，具体取决于被捕获大象的年龄和性别。",
+      "start_ms": 234800,
+      "end_ms": 254800,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "This is supposed to induce pleasurable sensations in the elephant,",
+          "translation": null,
+          "start_ms": 234800,
+          "end_ms": 239340,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "and its effects are reinforced by the use of endearing epithets,",
+          "translation": null,
+          "start_ms": 239408,
+          "end_ms": 243610,
+          "slot_start": 56,
+          "slot_end": 109,
+          "clip": "clips/sentence-19-2.flac"
+        },
+        {
+          "text": "such as 'ho! my son', or 'ho! my father', or 'my mother',",
+          "translation": null,
+          "start_ms": 243610,
+          "end_ms": 250760,
+          "slot_start": 109,
+          "slot_end": 144,
+          "clip": "clips/sentence-19-3.flac"
+        },
+        {
+          "text": "according to the age and sex of the captive.",
+          "translation": null,
+          "start_ms": 251504,
+          "end_ms": 254800,
+          "slot_start": 144,
+          "slot_end": 179,
+          "clip": "clips/sentence-19-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "The elephant is not immediately susceptible to such blandishments, however, and usually lashes fiercely with its trunk in all directions.",
+      "translation": "然而，大象并不会立刻被这类甜言蜜语打动，它通常会用鼻子朝四面八方猛烈乱抽。",
+      "start_ms": 255376,
+      "end_ms": 264660,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "The elephant is not immediately susceptible to such blandishments, however,",
+          "translation": null,
+          "start_ms": 255376,
+          "end_ms": 260200,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-20-1.flac"
+        },
+        {
+          "text": "and usually lashes fiercely with its trunk in all directions.",
+          "translation": null,
+          "start_ms": 260220,
+          "end_ms": 264660,
+          "slot_start": 64,
+          "slot_end": 115,
+          "clip": "clips/sentence-20-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "These movements are controlled by the trainer with the metal-pointed stick, and the trunk eventually becomes so sore that the elephant curls it up and seldom afterwards uses it for offensive purposes.",
+      "translation": "驯象师用带金属尖的棍子控制这些动作，最终大象的鼻子会变得疼痛难忍，于是它把鼻子卷起来，此后很少再用鼻子进行攻击。",
+      "start_ms": 265104,
+      "end_ms": 279840,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "These movements are controlled by the trainer with the metal-pointed stick,",
+          "translation": null,
+          "start_ms": 265104,
+          "end_ms": 269728,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-21-1.flac"
+        },
+        {
+          "text": "and the trunk eventually becomes so sore that the elephant curls it up and seldom afterwards uses it for offensive purposes.",
+          "translation": null,
+          "start_ms": 269728,
+          "end_ms": 279840,
+          "slot_start": 63,
+          "slot_end": 166,
+          "clip": "clips/sentence-21-2.flac"
+        }
+      ]
+    }
+  ]
+}

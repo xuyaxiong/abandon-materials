@@ -1,0 +1,670 @@
+{
+  "slug": "nce4-43",
+  "book": "nce4",
+  "lesson": 43,
+  "title": "Are There Strangers in Space",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 291444,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "We must conclude from the work of those who have studied the origin of life, that given a planet only approximately like our own, life is almost certain to start.",
+      "translation": "我们必须从那些研究生命起源的人的工作中得出结论：只要有一颗与我们的地球大致相似的行星，生命几乎必然会产生。",
+      "start_ms": 22512,
+      "end_ms": 35280,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "We must conclude from the work of those who have studied the origin of life,",
+          "translation": null,
+          "start_ms": 22512,
+          "end_ms": 27920,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "that given a planet only approximately like our own, life is almost certain to start.",
+          "translation": null,
+          "start_ms": 28048,
+          "end_ms": 35280,
+          "slot_start": 61,
+          "slot_end": 130,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Of all the planets in our own solar system, we are now pretty certain the Earth is the only one on which life can survive.",
+      "translation": "在我们太阳系的所有行星中，我们现在相当确定：地球是唯一能让生命存活的星球。",
+      "start_ms": 35792,
+      "end_ms": 45460,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Of all the planets in our own solar system,",
+          "translation": null,
+          "start_ms": 35792,
+          "end_ms": 39310,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "we are now pretty certain the Earth is the only one on which life can survive.",
+          "translation": null,
+          "start_ms": 39310,
+          "end_ms": 45460,
+          "slot_start": 34,
+          "slot_end": 96,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Mars is too dry and poor in oxygen, Venus far too hot, and so is Mercury, and the outer planets have temperatures near absolute zero and hydrogen-dominated atmospheres.",
+      "translation": "火星太干燥且氧气含量极低；金星温度过高；水星也是如此；外行星的温度接近绝对零度，其大气层主要由氢构成。",
+      "start_ms": 46096,
+      "end_ms": 61460,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Mars is too dry and poor in oxygen, Venus far too hot,",
+          "translation": null,
+          "start_ms": 46096,
+          "end_ms": 52000,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "and so is Mercury,",
+          "translation": null,
+          "start_ms": 52000,
+          "end_ms": 53580,
+          "slot_start": 41,
+          "slot_end": 55,
+          "clip": "clips/sentence-03-2.flac"
+        },
+        {
+          "text": "and the outer planets have temperatures near absolute zero and hydrogen-dominated atmospheres.",
+          "translation": null,
+          "start_ms": 53712,
+          "end_ms": 61460,
+          "slot_start": 55,
+          "slot_end": 136,
+          "clip": "clips/sentence-03-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "But other suns, stars as the astronomers call them, are bound to have planets like our own, and as the number of stars in the universe is so vast, this possibility becomes virtual certainty.",
+      "translation": "但是其他太阳——天文学家称之为恒星——必定有像我们地球这样的行星；而且由于宇宙中恒星的数量如此庞大，这种可能性几乎变成了必然。",
+      "start_ms": 61800,
+      "end_ms": 77940,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "But other suns, stars as the astronomers call them,",
+          "translation": null,
+          "start_ms": 61800,
+          "end_ms": 66476,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "are bound to have planets like our own,",
+          "translation": null,
+          "start_ms": 66476,
+          "end_ms": 69502,
+          "slot_start": 41,
+          "slot_end": 72,
+          "clip": "clips/sentence-04-2.flac"
+        },
+        {
+          "text": "and as the number of stars in the universe is so vast,",
+          "translation": null,
+          "start_ms": 69502,
+          "end_ms": 73900,
+          "slot_start": 72,
+          "slot_end": 114,
+          "clip": "clips/sentence-04-3.flac"
+        },
+        {
+          "text": "this possibility becomes virtual certainty.",
+          "translation": null,
+          "start_ms": 74064,
+          "end_ms": 77940,
+          "slot_start": 114,
+          "slot_end": 152,
+          "clip": "clips/sentence-04-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "There are one hundred thousand million stars in our own Milky Way alone, and then there are three thousand million other milky ways or galaxies, in the universe.",
+      "translation": "仅在我们自己的银河系中就有1000亿颗恒星；此外，宇宙中还有30亿个其他银河系或星系。",
+      "start_ms": 77968,
+      "end_ms": 91620,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "There are one hundred thousand million stars in our own Milky Way alone,",
+          "translation": null,
+          "start_ms": 77968,
+          "end_ms": 84240,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "and then there are three thousand million other milky ways or galaxies, in the universe.",
+          "translation": null,
+          "start_ms": 84400,
+          "end_ms": 91620,
+          "slot_start": 59,
+          "slot_end": 131,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "So the number of stars that we know exist is now estimated at about 300 million million million.",
+      "translation": "因此，据估计，我们现在已知存在的恒星数量约为3万亿亿颗。",
+      "start_ms": 92208,
+      "end_ms": 101600,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "So the number of stars that we know exist is now estimated at about 300 million million million.",
+          "translation": null,
+          "start_ms": 92208,
+          "end_ms": 101600,
+          "slot_start": 0,
+          "slot_end": 78,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Although perhaps only 1 percent of the life that has started somewhere will develop into highly complex and intelligent patterns, so vast is the number of planets, that intelligent life is bound to be a natural part of the universe.",
+      "translation": "尽管在某处已经产生的生命中，可能只有1%会发展成高度复杂且具有智能的形态，但行星的数量如此庞大，以至于智慧生命必定是宇宙中自然存在的一部分。",
+      "start_ms": 102960,
+      "end_ms": 119780,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Although perhaps only 1 percent of the life that has started somewhere will develop into highly complex and intelligent patterns,",
+          "translation": null,
+          "start_ms": 102960,
+          "end_ms": 112152,
+          "slot_start": 0,
+          "slot_end": 109,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "so vast is the number of planets,",
+          "translation": null,
+          "start_ms": 112152,
+          "end_ms": 114700,
+          "slot_start": 109,
+          "slot_end": 135,
+          "clip": "clips/sentence-07-2.flac"
+        },
+        {
+          "text": "that intelligent life is bound to be a natural part of the universe.",
+          "translation": null,
+          "start_ms": 114896,
+          "end_ms": 119780,
+          "slot_start": 135,
+          "slot_end": 190,
+          "clip": "clips/sentence-07-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "If then we are so certain that other intelligent life exists in the universe, why have we had no visitors from outer space yet?",
+      "translation": "那么，如果我们如此确信宇宙中存在其他智慧生命，为什么至今还没有来自外太空的访客呢？",
+      "start_ms": 120592,
+      "end_ms": 130448,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "If then we are so certain that other intelligent life exists in the universe,",
+          "translation": null,
+          "start_ms": 120592,
+          "end_ms": 126220,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "why have we had no visitors from outer space yet?",
+          "translation": null,
+          "start_ms": 126544,
+          "end_ms": 130448,
+          "slot_start": 63,
+          "slot_end": 102,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "First of all, they may have come to this planet of ours thousands or millions of years ago, and found our then prevailing primitive state completely uninteresting to their own advanced knowledge.",
+      "translation": "首先，他们可能在数千年前或数百万年前就来到我们这个星球，发现我们当时普遍存在的原始状态在他们先进的认知看来毫无吸引力。",
+      "start_ms": 130576,
+      "end_ms": 145420,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "First of all,",
+          "translation": null,
+          "start_ms": 130576,
+          "end_ms": 132000,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "they may have come to this planet of ours thousands or millions of years ago,",
+          "translation": null,
+          "start_ms": 132304,
+          "end_ms": 137660,
+          "slot_start": 10,
+          "slot_end": 72,
+          "clip": "clips/sentence-09-2.flac"
+        },
+        {
+          "text": "and found our then prevailing primitive state completely uninteresting to their own advanced knowledge.",
+          "translation": null,
+          "start_ms": 138192,
+          "end_ms": 145420,
+          "slot_start": 72,
+          "slot_end": 161,
+          "clip": "clips/sentence-09-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Professor Ronald Bracewell, a leading American radio astronomer, argued in Nature that such a superior civilization, on a visit to our own solar system, may have left an automatic messenger behind to await the possible awakening of an advanced civilization.",
+      "translation": "美国著名射电天文学家罗纳德·布雷斯韦尔教授在《自然》杂志上撰文指出，这样一个高度发达的文明在造访我们的太阳系时，可能留下了一个自动信使，以等待某个先进文明可能的觉醒。",
+      "start_ms": 146180,
+      "end_ms": 167460,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Professor Ronald Bracewell, a leading American radio astronomer,",
+          "translation": null,
+          "start_ms": 146180,
+          "end_ms": 151480,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "argued in Nature that such a superior civilization,",
+          "translation": null,
+          "start_ms": 151720,
+          "end_ms": 156642,
+          "slot_start": 55,
+          "slot_end": 98,
+          "clip": "clips/sentence-10-2.flac"
+        },
+        {
+          "text": "on a visit to our own solar system,",
+          "translation": null,
+          "start_ms": 156642,
+          "end_ms": 159680,
+          "slot_start": 98,
+          "slot_end": 125,
+          "clip": "clips/sentence-10-3.flac"
+        },
+        {
+          "text": "may have left an automatic messenger behind to await the possible awakening of an advanced civilization.",
+          "translation": null,
+          "start_ms": 159792,
+          "end_ms": 167460,
+          "slot_start": 125,
+          "slot_end": 213,
+          "clip": "clips/sentence-10-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Such a messenger, receiving our radio and television signals, might well re-transmit them back to its home-planet, although what impression any other civilization would thus get from us is best left unsaid.",
+      "translation": "这样的信使接收到我们的无线电和电视信号后，很可能会把它们转发回自己的母星；不过，其他文明由此会对我们产生什么印象，最好还是不说为妙。",
+      "start_ms": 168208,
+      "end_ms": 184860,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Such a messenger, receiving our radio and television signals,",
+          "translation": null,
+          "start_ms": 168208,
+          "end_ms": 172980,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "might well re-transmit them back to its home-planet,",
+          "translation": null,
+          "start_ms": 173300,
+          "end_ms": 177594,
+          "slot_start": 51,
+          "slot_end": 93,
+          "clip": "clips/sentence-11-2.flac"
+        },
+        {
+          "text": "although what impression any other civilization would thus get from us is best left unsaid.",
+          "translation": null,
+          "start_ms": 177594,
+          "end_ms": 184860,
+          "slot_start": 93,
+          "slot_end": 169,
+          "clip": "clips/sentence-11-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "But here we come up against the most difficult of all obstacles to contact with people on other planets -- the astronomical distances which separate us.",
+      "translation": "但在这里，我们遇到了同其他星球上的人接触时所有障碍中最难克服的一个——将我们分隔开的天文距离。",
+      "start_ms": 186160,
+      "end_ms": 197980,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "But here we come up against the most difficult of all obstacles to contact with people on other planets --",
+          "translation": null,
+          "start_ms": 186160,
+          "end_ms": 193320,
+          "slot_start": 0,
+          "slot_end": 85,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "the astronomical distances which separate us.",
+          "translation": null,
+          "start_ms": 193712,
+          "end_ms": 197980,
+          "slot_start": 85,
+          "slot_end": 124,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "As a reasonable guess, they might, on an average, be 100 light years away.",
+      "translation": "作一个合理的猜测，他们平均可能在100光年之外。",
+      "start_ms": 198160,
+      "end_ms": 205680,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "As a reasonable guess, they might, on an average, be 100 light years away.",
+          "translation": null,
+          "start_ms": 198160,
+          "end_ms": 205680,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "(A light year is the distance which light travels at 186,000 miles per second in one year, namely 6 million million miles.)",
+      "translation": "（一光年是指光以每秒186,000英里的速度在一年内所走过的距离，即6万亿英里。）",
+      "start_ms": 206064,
+      "end_ms": 217940,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "A light year is the distance which light travels at 186,000 miles per second in one year,",
+          "translation": null,
+          "start_ms": 206064,
+          "end_ms": 213920,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "namely 6 million million miles.)",
+          "translation": null,
+          "start_ms": 213980,
+          "end_ms": 217940,
+          "slot_start": 71,
+          "slot_end": 97,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Radio waves also travel at the speed of light, and assuming such an automatic messenger picked up our first broadcasts of the 1920's, the message to its home planet is barely halfway there.",
+      "translation": "无线电波也以光速传播；假设这样一个自动信使接收到了我们20世纪20年代最早的广播，那么发往它母星的信息才刚走了一半路程。",
+      "start_ms": 218128,
+      "end_ms": 232700,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Radio waves also travel at the speed of light,",
+          "translation": null,
+          "start_ms": 218128,
+          "end_ms": 221600,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "and assuming such an automatic messenger picked up our first broadcasts of the 1920's,",
+          "translation": null,
+          "start_ms": 221744,
+          "end_ms": 228464,
+          "slot_start": 37,
+          "slot_end": 108,
+          "clip": "clips/sentence-15-2.flac"
+        },
+        {
+          "text": "the message to its home planet is barely halfway there.",
+          "translation": null,
+          "start_ms": 228464,
+          "end_ms": 232700,
+          "slot_start": 108,
+          "slot_end": 153,
+          "clip": "clips/sentence-15-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Similarly, our own present primitive chemical rockets, though good enough to orbit men, have no chance of transporting us to the nearest other star, four light years away, let alone distances of tens or hundreds of light years.",
+      "translation": "同样，我们自己目前那些原始的化学火箭虽然足以把人送入轨道，却根本不可能把我们送到最近的另一颗恒星——它离我们只有四光年——更不用说数十或数百光年的距离了。",
+      "start_ms": 233168,
+      "end_ms": 252820,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Similarly, our own present primitive chemical rockets, though good enough to orbit men,",
+          "translation": null,
+          "start_ms": 233168,
+          "end_ms": 241050,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "have no chance of transporting us to the nearest other star, four light years away,",
+          "translation": null,
+          "start_ms": 241050,
+          "end_ms": 247830,
+          "slot_start": 72,
+          "slot_end": 139,
+          "clip": "clips/sentence-16-2.flac"
+        },
+        {
+          "text": "let alone distances of tens or hundreds of light years.",
+          "translation": null,
+          "start_ms": 247830,
+          "end_ms": 252820,
+          "slot_start": 139,
+          "slot_end": 184,
+          "clip": "clips/sentence-16-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Fortunately, there is a 'uniquely rational way' for us to communicate with other intelligent beings, as Walter Sullivan has put it in his excellent book, We Are not Alone.",
+      "translation": "幸运的是，正如沃尔特·沙利文在他那本出色的著作《我们并不孤单》中所说，我们有一种“唯一合理的方式”来与其他智慧生物交流。",
+      "start_ms": 253520,
+      "end_ms": 268180,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Fortunately, there is a 'uniquely rational way' for us to communicate with other intelligent beings,",
+          "translation": null,
+          "start_ms": 253520,
+          "end_ms": 262120,
+          "slot_start": 0,
+          "slot_end": 82,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "as Walter Sullivan has put it in his excellent book, We Are not Alone.",
+          "translation": null,
+          "start_ms": 262120,
+          "end_ms": 268180,
+          "slot_start": 82,
+          "slot_end": 137,
+          "clip": "clips/sentence-17-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "This depends on the precise radio frequency of the 21-cm wavelength, or 1420 megacycles per second.",
+      "translation": "这取决于21厘米波长的精确无线电频率——即每秒1420兆赫。",
+      "start_ms": 268272,
+      "end_ms": 281072,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "This depends on the precise radio frequency of the 21-cm wavelength,",
+          "translation": null,
+          "start_ms": 268272,
+          "end_ms": 275200,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "or 1420 megacycles per second.",
+          "translation": null,
+          "start_ms": 275440,
+          "end_ms": 281072,
+          "slot_start": 56,
+          "slot_end": 81,
+          "clip": "clips/sentence-18-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "It is the natural frequency of emission of the hydrogen atoms in space and was discovered by us in 1951; it must be known to any kind of radio astronomer in the universe.",
+      "translation": "这是太空中氢原子的自然发射频率，由我们于1951年发现；宇宙中任何一位射电天文学家都必定知道这一频率。",
+      "start_ms": 281104,
+      "end_ms": 294540,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "It is the natural frequency of emission of the hydrogen atoms in space and was discovered by us in 1951;",
+          "translation": null,
+          "start_ms": 281104,
+          "end_ms": 289780,
+          "slot_start": 0,
+          "slot_end": 84,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "it must be known to any kind of radio astronomer in the universe.",
+          "translation": null,
+          "start_ms": 290000,
+          "end_ms": 294540,
+          "slot_start": 84,
+          "slot_end": 136,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "Once the existence of this wave-length had been discovered, it was not long before its use as the uniquely recognizable broadcasting frequency for interstellar communication was suggested.",
+      "translation": "这种波长的存在一经发现，没过多久就有人提议把它用作星际通信中唯一可识别的广播频率。",
+      "start_ms": 295600,
+      "end_ms": 308920,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "Once the existence of this wave-length had been discovered,",
+          "translation": null,
+          "start_ms": 295600,
+          "end_ms": 299548,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-20-1.flac"
+        },
+        {
+          "text": "it was not long before its use as the uniquely recognizable broadcasting frequency for interstellar communication was suggested.",
+          "translation": null,
+          "start_ms": 299548,
+          "end_ms": 308920,
+          "slot_start": 49,
+          "slot_end": 159,
+          "clip": "clips/sentence-20-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "Without something of this kind, searching for intelligences on other planets would be like trying to meet a friend in London without a pre-arranged rendezvous and absurdly wandering the streets in the hope of a chance encounter.",
+      "translation": "如果没有类似的东西，在其他行星上寻找智慧生命，就如同在伦敦想见一位朋友却没有事先约好，只能荒唐地在街头游荡，寄希望于偶然相遇一样。",
+      "start_ms": 309008,
+      "end_ms": 324360,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "Without something of this kind,",
+          "translation": null,
+          "start_ms": 309008,
+          "end_ms": 311370,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-21-1.flac"
+        },
+        {
+          "text": "searching for intelligences on other planets would be like trying to meet a friend in London without a pre-arranged rendezvous and absurdly wandering the streets in the hope of a chance encounter.",
+          "translation": null,
+          "start_ms": 311370,
+          "end_ms": 324360,
+          "slot_start": 26,
+          "slot_end": 189,
+          "clip": "clips/sentence-21-2.flac"
+        }
+      ]
+    }
+  ]
+}

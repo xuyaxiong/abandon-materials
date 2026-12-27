@@ -1,0 +1,505 @@
+{
+  "slug": "nce4-48",
+  "book": "nce4",
+  "lesson": 48,
+  "title": "Planning a Share Portfolio",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 157024,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "There is no shortage of tipsters around offering 'get-rich-quick' opportunities.",
+      "translation": "到处都有提供“快速致富”机会的荐股者（或消息人士）。",
+      "start_ms": 18864,
+      "end_ms": 23960,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "There is no shortage of tipsters around offering 'get-rich-quick' opportunities.",
+          "translation": null,
+          "start_ms": 18864,
+          "end_ms": 23960,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "But if you are a serious private investor, leave the Las Vegas mentality to those with money to fritter.",
+      "translation": "但如果你是一位认真的私人投资者，就把那种“拉斯维加斯式”的心态留给那些有钱挥霍的人吧。",
+      "start_ms": 24560,
+      "end_ms": 32206,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "But if you are a serious private investor,",
+          "translation": null,
+          "start_ms": 24560,
+          "end_ms": 27680,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "leave the Las Vegas mentality to those with money to fritter.",
+          "translation": null,
+          "start_ms": 27680,
+          "end_ms": 32206,
+          "slot_start": 34,
+          "slot_end": 84,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The serious investor needs a proper 'portfolio' --a well-planned selection of investments, with a definite structure and a clear aim.",
+      "translation": "认真的投资者需要一个合适的“投资组合”——即经过精心规划的一组投资，具有明确的结构和清晰的目标。",
+      "start_ms": 32206,
+      "end_ms": 41606,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The serious investor needs a proper 'portfolio' --a well-planned selection of investments,",
+          "translation": null,
+          "start_ms": 32206,
+          "end_ms": 38354,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "with a definite structure and a clear aim.",
+          "translation": null,
+          "start_ms": 38354,
+          "end_ms": 41606,
+          "slot_start": 73,
+          "slot_end": 107,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "But exactly how does a newcomer to the stock market go about achieving that?",
+      "translation": "但一个初入股市的新手究竟该如何做到这一点呢？",
+      "start_ms": 41606,
+      "end_ms": 47632,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "But exactly how does a newcomer to the stock market go about achieving that?",
+          "translation": null,
+          "start_ms": 41606,
+          "end_ms": 47632,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Well, if you go to five reputable stock brokers and ask them what you should do with your money, you're likely to get five different answers, -- even if you give all the relevant information about your age, family, finances and what you want from your investments.",
+      "translation": "那么，如果你去找五家信誉良好的股票经纪公司，问他们该拿你的钱怎么办，你很可能会得到五个不同的答案——即使你提供了所有相关信息，包括你的年龄、家庭、财务状况以及你对投资的期望。",
+      "start_ms": 47824,
+      "end_ms": 64960,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Well,",
+          "translation": null,
+          "start_ms": 47824,
+          "end_ms": 48572,
+          "slot_start": 0,
+          "slot_end": 4,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "if you go to five reputable stock brokers and ask them what you should do with your money,",
+          "translation": null,
+          "start_ms": 48572,
+          "end_ms": 54172,
+          "slot_start": 4,
+          "slot_end": 76,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "you're likely to get five different answers, --",
+          "translation": null,
+          "start_ms": 54172,
+          "end_ms": 57010,
+          "slot_start": 76,
+          "slot_end": 112,
+          "clip": "clips/sentence-05-3.flac"
+        },
+        {
+          "text": "even if you give all the relevant information about your age, family,",
+          "translation": null,
+          "start_ms": 57010,
+          "end_ms": 61730,
+          "slot_start": 112,
+          "slot_end": 168,
+          "clip": "clips/sentence-05-4.flac"
+        },
+        {
+          "text": "finances and what you want from your investments.",
+          "translation": null,
+          "start_ms": 61730,
+          "end_ms": 64960,
+          "slot_start": 168,
+          "slot_end": 209,
+          "clip": "clips/sentence-05-5.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Moral? There is no one 'right' way to structure a portfolio.",
+      "translation": "寓意是什么？并没有一种构建投资组合的“正确”方式。",
+      "start_ms": 65104,
+      "end_ms": 69820,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Moral? There is no one 'right' way to structure a portfolio.",
+          "translation": null,
+          "start_ms": 65104,
+          "end_ms": 69820,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "However, there are undoubtedly some wrong ways, and you can be sure that none of our five advisers would have suggested sinking all (or perhaps any) of your money into Periwigs.",
+      "translation": "然而，无疑也存在一些错误的做法；而且你可以确信，我们这五位顾问中没有人会建议你把全部（或许哪怕是一部分）资金都投进佩里威格斯公司。",
+      "start_ms": 70128,
+      "end_ms": 82780,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "However, there are undoubtedly some wrong ways,",
+          "translation": null,
+          "start_ms": 70128,
+          "end_ms": 73800,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "and you can be sure that none of our five advisers would have suggested sinking all (or perhaps any) of your money into Periwigs.",
+          "translation": null,
+          "start_ms": 73800,
+          "end_ms": 82780,
+          "slot_start": 39,
+          "slot_end": 142,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "So what should you do?",
+      "translation": "那么你应该怎么做呢？",
+      "start_ms": 83024,
+      "end_ms": 84954,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "So what should you do?",
+          "translation": null,
+          "start_ms": 83024,
+          "end_ms": 84954,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "We'll assume that you have sorted out the basics--like mortgages, pensions, insurance and access to sufficient cash reserves.",
+      "translation": "我们假设你已经处理好了基本事项——比如抵押贷款、养老金、保险以及确保有足够的现金储备。",
+      "start_ms": 84954,
+      "end_ms": 93560,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "We'll assume that you have sorted out the basics--like mortgages, pensions,",
+          "translation": null,
+          "start_ms": 84954,
+          "end_ms": 89560,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "insurance and access to sufficient cash reserves.",
+          "translation": null,
+          "start_ms": 89720,
+          "end_ms": 93560,
+          "slot_start": 60,
+          "slot_end": 102,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "You should then establish your own individual aims.",
+      "translation": "然后，你应该确立自己的个人目标。",
+      "start_ms": 93648,
+      "end_ms": 97120,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "You should then establish your own individual aims.",
+          "translation": null,
+          "start_ms": 93648,
+          "end_ms": 97120,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "These are partly a matter of personal circumstances, partly a matter of psychology.",
+      "translation": "这些目标一部分取决于个人情况，一部分取决于心理因素。",
+      "start_ms": 97232,
+      "end_ms": 103020,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "These are partly a matter of personal circumstances, partly a matter of psychology.",
+          "translation": null,
+          "start_ms": 97232,
+          "end_ms": 103020,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "For instance, if you are older you have less time to recover from any major losses, and you may well wish to boost your pension income.",
+      "translation": "例如，如果你年纪较大，那么从重大损失中恢复过来的时间就较少，而且你很可能希望增加自己的养老金收入。",
+      "start_ms": 103344,
+      "end_ms": 112766,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "For instance,",
+          "translation": null,
+          "start_ms": 103344,
+          "end_ms": 104584,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "if you are older you have less time to recover from any major losses,",
+          "translation": null,
+          "start_ms": 104584,
+          "end_ms": 109440,
+          "slot_start": 11,
+          "slot_end": 66,
+          "clip": "clips/sentence-12-2.flac"
+        },
+        {
+          "text": "and you may well wish to boost your pension income.",
+          "translation": null,
+          "start_ms": 109440,
+          "end_ms": 112766,
+          "slot_start": 66,
+          "slot_end": 107,
+          "clip": "clips/sentence-12-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "So preserving your capital and generating extra income are your main priorities.",
+      "translation": "因此，保全资本并创造额外收入是你的首要事项。",
+      "start_ms": 112766,
+      "end_ms": 118940,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "So preserving your capital and generating extra income are your main priorities.",
+          "translation": null,
+          "start_ms": 112766,
+          "end_ms": 118940,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "In this case, you'd probably construct a portfolio with some shares (but not high risk ones), along with gilts, cash deposits, and perhaps convertibles or the income shares of split capital investment trusts.",
+      "translation": "在这种情况下，你可能会构建一个投资组合，包含一些股票（但不是高风险股票）、英国国债、现金存款，或许还有可转换债券，或分割资本投资信托的收益份额。",
+      "start_ms": 119024,
+      "end_ms": 134260,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "In this case,",
+          "translation": null,
+          "start_ms": 119024,
+          "end_ms": 120282,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "you'd probably construct a portfolio with some shares (but not high risk ones),",
+          "translation": null,
+          "start_ms": 120282,
+          "end_ms": 125728,
+          "slot_start": 10,
+          "slot_end": 73,
+          "clip": "clips/sentence-14-2.flac"
+        },
+        {
+          "text": "along with gilts, cash deposits,",
+          "translation": null,
+          "start_ms": 125728,
+          "end_ms": 128670,
+          "slot_start": 73,
+          "slot_end": 99,
+          "clip": "clips/sentence-14-3.flac"
+        },
+        {
+          "text": "and perhaps convertibles or the income shares of split capital investment trusts.",
+          "translation": null,
+          "start_ms": 128670,
+          "end_ms": 134260,
+          "slot_start": 99,
+          "slot_end": 168,
+          "clip": "clips/sentence-14-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "If you are younger, and in a solid financial position, you may decide to take an aggressive approach--but only if you're blessed with a sanguine disposition and won't suffer sleepless nights over share prices.",
+      "translation": "如果你比较年轻，且财务状况稳健，你或许会决定采取一种激进的方式——但前提是你天性乐观，不会因为股价波动而夜不能寐。",
+      "start_ms": 134800,
+      "end_ms": 149354,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "If you are younger, and in a solid financial position,",
+          "translation": null,
+          "start_ms": 134800,
+          "end_ms": 139260,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "you may decide to take an aggressive approach--but only if you're blessed with a sanguine disposition and won't suffer sleepless nights over share prices.",
+          "translation": null,
+          "start_ms": 139260,
+          "end_ms": 149354,
+          "slot_start": 43,
+          "slot_end": 169,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "If you recognize yourself in this description, you might include a couple of heady growth stocks in your portfolio, alongside your more pedestrian investments.",
+      "translation": "如果你觉得这段描述说的就是你，你可以在投资组合中，在较为普通的投资之外，加入几只势头强劲的高增长股票。",
+      "start_ms": 149354,
+      "end_ms": 160400,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "If you recognize yourself in this description,",
+          "translation": null,
+          "start_ms": 149354,
+          "end_ms": 152260,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "you might include a couple of heady growth stocks in your portfolio,",
+          "translation": null,
+          "start_ms": 152432,
+          "end_ms": 157160,
+          "slot_start": 39,
+          "slot_end": 95,
+          "clip": "clips/sentence-16-2.flac"
+        },
+        {
+          "text": "alongside your more pedestrian investments.",
+          "translation": null,
+          "start_ms": 157360,
+          "end_ms": 160400,
+          "slot_start": 95,
+          "slot_end": 133,
+          "clip": "clips/sentence-16-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Once you have decided on your investment aims you can then decide where to put your money.",
+      "translation": "一旦你确定了自己的投资目标，就可以决定把钱投向何处了。",
+      "start_ms": 160624,
+      "end_ms": 167080,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Once you have decided on your investment aims you can then decide where to put your money.",
+          "translation": null,
+          "start_ms": 160624,
+          "end_ms": 167080,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "The golden rule here is spread your risk--if you put all of your money into Periwigs International, you're setting yourself up as a hostage to fortune.",
+      "translation": "这里的黄金法则是分散风险——如果你把所有的钱都投到佩里威格斯国际公司，你就是在让自己听凭命运摆布。",
+      "start_ms": 167312,
+      "end_ms": 178980,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "The golden rule here is spread your risk--if you put all of your money into Periwigs International,",
+          "translation": null,
+          "start_ms": 167312,
+          "end_ms": 174980,
+          "slot_start": 0,
+          "slot_end": 80,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "you're setting yourself up as a hostage to fortune.",
+          "translation": null,
+          "start_ms": 175088,
+          "end_ms": 178980,
+          "slot_start": 80,
+          "slot_end": 121,
+          "clip": "clips/sentence-18-2.flac"
+        }
+      ]
+    }
+  ]
+}

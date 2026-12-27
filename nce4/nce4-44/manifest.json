@@ -1,0 +1,674 @@
+{
+  "slug": "nce4-44",
+  "book": "nce4",
+  "lesson": 44,
+  "title": "Patterns of Culture",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 272720,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Custom has not commonly been regarded as a subject of any great moment.",
+      "translation": "习俗通常并不被视为一个具有多大重要性的主题。",
+      "start_ms": 15480,
+      "end_ms": 20496,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Custom has not commonly been regarded as a subject of any great moment.",
+          "translation": null,
+          "start_ms": 15480,
+          "end_ms": 20496,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "The inner workings of our own brains we feel to be uniquely worthy of investigation, but custom, we have a way of thinking, is behaviour at its most commonplace.",
+      "translation": "我们觉得自身大脑的内部运作机制特别值得研究，但我们惯常认为，习俗不过是最平常不过的行为。",
+      "start_ms": 20496,
+      "end_ms": 32680,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "The inner workings of our own brains we feel to be uniquely worthy of investigation,",
+          "translation": null,
+          "start_ms": 20496,
+          "end_ms": 26420,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "but custom, we have a way of thinking, is behaviour at its most commonplace.",
+          "translation": null,
+          "start_ms": 26512,
+          "end_ms": 32680,
+          "slot_start": 69,
+          "slot_end": 129,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "As a matter of fact, it is the other way around.",
+      "translation": "事实上，情况恰恰相反。",
+      "start_ms": 33008,
+      "end_ms": 36600,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "As a matter of fact, it is the other way around.",
+          "translation": null,
+          "start_ms": 33008,
+          "end_ms": 36600,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Traditional custom, taken the world over, is a mass of detailed behaviour more astonishing than what any one person can ever evolve in individual actions, no matter how aberrant.",
+      "translation": "纵观全世界，传统习俗是大量细致的行为，其令人惊叹的程度超过任何个人在个体行为中所能形成的表现，无论这些行为多么反常。",
+      "start_ms": 36600,
+      "end_ms": 50376,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Traditional custom, taken the world over,",
+          "translation": null,
+          "start_ms": 36600,
+          "end_ms": 39800,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "is a mass of detailed behaviour more astonishing than what any one person can ever evolve in individual actions,",
+          "translation": null,
+          "start_ms": 39800,
+          "end_ms": 48308,
+          "slot_start": 34,
+          "slot_end": 127,
+          "clip": "clips/sentence-04-2.flac"
+        },
+        {
+          "text": "no matter how aberrant.",
+          "translation": null,
+          "start_ms": 48308,
+          "end_ms": 50376,
+          "slot_start": 127,
+          "slot_end": 146,
+          "clip": "clips/sentence-04-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Yet that is a rather trivial aspect of the matter.",
+      "translation": "然而，那只是这件事中相当微不足道的一个方面。",
+      "start_ms": 50376,
+      "end_ms": 54160,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Yet that is a rather trivial aspect of the matter.",
+          "translation": null,
+          "start_ms": 50376,
+          "end_ms": 54160,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The fact of first-rate importance is the predominant role that custom plays in experience and in belief, and the very great varieties it may manifest.",
+      "translation": "最重要的一个事实是，习俗在经验和信仰中所起的支配性作用，以及它可能呈现出的极其多样的形态。",
+      "start_ms": 54384,
+      "end_ms": 65720,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The fact of first-rate importance is the predominant role that custom plays in experience and in belief,",
+          "translation": null,
+          "start_ms": 54384,
+          "end_ms": 62174,
+          "slot_start": 0,
+          "slot_end": 86,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "and the very great varieties it may manifest.",
+          "translation": null,
+          "start_ms": 62174,
+          "end_ms": 65720,
+          "slot_start": 86,
+          "slot_end": 123,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "No man ever looks at the world with pristine eyes.",
+      "translation": "没有人能以纯粹、未受沾染的眼光看待世界。",
+      "start_ms": 66960,
+      "end_ms": 71060,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "No man ever looks at the world with pristine eyes.",
+          "translation": null,
+          "start_ms": 66960,
+          "end_ms": 71060,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "He sees it edited by a definite set of customs and institutions and ways of thinking.",
+      "translation": "他所看到的世界，总是被一套特定的习俗、制度和思维方式所塑造。",
+      "start_ms": 71120,
+      "end_ms": 77400,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "He sees it edited by a definite set of customs and institutions and ways of thinking.",
+          "translation": null,
+          "start_ms": 71120,
+          "end_ms": 77400,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Even in his philosophical probings he cannot go behind these stereotypes; his very concepts of the true and the false will still have reference to his particular traditional customs.",
+      "translation": "即使在进行哲学探索时，他也无法超越这些固定的观念；他关于真与假的概念，仍然要参照他所属的特定传统习俗。",
+      "start_ms": 77744,
+      "end_ms": 90840,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Even in his philosophical probings he cannot go behind these stereotypes;",
+          "translation": null,
+          "start_ms": 77744,
+          "end_ms": 83350,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "his very concepts of the true and the false will still have reference to his particular traditional customs.",
+          "translation": null,
+          "start_ms": 83350,
+          "end_ms": 90840,
+          "slot_start": 62,
+          "slot_end": 152,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "John Dewey has said in all seriousness that the part played by custom in shaping the behaviour of the individual, as against any way in which he can affect traditional custom, is as the proportion of the total vocabulary of his mother tongue against those words of his own baby talk that are taken up into the vernacular of his family.",
+      "translation": "约翰·杜威曾严肃地说，习俗在塑造个人行为方面所起的作用，与个人能够影响传统习俗的任何方式相比，就如同他母语的全部词汇量与他儿时咿呀学语中被家庭日常用语吸收的那些词语之间的比例。",
+      "start_ms": 91240,
+      "end_ms": 114840,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "John Dewey has said in all seriousness that the part played by custom in shaping the behaviour of the individual,",
+          "translation": null,
+          "start_ms": 91240,
+          "end_ms": 99080,
+          "slot_start": 0,
+          "slot_end": 93,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "as against any way in which he can affect traditional custom,",
+          "translation": null,
+          "start_ms": 99080,
+          "end_ms": 103300,
+          "slot_start": 93,
+          "slot_end": 143,
+          "clip": "clips/sentence-10-2.flac"
+        },
+        {
+          "text": "is as the proportion of the total vocabulary of his mother tongue against those words of his own baby talk that are taken up into the vernacular of his family.",
+          "translation": null,
+          "start_ms": 103300,
+          "end_ms": 114840,
+          "slot_start": 143,
+          "slot_end": 272,
+          "clip": "clips/sentence-10-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "When one seriously studies the social orders that have had the opportunity to develop autonomously, the figure becomes no more than an exact and matter-of-fact observation.",
+      "translation": "当人们认真研究那些有机会自主发展的社会秩序时，这一说法就不过是一个精确而实事求是的观察罢了。",
+      "start_ms": 115856,
+      "end_ms": 128300,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "When one seriously studies the social orders that have had the opportunity to develop autonomously,",
+          "translation": null,
+          "start_ms": 115856,
+          "end_ms": 123260,
+          "slot_start": 0,
+          "slot_end": 84,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "the figure becomes no more than an exact and matter-of-fact observation.",
+          "translation": null,
+          "start_ms": 123280,
+          "end_ms": 128300,
+          "slot_start": 84,
+          "slot_end": 143,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "The life history of the individual is first and foremost an accommodation to the patterns and standards traditionally handed down in his community.",
+      "translation": "个人的生命历程，首要的就是对他所在社区中传统上流传下来的模式和标准的一种适应。",
+      "start_ms": 128816,
+      "end_ms": 139480,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "The life history of the individual is first and foremost an accommodation to the patterns and standards traditionally handed down in his community.",
+          "translation": null,
+          "start_ms": 128816,
+          "end_ms": 139480,
+          "slot_start": 0,
+          "slot_end": 124,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "From the moment of his birth, the customs into which he is born shape his experience and behaviour.",
+      "translation": "从他出生的那一刻起，他生于其中的习俗就塑造着他的经验和行为。",
+      "start_ms": 139920,
+      "end_ms": 147100,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "From the moment of his birth,",
+          "translation": null,
+          "start_ms": 139920,
+          "end_ms": 141980,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "the customs into which he is born shape his experience and behaviour.",
+          "translation": null,
+          "start_ms": 141980,
+          "end_ms": 147100,
+          "slot_start": 23,
+          "slot_end": 80,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "By the time he can talk, he is the little creature of his culture, and by the time he is grown and able to take part in its activities, its habits are his habits, its beliefs his beliefs, its impossibilities his impossibilities.",
+      "translation": "等到他会说话的时候，他已经是他所属文化的小小产物；等到他长大并能够参与该文化的活动时，它的习惯就是他的习惯，它的信仰就是他的信仰，它认为不可能的事也就是他认为不可能的事。",
+      "start_ms": 147184,
+      "end_ms": 164960,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "By the time he can talk, he is the little creature of his culture,",
+          "translation": null,
+          "start_ms": 147184,
+          "end_ms": 152158,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "and by the time he is grown and able to take part in its activities,",
+          "translation": null,
+          "start_ms": 152158,
+          "end_ms": 157090,
+          "slot_start": 51,
+          "slot_end": 104,
+          "clip": "clips/sentence-14-2.flac"
+        },
+        {
+          "text": "its habits are his habits, its beliefs his beliefs, its impossibilities his impossibilities.",
+          "translation": null,
+          "start_ms": 157090,
+          "end_ms": 164960,
+          "slot_start": 104,
+          "slot_end": 181,
+          "clip": "clips/sentence-14-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Every child that is born into his group will share them with him, and no child born into one on the opposite side of the globe can ever achieve the thousandth part.",
+      "translation": "每个出生在他所在群体中的孩子都会与他共享这些东西，而出生在地球另一端某个群体中的孩子，永远也无法达到其中的千分之一。",
+      "start_ms": 165280,
+      "end_ms": 177300,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Every child that is born into his group will share them with him,",
+          "translation": null,
+          "start_ms": 165280,
+          "end_ms": 170160,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "and no child born into one on the opposite side of the globe can ever achieve the thousandth part.",
+          "translation": null,
+          "start_ms": 170192,
+          "end_ms": 177300,
+          "slot_start": 52,
+          "slot_end": 131,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "There is no social problem it is more incumbent upon us to understand than this of the role of custom.",
+      "translation": "没有哪个社会问题比习俗的作用这个问题更值得我们去理解。",
+      "start_ms": 177328,
+      "end_ms": 185220,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "There is no social problem it is more incumbent upon us to understand than this of the role of custom.",
+          "translation": null,
+          "start_ms": 177328,
+          "end_ms": 185220,
+          "slot_start": 0,
+          "slot_end": 82,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Until we are intelligent as to its laws and varieties, the main complicating facts of human life must remain unintelligible.",
+      "translation": "在我们对习俗的规律和多样性有所了解之前，人类生活中那些主要的复杂事实必定仍然无法被理解。",
+      "start_ms": 185440,
+      "end_ms": 195400,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Until we are intelligent as to its laws and varieties,",
+          "translation": null,
+          "start_ms": 185440,
+          "end_ms": 189550,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "the main complicating facts of human life must remain unintelligible.",
+          "translation": null,
+          "start_ms": 189550,
+          "end_ms": 195400,
+          "slot_start": 44,
+          "slot_end": 103,
+          "clip": "clips/sentence-17-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "The study of custom can be profitable only after certain preliminary propositions have been accepted, and some of these propositions have been violently opposed.",
+      "translation": "只有当某些初步命题被接受之后，对习俗的研究才可能有所收获，而其中一些命题曾遭到强烈的反对。",
+      "start_ms": 195696,
+      "end_ms": 207560,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "The study of custom can be profitable only after certain preliminary propositions have been accepted,",
+          "translation": null,
+          "start_ms": 195696,
+          "end_ms": 203366,
+          "slot_start": 0,
+          "slot_end": 86,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "and some of these propositions have been violently opposed.",
+          "translation": null,
+          "start_ms": 203366,
+          "end_ms": 207560,
+          "slot_start": 86,
+          "slot_end": 136,
+          "clip": "clips/sentence-18-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "In the first place, any scientific study requires that there be no preferential weighting of one or another of the items in the series it selects for its consideration.",
+      "translation": "首先，任何科学研究都要求，对于它选来考察的一系列项目，不得对其中某一项或另一项给予优先权重。",
+      "start_ms": 208160,
+      "end_ms": 219940,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "In the first place,",
+          "translation": null,
+          "start_ms": 208160,
+          "end_ms": 209760,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "any scientific study requires that there be no preferential weighting of one or another of the items in the series it selects for its consideration.",
+          "translation": null,
+          "start_ms": 209760,
+          "end_ms": 219940,
+          "slot_start": 15,
+          "slot_end": 138,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "In all the less controversial fields, like the study of cacti or termites or the nature of nebulae, the necessary method of study is to group the relevant material and to take note of all possible variant forms and conditions.",
+      "translation": "在所有争议较少的领域，比如对仙人掌、白蚁的研究，或者对星云本质的探索，必要的研究方法是把相关材料归为一组，并注意所有可能的变体形式和条件。",
+      "start_ms": 220528,
+      "end_ms": 236620,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "In all the less controversial fields,",
+          "translation": null,
+          "start_ms": 220528,
+          "end_ms": 223258,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-20-1.flac"
+        },
+        {
+          "text": "like the study of cacti or termites or the nature of nebulae,",
+          "translation": null,
+          "start_ms": 223258,
+          "end_ms": 228102,
+          "slot_start": 31,
+          "slot_end": 80,
+          "clip": "clips/sentence-20-2.flac"
+        },
+        {
+          "text": "the necessary method of study is to group the relevant material and to take note of all possible variant forms and conditions.",
+          "translation": null,
+          "start_ms": 228102,
+          "end_ms": 236620,
+          "slot_start": 80,
+          "slot_end": 184,
+          "clip": "clips/sentence-20-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "In this way, we have learned all that we know of the laws of astronomy, or of the habits of the social insects, let us say.",
+      "translation": "通过这种方式，我们掌握了我们所知道的关于天文学规律的一切知识，或者比方说，关于社会性昆虫习性的一切知识。",
+      "start_ms": 236688,
+      "end_ms": 245540,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "In this way, we have learned all that we know of the laws of astronomy,",
+          "translation": null,
+          "start_ms": 236688,
+          "end_ms": 241848,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-21-1.flac"
+        },
+        {
+          "text": "or of the habits of the social insects, let us say.",
+          "translation": null,
+          "start_ms": 241848,
+          "end_ms": 245540,
+          "slot_start": 55,
+          "slot_end": 94,
+          "clip": "clips/sentence-21-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "It is only in the study of man himself that the major social sciences have substituted the study of one local variation, that of Western civilization.",
+      "translation": "恰恰是在对人自身的研究中，各主要社会科学却以对一种局部变体即西方文明的研究取而代之。",
+      "start_ms": 245648,
+      "end_ms": 257060,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "It is only in the study of man himself that the major social sciences have substituted the study of one local variation,",
+          "translation": null,
+          "start_ms": 245648,
+          "end_ms": 254726,
+          "slot_start": 0,
+          "slot_end": 98,
+          "clip": "clips/sentence-22-1.flac"
+        },
+        {
+          "text": "that of Western civilization.",
+          "translation": null,
+          "start_ms": 254726,
+          "end_ms": 257060,
+          "slot_start": 98,
+          "slot_end": 123,
+          "clip": "clips/sentence-22-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "Anthropology was by definition impossible, as long as these distinctions between ourselves and the primitive, ourselves and the barbarian, ourselves and the pagan, held sway over people's minds.",
+      "translation": "只要我们自己与原始人、我们自己与野蛮人、我们自己与异教徒之间的这些区分还支配着人们的思想，人类学从定义上就是不可能的。",
+      "start_ms": 257872,
+      "end_ms": 272100,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "Anthropology was by definition impossible, as long as these distinctions between ourselves and the primitive,",
+          "translation": null,
+          "start_ms": 257872,
+          "end_ms": 265720,
+          "slot_start": 0,
+          "slot_end": 93,
+          "clip": "clips/sentence-23-1.flac"
+        },
+        {
+          "text": "ourselves and the barbarian, ourselves and the pagan, held sway over people's minds.",
+          "translation": null,
+          "start_ms": 265720,
+          "end_ms": 272100,
+          "slot_start": 93,
+          "slot_end": 161,
+          "clip": "clips/sentence-23-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "It was necessary first to arrive at that degree of sophistication where we no longer set our own belief against our neighbour's superstition.",
+      "translation": "首先必须达到这样一种成熟程度：我们不再把自己的信仰与邻居的迷信对立起来。",
+      "start_ms": 272304,
+      "end_ms": 282060,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "It was necessary first to arrive at that degree of sophistication where we no longer set our own belief against our neighbour's superstition.",
+          "translation": null,
+          "start_ms": 272304,
+          "end_ms": 282060,
+          "slot_start": 0,
+          "slot_end": 117,
+          "clip": "clips/sentence-24.flac"
+        }
+      ]
+    },
+    {
+      "idx": 24,
+      "text": "It was necessary to recognize that these institutions which are based on the same premises, let us say the supernatural, must be considered together, our own among the rest.",
+      "translation": "还必须认识到，那些基于相同前提——比如说超自然——的制度必须放在一起考虑，我们自己的制度也在其中。",
+      "start_ms": 282064,
+      "end_ms": 296100,
+      "clip": "clips/sentence-25.flac",
+      "segments": [
+        {
+          "text": "It was necessary to recognize that these institutions which are based on the same premises,",
+          "translation": null,
+          "start_ms": 282064,
+          "end_ms": 289210,
+          "slot_start": 0,
+          "slot_end": 76,
+          "clip": "clips/sentence-25-1.flac"
+        },
+        {
+          "text": "let us say the supernatural, must be considered together, our own among the rest.",
+          "translation": null,
+          "start_ms": 289210,
+          "end_ms": 296100,
+          "slot_start": 76,
+          "slot_end": 141,
+          "clip": "clips/sentence-25-2.flac"
+        }
+      ]
+    }
+  ]
+}

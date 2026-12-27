@@ -1,0 +1,288 @@
+{
+  "slug": "nce4-06",
+  "book": "nce4",
+  "lesson": 6,
+  "title": "The Sporting Spirit",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 96796,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "I am always amazed when I hear people saying that sport creates goodwill between the nations, and that if only the common peoples of the world could meet one another at football or cricket, they would have no inclination to meet on the battlefield.",
+      "translation": "每当听到有人说体育能够促进国家之间的友好关系，并认为如果世界各国的普通民众能在足球或板球比赛中相聚，他们就不会有上战场交锋的念头时，我总是感到十分惊讶。",
+      "start_ms": 13744,
+      "end_ms": 29940,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "I am always amazed when I hear people saying that sport creates goodwill between the nations,",
+          "translation": null,
+          "start_ms": 13744,
+          "end_ms": 19980,
+          "slot_start": 0,
+          "slot_end": 77,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "and that if only the common peoples of the world could meet one another at football or cricket,",
+          "translation": null,
+          "start_ms": 19980,
+          "end_ms": 26116,
+          "slot_start": 77,
+          "slot_end": 154,
+          "clip": "clips/sentence-01-2.flac"
+        },
+        {
+          "text": "they would have no inclination to meet on the battlefield.",
+          "translation": null,
+          "start_ms": 26116,
+          "end_ms": 29940,
+          "slot_start": 154,
+          "slot_end": 202,
+          "clip": "clips/sentence-01-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Even if one didn't know from concrete examples (the 1936 Olympic Games, for instance) that international sporting contests lead to orgies of hatred, one could deduce it from general principles.",
+      "translation": "即使不能从具体事例（例如1936年奥运会）中得知国际体育比赛会导致疯狂的仇恨，人们也可以从一般原理中推断出这一点。",
+      "start_ms": 30020,
+      "end_ms": 44720,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Even if one didn't know from concrete examples (the 1936 Olympic Games,",
+          "translation": null,
+          "start_ms": 30020,
+          "end_ms": 35970,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "for instance) that international sporting contests lead to orgies of hatred,",
+          "translation": null,
+          "start_ms": 35970,
+          "end_ms": 41670,
+          "slot_start": 57,
+          "slot_end": 121,
+          "clip": "clips/sentence-02-2.flac"
+        },
+        {
+          "text": "one could deduce it from general principles.",
+          "translation": null,
+          "start_ms": 41670,
+          "end_ms": 44720,
+          "slot_start": 121,
+          "slot_end": 158,
+          "clip": "clips/sentence-02-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Nearly all the sports practised nowadays are competitive.",
+      "translation": "如今，几乎所有的体育运动都具有竞争性。",
+      "start_ms": 45232,
+      "end_ms": 49000,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Nearly all the sports practised nowadays are competitive.",
+          "translation": null,
+          "start_ms": 45232,
+          "end_ms": 49000,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "You play to win, and the game has little meaning unless you do your utmost to win.",
+      "translation": "你参加比赛就是为了赢；除非你竭尽全力去争取胜利，否则比赛就几乎没有意义。",
+      "start_ms": 49072,
+      "end_ms": 55316,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "You play to win,",
+          "translation": null,
+          "start_ms": 49072,
+          "end_ms": 50674,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "and the game has little meaning unless you do your utmost to win.",
+          "translation": null,
+          "start_ms": 50674,
+          "end_ms": 55316,
+          "slot_start": 12,
+          "slot_end": 64,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "On the village green, where you pick up sides and no feeling of local patriotism is involved, it is possible to play simply for the fun and exercise: but as soon as the question of prestige arises, as soon as you feel that you and some larger unit will be disgraced if you lose, the most savage combative instincts are aroused.",
+      "translation": "在乡村的草地上，大家临时组队，不涉及任何地方荣誉感，这时可以单纯为了乐趣和锻炼而比赛；但一旦涉及荣誉和面子，一旦你觉得如果输了，你和某个更大的集体就会蒙羞，最野蛮好斗的本能就会被激发出来。",
+      "start_ms": 55316,
+      "end_ms": 78820,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "On the village green,",
+          "translation": null,
+          "start_ms": 55316,
+          "end_ms": 56640,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "where you pick up sides and no feeling of local patriotism is involved,",
+          "translation": null,
+          "start_ms": 56640,
+          "end_ms": 61616,
+          "slot_start": 17,
+          "slot_end": 75,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "it is possible to play simply for the fun and exercise:",
+          "translation": null,
+          "start_ms": 61616,
+          "end_ms": 65494,
+          "slot_start": 75,
+          "slot_end": 119,
+          "clip": "clips/sentence-05-3.flac"
+        },
+        {
+          "text": "but as soon as the question of prestige arises,",
+          "translation": null,
+          "start_ms": 65494,
+          "end_ms": 69084,
+          "slot_start": 119,
+          "slot_end": 157,
+          "clip": "clips/sentence-05-4.flac"
+        },
+        {
+          "text": "as soon as you feel that you and some larger unit will be disgraced if you lose,",
+          "translation": null,
+          "start_ms": 69084,
+          "end_ms": 74474,
+          "slot_start": 157,
+          "slot_end": 220,
+          "clip": "clips/sentence-05-5.flac"
+        },
+        {
+          "text": "the most savage combative instincts are aroused.",
+          "translation": null,
+          "start_ms": 74474,
+          "end_ms": 78820,
+          "slot_start": 220,
+          "slot_end": 261,
+          "clip": "clips/sentence-05-6.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Anyone who has played even in a school football match knows this.",
+      "translation": "哪怕只是参加过学校足球比赛的人，也明白这一点。",
+      "start_ms": 79060,
+      "end_ms": 83180,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Anyone who has played even in a school football match knows this.",
+          "translation": null,
+          "start_ms": 79060,
+          "end_ms": 83180,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "At the international level, sport is frankly mimic warfare.",
+      "translation": "在国际层面上，体育运动说白了就是模拟战争。",
+      "start_ms": 83344,
+      "end_ms": 88220,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "At the international level, sport is frankly mimic warfare.",
+          "translation": null,
+          "start_ms": 83344,
+          "end_ms": 88220,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "But the significant thing is not the behaviour of the players but the attitude of the spectators: and, behind the spectators, of the nations who work themselves into furies over these absurd contests, and seriously believe -- at any rate for short periods -- that running, jumping and kicking a ball are tests of national virtue.",
+      "translation": "但真正重要的不是运动员的行为，而是观众的态度，以及在观众背后那些国家的态度：它们为这些荒唐的比赛而怒不可遏，还认真地相信——至少短期内如此——跑、跳和踢球是对民族美德的检验。",
+      "start_ms": 88272,
+      "end_ms": 111660,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "But the significant thing is not the behaviour of the players but the attitude of the spectators:",
+          "translation": null,
+          "start_ms": 88272,
+          "end_ms": 94400,
+          "slot_start": 0,
+          "slot_end": 80,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "and, behind the spectators,",
+          "translation": null,
+          "start_ms": 94420,
+          "end_ms": 96340,
+          "slot_start": 80,
+          "slot_end": 102,
+          "clip": "clips/sentence-08-2.flac"
+        },
+        {
+          "text": "of the nations who work themselves into furies over these absurd contests, and seriously believe --",
+          "translation": null,
+          "start_ms": 96340,
+          "end_ms": 103584,
+          "slot_start": 102,
+          "slot_end": 183,
+          "clip": "clips/sentence-08-3.flac"
+        },
+        {
+          "text": "at any rate for short periods -- that running,",
+          "translation": null,
+          "start_ms": 103584,
+          "end_ms": 107050,
+          "slot_start": 183,
+          "slot_end": 218,
+          "clip": "clips/sentence-08-4.flac"
+        },
+        {
+          "text": "jumping and kicking a ball are tests of national virtue.",
+          "translation": null,
+          "start_ms": 107050,
+          "end_ms": 111660,
+          "slot_start": 218,
+          "slot_end": 264,
+          "clip": "clips/sentence-08-5.flac"
+        }
+      ]
+    }
+  ]
+}

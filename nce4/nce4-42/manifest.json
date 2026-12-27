@@ -1,0 +1,875 @@
+{
+  "slug": "nce4-42",
+  "book": "nce4",
+  "lesson": 42,
+  "title": "Recording an Earthquake",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 257200,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "An earthquake comes like a thief in the night, without warning.",
+      "translation": "地震就像夜间的小偷一样，毫无预兆地突然降临。",
+      "start_ms": 18640,
+      "end_ms": 23060,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "An earthquake comes like a thief in the night, without warning.",
+          "translation": null,
+          "start_ms": 18640,
+          "end_ms": 23060,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "It was necessary, therefore, to invent instruments that neither slumbered nor slept.",
+      "translation": "因此，有必要发明既不会打盹也不会睡觉的仪器。",
+      "start_ms": 23344,
+      "end_ms": 29536,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "It was necessary, therefore, to invent instruments that neither slumbered nor slept.",
+          "translation": null,
+          "start_ms": 23344,
+          "end_ms": 29536,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Some devices were quite simple.",
+      "translation": "有些装置相当简单。",
+      "start_ms": 29536,
+      "end_ms": 32050,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Some devices were quite simple.",
+          "translation": null,
+          "start_ms": 29536,
+          "end_ms": 32050,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "One, for instance, consisted of rods of various lengths and thicknesses which would stand up on end like ninepins.",
+      "translation": "例如，其中一种装置由长度和粗细不一的杆子组成，这些杆子能像九柱戏中的柱子一样竖立起来。",
+      "start_ms": 32050,
+      "end_ms": 40660,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "One, for instance,",
+          "translation": null,
+          "start_ms": 32050,
+          "end_ms": 33810,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "consisted of rods of various lengths and thicknesses which would stand up on end like ninepins.",
+          "translation": null,
+          "start_ms": 33810,
+          "end_ms": 40660,
+          "slot_start": 14,
+          "slot_end": 93,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "When a shock came, it shook the rigid table upon which these stood.",
+      "translation": "当震动传来时，它撼动了那些杆子所立着的坚硬桌子。",
+      "start_ms": 40720,
+      "end_ms": 45860,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "When a shock came, it shook the rigid table upon which these stood.",
+          "translation": null,
+          "start_ms": 40720,
+          "end_ms": 45860,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "If it were gentle, only the more unstable rods fell.",
+      "translation": "如果震动比较轻微，只有那些更不稳固的杆子会倒下。",
+      "start_ms": 46032,
+      "end_ms": 50846,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "If it were gentle, only the more unstable rods fell.",
+          "translation": null,
+          "start_ms": 46032,
+          "end_ms": 50846,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "If it were severe, they all fell.",
+      "translation": "如果震动剧烈，它们就会全部倒下。",
+      "start_ms": 50846,
+      "end_ms": 53726,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "If it were severe, they all fell.",
+          "translation": null,
+          "start_ms": 50846,
+          "end_ms": 53726,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Thus the rods, by falling, and by the direction in which they fell, recorded for the slumbering scientist the strength of a shock that was too weak to waken him, and the direction from which it came.",
+      "translation": "因此，这些杆子通过倒下以及倒下的方向，为正在沉睡的科学家记录了那次微弱得不足以把他唤醒的震动强度，以及震动传来的方向。",
+      "start_ms": 53726,
+      "end_ms": 68000,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Thus the rods, by falling, and by the direction in which they fell,",
+          "translation": null,
+          "start_ms": 53726,
+          "end_ms": 58640,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "recorded for the slumbering scientist the strength of a shock that was too weak to waken him,",
+          "translation": null,
+          "start_ms": 58640,
+          "end_ms": 65410,
+          "slot_start": 52,
+          "slot_end": 128,
+          "clip": "clips/sentence-08-2.flac"
+        },
+        {
+          "text": "and the direction from which it came.",
+          "translation": null,
+          "start_ms": 65410,
+          "end_ms": 68000,
+          "slot_start": 128,
+          "slot_end": 158,
+          "clip": "clips/sentence-08-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "But instruments far more delicate than that were needed if any really serious advance was to be made.",
+      "translation": "但是，如果要取得真正重大的进展，就需要比那些装置精密得多的仪器。",
+      "start_ms": 68656,
+      "end_ms": 75260,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "But instruments far more delicate than that were needed if any really serious advance was to be made.",
+          "translation": null,
+          "start_ms": 68656,
+          "end_ms": 75260,
+          "slot_start": 0,
+          "slot_end": 83,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "The ideal to be aimed at was to devise an instrument that could record with a pen on paper, the movements of the ground or of the table as the quake passed by.",
+      "translation": "力求达到的理想，是设计一种能在地震经过时用笔在纸上记录地面或桌子运动的仪器。",
+      "start_ms": 75504,
+      "end_ms": 87940,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "The ideal to be aimed at was to devise an instrument that could record with a pen on paper,",
+          "translation": null,
+          "start_ms": 75504,
+          "end_ms": 82750,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "the movements of the ground or of the table as the quake passed by.",
+          "translation": null,
+          "start_ms": 82750,
+          "end_ms": 87940,
+          "slot_start": 72,
+          "slot_end": 125,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "While I write my pen moves, but the paper keeps still.",
+      "translation": "我写字时，笔在动，但纸保持不动。",
+      "start_ms": 87984,
+      "end_ms": 92280,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "While I write my pen moves, but the paper keeps still.",
+          "translation": null,
+          "start_ms": 87984,
+          "end_ms": 92280,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "With practice, no doubt, I could in time learn to write by holding the pen still while the paper moved.",
+      "translation": "毫无疑问，经过练习，我迟早能够学会在纸张移动时保持笔不动来写字。",
+      "start_ms": 92280,
+      "end_ms": 99380,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "With practice, no doubt,",
+          "translation": null,
+          "start_ms": 92280,
+          "end_ms": 93900,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "I could in time learn to write by holding the pen still while the paper moved.",
+          "translation": null,
+          "start_ms": 93900,
+          "end_ms": 99380,
+          "slot_start": 19,
+          "slot_end": 81,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "That sounds a silly suggestion, but that was precisely the idea adopted in some of the early instruments (seismometers) for recording earthquake waves.",
+      "translation": "这听起来是个愚蠢的建议，但这恰恰是某些早期仪器（地震仪）为记录地震波而采用的想法。",
+      "start_ms": 99440,
+      "end_ms": 111260,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "That sounds a silly suggestion,",
+          "translation": null,
+          "start_ms": 99440,
+          "end_ms": 101880,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "but that was precisely the idea adopted in some of the early instruments (seismometers) for recording earthquake waves.",
+          "translation": null,
+          "start_ms": 101968,
+          "end_ms": 111260,
+          "slot_start": 26,
+          "slot_end": 125,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "But when table, penholder and paper are all moving, how is it possible to write legibly?",
+      "translation": "但是，当桌子、笔架和纸都在移动时，怎么可能写出清晰可辨的字呢？",
+      "start_ms": 111376,
+      "end_ms": 118520,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "But when table, penholder and paper are all moving,",
+          "translation": null,
+          "start_ms": 111376,
+          "end_ms": 115836,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "how is it possible to write legibly?",
+          "translation": null,
+          "start_ms": 115836,
+          "end_ms": 118520,
+          "slot_start": 41,
+          "slot_end": 70,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "The key to a solution of that problem lay in an everyday observation.",
+      "translation": "解决那个问题的关键，就在于对日常生活的一次观察。",
+      "start_ms": 118704,
+      "end_ms": 123600,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "The key to a solution of that problem lay in an everyday observation.",
+          "translation": null,
+          "start_ms": 118704,
+          "end_ms": 123600,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Why does a person standing in a bus or train tend to fall when a sudden start is made?",
+      "translation": "为什么站在公交车或火车里的人，在车突然启动时容易摔倒呢？",
+      "start_ms": 123856,
+      "end_ms": 130080,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Why does a person standing in a bus or train tend to fall when a sudden start is made?",
+          "translation": null,
+          "start_ms": 123856,
+          "end_ms": 130080,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "It is because his feet move on, but his head stays still.",
+      "translation": "这是因为他的脚随车向前移动，而头却保持不动。",
+      "start_ms": 130224,
+      "end_ms": 134840,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "It is because his feet move on, but his head stays still.",
+          "translation": null,
+          "start_ms": 130224,
+          "end_ms": 134840,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "A simple experiment will help us a little further.",
+      "translation": "一个简单的实验能帮助我们进一步理解。",
+      "start_ms": 134840,
+      "end_ms": 137880,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "A simple experiment will help us a little further.",
+          "translation": null,
+          "start_ms": 134840,
+          "end_ms": 137880,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "Tie a heavy weight at the end of a long piece of string.",
+      "translation": "在一根长绳的一端系上一个重物。",
+      "start_ms": 138320,
+      "end_ms": 141958,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "Tie a heavy weight at the end of a long piece of string.",
+          "translation": null,
+          "start_ms": 138320,
+          "end_ms": 141958,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "With the hand held high in the air, hold the string so that the weight nearly touches the ground.",
+      "translation": "把一只手高高举在空中，握着绳子，让重物几乎碰到地面。",
+      "start_ms": 141958,
+      "end_ms": 148360,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "With the hand held high in the air,",
+          "translation": null,
+          "start_ms": 141958,
+          "end_ms": 144390,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-20-1.flac"
+        },
+        {
+          "text": "hold the string so that the weight nearly touches the ground.",
+          "translation": null,
+          "start_ms": 144390,
+          "end_ms": 148360,
+          "slot_start": 27,
+          "slot_end": 77,
+          "clip": "clips/sentence-20-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "Now move the hand to and fro and around but not up and down.",
+      "translation": "现在让手来回、绕圈移动，但不要上下移动。",
+      "start_ms": 148460,
+      "end_ms": 153340,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "Now move the hand to and fro and around but not up and down.",
+          "translation": null,
+          "start_ms": 148460,
+          "end_ms": 153340,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "It will be found that the weight moves but slightly or not at all.",
+      "translation": "你会发现，重物只会轻微移动，或者根本不动。",
+      "start_ms": 153424,
+      "end_ms": 157700,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "It will be found that the weight moves but slightly or not at all.",
+          "translation": null,
+          "start_ms": 153424,
+          "end_ms": 157700,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "Imagine a pen attached to the weight in such a way that its point rests upon a piece of paper on the floor.",
+      "translation": "想象一下，一支笔固定在重物上，笔尖抵在地板上的一张纸上。",
+      "start_ms": 158000,
+      "end_ms": 164620,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "Imagine a pen attached to the weight in such a way that its point rests upon a piece of paper on the floor.",
+          "translation": null,
+          "start_ms": 158000,
+          "end_ms": 164620,
+          "slot_start": 0,
+          "slot_end": 84,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "Imagine an earthquake shock shaking the floor, the paper, you and your hand.",
+      "translation": "再想象一场地震的震动同时摇撼着地板、纸张、你和你的手。",
+      "start_ms": 164620,
+      "end_ms": 170958,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "Imagine an earthquake shock shaking the floor, the paper, you and your hand.",
+          "translation": null,
+          "start_ms": 164620,
+          "end_ms": 170958,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-24.flac"
+        }
+      ]
+    },
+    {
+      "idx": 24,
+      "text": "In the midst of all this movement, the weight and the pen would be still.",
+      "translation": "在这一切运动之中，重物和笔会保持不动。",
+      "start_ms": 170958,
+      "end_ms": 175702,
+      "clip": "clips/sentence-25.flac",
+      "segments": [
+        {
+          "text": "In the midst of all this movement, the weight and the pen would be still.",
+          "translation": null,
+          "start_ms": 170958,
+          "end_ms": 175702,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-25.flac"
+        }
+      ]
+    },
+    {
+      "idx": 25,
+      "text": "But as the paper moved from side to side under the pen point, its movement would be recorded in ink upon its surface.",
+      "translation": "但当纸张在笔尖下左右移动时，它的运动就会用墨水记录在纸面上。",
+      "start_ms": 175702,
+      "end_ms": 183832,
+      "clip": "clips/sentence-26.flac",
+      "segments": [
+        {
+          "text": "But as the paper moved from side to side under the pen point,",
+          "translation": null,
+          "start_ms": 175702,
+          "end_ms": 180012,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-26-1.flac"
+        },
+        {
+          "text": "its movement would be recorded in ink upon its surface.",
+          "translation": null,
+          "start_ms": 180012,
+          "end_ms": 183832,
+          "slot_start": 48,
+          "slot_end": 93,
+          "clip": "clips/sentence-26-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 26,
+      "text": "It was upon this principle that the first instruments were made, but the paper was wrapped round a drum which rotated slowly.",
+      "translation": "最初的仪器就是根据这一原理制造的，只不过纸是缠在一个缓慢转动的圆筒上的。",
+      "start_ms": 183832,
+      "end_ms": 192780,
+      "clip": "clips/sentence-27.flac",
+      "segments": [
+        {
+          "text": "It was upon this principle that the first instruments were made,",
+          "translation": null,
+          "start_ms": 183832,
+          "end_ms": 188248,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-27-1.flac"
+        },
+        {
+          "text": "but the paper was wrapped round a drum which rotated slowly.",
+          "translation": null,
+          "start_ms": 188248,
+          "end_ms": 192780,
+          "slot_start": 53,
+          "slot_end": 102,
+          "clip": "clips/sentence-27-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 27,
+      "text": "As long as all was still, the pen drew a straight line, but while the drum was being shaken, the line that the pen was drawing wriggled from side to side.",
+      "translation": "只要一切静止，笔就画出一条直线；但当圆筒受到震动时，笔所画的线就会左右扭动。",
+      "start_ms": 192816,
+      "end_ms": 204420,
+      "clip": "clips/sentence-28.flac",
+      "segments": [
+        {
+          "text": "As long as all was still, the pen drew a straight line,",
+          "translation": null,
+          "start_ms": 192816,
+          "end_ms": 197200,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-28-1.flac"
+        },
+        {
+          "text": "but while the drum was being shaken,",
+          "translation": null,
+          "start_ms": 197328,
+          "end_ms": 200336,
+          "slot_start": 42,
+          "slot_end": 71,
+          "clip": "clips/sentence-28-2.flac"
+        },
+        {
+          "text": "the line that the pen was drawing wriggled from side to side.",
+          "translation": null,
+          "start_ms": 200336,
+          "end_ms": 204420,
+          "slot_start": 71,
+          "slot_end": 120,
+          "clip": "clips/sentence-28-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 28,
+      "text": "The apparatus thus described, however, records only the horizontal component of the wave movement, which is, in fact, much more complicated.",
+      "translation": "然而，上述装置只记录了波动运动的水平分量，而实际上这种运动要复杂得多。",
+      "start_ms": 204848,
+      "end_ms": 214872,
+      "clip": "clips/sentence-29.flac",
+      "segments": [
+        {
+          "text": "The apparatus thus described, however, records only the horizontal component of the wave movement,",
+          "translation": null,
+          "start_ms": 204848,
+          "end_ms": 212066,
+          "slot_start": 0,
+          "slot_end": 82,
+          "clip": "clips/sentence-29-1.flac"
+        },
+        {
+          "text": "which is, in fact, much more complicated.",
+          "translation": null,
+          "start_ms": 212066,
+          "end_ms": 214872,
+          "slot_start": 82,
+          "slot_end": 114,
+          "clip": "clips/sentence-29-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 29,
+      "text": "If we could actually see the path described by a particle, such as a sand grain in the rock, it would be more like that of a bluebottle buzzing round the room; it would be up and down, to and fro and from side to side.",
+      "translation": "如果我们真能看见微粒所描绘的轨迹，比如岩石中的一粒沙，那么这条轨迹会更像一只在房间里嗡嗡乱飞的绿头苍蝇的轨迹；它会上下起伏、来回穿梭、左右摆动。",
+      "start_ms": 214872,
+      "end_ms": 230300,
+      "clip": "clips/sentence-30.flac",
+      "segments": [
+        {
+          "text": "If we could actually see the path described by a particle,",
+          "translation": null,
+          "start_ms": 214872,
+          "end_ms": 218972,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-30-1.flac"
+        },
+        {
+          "text": "such as a sand grain in the rock,",
+          "translation": null,
+          "start_ms": 218972,
+          "end_ms": 221648,
+          "slot_start": 47,
+          "slot_end": 72,
+          "clip": "clips/sentence-30-2.flac"
+        },
+        {
+          "text": "it would be more like that of a bluebottle buzzing round the room;",
+          "translation": null,
+          "start_ms": 221648,
+          "end_ms": 225680,
+          "slot_start": 72,
+          "slot_end": 125,
+          "clip": "clips/sentence-30-3.flac"
+        },
+        {
+          "text": "it would be up and down, to and fro and from side to side.",
+          "translation": null,
+          "start_ms": 225680,
+          "end_ms": 230300,
+          "slot_start": 125,
+          "slot_end": 168,
+          "clip": "clips/sentence-30-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 30,
+      "text": "Instruments have been devised and can be so placed that all three elements can be recorded in different graphs.",
+      "translation": "已经设计出了一些仪器，只要安放得当，就能把三个要素分别记录在不同的图表中。",
+      "start_ms": 230640,
+      "end_ms": 238020,
+      "clip": "clips/sentence-31.flac",
+      "segments": [
+        {
+          "text": "Instruments have been devised and can be so placed that all three elements can be recorded in different graphs.",
+          "translation": null,
+          "start_ms": 230640,
+          "end_ms": 238020,
+          "slot_start": 0,
+          "slot_end": 92,
+          "clip": "clips/sentence-31.flac"
+        }
+      ]
+    },
+    {
+      "idx": 31,
+      "text": "When the instrument is situated at more than 700 miles from the earthquake centre, the graphic record shows three waves arriving one after the other at short intervals.",
+      "translation": "当仪器位于距震中700多英里处时，记录图上显示有三列波以很短的间隔先后到达。",
+      "start_ms": 238544,
+      "end_ms": 250260,
+      "clip": "clips/sentence-32.flac",
+      "segments": [
+        {
+          "text": "When the instrument is situated at more than 700 miles from the earthquake centre,",
+          "translation": null,
+          "start_ms": 238544,
+          "end_ms": 244348,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-32-1.flac"
+        },
+        {
+          "text": "the graphic record shows three waves arriving one after the other at short intervals.",
+          "translation": null,
+          "start_ms": 244348,
+          "end_ms": 250260,
+          "slot_start": 68,
+          "slot_end": 139,
+          "clip": "clips/sentence-32-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 32,
+      "text": "The first records the arrival of longitudinal vibrations.",
+      "translation": "第一列波记录纵向振动的到达。",
+      "start_ms": 250320,
+      "end_ms": 254920,
+      "clip": "clips/sentence-33.flac",
+      "segments": [
+        {
+          "text": "The first records the arrival of longitudinal vibrations.",
+          "translation": null,
+          "start_ms": 250320,
+          "end_ms": 254920,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-33.flac"
+        }
+      ]
+    },
+    {
+      "idx": 33,
+      "text": "The second marks the arrival of transverse vibrations which travel more slowly and arrive several minutes after the first.",
+      "translation": "第二列波标示着横向振动的到达；横向振动传播得更慢，比第一列波晚几分钟到达。",
+      "start_ms": 255248,
+      "end_ms": 264720,
+      "clip": "clips/sentence-34.flac",
+      "segments": [
+        {
+          "text": "The second marks the arrival of transverse vibrations which travel more slowly and arrive several minutes after the first.",
+          "translation": null,
+          "start_ms": 255248,
+          "end_ms": 264720,
+          "slot_start": 0,
+          "slot_end": 103,
+          "clip": "clips/sentence-34.flac"
+        }
+      ]
+    },
+    {
+      "idx": 34,
+      "text": "These two have travelled through the earth.",
+      "translation": "这两种波穿过了地球内部。",
+      "start_ms": 264816,
+      "end_ms": 267500,
+      "clip": "clips/sentence-35.flac",
+      "segments": [
+        {
+          "text": "These two have travelled through the earth.",
+          "translation": null,
+          "start_ms": 264816,
+          "end_ms": 267500,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-35.flac"
+        }
+      ]
+    },
+    {
+      "idx": 35,
+      "text": "It was from the study of these that so much was learnt about the interior of the earth.",
+      "translation": "正是通过对这两种波的研究，人们才对地球内部有了如此多的了解。",
+      "start_ms": 267504,
+      "end_ms": 273080,
+      "clip": "clips/sentence-36.flac",
+      "segments": [
+        {
+          "text": "It was from the study of these that so much was learnt about the interior of the earth.",
+          "translation": null,
+          "start_ms": 267504,
+          "end_ms": 273080,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-36.flac"
+        }
+      ]
+    },
+    {
+      "idx": 36,
+      "text": "The third, or main wave is the slowest and has travelled round the earth through the surface rocks.",
+      "translation": "第三列波，也就是主波，速度最慢，是沿着地表岩石绕地球传播的。",
+      "start_ms": 273360,
+      "end_ms": 281080,
+      "clip": "clips/sentence-37.flac",
+      "segments": [
+        {
+          "text": "The third,",
+          "translation": null,
+          "start_ms": 273360,
+          "end_ms": 274498,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-37-1.flac"
+        },
+        {
+          "text": "or main wave is the slowest and has travelled round the earth through the surface rocks.",
+          "translation": null,
+          "start_ms": 274498,
+          "end_ms": 281080,
+          "slot_start": 8,
+          "slot_end": 80,
+          "clip": "clips/sentence-37-2.flac"
+        }
+      ]
+    }
+  ]
+}

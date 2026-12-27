@@ -1,0 +1,334 @@
+{
+  "slug": "nce4-21",
+  "book": "nce4",
+  "lesson": 21,
+  "title": "William S. Hart and the Early Western Film",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 156288,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "William S.Hart was, perhaps, the greatest of all Western stars, for unlike Gary Cooper and John Wayne he appeared in nothing but Westerns.",
+      "translation": "威廉·哈特或许是有史以来最伟大的西部片明星，因为与加里·库珀和约翰·韦恩不同，他只出演西部片。",
+      "start_ms": 21680,
+      "end_ms": 36016,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "William S.Hart was, perhaps, the greatest of all Western stars,",
+          "translation": null,
+          "start_ms": 21680,
+          "end_ms": 29000,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "for unlike Gary Cooper and John Wayne he appeared in nothing but Westerns.",
+          "translation": null,
+          "start_ms": 29200,
+          "end_ms": 36016,
+          "slot_start": 50,
+          "slot_end": 111,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "From 1914 to 1924 he was supreme and unchallenged.",
+      "translation": "从1914年到1924年，他一直处于巅峰，无人能及。",
+      "start_ms": 36240,
+      "end_ms": 43600,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "From 1914 to 1924 he was supreme and unchallenged.",
+          "translation": null,
+          "start_ms": 36240,
+          "end_ms": 43600,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "It was Hart who created the basic formula of the Western film, and devised the protagonist he played in every film he made, the good-bad man, the accidental, noble outlaw, or the honest, but framed cowboy, or the sheriff made suspect by vicious gossip; in short, the individual in conflict with himself and his frontier environment.",
+      "translation": "正是哈特创造了西部片的基本模式，并设计出他在自己拍摄的每部影片中扮演的主人公：亦正亦邪的人，偶然成为亡命之徒却品格高尚的人，或者诚实却遭人陷害的牛仔，或者因恶毒流言而受到怀疑的警长；简而言之，就是与自身及其边疆环境发生冲突的个体。",
+      "start_ms": 43632,
+      "end_ms": 72176,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "It was Hart who created the basic formula of the Western film,",
+          "translation": null,
+          "start_ms": 43632,
+          "end_ms": 48480,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "and devised the protagonist he played in every film he made, the good-bad man,",
+          "translation": null,
+          "start_ms": 48624,
+          "end_ms": 55640,
+          "slot_start": 50,
+          "slot_end": 112,
+          "clip": "clips/sentence-03-2.flac"
+        },
+        {
+          "text": "the accidental, noble outlaw, or the honest, but framed cowboy,",
+          "translation": null,
+          "start_ms": 55700,
+          "end_ms": 61460,
+          "slot_start": 112,
+          "slot_end": 162,
+          "clip": "clips/sentence-03-3.flac"
+        },
+        {
+          "text": "or the sheriff made suspect by vicious gossip; in short,",
+          "translation": null,
+          "start_ms": 61744,
+          "end_ms": 66934,
+          "slot_start": 162,
+          "slot_end": 207,
+          "clip": "clips/sentence-03-4.flac"
+        },
+        {
+          "text": "the individual in conflict with himself and his frontier environment.",
+          "translation": null,
+          "start_ms": 66934,
+          "end_ms": 72176,
+          "slot_start": 207,
+          "slot_end": 266,
+          "clip": "clips/sentence-03-5.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Unlike most of his contemporaries in Hollywood, Hart actually knew something of the old West.",
+      "translation": "与好莱坞的大多数同辈不同，哈特确实对昔日的西部有所了解。",
+      "start_ms": 73424,
+      "end_ms": 80260,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Unlike most of his contemporaries in Hollywood, Hart actually knew something of the old West.",
+          "translation": null,
+          "start_ms": 73424,
+          "end_ms": 80260,
+          "slot_start": 0,
+          "slot_end": 77,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "He had lived in it as a child when it was already disappearing, and his hero was firmly rooted in his memories and experiences, and in both the history and the mythology of the vanished frontier, And although no period or place in American history has been more absurdly romanticized, myth and reality did join hands in at least one arena, the conflict between the individual and encroaching civilization.",
+      "translation": "他小时候曾生活在旧西部，那时它已在逐渐消失；他的英雄形象深深植根于他的记忆和经历，也植根于那个消逝边疆的历史与神话之中。尽管美国历史上没有任何时期或地方被如此荒诞地浪漫化，但神话与现实至少在一个舞台上确实携起手来，那就是个人与步步逼近的文明之间的冲突。",
+      "start_ms": 80688,
+      "end_ms": 113360,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "He had lived in it as a child when it was already disappearing,",
+          "translation": null,
+          "start_ms": 80688,
+          "end_ms": 84768,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "and his hero was firmly rooted in his memories and experiences,",
+          "translation": null,
+          "start_ms": 84768,
+          "end_ms": 89720,
+          "slot_start": 50,
+          "slot_end": 102,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "and in both the history and the mythology of the vanished frontier,",
+          "translation": null,
+          "start_ms": 89720,
+          "end_ms": 94580,
+          "slot_start": 102,
+          "slot_end": 157,
+          "clip": "clips/sentence-05-3.flac"
+        },
+        {
+          "text": "And although no period or place in American history has been more absurdly romanticized,",
+          "translation": null,
+          "start_ms": 95344,
+          "end_ms": 102880,
+          "slot_start": 157,
+          "slot_end": 231,
+          "clip": "clips/sentence-05-4.flac"
+        },
+        {
+          "text": "myth and reality did join hands in at least one arena,",
+          "translation": null,
+          "start_ms": 102940,
+          "end_ms": 107780,
+          "slot_start": 231,
+          "slot_end": 274,
+          "clip": "clips/sentence-05-5.flac"
+        },
+        {
+          "text": "the conflict between the individual and encroaching civilization.",
+          "translation": null,
+          "start_ms": 108304,
+          "end_ms": 113360,
+          "slot_start": 274,
+          "slot_end": 331,
+          "clip": "clips/sentence-05-6.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Men accustomed to struggling for survival against the elements and Indians were bewildered by politicians, bankers and businessmen, and unhorsed by fences, laws and alien taboos.",
+      "translation": "那些习惯了与自然环境和印第安人抗争求生的人，被政客、银行家和商人弄得不知所措，又被围栏、法律和外来的禁忌拉下马来。",
+      "start_ms": 114864,
+      "end_ms": 130640,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Men accustomed to struggling for survival against the elements and Indians were bewildered by politicians,",
+          "translation": null,
+          "start_ms": 114864,
+          "end_ms": 123130,
+          "slot_start": 0,
+          "slot_end": 91,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "bankers and businessmen, and unhorsed by fences, laws and alien taboos.",
+          "translation": null,
+          "start_ms": 123130,
+          "end_ms": 130640,
+          "slot_start": 91,
+          "slot_end": 149,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Hart's good-bad man was always an outsider, always one of the disinherited, and if he found it necessary to shoot a sheriff or rob a bank along the way, his early audiences found it easy to understand and forgive, especially when it was Hart who, in the end, overcame the attacking Indians.",
+      "translation": "哈特塑造的亦正亦邪者始终是局外人，始终是被社会遗弃的人；如果他在途中觉得有必要开枪打警长或抢劫银行，他早期的观众也很容易理解并宽恕他，尤其是当最终是哈特击败了来犯的印第安人时。",
+      "start_ms": 131300,
+      "end_ms": 155720,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Hart's good-bad man was always an outsider, always one of the disinherited,",
+          "translation": null,
+          "start_ms": 131300,
+          "end_ms": 138400,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "and if he found it necessary to shoot a sheriff or rob a bank along the way,",
+          "translation": null,
+          "start_ms": 138576,
+          "end_ms": 144420,
+          "slot_start": 60,
+          "slot_end": 119,
+          "clip": "clips/sentence-07-2.flac"
+        },
+        {
+          "text": "his early audiences found it easy to understand and forgive,",
+          "translation": null,
+          "start_ms": 144688,
+          "end_ms": 149310,
+          "slot_start": 119,
+          "slot_end": 169,
+          "clip": "clips/sentence-07-3.flac"
+        },
+        {
+          "text": "especially when it was Hart who, in the end, overcame the attacking Indians.",
+          "translation": null,
+          "start_ms": 149310,
+          "end_ms": 155720,
+          "slot_start": 169,
+          "slot_end": 230,
+          "clip": "clips/sentence-07-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Audiences in the second decade of the twentieth century found it pleasant to escape to a time when life, though hard, was relatively simple.",
+      "translation": "二十世纪第二个十年的观众觉得，逃回一个生活虽然艰苦却相对简单的时代是件惬意的事。",
+      "start_ms": 156340,
+      "end_ms": 165980,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Audiences in the second decade of the twentieth century found it pleasant to escape to a time when life,",
+          "translation": null,
+          "start_ms": 156340,
+          "end_ms": 163280,
+          "slot_start": 0,
+          "slot_end": 85,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "though hard, was relatively simple.",
+          "translation": null,
+          "start_ms": 163280,
+          "end_ms": 165980,
+          "slot_start": 85,
+          "slot_end": 114,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "We still do; living in a world in which undeclared aggression, war, hypocrisy, chicanery, anarchy and impending immolation are part of our daily lives, we all want a code to live by.",
+      "translation": "我们至今依然如此；生活在一个不宣而战的侵略、战争、虚伪、欺诈、无政府状态和迫在眉睫的毁灭都是我们日常生活一部分的世界里，我们都渴望有一套可以遵循的生活准则。",
+      "start_ms": 166320,
+      "end_ms": 183024,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "We still do; living in a world in which undeclared aggression, war, hypocrisy, chicanery,",
+          "translation": null,
+          "start_ms": 166320,
+          "end_ms": 174762,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "anarchy and impending immolation are part of our daily lives,",
+          "translation": null,
+          "start_ms": 174762,
+          "end_ms": 179740,
+          "slot_start": 71,
+          "slot_end": 122,
+          "clip": "clips/sentence-09-2.flac"
+        },
+        {
+          "text": "we all want a code to live by.",
+          "translation": null,
+          "start_ms": 179740,
+          "end_ms": 183024,
+          "slot_start": 122,
+          "slot_end": 144,
+          "clip": "clips/sentence-09-3.flac"
+        }
+      ]
+    }
+  ]
+}

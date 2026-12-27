@@ -1,0 +1,317 @@
+{
+  "slug": "nce4-11",
+  "book": "nce4",
+  "lesson": 11,
+  "title": "How to Grow Old",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 124132,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Some old people are oppressed by the fear of death.",
+      "translation": "有些老年人被对死亡的恐惧所折磨。",
+      "start_ms": 19920,
+      "end_ms": 24440,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Some old people are oppressed by the fear of death.",
+          "translation": null,
+          "start_ms": 19920,
+          "end_ms": 24440,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "In the young there is a justification for this feeling.",
+      "translation": "在年轻人身上，这种情感是情有可原的。",
+      "start_ms": 24784,
+      "end_ms": 28640,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "In the young there is a justification for this feeling.",
+          "translation": null,
+          "start_ms": 24784,
+          "end_ms": 28640,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Young men who have reason to fear that they will be killed in battle may justifiably feel bitter in the thought that they have been cheated of the best things that life has to offer.",
+      "translation": "那些有理由担心自己会在战斗中丧生的年轻人，一想到自己被剥夺了生活中最美好的东西，完全有理由感到愤懑痛苦。",
+      "start_ms": 28640,
+      "end_ms": 41760,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Young men who have reason to fear that they will be killed in battle may justifiably feel bitter in the thought that they have been cheated of the best things that life has to offer.",
+          "translation": null,
+          "start_ms": 28640,
+          "end_ms": 41760,
+          "slot_start": 0,
+          "slot_end": 147,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "But in an old man who has known human joys and sorrows, and has achieved whatever work it was in him to do, the fear of death is somewhat abject and ignoble.",
+      "translation": "但对一个经历过人生种种喜怒哀乐、并且已经完成了他力所能及的工作的老人来说，对死亡的恐惧多少有些卑劣可耻。",
+      "start_ms": 42096,
+      "end_ms": 56420,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "But in an old man who has known human joys and sorrows,",
+          "translation": null,
+          "start_ms": 42096,
+          "end_ms": 47104,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "and has achieved whatever work it was in him to do,",
+          "translation": null,
+          "start_ms": 47104,
+          "end_ms": 51536,
+          "slot_start": 43,
+          "slot_end": 83,
+          "clip": "clips/sentence-04-2.flac"
+        },
+        {
+          "text": "the fear of death is somewhat abject and ignoble.",
+          "translation": null,
+          "start_ms": 51696,
+          "end_ms": 56420,
+          "slot_start": 83,
+          "slot_end": 123,
+          "clip": "clips/sentence-04-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The best way to overcome it--so at least it seems to me-- is to make your interests gradually wider and more impersonal, until bit by bit the walls of the ego recede, and your life becomes increasingly merged in the universal life.",
+      "translation": "克服这一恐惧的最好办法——至少在我看来是这样——就是逐步拓宽自己的兴趣，使它越来越广泛、越来越超越个人，直到自我的壁垒一点点消退，你的生命日益融入宇宙的生命。",
+      "start_ms": 56624,
+      "end_ms": 77840,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The best way to overcome it--so at least it seems to me--",
+          "translation": null,
+          "start_ms": 56624,
+          "end_ms": 61900,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "is to make your interests gradually wider and more impersonal,",
+          "translation": null,
+          "start_ms": 62352,
+          "end_ms": 67808,
+          "slot_start": 42,
+          "slot_end": 94,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "until bit by bit the walls of the ego recede,",
+          "translation": null,
+          "start_ms": 67808,
+          "end_ms": 72860,
+          "slot_start": 94,
+          "slot_end": 129,
+          "clip": "clips/sentence-05-3.flac"
+        },
+        {
+          "text": "and your life becomes increasingly merged in the universal life.",
+          "translation": null,
+          "start_ms": 72880,
+          "end_ms": 77840,
+          "slot_start": 129,
+          "slot_end": 183,
+          "clip": "clips/sentence-05-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "An individual human existence should be like a river-- small at first, narrowly contained within its banks, and rushing passionately past boulders and over waterfalls.",
+      "translation": "一个人的存在应当像一条河——起初很小，被两岸紧紧约束，然后激情澎湃地冲过巨石、越过瀑布。",
+      "start_ms": 78672,
+      "end_ms": 92920,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "An individual human existence should be like a river-- small at first,",
+          "translation": null,
+          "start_ms": 78672,
+          "end_ms": 85080,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "narrowly contained within its banks, and rushing passionately past boulders and over waterfalls.",
+          "translation": null,
+          "start_ms": 85328,
+          "end_ms": 92920,
+          "slot_start": 56,
+          "slot_end": 138,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Gradually the river grows wider, the banks recede, the waters flow more quietly, and in the end, without any visiblebreak, they become merged in the sea, and painlessly lose their individual being.",
+      "translation": "渐渐地，河流变宽，两岸后退，水流更加平静，最后在没有任何明显间断的情况下融入大海，毫无痛苦地失去自身的存在。",
+      "start_ms": 93440,
+      "end_ms": 110898,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Gradually the river grows wider, the banks recede, the waters flow more quietly,",
+          "translation": null,
+          "start_ms": 93440,
+          "end_ms": 100700,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "and in the end, without any visiblebreak, they become merged in the sea,",
+          "translation": null,
+          "start_ms": 100880,
+          "end_ms": 107130,
+          "slot_start": 65,
+          "slot_end": 122,
+          "clip": "clips/sentence-07-2.flac"
+        },
+        {
+          "text": "and painlessly lose their individual being.",
+          "translation": null,
+          "start_ms": 107130,
+          "end_ms": 110898,
+          "slot_start": 122,
+          "slot_end": 159,
+          "clip": "clips/sentence-07-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "The man who, in old age can see his life in this way, will not suffer from the fear of death, since the things he cares for will continue.",
+      "translation": "在晚年能以这种方式看待自己一生的人，不会因对死亡的恐惧而痛苦，因为他所关心的事情会继续存在下去。",
+      "start_ms": 110898,
+      "end_ms": 122760,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "The man who, in old age can see his life in this way,",
+          "translation": null,
+          "start_ms": 110898,
+          "end_ms": 116512,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "will not suffer from the fear of death,",
+          "translation": null,
+          "start_ms": 116512,
+          "end_ms": 119294,
+          "slot_start": 39,
+          "slot_end": 70,
+          "clip": "clips/sentence-08-2.flac"
+        },
+        {
+          "text": "since the things he cares for will continue.",
+          "translation": null,
+          "start_ms": 119294,
+          "end_ms": 122760,
+          "slot_start": 70,
+          "slot_end": 106,
+          "clip": "clips/sentence-08-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "And if, with the decay of vitality, weariness increases, the thought of rest will be not unwelcome.",
+      "translation": "而且，如果随着精力的衰退，疲惫感增加，那么想到休息也就不会觉得不受欢迎了。",
+      "start_ms": 123056,
+      "end_ms": 133780,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "And if, with the decay of vitality, weariness increases,",
+          "translation": null,
+          "start_ms": 123056,
+          "end_ms": 129660,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "the thought of rest will be not unwelcome.",
+          "translation": null,
+          "start_ms": 130192,
+          "end_ms": 133780,
+          "slot_start": 45,
+          "slot_end": 79,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "I should wish to die while still at work, knowing that others will carry on what I can no longer do, and content in the thought that what was possible has been done.",
+      "translation": "我希望自己在仍在工作时死去，知道别人会继续做我再也做不到的事，并且想到凡是可能做到的事都已经做了，便感到心满意足。",
+      "start_ms": 133936,
+      "end_ms": 146740,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "I should wish to die while still at work,",
+          "translation": null,
+          "start_ms": 133936,
+          "end_ms": 137472,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "knowing that others will carry on what I can no longer do,",
+          "translation": null,
+          "start_ms": 137472,
+          "end_ms": 142060,
+          "slot_start": 32,
+          "slot_end": 78,
+          "clip": "clips/sentence-10-2.flac"
+        },
+        {
+          "text": "and content in the thought that what was possible has been done.",
+          "translation": null,
+          "start_ms": 142064,
+          "end_ms": 146740,
+          "slot_start": 78,
+          "slot_end": 130,
+          "clip": "clips/sentence-10-3.flac"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "slug": "nce4-09",
+  "book": "nce4",
+  "lesson": 9,
+  "title": "Royal Espionage",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 124376,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Alfred the Great acted as his own spy, visiting Danish camps disguised as a minstrel.",
+      "translation": "阿尔弗雷德大帝亲自担任间谍，他伪装成吟游诗人，潜入丹麦的营地进行侦察。",
+      "start_ms": 20432,
+      "end_ms": 28520,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Alfred the Great acted as his own spy, visiting Danish camps disguised as a minstrel.",
+          "translation": null,
+          "start_ms": 20432,
+          "end_ms": 28520,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "In those days wandering minstrels were welcome everywhere.",
+      "translation": "在那些日子里，流浪的吟游诗人随处都受到欢迎。",
+      "start_ms": 29200,
+      "end_ms": 33740,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "In those days wandering minstrels were welcome everywhere.",
+          "translation": null,
+          "start_ms": 29200,
+          "end_ms": 33740,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "They were not fighting men, and their harp was their passport.",
+      "translation": "他们不是打仗的人，他们的竖琴就是他们的通行证。",
+      "start_ms": 34160,
+      "end_ms": 38620,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "They were not fighting men, and their harp was their passport.",
+          "translation": null,
+          "start_ms": 34160,
+          "end_ms": 38620,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Alfred had learned many of their ballads in his youth and could vary his programme with acrobatic tricks and simple conjuring.",
+      "translation": "阿尔弗雷德在年轻时就学会了他们许多民谣歌曲；他还可以通过表演杂技技巧和简单的魔术来丰富自己的表演节目。",
+      "start_ms": 38940,
+      "end_ms": 48200,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Alfred had learned many of their ballads in his youth and could vary his programme with acrobatic tricks and simple conjuring.",
+          "translation": null,
+          "start_ms": 38940,
+          "end_ms": 48200,
+          "slot_start": 0,
+          "slot_end": 105,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "While Alfred's little army slowly began to gather at Athelney, the king himself set out to penetrate the camp of Guthrum, the commander of the Danish invaders.",
+      "translation": "当阿尔弗雷德的小军队开始在阿瑟尔尼（Athelney）集结时，国王本人则亲自出发潜入丹麦入侵者统帅古思伦（Guthrum）的营地。",
+      "start_ms": 48848,
+      "end_ms": 61580,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "While Alfred's little army slowly began to gather at Athelney,",
+          "translation": null,
+          "start_ms": 48848,
+          "end_ms": 54100,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "the king himself set out to penetrate the camp of Guthrum,",
+          "translation": null,
+          "start_ms": 54128,
+          "end_ms": 59014,
+          "slot_start": 51,
+          "slot_end": 98,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "the commander of the Danish invaders.",
+          "translation": null,
+          "start_ms": 59014,
+          "end_ms": 61580,
+          "slot_start": 98,
+          "slot_end": 129,
+          "clip": "clips/sentence-05-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "These had settled down for the winter at Chippenham: thither Alfred went.",
+      "translation": "这些丹麦人已经在奇彭纳姆安顿下来过冬；阿尔弗雷德便前往那里。",
+      "start_ms": 61968,
+      "end_ms": 68592,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "These had settled down for the winter at Chippenham: thither Alfred went.",
+          "translation": null,
+          "start_ms": 61968,
+          "end_ms": 68592,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "He noticed at once that discipline was slack: the Danes had the self-confidence of conquerors, and their security precautions were casual.",
+      "translation": "他立刻察觉到纪律松弛：丹麦人拥有征服者的自信，他们的安全防范措施也非常松懈。",
+      "start_ms": 68976,
+      "end_ms": 80280,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "He noticed at once that discipline was slack: the Danes had the self-confidence of conquerors,",
+          "translation": null,
+          "start_ms": 68976,
+          "end_ms": 76970,
+          "slot_start": 0,
+          "slot_end": 77,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "and their security precautions were casual.",
+          "translation": null,
+          "start_ms": 76970,
+          "end_ms": 80280,
+          "slot_start": 77,
+          "slot_end": 114,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "They lived well, on the proceeds of raids on neighbouring regions.",
+      "translation": "他们靠着对邻近地区的劫掠所得，过上了富足的生活。",
+      "start_ms": 80752,
+      "end_ms": 86040,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "They lived well, on the proceeds of raids on neighbouring regions.",
+          "translation": null,
+          "start_ms": 80752,
+          "end_ms": 86040,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "There they collected women as well as food and drink, and a life of ease had made them soft.",
+      "translation": "他们在那里掳来妇女以及食物和酒；安逸的生活使他们变得软弱、缺乏斗志。",
+      "start_ms": 86448,
+      "end_ms": 94096,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "There they collected women as well as food and drink,",
+          "translation": null,
+          "start_ms": 86448,
+          "end_ms": 90784,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "and a life of ease had made them soft.",
+          "translation": null,
+          "start_ms": 90784,
+          "end_ms": 94096,
+          "slot_start": 43,
+          "slot_end": 72,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Alfred stayed in the camp a week before he returned to Athelney.",
+      "translation": "阿尔弗雷德在营地待了一周后，才返回阿瑟尔尼。",
+      "start_ms": 94600,
+      "end_ms": 99440,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Alfred stayed in the camp a week before he returned to Athelney.",
+          "translation": null,
+          "start_ms": 94600,
+          "end_ms": 99440,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "The force there assembled was trivial compared with the Danish horde.",
+      "translation": "那里集结的兵力与丹麦大军相比微不足道。",
+      "start_ms": 99888,
+      "end_ms": 104500,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "The force there assembled was trivial compared with the Danish horde.",
+          "translation": null,
+          "start_ms": 99888,
+          "end_ms": 104500,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "But Alfred had deduced that the Danes were no longer fit for prolonged battle: and that their commissariat had no organization, but depended on irregular raids.",
+      "translation": "但阿尔弗雷德推断出：丹麦军队已不再适合进行长时间的战斗；他们的后勤补给体系毫无组织可言，只能依靠零星的袭击来维持。",
+      "start_ms": 104816,
+      "end_ms": 117780,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "But Alfred had deduced that the Danes were no longer fit for prolonged battle:",
+          "translation": null,
+          "start_ms": 104816,
+          "end_ms": 110640,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "and that their commissariat had no organization, but depended on irregular raids.",
+          "translation": null,
+          "start_ms": 110800,
+          "end_ms": 117780,
+          "slot_start": 64,
+          "slot_end": 132,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "So, faced with the Danish advance, Alfred did not risk open battle but harried the enemy.",
+      "translation": "因此，在面对丹麦军队的进攻时，阿尔弗雷德没有选择正面交锋，而是不断骚扰敌人。",
+      "start_ms": 118160,
+      "end_ms": 126242,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "So, faced with the Danish advance,",
+          "translation": null,
+          "start_ms": 118160,
+          "end_ms": 121660,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "Alfred did not risk open battle but harried the enemy.",
+          "translation": null,
+          "start_ms": 121900,
+          "end_ms": 126242,
+          "slot_start": 27,
+          "slot_end": 71,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "He was constantly on the move, drawing the Danes after him.",
+      "translation": "他始终处于移动状态，引诱丹麦军队跟随自己行动。",
+      "start_ms": 126242,
+      "end_ms": 131180,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "He was constantly on the move, drawing the Danes after him.",
+          "translation": null,
+          "start_ms": 126242,
+          "end_ms": 131180,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "His patrols halted the raiding parties: hunger assailed the Danish army.",
+      "translation": "他的巡逻队阻止了敌人的袭击队伍；饥饿困扰着丹麦军队。",
+      "start_ms": 131260,
+      "end_ms": 137240,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "His patrols halted the raiding parties: hunger assailed the Danish army.",
+          "translation": null,
+          "start_ms": 131260,
+          "end_ms": 137240,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Now Alfred began a long series of skirmishes -- and within a month the Danes had surrendered.",
+      "translation": "随后，阿尔弗雷德展开了一系列小规模战斗——一个月内，丹麦军队便投降了。",
+      "start_ms": 137720,
+      "end_ms": 144680,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Now Alfred began a long series of skirmishes --",
+          "translation": null,
+          "start_ms": 137720,
+          "end_ms": 141560,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "and within a month the Danes had surrendered.",
+          "translation": null,
+          "start_ms": 141648,
+          "end_ms": 144680,
+          "slot_start": 37,
+          "slot_end": 74,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "The episode could reasonably serve as a unique epic of royal espionage!",
+      "translation": "这一事件完全可以被视为一部关于王室间谍活动的独特史诗！",
+      "start_ms": 145424,
+      "end_ms": 151480,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "The episode could reasonably serve as a unique epic of royal espionage!",
+          "translation": null,
+          "start_ms": 145424,
+          "end_ms": 151480,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    }
+  ]
+}

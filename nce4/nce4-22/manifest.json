@@ -1,0 +1,413 @@
+{
+  "slug": "nce4-22",
+  "book": "nce4",
+  "lesson": 22,
+  "title": "Knowledge and Progress",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 135816,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Why does the idea of progress loom so large in the modern world?",
+      "translation": "为什么“进步”的观念在现代世界中显得如此重要？",
+      "start_ms": 15568,
+      "end_ms": 21060,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Why does the idea of progress loom so large in the modern world?",
+          "translation": null,
+          "start_ms": 15568,
+          "end_ms": 21060,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Surely because progress of a particular kind is actually taking place around us and is becoming more and more manifest.",
+      "translation": "肯定是因为某种特定类型的进步正在我们周围实实在在地发生着，而且正变得越来越明显。",
+      "start_ms": 21072,
+      "end_ms": 29984,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Surely because progress of a particular kind is actually taking place around us and is becoming more and more manifest.",
+          "translation": null,
+          "start_ms": 21072,
+          "end_ms": 29984,
+          "slot_start": 0,
+          "slot_end": 99,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Although mankind has undergone no general improvement in intelligence or morality, it has made extraordinary progress in the accumulation of knowledge.",
+      "translation": "尽管人类的智力或道德水平并没有普遍性的提高，但在知识的积累方面却取得了非凡的进展。",
+      "start_ms": 29984,
+      "end_ms": 40580,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Although mankind has undergone no general improvement in intelligence or morality,",
+          "translation": null,
+          "start_ms": 29984,
+          "end_ms": 35860,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "it has made extraordinary progress in the accumulation of knowledge.",
+          "translation": null,
+          "start_ms": 35860,
+          "end_ms": 40580,
+          "slot_start": 71,
+          "slot_end": 129,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Knowledge began to increase as soon as the thoughts of one individual could be communicated to another by means of speech.",
+      "translation": "一个人的思想一旦能够通过言语传达给另一个人，知识便开始增长。",
+      "start_ms": 41100,
+      "end_ms": 49440,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Knowledge began to increase as soon as the thoughts of one individual could be communicated to another by means of speech.",
+          "translation": null,
+          "start_ms": 41100,
+          "end_ms": 49440,
+          "slot_start": 0,
+          "slot_end": 101,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "With the invention of writing, a great advance was made, for knowledge could then be not only communicated but also stored.",
+      "translation": "随着文字的发明，人类取得了巨大的进步，因为此后知识不仅可以被传播，还可以被储存起来。",
+      "start_ms": 49744,
+      "end_ms": 58260,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "With the invention of writing, a great advance was made,",
+          "translation": null,
+          "start_ms": 49744,
+          "end_ms": 53600,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "for knowledge could then be not only communicated but also stored.",
+          "translation": null,
+          "start_ms": 53600,
+          "end_ms": 58260,
+          "slot_start": 45,
+          "slot_end": 100,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Libraries made education possible, and education in its turn added to libraries: the growth of knowledge followed a kind of compound interest law, which was greatly enhanced by the invention of printing.",
+      "translation": "图书馆使教育成为可能，而教育又反过来促进了图书馆的发展：知识的增长遵循着一种类似复利的规律，而印刷术的发明又极大地强化了这一规律。",
+      "start_ms": 58960,
+      "end_ms": 73360,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Libraries made education possible, and education in its turn added to libraries:",
+          "translation": null,
+          "start_ms": 58960,
+          "end_ms": 65076,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "the growth of knowledge followed a kind of compound interest law,",
+          "translation": null,
+          "start_ms": 65076,
+          "end_ms": 70068,
+          "slot_start": 67,
+          "slot_end": 121,
+          "clip": "clips/sentence-06-2.flac"
+        },
+        {
+          "text": "which was greatly enhanced by the invention of printing.",
+          "translation": null,
+          "start_ms": 70068,
+          "end_ms": 73360,
+          "slot_start": 121,
+          "slot_end": 168,
+          "clip": "clips/sentence-06-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "All this was comparatively slow until, with the coming of science, the tempo was suddenly raised.",
+      "translation": "在科学出现之前，这一切都相对缓慢；而随着科学的到来，节奏突然加快了。",
+      "start_ms": 73680,
+      "end_ms": 81580,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "All this was comparatively slow until, with the coming of science,",
+          "translation": null,
+          "start_ms": 73680,
+          "end_ms": 79100,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "the tempo was suddenly raised.",
+          "translation": null,
+          "start_ms": 79100,
+          "end_ms": 81580,
+          "slot_start": 54,
+          "slot_end": 79,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Then knowledge began to be accumulated according to a systematic plan.",
+      "translation": "于是，知识开始按照系统的计划被逐步积累起来。",
+      "start_ms": 81660,
+      "end_ms": 87020,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Then knowledge began to be accumulated according to a systematic plan.",
+          "translation": null,
+          "start_ms": 81660,
+          "end_ms": 87020,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The trickle became a stream: the stream has now become a torrent.",
+      "translation": "涓涓细流变成了小溪，而小溪如今又变成了湍急的洪流。",
+      "start_ms": 87120,
+      "end_ms": 92600,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The trickle became a stream: the stream has now become a torrent.",
+          "translation": null,
+          "start_ms": 87120,
+          "end_ms": 92600,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Moreover, as soon as new knowledge is acquired, it is now turned to practical account.",
+      "translation": "此外，如今一旦获得新的知识，就会立即将其应用于实际。",
+      "start_ms": 92656,
+      "end_ms": 98912,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Moreover, as soon as new knowledge is acquired, it is now turned to practical account.",
+          "translation": null,
+          "start_ms": 92656,
+          "end_ms": 98912,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "What is called 'modern civilization' is not the result of a balanced development of all man's nature, but of accumulated knowledge applied to practical life.",
+      "translation": "所谓的“现代文明”，并不是人类全部天性得到平衡发展的结果，而是积累起来的知识应用于实际生活的结果。",
+      "start_ms": 98912,
+      "end_ms": 110460,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "What is called 'modern civilization' is not the result of a balanced development of all man's nature,",
+          "translation": null,
+          "start_ms": 98912,
+          "end_ms": 106300,
+          "slot_start": 0,
+          "slot_end": 81,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "but of accumulated knowledge applied to practical life.",
+          "translation": null,
+          "start_ms": 106300,
+          "end_ms": 110460,
+          "slot_start": 81,
+          "slot_end": 128,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "The problem now facing humanity is: What is going to be done with all this knowledge?",
+      "translation": "人类现在面临的问题是：所有这些知识将会被用来做什么？",
+      "start_ms": 111152,
+      "end_ms": 117740,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "The problem now facing humanity is:",
+          "translation": null,
+          "start_ms": 111152,
+          "end_ms": 114180,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "What is going to be done with all this knowledge?",
+          "translation": null,
+          "start_ms": 114180,
+          "end_ms": 117740,
+          "slot_start": 29,
+          "slot_end": 68,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "As is so often pointed out, knowledge is a two-edged weapon which can be used equally for good or evil.",
+      "translation": "正如人们经常指出的那样，知识是一把双刃剑，既可以用来行善，也可以用来作恶。",
+      "start_ms": 117776,
+      "end_ms": 126500,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "As is so often pointed out,",
+          "translation": null,
+          "start_ms": 117776,
+          "end_ms": 120160,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "knowledge is a two-edged weapon which can be used equally for good or evil.",
+          "translation": null,
+          "start_ms": 120260,
+          "end_ms": 126500,
+          "slot_start": 21,
+          "slot_end": 81,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "It is now being used indifferently for both.",
+      "translation": "如今，人们不加区分地把它用于善与恶两种目的。",
+      "start_ms": 126544,
+      "end_ms": 129900,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "It is now being used indifferently for both.",
+          "translation": null,
+          "start_ms": 126544,
+          "end_ms": 129900,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Could any spectacle, for instance, be more grimly whimsical than that of gunners using science to shatter men's bodies while, close at hand, surgeons use it to restore them?",
+      "translation": "例如，还有哪种景象能比这更阴森而又荒诞：炮手利用科学摧毁人的身体，而近在咫尺的外科医生却用科学来修复人的身体？",
+      "start_ms": 130320,
+      "end_ms": 144300,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Could any spectacle, for instance,",
+          "translation": null,
+          "start_ms": 130320,
+          "end_ms": 132760,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "be more grimly whimsical than that of gunners using science to shatter men's bodies while,",
+          "translation": null,
+          "start_ms": 132760,
+          "end_ms": 140362,
+          "slot_start": 28,
+          "slot_end": 102,
+          "clip": "clips/sentence-15-2.flac"
+        },
+        {
+          "text": "close at hand, surgeons use it to restore them?",
+          "translation": null,
+          "start_ms": 140362,
+          "end_ms": 144300,
+          "slot_start": 102,
+          "slot_end": 139,
+          "clip": "clips/sentence-15-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "We have to ask ourselves very seriously what will happen if this twofold use of knowledge, with its ever-increasing power, continues.",
+      "translation": "我们必须非常严肃地扪心自问：如果这种对知识的双重利用以其日益增强的力量继续下去，将会发生什么？",
+      "start_ms": 144432,
+      "end_ms": 154800,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "We have to ask ourselves very seriously what will happen if this twofold use of knowledge,",
+          "translation": null,
+          "start_ms": 144432,
+          "end_ms": 151286,
+          "slot_start": 0,
+          "slot_end": 74,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "with its ever-increasing power, continues.",
+          "translation": null,
+          "start_ms": 151286,
+          "end_ms": 154800,
+          "slot_start": 74,
+          "slot_end": 109,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    }
+  ]
+}

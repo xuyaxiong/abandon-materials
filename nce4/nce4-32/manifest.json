@@ -1,0 +1,428 @@
+{
+  "slug": "nce4-32",
+  "book": "nce4",
+  "lesson": 32,
+  "title": "Galileo Reborn",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 181268,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "In his own lifetime Galileo was the centre of violent controversy, but the scientific dust has long since settled, and today we can see even his famous clash with the Inquisition in something like its proper perspective.",
+      "translation": "在伽利略有生之年，他一直是激烈争议的焦点；然而，科学上的争论早已平息，尘埃早已落定，今天，我们甚至能够以某种较为恰当的角度来看待他那场著名的与宗教裁判所的冲突。",
+      "start_ms": 17456,
+      "end_ms": 34060,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "In his own lifetime Galileo was the centre of violent controversy,",
+          "translation": null,
+          "start_ms": 17456,
+          "end_ms": 23140,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "but the scientific dust has long since settled,",
+          "translation": null,
+          "start_ms": 23216,
+          "end_ms": 26720,
+          "slot_start": 55,
+          "slot_end": 94,
+          "clip": "clips/sentence-01-2.flac"
+        },
+        {
+          "text": "and today we can see even his famous clash with the Inquisition in something like its proper perspective.",
+          "translation": null,
+          "start_ms": 26720,
+          "end_ms": 34060,
+          "slot_start": 94,
+          "slot_end": 181,
+          "clip": "clips/sentence-01-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "But, in contrast, it is only in modern times that Galileo has become a problem child for historians of science.",
+      "translation": "然而，恰恰相反，直到现代，伽利略才成为科学史学家眼中的“麻烦人物”。",
+      "start_ms": 34096,
+      "end_ms": 43340,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "But, in contrast,",
+          "translation": null,
+          "start_ms": 34096,
+          "end_ms": 35640,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "it is only in modern times that Galileo has become a problem child for historians of science.",
+          "translation": null,
+          "start_ms": 35640,
+          "end_ms": 43340,
+          "slot_start": 13,
+          "slot_end": 89,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The old view of Galileo was delightfully uncomplicated.",
+      "translation": "过去人们对伽利略的看法简单明了，令人愉快。",
+      "start_ms": 43792,
+      "end_ms": 48280,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The old view of Galileo was delightfully uncomplicated.",
+          "translation": null,
+          "start_ms": 43792,
+          "end_ms": 48280,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "He was, above all, a man who experimented: who despised the prejudices and book learning of the Aristotelians, who put his questions to nature instead of to the ancients, and who drew his conclusions fearlessly.",
+      "translation": "他首先是一个做实验的人：他鄙视亚里士多德学派的偏见和书本学问，他向大自然而不是向古人提出问题，并且勇敢地得出结论。",
+      "start_ms": 48304,
+      "end_ms": 64880,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "He was, above all, a man who experimented:",
+          "translation": null,
+          "start_ms": 48304,
+          "end_ms": 52470,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "who despised the prejudices and book learning of the Aristotelians,",
+          "translation": null,
+          "start_ms": 52470,
+          "end_ms": 57204,
+          "slot_start": 32,
+          "slot_end": 89,
+          "clip": "clips/sentence-04-2.flac"
+        },
+        {
+          "text": "who put his questions to nature instead of to the ancients,",
+          "translation": null,
+          "start_ms": 57204,
+          "end_ms": 61224,
+          "slot_start": 89,
+          "slot_end": 137,
+          "clip": "clips/sentence-04-3.flac"
+        },
+        {
+          "text": "and who drew his conclusions fearlessly.",
+          "translation": null,
+          "start_ms": 61224,
+          "end_ms": 64880,
+          "slot_start": 137,
+          "slot_end": 171,
+          "clip": "clips/sentence-04-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "He had been the first to turn a telescope to the sky, and he had seen there evidence enough to overthrow Aristotle and Ptolemy together.",
+      "translation": "他是第一个把望远镜对准天空的人，他在那里看到了足以把亚里士多德和托勒密一并推翻的证据。",
+      "start_ms": 65296,
+      "end_ms": 75380,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "He had been the first to turn a telescope to the sky,",
+          "translation": null,
+          "start_ms": 65296,
+          "end_ms": 69070,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "and he had seen there evidence enough to overthrow Aristotle and Ptolemy together.",
+          "translation": null,
+          "start_ms": 69070,
+          "end_ms": 75380,
+          "slot_start": 41,
+          "slot_end": 110,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "He was the man who climbed the Leaning Tower of Pisa and dropped various weights from the top, who rolled balls down inclined planes, and then generalized the results of his many experiments into the famous law of free fall.",
+      "translation": "他就是那个爬上比萨斜塔、从塔顶扔下各种重物的人，那个让球沿斜面滚下、然后把大量实验的结果归纳成著名的自由落体定律的人。",
+      "start_ms": 75664,
+      "end_ms": 92440,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "He was the man who climbed the Leaning Tower of Pisa and dropped various weights from the top,",
+          "translation": null,
+          "start_ms": 75664,
+          "end_ms": 82208,
+          "slot_start": 0,
+          "slot_end": 76,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "who rolled balls down inclined planes,",
+          "translation": null,
+          "start_ms": 82208,
+          "end_ms": 85580,
+          "slot_start": 76,
+          "slot_end": 108,
+          "clip": "clips/sentence-06-2.flac"
+        },
+        {
+          "text": "and then generalized the results of his many experiments into the famous law of free fall.",
+          "translation": null,
+          "start_ms": 85580,
+          "end_ms": 92440,
+          "slot_start": 108,
+          "slot_end": 182,
+          "clip": "clips/sentence-06-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "But a closer study of the evidence, supported by a deeper sense of the period, and particularly by a new consciousness of the philosophical undercurrents in the scientific revolution, has profoundly modified this view of Galileo.",
+      "translation": "但是，对证据的更仔细研究——这种研究得到对那个时代更深刻的认识、尤其是对科学革命中潜藏的哲学思潮的新认识的支持——已经极大地改变了人们对伽利略的这一看法。",
+      "start_ms": 93552,
+      "end_ms": 108840,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "But a closer study of the evidence, supported by a deeper sense of the period,",
+          "translation": null,
+          "start_ms": 93552,
+          "end_ms": 98420,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "and particularly by a new consciousness of the philosophical undercurrents in the scientific revolution,",
+          "translation": null,
+          "start_ms": 98420,
+          "end_ms": 105496,
+          "slot_start": 62,
+          "slot_end": 152,
+          "clip": "clips/sentence-07-2.flac"
+        },
+        {
+          "text": "has profoundly modified this view of Galileo.",
+          "translation": null,
+          "start_ms": 105496,
+          "end_ms": 108840,
+          "slot_start": 152,
+          "slot_end": 190,
+          "clip": "clips/sentence-07-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Today, although the old Galileo lives on in many popular writings, among historians of science a new and more sophisticated picture has emerged.",
+      "translation": "如今，尽管旧式的伽利略形象仍然存在于许多通俗读物中，但在科学史学家中间，一种新的、更为复杂精细的图景已经出现。",
+      "start_ms": 109520,
+      "end_ms": 121080,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Today, although the old Galileo lives on in many popular writings,",
+          "translation": null,
+          "start_ms": 109520,
+          "end_ms": 114820,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "among historians of science a new and more sophisticated picture has emerged.",
+          "translation": null,
+          "start_ms": 114880,
+          "end_ms": 121080,
+          "slot_start": 54,
+          "slot_end": 119,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "At the same time our sympathy for Galileo's opponents has grown somewhat.",
+      "translation": "与此同时，我们对伽利略反对者的同情也略有增加。",
+      "start_ms": 121136,
+      "end_ms": 126096,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "At the same time our sympathy for Galileo's opponents has grown somewhat.",
+          "translation": null,
+          "start_ms": 121136,
+          "end_ms": 126096,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "His telescopic observations are justly immortal; they aroused great interest at the time, they had important theoretical consequences, and they provided a striking demonstration of the potentialities hidden in instruments and apparatus.",
+      "translation": "他的望远镜观测成果当之无愧地永垂不朽；它们在当时引起了极大的兴趣，具有重要的理论意义，并有力地展示了仪器和装置中所蕴藏的潜力。",
+      "start_ms": 126096,
+      "end_ms": 143900,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "His telescopic observations are justly immortal; they aroused great interest at the time,",
+          "translation": null,
+          "start_ms": 126096,
+          "end_ms": 132890,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "they had important theoretical consequences,",
+          "translation": null,
+          "start_ms": 132890,
+          "end_ms": 136020,
+          "slot_start": 75,
+          "slot_end": 114,
+          "clip": "clips/sentence-10-2.flac"
+        },
+        {
+          "text": "and they provided a striking demonstration of the potentialities hidden in instruments and apparatus.",
+          "translation": null,
+          "start_ms": 136020,
+          "end_ms": 143900,
+          "slot_start": 114,
+          "slot_end": 201,
+          "clip": "clips/sentence-10-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "But can we blame those who looked and failed to see what Galileo saw, if we remember that to use a telescope at the limit of its powers calls for long experience and intimate familiarity with one's instrument?",
+      "translation": "但是，如果我们记得，要把望远镜的威力发挥到极限，需要长期的经验和对仪器的透彻熟悉，那么，我们能责怪那些看了却没有看到伽利略所见景象的人吗？",
+      "start_ms": 144272,
+      "end_ms": 159840,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "But can we blame those who looked and failed to see what Galileo saw,",
+          "translation": null,
+          "start_ms": 144272,
+          "end_ms": 149776,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "if we remember that to use a telescope at the limit of its powers calls for long experience and intimate familiarity with one's instrument?",
+          "translation": null,
+          "start_ms": 149776,
+          "end_ms": 159840,
+          "slot_start": 55,
+          "slot_end": 169,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Was the philosopher who refused to look through Galileo's telescope more culpable than those who alleged that the spiral nebulae observed with Lord Rosse's great telescope in the 1840s were scratches left by the grinder?",
+      "translation": "那位拒绝透过伽利略的望远镜观看的哲学家，是否比那些声称19世纪40年代用罗斯勋爵的巨型望远镜观测到的螺旋星云只是磨镜者留下的划痕的人更应受责备呢？",
+      "start_ms": 160208,
+      "end_ms": 176800,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Was the philosopher who refused to look through Galileo's telescope more culpable than those who alleged that the spiral nebulae observed with Lord Rosse's great telescope in the 1840s were scratches left by the grinder?",
+          "translation": null,
+          "start_ms": 160208,
+          "end_ms": 176800,
+          "slot_start": 0,
+          "slot_end": 183,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "We can perhaps forgive those who said the moons of Jupiter were produced by Galileo's spyglass if we recall that in his day, as for centuries before, curved glass was the popular contrivance for producing not truth but illusion, untruth; and if a single curved glass would distort nature, how much more would a pair of them?",
+      "translation": "或许我们可以原谅那些说木星的卫星是伽利略的望远镜制造出来的人，只要回想一下：在他那个时代，与之前几个世纪一样，曲面玻璃是一种流行的装置，用来制造的不是真相，而是幻觉、假象；如果一片曲面玻璃就会扭曲自然，那么两片又会扭曲到什么程度呢？",
+      "start_ms": 176976,
+      "end_ms": 202700,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "We can perhaps forgive those who said the moons of Jupiter were produced by Galileo's spyglass if we recall that in his day,",
+          "translation": null,
+          "start_ms": 176976,
+          "end_ms": 186480,
+          "slot_start": 0,
+          "slot_end": 100,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "as for centuries before,",
+          "translation": null,
+          "start_ms": 186480,
+          "end_ms": 188600,
+          "slot_start": 100,
+          "slot_end": 120,
+          "clip": "clips/sentence-13-2.flac"
+        },
+        {
+          "text": "curved glass was the popular contrivance for producing not truth but illusion, untruth;",
+          "translation": null,
+          "start_ms": 188640,
+          "end_ms": 196532,
+          "slot_start": 120,
+          "slot_end": 193,
+          "clip": "clips/sentence-13-3.flac"
+        },
+        {
+          "text": "and if a single curved glass would distort nature,",
+          "translation": null,
+          "start_ms": 196532,
+          "end_ms": 200108,
+          "slot_start": 193,
+          "slot_end": 234,
+          "clip": "clips/sentence-13-4.flac"
+        },
+        {
+          "text": "how much more would a pair of them?",
+          "translation": null,
+          "start_ms": 200108,
+          "end_ms": 202700,
+          "slot_start": 234,
+          "slot_end": 261,
+          "clip": "clips/sentence-13-5.flac"
+        }
+      ]
+    }
+  ]
+}

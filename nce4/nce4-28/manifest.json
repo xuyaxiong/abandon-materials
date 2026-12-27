@@ -1,0 +1,344 @@
+{
+  "slug": "nce4-28",
+  "book": "nce4",
+  "lesson": 28,
+  "title": "Patients and Doctors",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 160528,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "This is a sceptical age, but although our faith in many of the things in which our forefathers fervently believed has weakened, our confidence in the curative properties of the bottle of medicine remains the same as theirs.",
+      "translation": "这是一个充满怀疑的时代，尽管我们对祖先们曾坚信的许多事物的信心已经减弱，但我们对瓶装药物疗效的信任却依然与他们一样坚定。",
+      "start_ms": 14448,
+      "end_ms": 29840,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "This is a sceptical age,",
+          "translation": null,
+          "start_ms": 14448,
+          "end_ms": 16772,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "but although our faith in many of the things in which our forefathers fervently believed has weakened,",
+          "translation": null,
+          "start_ms": 16772,
+          "end_ms": 23280,
+          "slot_start": 19,
+          "slot_end": 104,
+          "clip": "clips/sentence-01-2.flac"
+        },
+        {
+          "text": "our confidence in the curative properties of the bottle of medicine remains the same as theirs.",
+          "translation": null,
+          "start_ms": 23344,
+          "end_ms": 29840,
+          "slot_start": 104,
+          "slot_end": 183,
+          "clip": "clips/sentence-01-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "This modern faith in medicines is proved by the fact that the annual drug bill of the Health Services is mounting to astronomical figures.",
+      "translation": "这种对药物的现代信仰，从卫生服务部门的年度药品开支不断攀升至天文数字这一事实中得到了证明。",
+      "start_ms": 30280,
+      "end_ms": 40308,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "This modern faith in medicines is proved by the fact that the annual drug bill of the Health Services is mounting to astronomical figures.",
+          "translation": null,
+          "start_ms": 30280,
+          "end_ms": 40308,
+          "slot_start": 0,
+          "slot_end": 114,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "And shows no signs at present of ceasing to rise.",
+      "translation": "而且目前没有停止上升的迹象。",
+      "start_ms": 40308,
+      "end_ms": 44200,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "And shows no signs at present of ceasing to rise.",
+          "translation": null,
+          "start_ms": 40308,
+          "end_ms": 44200,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The majority of the patients attending the medical out-patients departments of our hospitals feel that they have not received adequate treatment unless they are able to carry home with them some tangible remedy in the shape of a bottle of medicine, a box of pills, or a small jar of ointment, and the doctor in charge of the department is only too ready to provide them with these requirements.",
+      "translation": "大多数前往医院门诊部就诊的患者认为，除非能带回家某种实实在在的药物——一瓶药、一盒药片或一小罐药膏，否则他们就没有得到充分的治疗；而负责该科室的医生也非常乐意满足他们的这些要求。",
+      "start_ms": 44944,
+      "end_ms": 70260,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The majority of the patients attending the medical out-patients departments of our hospitals feel that they have not received adequate treatment unless they are able to carry home with them some tangible remedy in the shape of a bottle of medicine,",
+          "translation": null,
+          "start_ms": 44944,
+          "end_ms": 60040,
+          "slot_start": 0,
+          "slot_end": 206,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "a box of pills, or a small jar of ointment,",
+          "translation": null,
+          "start_ms": 60040,
+          "end_ms": 63968,
+          "slot_start": 206,
+          "slot_end": 238,
+          "clip": "clips/sentence-04-2.flac"
+        },
+        {
+          "text": "and the doctor in charge of the department is only too ready to provide them with these requirements.",
+          "translation": null,
+          "start_ms": 63968,
+          "end_ms": 70260,
+          "slot_start": 238,
+          "slot_end": 321,
+          "clip": "clips/sentence-04-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "There is no quicker method of disposing of patients than by giving them what they are asking for, and since most medical men in the Health Services are overworked and have little time for offering time-consuming and little-appreciated advice on such subjects as diet, right living, and the need for abandoning bad habits etc., the bottle, the box, and the jar are almost always granted them.",
+      "translation": "没有比满足患者的要求更能迅速打发他们的办法了；而且，由于卫生服务部门的大多数医生都工作过度，几乎没有时间去提供那些关于饮食、正确的生活方式以及戒除不良习惯等耗时又不受重视的建议，所以药瓶、药盒和药罐几乎总是能满足他们的要求。",
+      "start_ms": 70672,
+      "end_ms": 98608,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "There is no quicker method of disposing of patients than by giving them what they are asking for,",
+          "translation": null,
+          "start_ms": 70672,
+          "end_ms": 77028,
+          "slot_start": 0,
+          "slot_end": 79,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "and since most medical men in the Health Services are overworked and have little time for offering time-consuming and little-appreciated advice on such subjects as diet,",
+          "translation": null,
+          "start_ms": 77028,
+          "end_ms": 88960,
+          "slot_start": 79,
+          "slot_end": 220,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "right living, and the need for abandoning bad habits etc., the bottle, the box,",
+          "translation": null,
+          "start_ms": 88960,
+          "end_ms": 95140,
+          "slot_start": 220,
+          "slot_end": 281,
+          "clip": "clips/sentence-05-3.flac"
+        },
+        {
+          "text": "and the jar are almost always granted them.",
+          "translation": null,
+          "start_ms": 95140,
+          "end_ms": 98608,
+          "slot_start": 281,
+          "slot_end": 316,
+          "clip": "clips/sentence-05-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Nor is it only the ignorant and ill-educated person who has such faith in the bottle of medicine.",
+      "translation": "并不是只有那些无知或受教育程度低的人才会对瓶装药物抱有如此大的信任。",
+      "start_ms": 98672,
+      "end_ms": 105488,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Nor is it only the ignorant and ill-educated person who has such faith in the bottle of medicine.",
+          "translation": null,
+          "start_ms": 98672,
+          "end_ms": 105488,
+          "slot_start": 0,
+          "slot_end": 78,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "It is recounted of Thomas Carlyle that when he heard of the illness of his friend, Henry Taylor, he went off immediately to visit him, carrying with him in his pocket what remained of a bottle of medicine formerly prescribed for an indisposition of Mrs. Carlyle's.",
+      "translation": "据记载，当托马斯·卡莱尔得知他的朋友亨利·泰勒生病时，他立刻动身去探望他，口袋里还装着原先给卡莱尔夫人治病剩下的一瓶药。",
+      "start_ms": 105488,
+      "end_ms": 125456,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "It is recounted of Thomas Carlyle that when he heard of the illness of his friend,",
+          "translation": null,
+          "start_ms": 105488,
+          "end_ms": 111510,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "Henry Taylor, he went off immediately to visit him,",
+          "translation": null,
+          "start_ms": 111510,
+          "end_ms": 115820,
+          "slot_start": 66,
+          "slot_end": 107,
+          "clip": "clips/sentence-07-2.flac"
+        },
+        {
+          "text": "carrying with him in his pocket what remained of a bottle of medicine formerly prescribed for an indisposition of Mrs. Carlyle's.",
+          "translation": null,
+          "start_ms": 115820,
+          "end_ms": 125456,
+          "slot_start": 107,
+          "slot_end": 213,
+          "clip": "clips/sentence-07-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Carlyle was entirely ignorant of what the bottle in his pocket contained, of the nature of the illness from which his friend was suffering, and of what had previously been wrong with his wife, but a medicine that had worked so well in one form of illness would surely be of equal benefit in another, and comforted by the thought of the help he was bringing to his friend, he hastened to Henry Taylor's house.",
+      "translation": "卡莱尔完全不知道口袋里那只瓶子里装的是什么，不知道朋友所患疾病的性质，也不知道妻子先前究竟哪里不舒服；但他觉得，一种对某种疾病效果如此之好的药，对另一种疾病肯定也会有同样的疗效。想到自己正给朋友带去帮助，他感到很欣慰，便急忙赶往亨利·泰勒家。",
+      "start_ms": 125820,
+      "end_ms": 153080,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Carlyle was entirely ignorant of what the bottle in his pocket contained,",
+          "translation": null,
+          "start_ms": 125820,
+          "end_ms": 130946,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "of the nature of the illness from which his friend was suffering,",
+          "translation": null,
+          "start_ms": 130946,
+          "end_ms": 134736,
+          "slot_start": 61,
+          "slot_end": 114,
+          "clip": "clips/sentence-08-2.flac"
+        },
+        {
+          "text": "and of what had previously been wrong with his wife,",
+          "translation": null,
+          "start_ms": 134736,
+          "end_ms": 138418,
+          "slot_start": 114,
+          "slot_end": 156,
+          "clip": "clips/sentence-08-3.flac"
+        },
+        {
+          "text": "but a medicine that had worked so well in one form of illness would surely be of equal benefit in another,",
+          "translation": null,
+          "start_ms": 138418,
+          "end_ms": 145570,
+          "slot_start": 156,
+          "slot_end": 241,
+          "clip": "clips/sentence-08-4.flac"
+        },
+        {
+          "text": "and comforted by the thought of the help he was bringing to his friend,",
+          "translation": null,
+          "start_ms": 145570,
+          "end_ms": 149864,
+          "slot_start": 241,
+          "slot_end": 298,
+          "clip": "clips/sentence-08-5.flac"
+        },
+        {
+          "text": "he hastened to Henry Taylor's house.",
+          "translation": null,
+          "start_ms": 149864,
+          "end_ms": 153080,
+          "slot_start": 298,
+          "slot_end": 327,
+          "clip": "clips/sentence-08-6.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "History does not relate whether his friend accepted his medical help, but in all probability he did.",
+      "translation": "历史没有记载他的朋友是否接受了他的医疗帮助，但极有可能他接受了。",
+      "start_ms": 153340,
+      "end_ms": 160140,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "History does not relate whether his friend accepted his medical help,",
+          "translation": null,
+          "start_ms": 153340,
+          "end_ms": 157660,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "but in all probability he did.",
+          "translation": null,
+          "start_ms": 157660,
+          "end_ms": 160140,
+          "slot_start": 58,
+          "slot_end": 82,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "The great advantage of taking medicine is that it makes no demands on the taker beyond that of putting up for a moment with a disgusting taste, and that is what all patients demand of their doctors--to be cured at no inconvenience to themselves.",
+      "translation": "服用药物的最大好处在于，它对服药者除了要求其暂时忍受一种令人作呕的味道之外，别无其他要求；而这正是所有患者对医生的要求——在不给自己带来任何不便的情况下把病治好。",
+      "start_ms": 160400,
+      "end_ms": 177520,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "The great advantage of taking medicine is that it makes no demands on the taker beyond that of putting up for a moment with a disgusting taste,",
+          "translation": null,
+          "start_ms": 160400,
+          "end_ms": 169550,
+          "slot_start": 0,
+          "slot_end": 116,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "and that is what all patients demand of their doctors--to be cured at no inconvenience to themselves.",
+          "translation": null,
+          "start_ms": 169550,
+          "end_ms": 177520,
+          "slot_start": 116,
+          "slot_end": 198,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    }
+  ]
+}

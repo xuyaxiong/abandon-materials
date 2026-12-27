@@ -1,0 +1,450 @@
+{
+  "slug": "nce4-33",
+  "book": "nce4",
+  "lesson": 33,
+  "title": "Education",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 202896,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Education is one of the key words of our time.",
+      "translation": "“教育”是我们这个时代的关键词之一。",
+      "start_ms": 18352,
+      "end_ms": 22220,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Education is one of the key words of our time.",
+          "translation": null,
+          "start_ms": 18352,
+          "end_ms": 22220,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "A man without an education, many of us believe, is an unfortunate victim of adverse circumstances, deprived of one of the greatest twentieth-century opportunities.",
+      "translation": "我们中的许多人认为，一个没有受过教育的人是不幸的受害者，被恶劣的环境剥夺了二十世纪最伟大的机遇之一。",
+      "start_ms": 22864,
+      "end_ms": 36420,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "A man without an education, many of us believe,",
+          "translation": null,
+          "start_ms": 22864,
+          "end_ms": 26980,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "is an unfortunate victim of adverse circumstances, deprived of one of the greatest twentieth-century opportunities.",
+          "translation": null,
+          "start_ms": 27056,
+          "end_ms": 36420,
+          "slot_start": 37,
+          "slot_end": 135,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Convinced of the importance of education, modern states 'invest' in institutions of learning to get back 'interest' in the form of a large group of enlightened young men and women who are potential leaders.",
+      "translation": "意识到教育的重要性，现代国家会“投资”于各类教育机构，以期获得“回报”——回报的形式是一大批开明的青年男女，他们是未来的潜在领袖。",
+      "start_ms": 36820,
+      "end_ms": 53000,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Convinced of the importance of education,",
+          "translation": null,
+          "start_ms": 36820,
+          "end_ms": 39900,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "modern states 'invest' in institutions of learning to get back 'interest' in the form of a large group of enlightened young men and women who are potential leaders.",
+          "translation": null,
+          "start_ms": 40180,
+          "end_ms": 53000,
+          "slot_start": 35,
+          "slot_end": 167,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Education, with its cycles of instruction so carefully worked out, punctuated by textbooks--those purchasable wells of wisdom--what would civilization be like without its benefits?",
+      "translation": "教育，其教学周期经过精心安排，并由教科书——那些可以买到的智慧之泉——加以点缀；如果没有教育带来的好处，文明将会是什么样子呢？",
+      "start_ms": 53620,
+      "end_ms": 69060,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Education, with its cycles of instruction so carefully worked out,",
+          "translation": null,
+          "start_ms": 53620,
+          "end_ms": 59090,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "punctuated by textbooks--those purchasable wells of wisdom--what would civilization be like without its benefits?",
+          "translation": null,
+          "start_ms": 59090,
+          "end_ms": 69060,
+          "slot_start": 55,
+          "slot_end": 150,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "So much is certain: that we would have doctors and preachers, lawyers and defendants marriages and births--but our spiritual outlook would be different.",
+      "translation": "有一点是确定的：我们仍会有医生和传教士、律师和被告，仍会有婚姻和生育——但我们的精神面貌将会有所不同。",
+      "start_ms": 70448,
+      "end_ms": 84592,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "So much is certain: that we would have doctors and preachers,",
+          "translation": null,
+          "start_ms": 70448,
+          "end_ms": 76180,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "lawyers and defendants marriages and births--but our spiritual outlook would be different.",
+          "translation": null,
+          "start_ms": 76240,
+          "end_ms": 84592,
+          "slot_start": 49,
+          "slot_end": 125,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "We would lay less stress on 'facts and figures' and more on a good memory, on applied psychology, and on the capacity of a man to get along with his fellow-citizens.",
+      "translation": "我们会较少强调“事实和数据”，而更加重视良好的记忆力、应用心理学，以及一个人与同胞相处的能力。",
+      "start_ms": 84752,
+      "end_ms": 98240,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "We would lay less stress on 'facts and figures' and more on a good memory,",
+          "translation": null,
+          "start_ms": 84752,
+          "end_ms": 91246,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "on applied psychology,",
+          "translation": null,
+          "start_ms": 91246,
+          "end_ms": 93280,
+          "slot_start": 57,
+          "slot_end": 76,
+          "clip": "clips/sentence-06-2.flac"
+        },
+        {
+          "text": "and on the capacity of a man to get along with his fellow-citizens.",
+          "translation": null,
+          "start_ms": 93424,
+          "end_ms": 98240,
+          "slot_start": 76,
+          "slot_end": 129,
+          "clip": "clips/sentence-06-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "If our educational system were fashioned after its bookless past we would have the most democratic form of 'college' imaginable.",
+      "translation": "如果我们的教育体系能够效仿其过去“无书籍”的模式，那么我们将会拥有所能想象得到的最民主形式的“大学”。",
+      "start_ms": 98704,
+      "end_ms": 109540,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "If our educational system were fashioned after its bookless past we would have the most democratic form of 'college' imaginable.",
+          "translation": null,
+          "start_ms": 98704,
+          "end_ms": 109540,
+          "slot_start": 0,
+          "slot_end": 106,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Among tribal people all knowledge inherited by tradition is shared by all; it is taught to every member of the tribe so that in this respect everybody is equally equipped for life.",
+      "translation": "在部落社会中，所有通过传统传承下来的知识都由大家共享；这些知识被传授给部落的每一个成员，因此在这方面，每个人都同等地具备了生活的本领。",
+      "start_ms": 109760,
+      "end_ms": 124700,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Among tribal people all knowledge inherited by tradition is shared by all;",
+          "translation": null,
+          "start_ms": 109760,
+          "end_ms": 116646,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "it is taught to every member of the tribe so that in this respect everybody is equally equipped for life.",
+          "translation": null,
+          "start_ms": 116646,
+          "end_ms": 124700,
+          "slot_start": 62,
+          "slot_end": 147,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "It is the ideal condition of the 'equal start' which only our most progressive forms of modern education try to regain.",
+      "translation": "这正是“平等起点”的理想状态，只有我们现代教育中最先进的几种形式才试图重新实现它。",
+      "start_ms": 126128,
+      "end_ms": 136000,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "It is the ideal condition of the 'equal start' which only our most progressive forms of modern education try to regain.",
+          "translation": null,
+          "start_ms": 126128,
+          "end_ms": 136000,
+          "slot_start": 0,
+          "slot_end": 96,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "In primitive cultures the obligation to seek and to receive the traditional instruction is binding to all.",
+      "translation": "在原始文化中，寻求并接受传统教导的义务对所有人都有约束力。",
+      "start_ms": 136688,
+      "end_ms": 145300,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "In primitive cultures the obligation to seek and to receive the traditional instruction is binding to all.",
+          "translation": null,
+          "start_ms": 136688,
+          "end_ms": 145300,
+          "slot_start": 0,
+          "slot_end": 89,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "There are no 'illiterates' --if the term can be applied to peoples without a script--while our own compulsory school attendance became law in Germany in 1642, in France in 1806, and in England in 1876 and is still nonexistent in a number of 'civilized' nations.",
+      "translation": "那里没有“文盲”——如果这个词可以用于没有文字的民族的话——而我们自己的义务教育在德国于1642年、在法国于1806年、在英国于1876年成为法律，并且在许多“文明国家”中至今仍然不存在。",
+      "start_ms": 145328,
+      "end_ms": 170140,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "There are no 'illiterates' --",
+          "translation": null,
+          "start_ms": 145328,
+          "end_ms": 147880,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "if the term can be applied to peoples without a script--while our own compulsory school attendance became law in Germany in 1642,",
+          "translation": null,
+          "start_ms": 147920,
+          "end_ms": 159280,
+          "slot_start": 21,
+          "slot_end": 126,
+          "clip": "clips/sentence-11-2.flac"
+        },
+        {
+          "text": "in France in 1806,",
+          "translation": null,
+          "start_ms": 159376,
+          "end_ms": 162100,
+          "slot_start": 126,
+          "slot_end": 140,
+          "clip": "clips/sentence-11-3.flac"
+        },
+        {
+          "text": "and in England in 1876 and is still nonexistent in a number of 'civilized' nations.",
+          "translation": null,
+          "start_ms": 162128,
+          "end_ms": 170140,
+          "slot_start": 140,
+          "slot_end": 206,
+          "clip": "clips/sentence-11-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "This shows how long it was before we deemed it necessary to make sure that all our children could share in the knowledge accumulated by the 'happy few' during the past centuries.",
+      "translation": "这表明，我们花了多么漫长的时间才认为有必要确保我们所有的孩子都能分享过去几个世纪里那些“幸运的少数人”所积累的知识。",
+      "start_ms": 170832,
+      "end_ms": 185540,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "This shows how long it was before we deemed it necessary to make sure that all our children could share in the knowledge accumulated by the 'happy few' during the past centuries.",
+          "translation": null,
+          "start_ms": 170832,
+          "end_ms": 185540,
+          "slot_start": 0,
+          "slot_end": 144,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Education in the wilderness is not a matter of monetary means.",
+      "translation": "荒野中的教育并不是金钱多少的问题。",
+      "start_ms": 186896,
+      "end_ms": 192020,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Education in the wilderness is not a matter of monetary means.",
+          "translation": null,
+          "start_ms": 186896,
+          "end_ms": 192020,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "All are entitled to an equal start.",
+      "translation": "人人都有权享有平等的起点。",
+      "start_ms": 192400,
+      "end_ms": 195888,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "All are entitled to an equal start.",
+          "translation": null,
+          "start_ms": 192400,
+          "end_ms": 195888,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "There is none of the hurry which, in our society, often hampers the full development of a growing personality.",
+      "translation": "那里没有我们社会中那种常常妨碍成长中的个性充分发展的匆忙。",
+      "start_ms": 196080,
+      "end_ms": 204980,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "There is none of the hurry which, in our society,",
+          "translation": null,
+          "start_ms": 196080,
+          "end_ms": 200120,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "often hampers the full development of a growing personality.",
+          "translation": null,
+          "start_ms": 200520,
+          "end_ms": 204980,
+          "slot_start": 38,
+          "slot_end": 89,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "There, a child grows up under the everpresent attention of his parents; therefore the jungles and the savannahs know of no 'juvenile delinquency'.",
+      "translation": "在那里，一个孩子在父母无时无刻不在的关注下长大；因此，丛林和草原地区根本不存在“青少年犯罪”。",
+      "start_ms": 205808,
+      "end_ms": 218220,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "There, a child grows up under the everpresent attention of his parents;",
+          "translation": null,
+          "start_ms": 205808,
+          "end_ms": 211360,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "therefore the jungles and the savannahs know of no 'juvenile delinquency'.",
+          "translation": null,
+          "start_ms": 211792,
+          "end_ms": 218220,
+          "slot_start": 58,
+          "slot_end": 119,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "No necessity of making a living away from home results in neglect of children, and no father is confronted with his inability to 'buy' an education for his child.",
+      "translation": "没有人需要离家去谋生，因而不会导致对孩子的忽视；也没有哪位父亲会面临无力为孩子“购买”教育的情况。",
+      "start_ms": 219024,
+      "end_ms": 231540,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "No necessity of making a living away from home results in neglect of children,",
+          "translation": null,
+          "start_ms": 219024,
+          "end_ms": 224600,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "and no father is confronted with his inability to 'buy' an education for his child.",
+          "translation": null,
+          "start_ms": 224720,
+          "end_ms": 231540,
+          "slot_start": 64,
+          "slot_end": 130,
+          "clip": "clips/sentence-17-2.flac"
+        }
+      ]
+    }
+  ]
+}

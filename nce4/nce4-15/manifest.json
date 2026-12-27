@@ -1,0 +1,254 @@
+{
+  "slug": "nce4-15",
+  "book": "nce4",
+  "lesson": 15,
+  "title": "Secrecy in Industry",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 114888,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Two factors weigh heavily against the effectiveness of scientific research in industry.",
+      "translation": "有两个因素严重影响了科学研究在工业领域的有效性。",
+      "start_ms": 17520,
+      "end_ms": 24380,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Two factors weigh heavily against the effectiveness of scientific research in industry.",
+          "translation": null,
+          "start_ms": 17520,
+          "end_ms": 24380,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "One is the general atmosphere of secrecy in which it is carried out, the other the lack of freedom of the individual research worker.",
+      "translation": "其中一点是研究工作是在普遍保密的气氛中进行的，另一点是研究人员个人缺乏自由。",
+      "start_ms": 24912,
+      "end_ms": 35500,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "One is the general atmosphere of secrecy in which it is carried out,",
+          "translation": null,
+          "start_ms": 24912,
+          "end_ms": 30608,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "the other the lack of freedom of the individual research worker.",
+          "translation": null,
+          "start_ms": 30672,
+          "end_ms": 35500,
+          "slot_start": 55,
+          "slot_end": 108,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "In so far as any inquiry is a secret one, it naturally limits all those engaged in carrying it out from effective contact with their fellow scientists either in other countries or in universities, or even, often enough, in other departments of the same firm.",
+      "translation": "只要任何研究是保密的，它就自然会限制所有从事这项工作的人与同行科学家进行有效交流，无论这些同行是在其他国家、大学里，甚至常常是在同一公司的其他部门。",
+      "start_ms": 35728,
+      "end_ms": 56880,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "In so far as any inquiry is a secret one,",
+          "translation": null,
+          "start_ms": 35728,
+          "end_ms": 39806,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "it naturally limits all those engaged in carrying it out from effective contact with their fellow scientists either in other countries or in universities,",
+          "translation": null,
+          "start_ms": 39806,
+          "end_ms": 50860,
+          "slot_start": 31,
+          "slot_end": 161,
+          "clip": "clips/sentence-03-2.flac"
+        },
+        {
+          "text": "or even, often enough, in other departments of the same firm.",
+          "translation": null,
+          "start_ms": 50896,
+          "end_ms": 56880,
+          "slot_start": 161,
+          "slot_end": 209,
+          "clip": "clips/sentence-03-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The degree of secrecy naturally varies considerably.",
+      "translation": "保密的程度自然会有很大的差异。",
+      "start_ms": 57040,
+      "end_ms": 61060,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The degree of secrecy naturally varies considerably.",
+          "translation": null,
+          "start_ms": 57040,
+          "end_ms": 61060,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Some of the bigger firms are engaged in researches which are of such general and fundamental nature that it is a positive advantage to them not to keep them secret.",
+      "translation": "一些较大的公司所从事的研究具有如此普遍和基础的性质，因此对它们来说，不把这些研究保密反而是一个明显的优势。",
+      "start_ms": 61424,
+      "end_ms": 74000,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Some of the bigger firms are engaged in researches which are of such general and fundamental nature that it is a positive advantage to them not to keep them secret.",
+          "translation": null,
+          "start_ms": 61424,
+          "end_ms": 74000,
+          "slot_start": 0,
+          "slot_end": 134,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Yet a great many processes depending on such research are sought for with complete secrecy until the stage at which patents can be taken out.",
+      "translation": "然而，许多依赖此类研究的工艺都是在完全保密的情况下探索的，直到达到可以申请专利的阶段为止。",
+      "start_ms": 74672,
+      "end_ms": 85328,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Yet a great many processes depending on such research are sought for with complete secrecy until the stage at which patents can be taken out.",
+          "translation": null,
+          "start_ms": 74672,
+          "end_ms": 85328,
+          "slot_start": 0,
+          "slot_end": 116,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Even more processes are never patented at all but kept as secret processes.",
+      "translation": "还有更多的工艺根本不申请专利，而是作为秘密工艺予以保密。",
+      "start_ms": 85392,
+      "end_ms": 91700,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Even more processes are never patented at all but kept as secret processes.",
+          "translation": null,
+          "start_ms": 85392,
+          "end_ms": 91700,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "This applies particularly to chemical industries, where chance discoveries play a much larger part than they do in physical and mechanical industries.",
+      "translation": "这尤其适用于化学工业；在该行业中，偶然发现所起的作用要比在物理和机械工业中大得多。",
+      "start_ms": 92112,
+      "end_ms": 103940,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "This applies particularly to chemical industries,",
+          "translation": null,
+          "start_ms": 92112,
+          "end_ms": 96560,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "where chance discoveries play a much larger part than they do in physical and mechanical industries.",
+          "translation": null,
+          "start_ms": 96720,
+          "end_ms": 103940,
+          "slot_start": 43,
+          "slot_end": 127,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Sometimes the secrecy goes to such an extent that the whole nature of the research cannot be mentioned.",
+      "translation": "有时保密到了如此地步，连这项研究的整体性质都不能提及。",
+      "start_ms": 104176,
+      "end_ms": 112520,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Sometimes the secrecy goes to such an extent that the whole nature of the research cannot be mentioned.",
+          "translation": null,
+          "start_ms": 104176,
+          "end_ms": 112520,
+          "slot_start": 0,
+          "slot_end": 85,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Many firms, for instance have great difficulty in obtaining technical or scientific books from libraries because they are unwilling to have their names entered as having taken out such and such a book, for fear the agents of other firms should be able to trace the kind of research they are likely to be undertaking.",
+      "translation": "例如，许多公司在从图书馆借阅技术类或科学类书籍时遇到了很大困难，因为它们不愿意让自己的名字被登记为借出了某某书，担心其他公司的代理人能够据此追踪到它们可能正在从事的研究。",
+      "start_ms": 112784,
+      "end_ms": 135340,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Many firms,",
+          "translation": null,
+          "start_ms": 112784,
+          "end_ms": 113910,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "for instance have great difficulty in obtaining technical or scientific books from libraries because they are unwilling to have their names entered as having taken out such and such a book,",
+          "translation": null,
+          "start_ms": 113910,
+          "end_ms": 127216,
+          "slot_start": 9,
+          "slot_end": 167,
+          "clip": "clips/sentence-10-2.flac"
+        },
+        {
+          "text": "for fear the agents of other firms should be able to trace the kind of research they are likely to be undertaking.",
+          "translation": null,
+          "start_ms": 127312,
+          "end_ms": 135340,
+          "slot_start": 167,
+          "slot_end": 259,
+          "clip": "clips/sentence-10-3.flac"
+        }
+      ]
+    }
+  ]
+}

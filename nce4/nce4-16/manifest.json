@@ -1,0 +1,263 @@
+{
+  "slug": "nce4-16",
+  "book": "nce4",
+  "lesson": 16,
+  "title": "The Modern City",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 101752,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "In the organization of industrial life the influence of the factory upon the physiological and mental state of the workers has been completely neglected.",
+      "translation": "在工业生活的组织中，工厂对工人生理和心理状态的影响完全被忽视了。",
+      "start_ms": 15120,
+      "end_ms": 26340,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "In the organization of industrial life the influence of the factory upon the physiological and mental state of the workers has been completely neglected.",
+          "translation": null,
+          "start_ms": 15120,
+          "end_ms": 26340,
+          "slot_start": 0,
+          "slot_end": 129,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Modern industry is based on the conception of the maximum production at lowest cost, in order that an individual or a group of individuals may earn as much money as possible.",
+      "translation": "现代工业建立在以最低成本实现最大生产的理念之上，以便个人或某个群体能赚取尽可能多的钱。",
+      "start_ms": 26384,
+      "end_ms": 39340,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Modern industry is based on the conception of the maximum production at lowest cost,",
+          "translation": null,
+          "start_ms": 26384,
+          "end_ms": 33104,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "in order that an individual or a group of individuals may earn as much money as possible.",
+          "translation": null,
+          "start_ms": 33104,
+          "end_ms": 39340,
+          "slot_start": 70,
+          "slot_end": 142,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "It has expanded without any idea of the true nature of the human beings who run the machines, and without giving any consideration to the effects produced on the individuals and on their descendants by the artificial mode of existence imposed by the factory.",
+      "translation": "它不断扩张，却对操作机器的人的真实本质毫无认识，也没有考虑工厂强加的人工生活方式对个人及其后代所产生的影响。",
+      "start_ms": 39760,
+      "end_ms": 57800,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "It has expanded without any idea of the true nature of the human beings who run the machines,",
+          "translation": null,
+          "start_ms": 39760,
+          "end_ms": 46214,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "and without giving any consideration to the effects produced on the individuals and on their descendants by the artificial mode of existence imposed by the factory.",
+          "translation": null,
+          "start_ms": 46214,
+          "end_ms": 57800,
+          "slot_start": 75,
+          "slot_end": 213,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The great cities have been built with no regard for us.",
+      "translation": "这些伟大的城市在建造时完全没有顾及我们。",
+      "start_ms": 58352,
+      "end_ms": 62240,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The great cities have been built with no regard for us.",
+          "translation": null,
+          "start_ms": 58352,
+          "end_ms": 62240,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The shape and dimensions of the skyscrapers depend entirely on the necessity of obtaining the maximum income per square foot of ground, and of offering to the tenants offices and apartments that please them.",
+      "translation": "摩天大楼的形状和尺寸完全取决于以下两方面的需要：使每平方英尺土地获得最高收入，以及向租户提供他们满意的办公室和公寓。",
+      "start_ms": 62352,
+      "end_ms": 76040,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The shape and dimensions of the skyscrapers depend entirely on the necessity of obtaining the maximum income per square foot of ground,",
+          "translation": null,
+          "start_ms": 62352,
+          "end_ms": 71492,
+          "slot_start": 0,
+          "slot_end": 113,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "and of offering to the tenants offices and apartments that please them.",
+          "translation": null,
+          "start_ms": 71492,
+          "end_ms": 76040,
+          "slot_start": 113,
+          "slot_end": 172,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "This caused the construction of gigantic buildings where too large masses of human beings are crowded together.",
+      "translation": "这导致了巨型建筑的出现，大量人群拥挤在其中。",
+      "start_ms": 76208,
+      "end_ms": 84140,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "This caused the construction of gigantic buildings where too large masses of human beings are crowded together.",
+          "translation": null,
+          "start_ms": 76208,
+          "end_ms": 84140,
+          "slot_start": 0,
+          "slot_end": 94,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Civilized men like such a way of living.",
+      "translation": "文明人喜欢这样的生活方式。",
+      "start_ms": 84540,
+      "end_ms": 87720,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Civilized men like such a way of living.",
+          "translation": null,
+          "start_ms": 84540,
+          "end_ms": 87720,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "While they enjoy the comfort and banal luxury of their dwelling, they do not realize that they are deprived of the necessities of life.",
+      "translation": "虽然他们享受着住所的舒适与平庸的奢华，却没有意识到自己已被剥夺了生活必需品。",
+      "start_ms": 87720,
+      "end_ms": 96660,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "While they enjoy the comfort and banal luxury of their dwelling,",
+          "translation": null,
+          "start_ms": 87720,
+          "end_ms": 92082,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "they do not realize that they are deprived of the necessities of life.",
+          "translation": null,
+          "start_ms": 92082,
+          "end_ms": 96660,
+          "slot_start": 53,
+          "slot_end": 110,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The modern city consists of monstrous edifices and of dark, narrow streets full of petrol fumes and toxic gases, torn by the noise of the taxicabs, lorries and buses, and thronged ceaselessly by great crowds.",
+      "translation": "现代城市由巨大的建筑和阴暗狭窄的街道组成，街道上充满汽油烟和有毒气体，被出租车、卡车和公共汽车的噪音所撕裂，大批人群川流不息。",
+      "start_ms": 96752,
+      "end_ms": 113720,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The modern city consists of monstrous edifices and of dark,",
+          "translation": null,
+          "start_ms": 96752,
+          "end_ms": 101720,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "narrow streets full of petrol fumes and toxic gases,",
+          "translation": null,
+          "start_ms": 101720,
+          "end_ms": 105886,
+          "slot_start": 49,
+          "slot_end": 92,
+          "clip": "clips/sentence-09-2.flac"
+        },
+        {
+          "text": "torn by the noise of the taxicabs, lorries and buses,",
+          "translation": null,
+          "start_ms": 105886,
+          "end_ms": 110300,
+          "slot_start": 92,
+          "slot_end": 134,
+          "clip": "clips/sentence-09-3.flac"
+        },
+        {
+          "text": "and thronged ceaselessly by great crowds.",
+          "translation": null,
+          "start_ms": 110360,
+          "end_ms": 113720,
+          "slot_start": 134,
+          "slot_end": 169,
+          "clip": "clips/sentence-09-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Obviously, it has not been planned for the good of its inhabitants.",
+      "translation": "显然，它并不是为了居民的利益而规划的。",
+      "start_ms": 114200,
+      "end_ms": 119140,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Obviously, it has not been planned for the good of its inhabitants.",
+          "translation": null,
+          "start_ms": 114200,
+          "end_ms": 119140,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    }
+  ]
+}

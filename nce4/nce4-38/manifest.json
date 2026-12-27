@@ -1,0 +1,497 @@
+{
+  "slug": "nce4-38",
+  "book": "nce4",
+  "lesson": 38,
+  "title": "Water and the Traveller",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 155388,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Contamination of water supplies is usually due to poor sanitation close to water sources, sewage disposal into the sources themselves, leakage of sewage into distribution systems or contamination with industrial or farm waste.",
+      "translation": "供水系统的污染通常是由于水源附近卫生条件差、污水被直接排入水源、污水泄漏到配水系统中，或者受到工业或农业废弃物污染。",
+      "start_ms": 13168,
+      "end_ms": 31440,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Contamination of water supplies is usually due to poor sanitation close to water sources,",
+          "translation": null,
+          "start_ms": 13168,
+          "end_ms": 21050,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "sewage disposal into the sources themselves,",
+          "translation": null,
+          "start_ms": 21050,
+          "end_ms": 24300,
+          "slot_start": 75,
+          "slot_end": 113,
+          "clip": "clips/sentence-01-2.flac"
+        },
+        {
+          "text": "leakage of sewage into distribution systems or contamination with industrial or farm waste.",
+          "translation": null,
+          "start_ms": 24360,
+          "end_ms": 31440,
+          "slot_start": 113,
+          "slot_end": 191,
+          "clip": "clips/sentence-01-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Even if a piped water supply is safe at its source, it is not always safe by the time it reaches the tap.",
+      "translation": "即使管道供水在源头是安全的，到达水龙头时也不一定安全。",
+      "start_ms": 31840,
+      "end_ms": 39520,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Even if a piped water supply is safe at its source,",
+          "translation": null,
+          "start_ms": 31840,
+          "end_ms": 35550,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "it is not always safe by the time it reaches the tap.",
+          "translation": null,
+          "start_ms": 35550,
+          "end_ms": 39520,
+          "slot_start": 40,
+          "slot_end": 81,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Intermittent tap-water supplies should be regarded as particularly suspect.",
+      "translation": "间歇性自来水供应应被视为尤其可疑。",
+      "start_ms": 39520,
+      "end_ms": 45552,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Intermittent tap-water supplies should be regarded as particularly suspect.",
+          "translation": null,
+          "start_ms": 39520,
+          "end_ms": 45552,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Travellers on short trips to areas with water supplies of uncertain quality should avoid drinking tap-water, or untreated water from any other source.",
+      "translation": "前往水质不确定地区进行短途旅行的人，应避免饮用自来水或任何其他来源的未经处理的水。",
+      "start_ms": 45600,
+      "end_ms": 56480,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Travellers on short trips to areas with water supplies of uncertain quality should avoid drinking tap-water,",
+          "translation": null,
+          "start_ms": 45600,
+          "end_ms": 53100,
+          "slot_start": 0,
+          "slot_end": 91,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "or untreated water from any other source.",
+          "translation": null,
+          "start_ms": 53100,
+          "end_ms": 56480,
+          "slot_start": 91,
+          "slot_end": 125,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "It is best to keep to hot drinks, bottled or canned drinks of well-known brand names -- international standards of water treatment are usually followed at bottling plants.",
+      "translation": "最好只喝热饮以及知名品牌的瓶装或罐装饮料——装瓶厂通常遵循国际水处理标准。",
+      "start_ms": 56592,
+      "end_ms": 67728,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "It is best to keep to hot drinks,",
+          "translation": null,
+          "start_ms": 56592,
+          "end_ms": 59360,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "bottled or canned drinks of well-known brand names --",
+          "translation": null,
+          "start_ms": 59400,
+          "end_ms": 62660,
+          "slot_start": 25,
+          "slot_end": 67,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "international standards of water treatment are usually followed at bottling plants.",
+          "translation": null,
+          "start_ms": 62780,
+          "end_ms": 67728,
+          "slot_start": 67,
+          "slot_end": 139,
+          "clip": "clips/sentence-05-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Carbonated drinks are acidic, and slightly safer.",
+      "translation": "碳酸饮料呈酸性，因此稍安全一些。",
+      "start_ms": 68040,
+      "end_ms": 71760,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Carbonated drinks are acidic, and slightly safer.",
+          "translation": null,
+          "start_ms": 68040,
+          "end_ms": 71760,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Make sure that all bottles are opened in your presence, and that their rims are clean and dry.",
+      "translation": "确保所有瓶子都在你面前打开，并且瓶口边缘干净、干燥。",
+      "start_ms": 71900,
+      "end_ms": 78480,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Make sure that all bottles are opened in your presence,",
+          "translation": null,
+          "start_ms": 71900,
+          "end_ms": 75554,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "and that their rims are clean and dry.",
+          "translation": null,
+          "start_ms": 75554,
+          "end_ms": 78480,
+          "slot_start": 45,
+          "slot_end": 75,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Boiling is always a good way of treating water.",
+      "translation": "煮沸始终是处理水的好方法。",
+      "start_ms": 78900,
+      "end_ms": 82040,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Boiling is always a good way of treating water.",
+          "translation": null,
+          "start_ms": 78900,
+          "end_ms": 82040,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Some hotels supplied boiled water on request and this can be used for drinking, or for brushing teeth.",
+      "translation": "有些酒店应要求提供煮沸的水，这种水可用于饮用或刷牙。",
+      "start_ms": 82040,
+      "end_ms": 89760,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Some hotels supplied boiled water on request and this can be used for drinking,",
+          "translation": null,
+          "start_ms": 82040,
+          "end_ms": 87260,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "or for brushing teeth.",
+          "translation": null,
+          "start_ms": 87260,
+          "end_ms": 89760,
+          "slot_start": 65,
+          "slot_end": 83,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Portable boiling elements that can boil small quantities of water are useful when the right voltage of electricity is available.",
+      "translation": "当有合适电压的电力时，能够烧开少量水的便携式煮水器很有用。",
+      "start_ms": 89760,
+      "end_ms": 97600,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Portable boiling elements that can boil small quantities of water are useful when the right voltage of electricity is available.",
+          "translation": null,
+          "start_ms": 89760,
+          "end_ms": 97600,
+          "slot_start": 0,
+          "slot_end": 108,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Refuse politely any cold drink from an unknown source.",
+      "translation": "礼貌地拒绝任何来源不明的冷饮。",
+      "start_ms": 97620,
+      "end_ms": 102140,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Refuse politely any cold drink from an unknown source.",
+          "translation": null,
+          "start_ms": 97620,
+          "end_ms": 102140,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Ice is only as safe as the water from which it is made, and should not be put in drinks unless it is known to be safe.",
+      "translation": "冰的安全性不会高于制冰所用的水；除非确知安全，否则不应将冰加入饮料中。",
+      "start_ms": 102980,
+      "end_ms": 111180,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Ice is only as safe as the water from which it is made,",
+          "translation": null,
+          "start_ms": 102980,
+          "end_ms": 106594,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "and should not be put in drinks unless it is known to be safe.",
+          "translation": null,
+          "start_ms": 106594,
+          "end_ms": 111180,
+          "slot_start": 42,
+          "slot_end": 90,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Drinks can be cooled by placing them on ice rather than adding ice to them.",
+      "translation": "饮料可以放在冰上冷却，而不是往饮料里加冰。",
+      "start_ms": 111440,
+      "end_ms": 117260,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Drinks can be cooled by placing them on ice rather than adding ice to them.",
+          "translation": null,
+          "start_ms": 111440,
+          "end_ms": 117260,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Alcohol may be a medical disinfectant, but should not be relied upon to sterilize water.",
+      "translation": "酒精可用作医疗消毒剂，但不应依赖它来给水杀菌。",
+      "start_ms": 118320,
+      "end_ms": 125020,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Alcohol may be a medical disinfectant, but should not be relied upon to sterilize water.",
+          "translation": null,
+          "start_ms": 118320,
+          "end_ms": 125020,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Ethanol is more effective at a concentration of 50-70 percent; below 20 per cent, its bactericidal action is negligible.",
+      "translation": "乙醇在浓度为50%至70%时效果更好；浓度低于20%时，其杀菌作用微乎其微。",
+      "start_ms": 125280,
+      "end_ms": 135400,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Ethanol is more effective at a concentration of 50-70 percent; below 20 per cent,",
+          "translation": null,
+          "start_ms": 125280,
+          "end_ms": 132230,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "its bactericidal action is negligible.",
+          "translation": null,
+          "start_ms": 132230,
+          "end_ms": 135400,
+          "slot_start": 65,
+          "slot_end": 98,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Spirits labelled 95 proof contain only about 47 per cent alcohol.",
+      "translation": "标为95标准酒度的烈酒仅含约47%的酒精。",
+      "start_ms": 135568,
+      "end_ms": 142120,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Spirits labelled 95 proof contain only about 47 per cent alcohol.",
+          "translation": null,
+          "start_ms": 135568,
+          "end_ms": 142120,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Beware of methylated alcohol, which is very poisonous and should never be added to drinking water.",
+      "translation": "要当心变性酒精，它毒性很强，绝不能加入饮用水中。",
+      "start_ms": 142360,
+      "end_ms": 149660,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Beware of methylated alcohol,",
+          "translation": null,
+          "start_ms": 142360,
+          "end_ms": 144710,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "which is very poisonous and should never be added to drinking water.",
+          "translation": null,
+          "start_ms": 144710,
+          "end_ms": 149660,
+          "slot_start": 25,
+          "slot_end": 81,
+          "clip": "clips/sentence-17-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "If no other safe water supply can be obtained, tap water that is too hot to touch can be left to cool and is generally safe to drink.",
+      "translation": "如果无法获得其他安全水源，烫得无法触摸的自来水可以放凉，通常可以安全饮用。",
+      "start_ms": 150384,
+      "end_ms": 160740,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "If no other safe water supply can be obtained,",
+          "translation": null,
+          "start_ms": 150384,
+          "end_ms": 154280,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "tap water that is too hot to touch can be left to cool and is generally safe to drink.",
+          "translation": null,
+          "start_ms": 154300,
+          "end_ms": 160740,
+          "slot_start": 37,
+          "slot_end": 104,
+          "clip": "clips/sentence-18-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "Those planning a trip to remote areas, or intending to live in countries where drinking water is not readily available, should know about the various possible methods for making water safe.",
+      "translation": "计划前往偏远地区旅行，或打算在饮用水不易获得的国家生活的人，应该了解各种使水变得安全的可行方法。",
+      "start_ms": 161200,
+      "end_ms": 174020,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "Those planning a trip to remote areas,",
+          "translation": null,
+          "start_ms": 161200,
+          "end_ms": 164096,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "or intending to live in countries where drinking water is not readily available,",
+          "translation": null,
+          "start_ms": 164096,
+          "end_ms": 168992,
+          "slot_start": 31,
+          "slot_end": 98,
+          "clip": "clips/sentence-19-2.flac"
+        },
+        {
+          "text": "should know about the various possible methods for making water safe.",
+          "translation": null,
+          "start_ms": 168992,
+          "end_ms": 174020,
+          "slot_start": 98,
+          "slot_end": 156,
+          "clip": "clips/sentence-19-3.flac"
+        }
+      ]
+    }
+  ]
+}

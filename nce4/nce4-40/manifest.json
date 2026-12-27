@@ -1,0 +1,373 @@
+{
+  "slug": "nce4-40",
+  "book": "nce4",
+  "lesson": 40,
+  "title": "Waves",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 143076,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Waves are the children of the struggle between ocean and atmosphere, the ongoing signatures of infinity.",
+      "translation": "海浪是海洋与大气之间斗争的产物，是无穷无尽的持久印记。",
+      "start_ms": 15056,
+      "end_ms": 22440,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Waves are the children of the struggle between ocean and atmosphere,",
+          "translation": null,
+          "start_ms": 15056,
+          "end_ms": 19910,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "the ongoing signatures of infinity.",
+          "translation": null,
+          "start_ms": 19910,
+          "end_ms": 22440,
+          "slot_start": 57,
+          "slot_end": 87,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Rays from the sun excite and energize the atmosphere of the earth, awakening it to flow, to movement, to rhythm, to life.",
+      "translation": "太阳的光线激发地球大气层并赋予其能量，使其流动、运动、有节奏并充满生机。",
+      "start_ms": 22928,
+      "end_ms": 32940,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Rays from the sun excite and energize the atmosphere of the earth,",
+          "translation": null,
+          "start_ms": 22928,
+          "end_ms": 27930,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "awakening it to flow, to movement, to rhythm, to life.",
+          "translation": null,
+          "start_ms": 27930,
+          "end_ms": 32940,
+          "slot_start": 54,
+          "slot_end": 95,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The wind then speaks the message of the sun to the sea and the sea transmits it on through waves--an ancient, exquisite powerful message.",
+      "translation": "随后，风将太阳的信息传递给大海，大海又通过波浪将其传递下去——这是一条古老、精美而充满力量的信息。",
+      "start_ms": 32944,
+      "end_ms": 44800,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The wind then speaks the message of the sun to the sea and the sea transmits it on through waves--an ancient,",
+          "translation": null,
+          "start_ms": 32944,
+          "end_ms": 42050,
+          "slot_start": 0,
+          "slot_end": 86,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "exquisite powerful message.",
+          "translation": null,
+          "start_ms": 42050,
+          "end_ms": 44800,
+          "slot_start": 86,
+          "slot_end": 110,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "These ocean waves are among the earth's most complicated natural phenomena.",
+      "translation": "这些海浪是地球上最复杂的自然现象之一。",
+      "start_ms": 45120,
+      "end_ms": 50260,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "These ocean waves are among the earth's most complicated natural phenomena.",
+          "translation": null,
+          "start_ms": 45120,
+          "end_ms": 50260,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The basic features include a crest (the highest point of the wave), a trough (the lowest point), a height (the vertical distance from the trough to the crest), a wave length (the horizontal distance between two wave crests), and a period (which is the time it takes a wave crest to travel one wave length).",
+      "translation": "基本特征包括波峰（波浪的最高点）、波谷（最低点）、波高（从波谷到波峰的垂直距离）、波长（两个波峰之间的水平距离），以及周期（波峰传播一个波长所需的时间）。",
+      "start_ms": 51120,
+      "end_ms": 75140,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The basic features include a crest (the highest point of the wave),",
+          "translation": null,
+          "start_ms": 51120,
+          "end_ms": 55820,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "a trough (the lowest point),",
+          "translation": null,
+          "start_ms": 55820,
+          "end_ms": 58572,
+          "slot_start": 53,
+          "slot_end": 74,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "a height (the vertical distance from the trough to the crest),",
+          "translation": null,
+          "start_ms": 58572,
+          "end_ms": 63280,
+          "slot_start": 74,
+          "slot_end": 123,
+          "clip": "clips/sentence-05-3.flac"
+        },
+        {
+          "text": "a wave length (the horizontal distance between two wave crests),",
+          "translation": null,
+          "start_ms": 63312,
+          "end_ms": 68778,
+          "slot_start": 123,
+          "slot_end": 175,
+          "clip": "clips/sentence-05-4.flac"
+        },
+        {
+          "text": "and a period (which is the time it takes a wave crest to travel one wave length).",
+          "translation": null,
+          "start_ms": 68778,
+          "end_ms": 75140,
+          "slot_start": 175,
+          "slot_end": 237,
+          "clip": "clips/sentence-05-5.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Although an ocean wave gives the impression of a wall of water moving in your direction, in actuality waves move through the water leaving the water about where it was.",
+      "translation": "虽然海浪给人一种水墙朝你涌来的印象，但实际上波浪是在水中穿行，而水基本留在原处。",
+      "start_ms": 75856,
+      "end_ms": 88820,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Although an ocean wave gives the impression of a wall of water moving in your direction,",
+          "translation": null,
+          "start_ms": 75856,
+          "end_ms": 82150,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "in actuality waves move through the water leaving the water about where it was.",
+          "translation": null,
+          "start_ms": 82150,
+          "end_ms": 88820,
+          "slot_start": 72,
+          "slot_end": 137,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "If the water was moving with the wave, the ocean and everything on it would be racing in to the shore with obviously catastrophic results.",
+      "translation": "如果水真的随波浪一起运动，那么海洋以及海面上的一切都会迅猛地冲向海岸，结果显然是灾难性的。",
+      "start_ms": 89008,
+      "end_ms": 99568,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "If the water was moving with the wave,",
+          "translation": null,
+          "start_ms": 89008,
+          "end_ms": 91782,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "the ocean and everything on it would be racing in to the shore with obviously catastrophic results.",
+          "translation": null,
+          "start_ms": 91782,
+          "end_ms": 99568,
+          "slot_start": 30,
+          "slot_end": 112,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "An ocean wave passing through deep water causes a particle on the surface to move in a roughly circular orbit, drawing the particle first towards the advancing wave, then up into the wave, then forward with it and then--as the wave leaves the particles behind--back to its starting point again.",
+      "translation": "海浪穿过深水时，会使水面上的一个颗粒沿近似圆形的轨道运动：先把它带向前进的波浪，然后向上进入波浪，接着随波向前，最后——当波浪把颗粒抛在身后时——又回到起点。",
+      "start_ms": 99728,
+      "end_ms": 122200,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "An ocean wave passing through deep water causes a particle on the surface to move in a roughly circular orbit,",
+          "translation": null,
+          "start_ms": 99728,
+          "end_ms": 108300,
+          "slot_start": 0,
+          "slot_end": 90,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "drawing the particle first towards the advancing wave, then up into the wave,",
+          "translation": null,
+          "start_ms": 108300,
+          "end_ms": 114320,
+          "slot_start": 90,
+          "slot_end": 153,
+          "clip": "clips/sentence-08-2.flac"
+        },
+        {
+          "text": "then forward with it and then--as the wave leaves the particles behind--back to its starting point again.",
+          "translation": null,
+          "start_ms": 114320,
+          "end_ms": 122200,
+          "slot_start": 153,
+          "slot_end": 237,
+          "clip": "clips/sentence-08-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "From both maturity to death, a wave is subject to the same laws as any other 'living' thing.",
+      "translation": "从成熟到死亡，海浪与其他任何“生物”一样，都遵循相同的规律。",
+      "start_ms": 123000,
+      "end_ms": 129720,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "From both maturity to death,",
+          "translation": null,
+          "start_ms": 123000,
+          "end_ms": 125270,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "a wave is subject to the same laws as any other 'living' thing.",
+          "translation": null,
+          "start_ms": 125270,
+          "end_ms": 129720,
+          "slot_start": 23,
+          "slot_end": 71,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "For a time it assumes a miraculous individuality that, in the end, is reabsorbed into the great ocean of life.",
+      "translation": "在一段时间内，它展现出一种奇迹般的独特性，而最终又被重新融入浩瀚的生命之海中。",
+      "start_ms": 129840,
+      "end_ms": 138600,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "For a time it assumes a miraculous individuality that, in the end,",
+          "translation": null,
+          "start_ms": 129840,
+          "end_ms": 135300,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "is reabsorbed into the great ocean of life.",
+          "translation": null,
+          "start_ms": 135300,
+          "end_ms": 138600,
+          "slot_start": 53,
+          "slot_end": 88,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "The undulating waves of the open sea are generated by three natural causes: wind, earth movements or tremors, and the gravitational pull of the moon and the sun.",
+      "translation": "开阔海域中起伏的波浪由三种自然原因产生：风、地壳运动或震颤，以及月球和太阳的引力。",
+      "start_ms": 138768,
+      "end_ms": 151500,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "The undulating waves of the open sea are generated by three natural causes: wind,",
+          "translation": null,
+          "start_ms": 138768,
+          "end_ms": 145996,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "earth movements or tremors, and the gravitational pull of the moon and the sun.",
+          "translation": null,
+          "start_ms": 145996,
+          "end_ms": 151500,
+          "slot_start": 66,
+          "slot_end": 130,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Once waves have been generated, gravity is the force that drives them in a continual attempt to restore the ocean surface to a flat plain.",
+      "translation": "波浪一旦生成，重力便是驱使它们不断尝试使海面恢复平坦的力量。",
+      "start_ms": 151664,
+      "end_ms": 162120,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Once waves have been generated,",
+          "translation": null,
+          "start_ms": 151664,
+          "end_ms": 153910,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "gravity is the force that drives them in a continual attempt to restore the ocean surface to a flat plain.",
+          "translation": null,
+          "start_ms": 153910,
+          "end_ms": 162120,
+          "slot_start": 26,
+          "slot_end": 112,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    }
+  ]
+}

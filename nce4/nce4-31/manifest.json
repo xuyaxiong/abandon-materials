@@ -1,0 +1,421 @@
+{
+  "slug": "nce4-31",
+  "book": "nce4",
+  "lesson": 31,
+  "title": "The Sculptor Speaks",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 174316,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Appreciation of sculpture depends upon the ability to respond to form in 3 dimensions.",
+      "translation": "对雕塑的欣赏，取决于人们能否理解和回应三维空间中的形态（即雕塑的立体结构与形态特征）。",
+      "start_ms": 16944,
+      "end_ms": 24600,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Appreciation of sculpture depends upon the ability to respond to form in 3 dimensions.",
+          "translation": null,
+          "start_ms": 16944,
+          "end_ms": 24600,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "That is perhaps why sculpture has been described as the most difficult of all arts; certainly it is more difficult than the arts which involve appreciation of flat forms, shape in only two dimensions.",
+      "translation": "也许正因为如此，雕塑才被人们称为所有艺术形式中最难的一种；当然，它比那些只需欣赏平面形态、也就是仅具二维的形状的艺术要难得多。",
+      "start_ms": 25392,
+      "end_ms": 40780,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "That is perhaps why sculpture has been described as the most difficult of all arts;",
+          "translation": null,
+          "start_ms": 25392,
+          "end_ms": 31520,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "certainly it is more difficult than the arts which involve appreciation of flat forms,",
+          "translation": null,
+          "start_ms": 32300,
+          "end_ms": 38080,
+          "slot_start": 68,
+          "slot_end": 140,
+          "clip": "clips/sentence-02-2.flac"
+        },
+        {
+          "text": "shape in only two dimensions.",
+          "translation": null,
+          "start_ms": 38260,
+          "end_ms": 40780,
+          "slot_start": 140,
+          "slot_end": 164,
+          "clip": "clips/sentence-02-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Many more people are 'form-blind' than colour-blind.",
+      "translation": "有“形式盲”的人比“色盲”的人多得多。",
+      "start_ms": 41584,
+      "end_ms": 47152,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Many more people are 'form-blind' than colour-blind.",
+          "translation": null,
+          "start_ms": 41584,
+          "end_ms": 47152,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The child learning to see, first distinguishes only two-dimensional shape; it cannot judge distances, depths.",
+      "translation": "正在学习看东西的孩子最初只能分辨二维形状，还不能判断距离和深度。",
+      "start_ms": 48144,
+      "end_ms": 57632,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The child learning to see, first distinguishes only two-dimensional shape; it cannot judge distances, depths.",
+          "translation": null,
+          "start_ms": 48144,
+          "end_ms": 57632,
+          "slot_start": 0,
+          "slot_end": 90,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Later, for its personal safety and practical needs, it has to develop (partly by means of touch) the ability to judge roughly 3-dimensional distances.",
+      "translation": "后来，为了自身安全和实际需要，孩子必须逐渐培养出大致判断三维空间距离的能力（部分通过触觉来实现）。",
+      "start_ms": 57632,
+      "end_ms": 71000,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Later, for its personal safety and practical needs,",
+          "translation": null,
+          "start_ms": 57632,
+          "end_ms": 62270,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "it has to develop (partly by means of touch) the ability to judge roughly 3-dimensional distances.",
+          "translation": null,
+          "start_ms": 62270,
+          "end_ms": 71000,
+          "slot_start": 42,
+          "slot_end": 121,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "But having satisfied the requirements of practical necessity, most people go no further.",
+      "translation": "然而，在满足了实际需求之后，大多数人就不会再进一步了。",
+      "start_ms": 71504,
+      "end_ms": 78440,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "But having satisfied the requirements of practical necessity, most people go no further.",
+          "translation": null,
+          "start_ms": 71504,
+          "end_ms": 78440,
+          "slot_start": 0,
+          "slot_end": 74,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Though they may attain considerable accuracy in the perception of flat form, they do not make the further intellectual and emotional effort needed to comprehend form in its full spatial existence.",
+      "translation": "尽管他们可能在感知平面形态方面达到相当高的准确度，却没有付出进一步的智力和情感努力，去理解处于完整空间存在中的形态。",
+      "start_ms": 78608,
+      "end_ms": 94220,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Though they may attain considerable accuracy in the perception of flat form,",
+          "translation": null,
+          "start_ms": 78608,
+          "end_ms": 84734,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "they do not make the further intellectual and emotional effort needed to comprehend form in its full spatial existence.",
+          "translation": null,
+          "start_ms": 84734,
+          "end_ms": 94220,
+          "slot_start": 64,
+          "slot_end": 164,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "This is what the sculptor must do.",
+      "translation": "这就是雕塑家必须做的事情。",
+      "start_ms": 94928,
+      "end_ms": 97766,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "This is what the sculptor must do.",
+          "translation": null,
+          "start_ms": 94928,
+          "end_ms": 97766,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "He must strive continually to think of and use, form in its full spatial completeness.",
+      "translation": "他必须不断努力，在完整的空间整体性中思考和运用形态。",
+      "start_ms": 97766,
+      "end_ms": 106240,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "He must strive continually to think of and use, form in its full spatial completeness.",
+          "translation": null,
+          "start_ms": 97766,
+          "end_ms": 106240,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "He gets the solid shape as it were, inside his head--he thinks of it, whatever its size, as if he were holding it completely enclosed in the hollow of his hand.",
+      "translation": "他在脑海中仿佛把握住了那个实体的形状——无论它有多大，他都把它想象成完全被握在自己的掌心之中。",
+      "start_ms": 106576,
+      "end_ms": 119960,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "He gets the solid shape as it were, inside his head--he thinks of it,",
+          "translation": null,
+          "start_ms": 106576,
+          "end_ms": 112912,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "whatever its size,",
+          "translation": null,
+          "start_ms": 112912,
+          "end_ms": 114660,
+          "slot_start": 52,
+          "slot_end": 67,
+          "clip": "clips/sentence-10-2.flac"
+        },
+        {
+          "text": "as if he were holding it completely enclosed in the hollow of his hand.",
+          "translation": null,
+          "start_ms": 114768,
+          "end_ms": 119960,
+          "slot_start": 67,
+          "slot_end": 124,
+          "clip": "clips/sentence-10-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "He mentally visualizes a complex form from all round itself; he knows while he looks at one side what the other side is like; he identifies himself with its centre of gravity, its mass, its weight; he realizes its volume as the space that the shape displaces in the air.",
+      "translation": "他在脑海中从各个方向把复杂形态立体地想象出来；他注视一边时，知道另一边是什么样子；他设身处地地感知它的重心、质量和重量；他认识到它的体积就是该形态在空气中所排开的空间。",
+      "start_ms": 120368,
+      "end_ms": 143860,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "He mentally visualizes a complex form from all round itself;",
+          "translation": null,
+          "start_ms": 120368,
+          "end_ms": 126560,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "he knows while he looks at one side what the other side is like;",
+          "translation": null,
+          "start_ms": 126928,
+          "end_ms": 131540,
+          "slot_start": 50,
+          "slot_end": 100,
+          "clip": "clips/sentence-11-2.flac"
+        },
+        {
+          "text": "he identifies himself with its centre of gravity, its mass, its weight;",
+          "translation": null,
+          "start_ms": 131696,
+          "end_ms": 138112,
+          "slot_start": 100,
+          "slot_end": 157,
+          "clip": "clips/sentence-11-3.flac"
+        },
+        {
+          "text": "he realizes its volume as the space that the shape displaces in the air.",
+          "translation": null,
+          "start_ms": 138112,
+          "end_ms": 143860,
+          "slot_start": 157,
+          "slot_end": 215,
+          "clip": "clips/sentence-11-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "And the sensitive observer of sculpture must also learn to feel shape simply as shape, not as description or reminiscence.",
+      "translation": "对雕塑敏感的观察者还必须学会把形态仅仅当作形态来感受，而不是把它当作描述或回忆。",
+      "start_ms": 144464,
+      "end_ms": 154020,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "And the sensitive observer of sculpture must also learn to feel shape simply as shape,",
+          "translation": null,
+          "start_ms": 144464,
+          "end_ms": 151040,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "not as description or reminiscence.",
+          "translation": null,
+          "start_ms": 151040,
+          "end_ms": 154020,
+          "slot_start": 71,
+          "slot_end": 101,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "He must, for example, perceive an egg as a simple single solid shape quite apart from its significance as food, or from the literary idea that it will become a bird.",
+      "translation": "例如，他必须把鸡蛋看成一个简单而单一的实体形状，完全不考虑它作为食物的意义，也不考虑它终将变成一只鸟的文学联想。",
+      "start_ms": 154128,
+      "end_ms": 168100,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "He must, for example,",
+          "translation": null,
+          "start_ms": 154128,
+          "end_ms": 156340,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "perceive an egg as a simple single solid shape quite apart from its significance as food,",
+          "translation": null,
+          "start_ms": 156340,
+          "end_ms": 163940,
+          "slot_start": 16,
+          "slot_end": 89,
+          "clip": "clips/sentence-13-2.flac"
+        },
+        {
+          "text": "or from the literary idea that it will become a bird.",
+          "translation": null,
+          "start_ms": 164112,
+          "end_ms": 168100,
+          "slot_start": 89,
+          "slot_end": 131,
+          "clip": "clips/sentence-13-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "And so with solids such as a shell, a nut, a plum, a pear, a tadpole, a mushroom, a mountain peak, a kidney, a carrot, a tree-trunk, a bird, a bud, a lark, a ladybird, a bulrush, a bone.",
+      "translation": "其他实体也是如此，例如贝壳、坚果、李子、梨、蝌蚪、蘑菇、山峰、肾脏、胡萝卜、树干、鸟、花蕾、云雀、瓢虫、香蒲、骨头。",
+      "start_ms": 168784,
+      "end_ms": 190420,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "And so with solids such as a shell, a nut, a plum, a pear,",
+          "translation": null,
+          "start_ms": 168784,
+          "end_ms": 175280,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "a tadpole, a mushroom, a mountain peak, a kidney, a carrot, a tree-trunk, a bird,",
+          "translation": null,
+          "start_ms": 175280,
+          "end_ms": 184016,
+          "slot_start": 41,
+          "slot_end": 100,
+          "clip": "clips/sentence-14-2.flac"
+        },
+        {
+          "text": "a bud, a lark, a ladybird, a bulrush, a bone.",
+          "translation": null,
+          "start_ms": 184016,
+          "end_ms": 190420,
+          "slot_start": 100,
+          "slot_end": 131,
+          "clip": "clips/sentence-14-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "From these he can go on to appreciate more complex forms or combinations of several forms.",
+      "translation": "从这些出发，他可以进而欣赏更复杂的形态，或由几种形态构成的组合。",
+      "start_ms": 190992,
+      "end_ms": 197940,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "From these he can go on to appreciate more complex forms or combinations of several forms.",
+          "translation": null,
+          "start_ms": 190992,
+          "end_ms": 197940,
+          "slot_start": 0,
+          "slot_end": 74,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "slug": "nce4-14",
+  "book": "nce4",
+  "lesson": 14,
+  "title": "The Butterfly Effect",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 119488,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Beyond two or three days, the world's best weather forecasts are speculative, and beyond six or seven they are worthless.",
+      "translation": "超过两三天之后，世界上最好的天气预报也只能算是推测；超过六七天之后，它们就毫无价值了。",
+      "start_ms": 17104,
+      "end_ms": 26120,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Beyond two or three days, the world's best weather forecasts are speculative,",
+          "translation": null,
+          "start_ms": 17104,
+          "end_ms": 22640,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "and beyond six or seven they are worthless.",
+          "translation": null,
+          "start_ms": 22800,
+          "end_ms": 26120,
+          "slot_start": 63,
+          "slot_end": 98,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "The Butterfly Effect is the reason.",
+      "translation": "原因就是“蝴蝶效应”。",
+      "start_ms": 26544,
+      "end_ms": 29360,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "The Butterfly Effect is the reason.",
+          "translation": null,
+          "start_ms": 26544,
+          "end_ms": 29360,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "For small pieces of weather-- and to a global forecaster, small can mean thunderstorms and blizzards-- any prediction deteriorates rapidly.",
+      "translation": "对于局部的微小天气变化——而在全球预报员看来，“小”可能意味着雷暴和暴风雪——任何预测都会迅速恶化。",
+      "start_ms": 29820,
+      "end_ms": 40040,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "For small pieces of weather-- and to a global forecaster,",
+          "translation": null,
+          "start_ms": 29820,
+          "end_ms": 34200,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "small can mean thunderstorms and blizzards-- any prediction deteriorates rapidly.",
+          "translation": null,
+          "start_ms": 34200,
+          "end_ms": 40040,
+          "slot_start": 45,
+          "slot_end": 114,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Errors and uncertainties multiply, cascading upward through a chain of turbulent features, from dust devils and squalls up to continent-size eddies that only satellites can see.",
+      "translation": "错误和不确定性不断倍增，通过一连串湍流特征逐级向上级联，从尘卷风和飑风，一直到只有卫星才能看到的、大陆尺度的涡旋。",
+      "start_ms": 40340,
+      "end_ms": 53220,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Errors and uncertainties multiply, cascading upward through a chain of turbulent features,",
+          "translation": null,
+          "start_ms": 40340,
+          "end_ms": 46506,
+          "slot_start": 0,
+          "slot_end": 77,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "from dust devils and squalls up to continent-size eddies that only satellites can see.",
+          "translation": null,
+          "start_ms": 46506,
+          "end_ms": 53220,
+          "slot_start": 77,
+          "slot_end": 148,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The modern weather models work with a grid of points of the order of sixty miles apart, and even so, some starting data has to be guessed, since ground stations and satellites cannot see everywhere.",
+      "translation": "现代天气模型使用的是一个由相距约六十英里的点组成的网格，即便如此，仍有一些初始数据必须靠猜测，因为地面站和卫星无法看到所有地方。",
+      "start_ms": 53584,
+      "end_ms": 68080,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The modern weather models work with a grid of points of the order of sixty miles apart,",
+          "translation": null,
+          "start_ms": 53584,
+          "end_ms": 59700,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "and even so, some starting data has to be guessed,",
+          "translation": null,
+          "start_ms": 59700,
+          "end_ms": 63944,
+          "slot_start": 70,
+          "slot_end": 109,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "since ground stations and satellites cannot see everywhere.",
+          "translation": null,
+          "start_ms": 63944,
+          "end_ms": 68080,
+          "slot_start": 109,
+          "slot_end": 160,
+          "clip": "clips/sentence-05-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "But suppose the earth could be covered with sensors spaced one foot apart, rising at one-foot intervals all the way to the top of the atmosphere.",
+      "translation": "但是，假设整个地球能够被间距一英尺的传感器覆盖，并且这些传感器每隔一英尺向上排列，一直延伸到大气层顶部。",
+      "start_ms": 68368,
+      "end_ms": 78560,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "But suppose the earth could be covered with sensors spaced one foot apart,",
+          "translation": null,
+          "start_ms": 68368,
+          "end_ms": 73290,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "rising at one-foot intervals all the way to the top of the atmosphere.",
+          "translation": null,
+          "start_ms": 73290,
+          "end_ms": 78560,
+          "slot_start": 61,
+          "slot_end": 117,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Suppose every sensor gives perfectly accurate readings of temperature, pressure, humidity, and any other quantity a meteorologist would want.",
+      "translation": "假设每个传感器都能完全准确地读出温度、气压、湿度以及气象学家所需的任何其他量。",
+      "start_ms": 78672,
+      "end_ms": 90272,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Suppose every sensor gives perfectly accurate readings of temperature, pressure, humidity,",
+          "translation": null,
+          "start_ms": 78672,
+          "end_ms": 85920,
+          "slot_start": 0,
+          "slot_end": 77,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "and any other quantity a meteorologist would want.",
+          "translation": null,
+          "start_ms": 85920,
+          "end_ms": 90272,
+          "slot_start": 77,
+          "slot_end": 119,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Precisely at noon an infinitely powerful computer takes all the data and calculates what will happen at each point at 12.01, then 12.02, then 12.03...",
+      "translation": "就在正午时分，一台拥有无限计算能力的计算机收集所有数据，并计算每个点在12点01分、12点02分、12点03分……会发生什么。",
+      "start_ms": 90272,
+      "end_ms": 104800,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Precisely at noon an infinitely powerful computer takes all the data and calculates what will happen at each point at 12.01,",
+          "translation": null,
+          "start_ms": 90272,
+          "end_ms": 100890,
+          "slot_start": 0,
+          "slot_end": 102,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "then 12.02, then 12.03...",
+          "translation": null,
+          "start_ms": 100890,
+          "end_ms": 104800,
+          "slot_start": 102,
+          "slot_end": 118,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The computer will still be unable to predict whether Princeton, New Jersey, will have sun or rain on a day one month away.",
+      "translation": "这台计算机仍然无法预测一个月后的某一天，新泽西州普林斯顿会是晴天还是下雨。",
+      "start_ms": 105072,
+      "end_ms": 113840,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The computer will still be unable to predict whether Princeton, New Jersey,",
+          "translation": null,
+          "start_ms": 105072,
+          "end_ms": 109940,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "will have sun or rain on a day one month away.",
+          "translation": null,
+          "start_ms": 109940,
+          "end_ms": 113840,
+          "slot_start": 62,
+          "slot_end": 97,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "At noon the spaces between the sensors will hide fluctuations that the computer will not know about, tiny deviations from the average.",
+      "translation": "正午时分，传感器之间的空隙会隐藏计算机不会知晓的波动，即相对于平均值的微小偏差。",
+      "start_ms": 114100,
+      "end_ms": 124020,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "At noon the spaces between the sensors will hide fluctuations that the computer will not know about,",
+          "translation": null,
+          "start_ms": 114100,
+          "end_ms": 121350,
+          "slot_start": 0,
+          "slot_end": 83,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "tiny deviations from the average.",
+          "translation": null,
+          "start_ms": 121350,
+          "end_ms": 124020,
+          "slot_start": 83,
+          "slot_end": 111,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "By 12.01, those fluctuations will already have created small errors one foot away.",
+      "translation": "到12点01分时，这些波动已经在一英尺之外造成了微小误差。",
+      "start_ms": 124048,
+      "end_ms": 131400,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "By 12.01, those fluctuations will already have created small errors one foot away.",
+          "translation": null,
+          "start_ms": 124048,
+          "end_ms": 131400,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Soon the errors will have multiplied to the ten-foot scale, and so on up to the size of the globe.",
+      "translation": "很快，这些误差就会倍增到十英尺的尺度，并以此类推，一直扩大到整个地球的尺度。",
+      "start_ms": 131600,
+      "end_ms": 139300,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Soon the errors will have multiplied to the ten-foot scale,",
+          "translation": null,
+          "start_ms": 131600,
+          "end_ms": 136022,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "and so on up to the size of the globe.",
+          "translation": null,
+          "start_ms": 136022,
+          "end_ms": 139300,
+          "slot_start": 48,
+          "slot_end": 76,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    }
+  ]
+}

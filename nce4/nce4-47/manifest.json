@@ -1,0 +1,779 @@
+{
+  "slug": "nce4-47",
+  "book": "nce4",
+  "lesson": 47,
+  "title": "The Great Escape",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 305164,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Economy is one powerful motive for camping, since after the initial outlay upon equipment, or through hiring it, the total expense can be far less than the cost of hotels.",
+      "translation": "经济是露营的一个强有力动机，因为在最初购置装备或租用装备之后，总费用可能远低于住酒店的费用。",
+      "start_ms": 17640,
+      "end_ms": 33020,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Economy is one powerful motive for camping, since after the initial outlay upon equipment,",
+          "translation": null,
+          "start_ms": 17640,
+          "end_ms": 25760,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "or through hiring it,",
+          "translation": null,
+          "start_ms": 26032,
+          "end_ms": 28144,
+          "slot_start": 75,
+          "slot_end": 92,
+          "clip": "clips/sentence-01-2.flac"
+        },
+        {
+          "text": "the total expense can be far less than the cost of hotels.",
+          "translation": null,
+          "start_ms": 28144,
+          "end_ms": 33020,
+          "slot_start": 92,
+          "slot_end": 138,
+          "clip": "clips/sentence-01-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "But, contrary to a popular assumption, it is far from being the only one, or even the greatest.",
+      "translation": "但与普遍看法相反，它远非唯一的原因，甚至也不是最大的原因。",
+      "start_ms": 33800,
+      "end_ms": 43200,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "But, contrary to a popular assumption, it is far from being the only one,",
+          "translation": null,
+          "start_ms": 33800,
+          "end_ms": 41482,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "or even the greatest.",
+          "translation": null,
+          "start_ms": 41482,
+          "end_ms": 43200,
+          "slot_start": 57,
+          "slot_end": 74,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The man who manoeuvres carelessly into his 20 pounds' worth of space at one of Europe's myriad permanent sites may find himself bumping a Bentley.",
+      "translation": "在欧洲无数永久性露营地之一，那个漫不经心地把车挪进自己那块价值20英镑的场地的人，可能会发现自己撞上了一辆宾利。",
+      "start_ms": 43888,
+      "end_ms": 54740,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The man who manoeuvres carelessly into his 20 pounds' worth of space at one of Europe's myriad permanent sites may find himself bumping a Bentley.",
+          "translation": null,
+          "start_ms": 43888,
+          "end_ms": 54740,
+          "slot_start": 0,
+          "slot_end": 119,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "More likely, Ford Escort will be hub to hub with Renault or Mercedes, but rarely with bicycles made for two.",
+      "translation": "更可能的情况是，福特Escort会与雷诺或梅赛德斯车轮挨车轮地停在一起，但很少会和双人自行车停在一起。",
+      "start_ms": 55216,
+      "end_ms": 65120,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "More likely, Ford Escort will be hub to hub with Renault or Mercedes,",
+          "translation": null,
+          "start_ms": 55216,
+          "end_ms": 61824,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "but rarely with bicycles made for two.",
+          "translation": null,
+          "start_ms": 61824,
+          "end_ms": 65120,
+          "slot_start": 55,
+          "slot_end": 86,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "That the equipment of modern camping becomes yearly more sophisticated is an entertaining paradox for the cynic, a brighter promise for the hopeful traveller who has sworn to get away from it all.",
+      "translation": "现代露营装备一年比一年精良，对愤世嫉俗者来说是个有趣的悖论，对发誓要摆脱这一切的满怀希望的旅行者来说则是更光明的希望。",
+      "start_ms": 65872,
+      "end_ms": 80340,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "That the equipment of modern camping becomes yearly more sophisticated is an entertaining paradox for the cynic,",
+          "translation": null,
+          "start_ms": 65872,
+          "end_ms": 74416,
+          "slot_start": 0,
+          "slot_end": 95,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "a brighter promise for the hopeful traveller who has sworn to get away from it all.",
+          "translation": null,
+          "start_ms": 74896,
+          "end_ms": 80340,
+          "slot_start": 95,
+          "slot_end": 162,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "It also provides--and some student sociologist might care to base his thesis upon the phenomenon--an escape of another kind.",
+      "translation": "它还提供了另一种逃避——一些学生社会学家或许愿意以这一现象为基础撰写论文。",
+      "start_ms": 80784,
+      "end_ms": 92440,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "It also provides--and some student sociologist might care to base his thesis upon the phenomenon--an escape of another kind.",
+          "translation": null,
+          "start_ms": 80784,
+          "end_ms": 92440,
+          "slot_start": 0,
+          "slot_end": 101,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "The modern traveller is often a man who dislikes the Splendide and the Bellavista, not because he cannot afford, or shuns their material comforts, but because he is afraid of them.",
+      "translation": "现代旅行者往往不喜欢斯普伦迪德酒店和贝拉维斯塔酒店，不是因为他负担不起，也不是因为他回避它们的物质舒适，而是因为他害怕它们。",
+      "start_ms": 92784,
+      "end_ms": 106700,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "The modern traveller is often a man who dislikes the Splendide and the Bellavista,",
+          "translation": null,
+          "start_ms": 92784,
+          "end_ms": 98912,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "not because he cannot afford, or shuns their material comforts,",
+          "translation": null,
+          "start_ms": 98912,
+          "end_ms": 104060,
+          "slot_start": 68,
+          "slot_end": 120,
+          "clip": "clips/sentence-07-2.flac"
+        },
+        {
+          "text": "but because he is afraid of them.",
+          "translation": null,
+          "start_ms": 104144,
+          "end_ms": 106700,
+          "slot_start": 120,
+          "slot_end": 146,
+          "clip": "clips/sentence-07-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Affluent he may be, but he is by no means sure what to tip the doorman or the chambermaid.",
+      "translation": "尽管他很富有，但他仍然不知道该给门卫或客房服务员多少小费才合适。",
+      "start_ms": 106896,
+      "end_ms": 114560,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Affluent he may be,",
+          "translation": null,
+          "start_ms": 106896,
+          "end_ms": 108992,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "but he is by no means sure what to tip the doorman or the chambermaid.",
+          "translation": null,
+          "start_ms": 108992,
+          "end_ms": 114560,
+          "slot_start": 15,
+          "slot_end": 70,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Master in his own house he has little idea of when to say boo to a maitre d'hotel.",
+      "translation": "他在自己家里是主人，却几乎不知道什么时候该对餐厅领班说个“不”字。",
+      "start_ms": 115088,
+      "end_ms": 122760,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Master in his own house he has little idea of when to say boo to a maitre d'hotel.",
+          "translation": null,
+          "start_ms": 115088,
+          "end_ms": 122760,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "From all such fears camping releases him.",
+      "translation": "露营使他摆脱了所有这些恐惧。",
+      "start_ms": 124208,
+      "end_ms": 127760,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "From all such fears camping releases him.",
+          "translation": null,
+          "start_ms": 124208,
+          "end_ms": 127760,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Granted, a snobbery of camping itself, based upon equipment and techniques, already exists; but it is of a kind that, if he meets it, he can readily understand and deal with.",
+      "translation": "诚然，基于装备和技术的露营本身已经存在一种势利心态；但这种心态如果遇到，他能够很容易地理解并应付。",
+      "start_ms": 127888,
+      "end_ms": 141960,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Granted, a snobbery of camping itself, based upon equipment and techniques, already exists;",
+          "translation": null,
+          "start_ms": 127888,
+          "end_ms": 135856,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "but it is of a kind that, if he meets it,",
+          "translation": null,
+          "start_ms": 135856,
+          "end_ms": 139168,
+          "slot_start": 75,
+          "slot_end": 104,
+          "clip": "clips/sentence-11-2.flac"
+        },
+        {
+          "text": "he can readily understand and deal with.",
+          "translation": null,
+          "start_ms": 139168,
+          "end_ms": 141960,
+          "slot_start": 104,
+          "slot_end": 137,
+          "clip": "clips/sentence-11-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "There is no superior 'they' in the shape of managements and hotel hierarchies to darken his holiday days.",
+      "translation": "没有管理层和酒店等级制度那种高高在上的“他们”来给他的假日蒙上阴影。",
+      "start_ms": 142640,
+      "end_ms": 151260,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "There is no superior 'they' in the shape of managements and hotel hierarchies to darken his holiday days.",
+          "translation": null,
+          "start_ms": 142640,
+          "end_ms": 151260,
+          "slot_start": 0,
+          "slot_end": 85,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "To such motives, yet another must be added.",
+      "translation": "除了这些动机之外，还必须再加上另一个动机。",
+      "start_ms": 151856,
+      "end_ms": 155720,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "To such motives, yet another must be added.",
+          "translation": null,
+          "start_ms": 151856,
+          "end_ms": 155720,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "The contemporary phenomenon of car worship is to be explained not least by the sense of independence and freedom that ownership entails.",
+      "translation": "当代社会中对汽车的崇拜现象，很大程度上可以归因于汽车所有权所带来的独立感和自由感。",
+      "start_ms": 156144,
+      "end_ms": 166540,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "The contemporary phenomenon of car worship is to be explained not least by the sense of independence and freedom that ownership entails.",
+          "translation": null,
+          "start_ms": 156144,
+          "end_ms": 166540,
+          "slot_start": 0,
+          "slot_end": 114,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "To this pleasure camping gives an exquisite refinement.",
+      "translation": "露营给这种乐趣增添了一种精美的雅致。",
+      "start_ms": 167024,
+      "end_ms": 171632,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "To this pleasure camping gives an exquisite refinement.",
+          "translation": null,
+          "start_ms": 167024,
+          "end_ms": 171632,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "From one's own front door to home or foreign hills or sands and back again, everything is to hand.",
+      "translation": "从自家前门出发，到国内或国外的山丘或海滩，再返回家中，一切都触手可及。",
+      "start_ms": 171952,
+      "end_ms": 180560,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "From one's own front door to home or foreign hills or sands and back again,",
+          "translation": null,
+          "start_ms": 171952,
+          "end_ms": 178190,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "everything is to hand.",
+          "translation": null,
+          "start_ms": 178190,
+          "end_ms": 180560,
+          "slot_start": 59,
+          "slot_end": 77,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Not only are the means of arriving at the holiday paradise entirely within one's own command and keeping, but the means of escape from holiday hell (if the beach proves too crowded, the local weather too inclement) are there, outside--or, as likely, part of--the tent.",
+      "translation": "不仅抵达度假天堂的交通手段完全由自己掌控和保管，而且逃离度假地狱（如果海滩过于拥挤、当地天气过于恶劣）的手段也就在那里——在帐篷外，或者同样可能地，就是帐篷的一部分。",
+      "start_ms": 181136,
+      "end_ms": 204272,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Not only are the means of arriving at the holiday paradise entirely within one's own command and keeping,",
+          "translation": null,
+          "start_ms": 181136,
+          "end_ms": 188480,
+          "slot_start": 0,
+          "slot_end": 86,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "but the means of escape from holiday hell (if the beach proves too crowded,",
+          "translation": null,
+          "start_ms": 188816,
+          "end_ms": 194732,
+          "slot_start": 86,
+          "slot_end": 146,
+          "clip": "clips/sentence-17-2.flac"
+        },
+        {
+          "text": "the local weather too inclement) are there, outside--or, as likely, part of--the tent.",
+          "translation": null,
+          "start_ms": 194732,
+          "end_ms": 204272,
+          "slot_start": 146,
+          "slot_end": 211,
+          "clip": "clips/sentence-17-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Idealists have objected to the practice of camping, as to the package tour, that the traveller abroad thereby denies himself the opportunity of getting to know the people of the country visited.",
+      "translation": "理想主义者反对露营这种做法，也反对包价旅游，理由是出国旅行者因此使自己失去了了解所访国家人民的机会。",
+      "start_ms": 204848,
+      "end_ms": 218170,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Idealists have objected to the practice of camping, as to the package tour,",
+          "translation": null,
+          "start_ms": 204848,
+          "end_ms": 210838,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "that the traveller abroad thereby denies himself the opportunity of getting to know the people of the country visited.",
+          "translation": null,
+          "start_ms": 210838,
+          "end_ms": 218170,
+          "slot_start": 61,
+          "slot_end": 160,
+          "clip": "clips/sentence-18-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "Insularity and self-containment, it is argued, go hand in hand.",
+      "translation": "有人认为，与世隔绝和自我封闭是密不可分的。",
+      "start_ms": 218170,
+      "end_ms": 224260,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "Insularity and self-containment, it is argued, go hand in hand.",
+          "translation": null,
+          "start_ms": 218170,
+          "end_ms": 224260,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "The opinion does not survive experience of a popular Continental camping place.",
+      "translation": "这种观点在人们实际体验了那处热门的欧洲大陆露营地之后就被推翻了。",
+      "start_ms": 224592,
+      "end_ms": 229820,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "The opinion does not survive experience of a popular Continental camping place.",
+          "translation": null,
+          "start_ms": 224592,
+          "end_ms": 229820,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "Holiday hotels tend to cater for one nationality of visitors especially, sometimes exclusively.",
+      "translation": "假日酒店通常主要服务于某一特定国籍的游客，有时甚至只接待该国籍的客人。",
+      "start_ms": 230160,
+      "end_ms": 238580,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "Holiday hotels tend to cater for one nationality of visitors especially, sometimes exclusively.",
+          "translation": null,
+          "start_ms": 230160,
+          "end_ms": 238580,
+          "slot_start": 0,
+          "slot_end": 81,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "Camping sites, by contrast, are highly cosmopolitan.",
+      "translation": "相比之下，露营地非常国际化。",
+      "start_ms": 239540,
+      "end_ms": 243940,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "Camping sites, by contrast, are highly cosmopolitan.",
+          "translation": null,
+          "start_ms": 239540,
+          "end_ms": 243940,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "Granted, a preponderance of Germans is a characteristic that seems common to most Mediterranean sites; but as yet there is no overwhelmingly specialized patronage.",
+      "translation": "诚然，德国人占多数似乎是大多数地中海露营地共有的特点；但迄今为止，还没有出现压倒性的单一国籍客源。",
+      "start_ms": 244320,
+      "end_ms": 257220,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "Granted, a preponderance of Germans is a characteristic that seems common to most Mediterranean sites;",
+          "translation": null,
+          "start_ms": 244320,
+          "end_ms": 252120,
+          "slot_start": 0,
+          "slot_end": 86,
+          "clip": "clips/sentence-23-1.flac"
+        },
+        {
+          "text": "but as yet there is no overwhelmingly specialized patronage.",
+          "translation": null,
+          "start_ms": 252208,
+          "end_ms": 257220,
+          "slot_start": 86,
+          "slot_end": 137,
+          "clip": "clips/sentence-23-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "Notices forbidding the open-air drying of clothes, or the use of water points for car washing, or those inviting 'our camping friends' to a dance or a boat trip are printed not only in French or Italian or Spanish, but also in English, German and Dutch.",
+      "translation": "禁止在户外晾晒衣物、禁止使用供水点洗车，以及邀请“我们的露营朋友”参加舞会或乘船游览的告示，不仅用法语、意大利语或西班牙语印刷，也用英语、德语和荷兰语印刷。",
+      "start_ms": 258000,
+      "end_ms": 277200,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "Notices forbidding the open-air drying of clothes,",
+          "translation": null,
+          "start_ms": 258000,
+          "end_ms": 261620,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-24-1.flac"
+        },
+        {
+          "text": "or the use of water points for car washing,",
+          "translation": null,
+          "start_ms": 261620,
+          "end_ms": 264980,
+          "slot_start": 42,
+          "slot_end": 76,
+          "clip": "clips/sentence-24-2.flac"
+        },
+        {
+          "text": "or those inviting 'our camping friends' to a dance or a boat trip are printed not only in French or Italian or Spanish,",
+          "translation": null,
+          "start_ms": 265008,
+          "end_ms": 273860,
+          "slot_start": 76,
+          "slot_end": 170,
+          "clip": "clips/sentence-24-3.flac"
+        },
+        {
+          "text": "but also in English, German and Dutch.",
+          "translation": null,
+          "start_ms": 273904,
+          "end_ms": 277200,
+          "slot_start": 170,
+          "slot_end": 200,
+          "clip": "clips/sentence-24-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 24,
+      "text": "At meal times the odour of sauerkraut vies with that of garlic.",
+      "translation": "用餐时，酸菜的气味与大蒜的气味相互较量。",
+      "start_ms": 277648,
+      "end_ms": 282672,
+      "clip": "clips/sentence-25.flac",
+      "segments": [
+        {
+          "text": "At meal times the odour of sauerkraut vies with that of garlic.",
+          "translation": null,
+          "start_ms": 277648,
+          "end_ms": 282672,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-25.flac"
+        }
+      ]
+    },
+    {
+      "idx": 25,
+      "text": "The Frenchman's breakfast coffee competes with the Englishman's bacon and eggs.",
+      "translation": "法国人的早餐咖啡与英国人的培根煎蛋各不相让。",
+      "start_ms": 282800,
+      "end_ms": 287760,
+      "clip": "clips/sentence-26.flac",
+      "segments": [
+        {
+          "text": "The Frenchman's breakfast coffee competes with the Englishman's bacon and eggs.",
+          "translation": null,
+          "start_ms": 282800,
+          "end_ms": 287760,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-26.flac"
+        }
+      ]
+    },
+    {
+      "idx": 26,
+      "text": "Whether the remarkable growth of organized camping means the eventual death of the more independent kind is hard to say.",
+      "translation": "很难说，有组织的露营活动的迅速发展是否意味着那些更加独立、自由式的露营方式的最终消亡。",
+      "start_ms": 289392,
+      "end_ms": 297900,
+      "clip": "clips/sentence-27.flac",
+      "segments": [
+        {
+          "text": "Whether the remarkable growth of organized camping means the eventual death of the more independent kind is hard to say.",
+          "translation": null,
+          "start_ms": 289392,
+          "end_ms": 297900,
+          "slot_start": 0,
+          "slot_end": 100,
+          "clip": "clips/sentence-27.flac"
+        }
+      ]
+    },
+    {
+      "idx": 27,
+      "text": "Municipalities naturally want to secure the campers' site fees and other custom.",
+      "translation": "各市政当局自然希望拿到露营者的场地费和其他消费。",
+      "start_ms": 297960,
+      "end_ms": 303360,
+      "clip": "clips/sentence-28.flac",
+      "segments": [
+        {
+          "text": "Municipalities naturally want to secure the campers' site fees and other custom.",
+          "translation": null,
+          "start_ms": 297960,
+          "end_ms": 303360,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-28.flac"
+        }
+      ]
+    },
+    {
+      "idx": 28,
+      "text": "Police are wary of itinerants who cannot be traced to a recognized camp boundary or to four walls.",
+      "translation": "警方对那些无法被追踪到任何已知营地范围或固定住所的流动人员保持警惕。",
+      "start_ms": 303780,
+      "end_ms": 311300,
+      "clip": "clips/sentence-29.flac",
+      "segments": [
+        {
+          "text": "Police are wary of itinerants who cannot be traced to a recognized camp boundary or to four walls.",
+          "translation": null,
+          "start_ms": 303780,
+          "end_ms": 311300,
+          "slot_start": 0,
+          "slot_end": 80,
+          "clip": "clips/sentence-29.flac"
+        }
+      ]
+    },
+    {
+      "idx": 29,
+      "text": "But most probably it will all depend upon campers themselves: how many heath fires they cause; how much litter they leave; in short, whether or not they wholly alienate landowners and those who live in the countryside.",
+      "translation": "但最有可能的是，这一切都将取决于露营者自己：他们会引发多少场荒原火灾；留下多少垃圾；简而言之，他们是否完全疏远了土地所有者和乡村居民。",
+      "start_ms": 311824,
+      "end_ms": 330480,
+      "clip": "clips/sentence-30.flac",
+      "segments": [
+        {
+          "text": "But most probably it will all depend upon campers themselves:",
+          "translation": null,
+          "start_ms": 311824,
+          "end_ms": 316800,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-30-1.flac"
+        },
+        {
+          "text": "how many heath fires they cause; how much litter they leave; in short,",
+          "translation": null,
+          "start_ms": 317488,
+          "end_ms": 324120,
+          "slot_start": 51,
+          "slot_end": 106,
+          "clip": "clips/sentence-30-2.flac"
+        },
+        {
+          "text": "whether or not they wholly alienate landowners and those who live in the countryside.",
+          "translation": null,
+          "start_ms": 324260,
+          "end_ms": 330480,
+          "slot_start": 106,
+          "slot_end": 177,
+          "clip": "clips/sentence-30-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 30,
+      "text": "Only good scouting is likely to preserve the freedoms so dear to the heart of the eternal Boy Scout.",
+      "translation": "只有良好的童子军作风，才有可能维护那位永远的童子军心中如此珍视的自由。",
+      "start_ms": 331152,
+      "end_ms": 338920,
+      "clip": "clips/sentence-31.flac",
+      "segments": [
+        {
+          "text": "Only good scouting is likely to preserve the freedoms so dear to the heart of the eternal Boy Scout.",
+          "translation": null,
+          "start_ms": 331152,
+          "end_ms": 338920,
+          "slot_start": 0,
+          "slot_end": 81,
+          "clip": "clips/sentence-31.flac"
+        }
+      ]
+    }
+  ]
+}

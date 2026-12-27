@@ -1,0 +1,586 @@
+{
+  "slug": "nce4-37",
+  "book": "nce4",
+  "lesson": 37,
+  "title": "The Process of Ageing",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 235712,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "At the age of twelve years, the human body is at its most vigorous.",
+      "translation": "在十二岁的时候，人体正处于最旺盛的时期。",
+      "start_ms": 20208,
+      "end_ms": 25780,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "At the age of twelve years, the human body is at its most vigorous.",
+          "translation": null,
+          "start_ms": 20208,
+          "end_ms": 25780,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "It has yet to reach its full size and strength, and its owner his or her full intelligence: but at this age the likelihood of death is least.",
+      "translation": "它还没有达到完全的体型和力量，其主人也尚未拥有完全的智力；但在这个年龄，死亡的可能性最小。",
+      "start_ms": 25780,
+      "end_ms": 38980,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "It has yet to reach its full size and strength,",
+          "translation": null,
+          "start_ms": 25780,
+          "end_ms": 30180,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "and its owner his or her full intelligence:",
+          "translation": null,
+          "start_ms": 30180,
+          "end_ms": 34360,
+          "slot_start": 37,
+          "slot_end": 72,
+          "clip": "clips/sentence-02-2.flac"
+        },
+        {
+          "text": "but at this age the likelihood of death is least.",
+          "translation": null,
+          "start_ms": 34480,
+          "end_ms": 38980,
+          "slot_start": 72,
+          "slot_end": 111,
+          "clip": "clips/sentence-02-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Earlier, we were infants and young children, and consequently more vulnerable; later, we shall undergo a progressive loss of our vigour and resistance which, though imperceptible at first will finally become so steep that we can live no longer, however well we look after ourselves, and however well society, and our doctors, look after us.",
+      "translation": "早些时候，我们还是婴儿和幼儿，因此更加脆弱；后来，我们的体力和抵抗力会逐渐丧失，这种丧失起初难以察觉，但最终会变得如此急剧，以至于我们再也无法活下去，无论我们多么注意保养自己，也无论社会和医生多么照顾我们。",
+      "start_ms": 39536,
+      "end_ms": 69580,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Earlier, we were infants and young children, and consequently more vulnerable; later,",
+          "translation": null,
+          "start_ms": 39536,
+          "end_ms": 48000,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "we shall undergo a progressive loss of our vigour and resistance which,",
+          "translation": null,
+          "start_ms": 48000,
+          "end_ms": 53280,
+          "slot_start": 70,
+          "slot_end": 129,
+          "clip": "clips/sentence-03-2.flac"
+        },
+        {
+          "text": "though imperceptible at first will finally become so steep that we can live no longer,",
+          "translation": null,
+          "start_ms": 53280,
+          "end_ms": 61300,
+          "slot_start": 129,
+          "slot_end": 200,
+          "clip": "clips/sentence-03-3.flac"
+        },
+        {
+          "text": "however well we look after ourselves, and however well society, and our doctors,",
+          "translation": null,
+          "start_ms": 61424,
+          "end_ms": 68040,
+          "slot_start": 200,
+          "slot_end": 265,
+          "clip": "clips/sentence-03-4.flac"
+        },
+        {
+          "text": "look after us.",
+          "translation": null,
+          "start_ms": 68040,
+          "end_ms": 69580,
+          "slot_start": 265,
+          "slot_end": 276,
+          "clip": "clips/sentence-03-5.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "This decline in vigour with the passing of time is called ageing.",
+      "translation": "这种随着时间推移而出现的活力衰退被称为衰老。",
+      "start_ms": 69808,
+      "end_ms": 74720,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "This decline in vigour with the passing of time is called ageing.",
+          "translation": null,
+          "start_ms": 69808,
+          "end_ms": 74720,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "It is one of the most unpleasant discoveries which we all make that we must decline in this way, that if we escape wars, accidents and diseases we shall eventually 'die of old age', and that this happens at a rate which differs little from person to person, so that there are heavy odds in favour of our dying between the ages of 65 and 80.",
+      "translation": "这是我们所有人都会做出的最令人不快的发现之一：我们必须以这种方式衰退；即使我们躲过了战争、意外事故和疾病，最终也会“老死”；而且这一过程发生的速度人与人之间差别很小，因此我们极有可能在65岁到80岁之间死亡。",
+      "start_ms": 75024,
+      "end_ms": 103860,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "It is one of the most unpleasant discoveries which we all make that we must decline in this way,",
+          "translation": null,
+          "start_ms": 75024,
+          "end_ms": 82540,
+          "slot_start": 0,
+          "slot_end": 77,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "that if we escape wars, accidents and diseases we shall eventually 'die of old age',",
+          "translation": null,
+          "start_ms": 82960,
+          "end_ms": 90840,
+          "slot_start": 77,
+          "slot_end": 143,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "and that this happens at a rate which differs little from person to person,",
+          "translation": null,
+          "start_ms": 91408,
+          "end_ms": 96300,
+          "slot_start": 143,
+          "slot_end": 204,
+          "clip": "clips/sentence-05-3.flac"
+        },
+        {
+          "text": "so that there are heavy odds in favour of our dying between the ages of 65 and 80.",
+          "translation": null,
+          "start_ms": 96592,
+          "end_ms": 103860,
+          "slot_start": 204,
+          "slot_end": 268,
+          "clip": "clips/sentence-05-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Some of us will die sooner, a few will live longer -- on into a ninth or tenth decade.",
+      "translation": "我们中的一些人会死得更早，少数人会活得更久——进入人生的第九个或第十个十年。",
+      "start_ms": 104368,
+      "end_ms": 112420,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Some of us will die sooner, a few will live longer --",
+          "translation": null,
+          "start_ms": 104368,
+          "end_ms": 108720,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "on into a ninth or tenth decade.",
+          "translation": null,
+          "start_ms": 109232,
+          "end_ms": 112420,
+          "slot_start": 39,
+          "slot_end": 64,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "But the chances are against it, and there is a virtual limit on how long we can hope to remain alive, however lucky and robust we are.",
+      "translation": "但这种可能性不大；而且无论我们多么幸运、身体多么强健，我们能够指望活多久都有一个实际的极限。",
+      "start_ms": 112560,
+      "end_ms": 123216,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "But the chances are against it,",
+          "translation": null,
+          "start_ms": 112560,
+          "end_ms": 115190,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "and there is a virtual limit on how long we can hope to remain alive,",
+          "translation": null,
+          "start_ms": 115190,
+          "end_ms": 120064,
+          "slot_start": 25,
+          "slot_end": 79,
+          "clip": "clips/sentence-07-2.flac"
+        },
+        {
+          "text": "however lucky and robust we are.",
+          "translation": null,
+          "start_ms": 120064,
+          "end_ms": 123216,
+          "slot_start": 79,
+          "slot_end": 105,
+          "clip": "clips/sentence-07-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Normal people tend to forget this process unless and until they are reminded of it.",
+      "translation": "普通人往往会忘记这个过程，除非有人提醒他们。",
+      "start_ms": 123568,
+      "end_ms": 129904,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Normal people tend to forget this process unless and until they are reminded of it.",
+          "translation": null,
+          "start_ms": 123568,
+          "end_ms": 129904,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "We are so familiar with the fact that man ages, that people have for years assumed that the process of losing vigour with time, of becoming more likely to die the older we get, was something self-evident like the cooling of a hot kettle or the wearing-out of a pair of shoes.",
+      "translation": "我们对人会衰老这一事实如此熟悉，以至于多年来人们一直认为，随着时间推移逐渐失去活力、随着年龄增长越来越可能死亡的过程，是某种不言自明的事情，就像热水壶冷却或一双鞋穿破一样。",
+      "start_ms": 130160,
+      "end_ms": 150220,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "We are so familiar with the fact that man ages,",
+          "translation": null,
+          "start_ms": 130160,
+          "end_ms": 133800,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "that people have for years assumed that the process of losing vigour with time,",
+          "translation": null,
+          "start_ms": 133960,
+          "end_ms": 139170,
+          "slot_start": 37,
+          "slot_end": 102,
+          "clip": "clips/sentence-09-2.flac"
+        },
+        {
+          "text": "of becoming more likely to die the older we get,",
+          "translation": null,
+          "start_ms": 139170,
+          "end_ms": 142884,
+          "slot_start": 102,
+          "slot_end": 140,
+          "clip": "clips/sentence-09-3.flac"
+        },
+        {
+          "text": "was something self-evident like the cooling of a hot kettle or the wearing-out of a pair of shoes.",
+          "translation": null,
+          "start_ms": 142884,
+          "end_ms": 150220,
+          "slot_start": 140,
+          "slot_end": 218,
+          "clip": "clips/sentence-09-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "They have also assumed that all animals, and probably other organisms such as trees, or even the universe itself, must in the nature of things 'wear out'.",
+      "translation": "他们还假定，所有动物，或许还有树木等其他生物，甚至整个宇宙本身，按照自然规律都必然会“磨损”。",
+      "start_ms": 150384,
+      "end_ms": 163984,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "They have also assumed that all animals, and probably other organisms such as trees,",
+          "translation": null,
+          "start_ms": 150384,
+          "end_ms": 157080,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "or even the universe itself, must in the nature of things 'wear out'.",
+          "translation": null,
+          "start_ms": 157104,
+          "end_ms": 163984,
+          "slot_start": 69,
+          "slot_end": 122,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Most animals we commonly observe do in fact age as we do, if given the chance to live long enough; and mechanical systems like a wound watch, or the sun, do in fact run out of energy in accordance with the second law of thermodynamics (whether the whole universe does so is a moot point at present).",
+      "translation": "我们通常观察到的大多数动物，如果有机会活得足够长，确实会像我们一样衰老；而像上紧发条的手表或太阳这样的机械系统，确实会依照热力学第二定律耗尽能量（整个宇宙是否也是如此，目前尚无定论）。",
+      "start_ms": 164496,
+      "end_ms": 188340,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Most animals we commonly observe do in fact age as we do,",
+          "translation": null,
+          "start_ms": 164496,
+          "end_ms": 169494,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "if given the chance to live long enough; and mechanical systems like a wound watch,",
+          "translation": null,
+          "start_ms": 169494,
+          "end_ms": 175970,
+          "slot_start": 45,
+          "slot_end": 112,
+          "clip": "clips/sentence-11-2.flac"
+        },
+        {
+          "text": "or the sun,",
+          "translation": null,
+          "start_ms": 175970,
+          "end_ms": 177280,
+          "slot_start": 112,
+          "slot_end": 120,
+          "clip": "clips/sentence-11-3.flac"
+        },
+        {
+          "text": "do in fact run out of energy in accordance with the second law of thermodynamics (whether the whole universe does so is a moot point at present).",
+          "translation": null,
+          "start_ms": 177280,
+          "end_ms": 188340,
+          "slot_start": 120,
+          "slot_end": 236,
+          "clip": "clips/sentence-11-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "But these are not analogous to what happens when man ages.",
+      "translation": "但这些情况与人类衰老时发生的情况并不类似。",
+      "start_ms": 188848,
+      "end_ms": 193680,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "But these are not analogous to what happens when man ages.",
+          "translation": null,
+          "start_ms": 188848,
+          "end_ms": 193680,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "A run-down watch is still a watch and can be rewound.",
+      "translation": "一块停走的手表仍然是一块手表，可以重新上发条。",
+      "start_ms": 194320,
+      "end_ms": 199480,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "A run-down watch is still a watch and can be rewound.",
+          "translation": null,
+          "start_ms": 194320,
+          "end_ms": 199480,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "An old watch, by contrast, becomes so worn and unreliable that it eventually is not worth mending.",
+      "translation": "相比之下，一块旧手表会变得如此磨损、不可靠，以至于最终不值得修理。",
+      "start_ms": 199568,
+      "end_ms": 208900,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "An old watch, by contrast,",
+          "translation": null,
+          "start_ms": 199568,
+          "end_ms": 203072,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "becomes so worn and unreliable that it eventually is not worth mending.",
+          "translation": null,
+          "start_ms": 203072,
+          "end_ms": 208900,
+          "slot_start": 20,
+          "slot_end": 79,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "But a watch could never repair itself--it does not consist of living parts, only of metal, which wears away by friction.",
+      "translation": "但是，手表永远无法自我修复——它没有任何活的部件，只由金属构成，而金属会因摩擦而逐渐磨损。",
+      "start_ms": 209680,
+      "end_ms": 219800,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "But a watch could never repair itself--it does not consist of living parts,",
+          "translation": null,
+          "start_ms": 209680,
+          "end_ms": 215940,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "only of metal, which wears away by friction.",
+          "translation": null,
+          "start_ms": 215940,
+          "end_ms": 219800,
+          "slot_start": 60,
+          "slot_end": 95,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "We could, at one time, repair ourselves--well enough, at least, to overcome all but the most instantly fatal illnesses and accidents.",
+      "translation": "曾经，我们能够自我修复——至少修复得足以战胜除最迅速致命的疾病和事故之外的一切疾病和事故。",
+      "start_ms": 220688,
+      "end_ms": 232500,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "We could, at one time, repair ourselves--well enough, at least,",
+          "translation": null,
+          "start_ms": 220688,
+          "end_ms": 227060,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "to overcome all but the most instantly fatal illnesses and accidents.",
+          "translation": null,
+          "start_ms": 227060,
+          "end_ms": 232500,
+          "slot_start": 48,
+          "slot_end": 106,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Between twelve and eighty years we gradually lose this power; an illness which at 12 would knock us over, at 80 can knock us out, and into our grave.",
+      "translation": "在十二岁到八十岁之间，我们逐渐失去这种能力；一种在12岁时只会把我们击倒的疾病，到80岁时却可能把我们击垮，送进坟墓。",
+      "start_ms": 233392,
+      "end_ms": 248080,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Between twelve and eighty years we gradually lose this power;",
+          "translation": null,
+          "start_ms": 233392,
+          "end_ms": 239000,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "an illness which at 12 would knock us over, at 80 can knock us out,",
+          "translation": null,
+          "start_ms": 239312,
+          "end_ms": 246192,
+          "slot_start": 51,
+          "slot_end": 102,
+          "clip": "clips/sentence-17-2.flac"
+        },
+        {
+          "text": "and into our grave.",
+          "translation": null,
+          "start_ms": 246192,
+          "end_ms": 248080,
+          "slot_start": 102,
+          "slot_end": 117,
+          "clip": "clips/sentence-17-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "If we could stay as vigorous as we are at twelve, it would take about 700 years for half of us to die, and another 700 for the survivors to be reduced by half again.",
+      "translation": "如果我们能保持十二岁时那样的活力，大约需要700年，我们中的一半人才会死去；再过700年，幸存者又会减少一半。",
+      "start_ms": 248464,
+      "end_ms": 263120,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "If we could stay as vigorous as we are at twelve,",
+          "translation": null,
+          "start_ms": 248464,
+          "end_ms": 252310,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "it would take about 700 years for half of us to die,",
+          "translation": null,
+          "start_ms": 252310,
+          "end_ms": 257560,
+          "slot_start": 38,
+          "slot_end": 78,
+          "clip": "clips/sentence-18-2.flac"
+        },
+        {
+          "text": "and another 700 for the survivors to be reduced by half again.",
+          "translation": null,
+          "start_ms": 257616,
+          "end_ms": 263120,
+          "slot_start": 78,
+          "slot_end": 128,
+          "clip": "clips/sentence-18-3.flac"
+        }
+      ]
+    }
+  ]
+}

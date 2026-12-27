@@ -1,0 +1,338 @@
+{
+  "slug": "nce4-08",
+  "book": "nce4",
+  "lesson": 8,
+  "title": "Trading Standards",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 112676,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Chickens slaughtered in the United States, claim officials in Brussels, are not fit to grace European tables.",
+      "translation": "布鲁塞尔的官员声称，在美国屠宰的鸡不适合登上欧洲人的餐桌。",
+      "start_ms": 12820,
+      "end_ms": 21320,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Chickens slaughtered in the United States, claim officials in Brussels,",
+          "translation": null,
+          "start_ms": 12820,
+          "end_ms": 17660,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "are not fit to grace European tables.",
+          "translation": null,
+          "start_ms": 17680,
+          "end_ms": 21320,
+          "slot_start": 60,
+          "slot_end": 90,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "No, say the Americans: our fowl are fine, we simply clean them in a different way.",
+      "translation": "不，美国人说：我们的家禽没问题，我们只是用不同的方式清洗它们。",
+      "start_ms": 21800,
+      "end_ms": 28500,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "No, say the Americans: our fowl are fine,",
+          "translation": null,
+          "start_ms": 21800,
+          "end_ms": 25770,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "we simply clean them in a different way.",
+          "translation": null,
+          "start_ms": 25770,
+          "end_ms": 28500,
+          "slot_start": 31,
+          "slot_end": 63,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "These days, it is differences in national regulations, far more than tariffs, that put sand in the wheels of trade between rich countries.",
+      "translation": "如今，阻碍富裕国家之间贸易发展的因素主要是各国法规之间的差异，而非关税本身。",
+      "start_ms": 28640,
+      "end_ms": 38660,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "These days, it is differences in national regulations, far more than tariffs,",
+          "translation": null,
+          "start_ms": 28640,
+          "end_ms": 34410,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "that put sand in the wheels of trade between rich countries.",
+          "translation": null,
+          "start_ms": 34410,
+          "end_ms": 38660,
+          "slot_start": 63,
+          "slot_end": 112,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "It is not just farmers who are complaining.",
+      "translation": "不仅仅是农民在抱怨。",
+      "start_ms": 39024,
+      "end_ms": 41940,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "It is not just farmers who are complaining.",
+          "translation": null,
+          "start_ms": 39024,
+          "end_ms": 41940,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "An electric razor that meets the European Union's safety standards must be approved by American testers before it can be sold in the United States, and an American-made dialysis machine needs the EU's okay before it hits the market in Europe.",
+      "translation": "符合欧盟安全标准的电动剃须刀，必须先得到美国检测机构的批准才能在美国销售；美国制造的透析机，也必须先获得欧盟的许可才能在欧洲市场上市。",
+      "start_ms": 42064,
+      "end_ms": 60040,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "An electric razor that meets the European Union's safety standards must be approved by American testers before it can be sold in the United States,",
+          "translation": null,
+          "start_ms": 42064,
+          "end_ms": 52640,
+          "slot_start": 0,
+          "slot_end": 121,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "and an American-made dialysis machine needs the EU's okay before it hits the market in Europe.",
+          "translation": null,
+          "start_ms": 52640,
+          "end_ms": 60040,
+          "slot_start": 121,
+          "slot_end": 197,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "As it happens, a razor that is safe in Europe is unlikely to electrocute Americans.",
+      "translation": "事实上，在欧洲使用安全的电动剃须刀，不太可能电死美国人。",
+      "start_ms": 60880,
+      "end_ms": 67140,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "As it happens, a razor that is safe in Europe is unlikely to electrocute Americans.",
+          "translation": null,
+          "start_ms": 60880,
+          "end_ms": 67140,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "So, ask businesses on both sides of the Atlantic, why have two lots of tests where one would do?",
+      "translation": "那么，不妨问问大西洋两岸的企业：为什么明明只需要进行一次测试，却非要重复进行两次呢？",
+      "start_ms": 67620,
+      "end_ms": 75240,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "So, ask businesses on both sides of the Atlantic,",
+          "translation": null,
+          "start_ms": 67620,
+          "end_ms": 71350,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "why have two lots of tests where one would do?",
+          "translation": null,
+          "start_ms": 71350,
+          "end_ms": 75240,
+          "slot_start": 39,
+          "slot_end": 75,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Politicians agree, in principle, so America and the EU have been trying to reach a deal which would eliminate the need to double-test many products.",
+      "translation": "政界人士原则上都同意这一点，因此美国和欧盟一直在努力达成一项协议，以消除对许多产品进行重复检测的必要。",
+      "start_ms": 75280,
+      "end_ms": 84820,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Politicians agree, in principle,",
+          "translation": null,
+          "start_ms": 75280,
+          "end_ms": 77630,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "so America and the EU have been trying to reach a deal which would eliminate the need to double-test many products.",
+          "translation": null,
+          "start_ms": 77630,
+          "end_ms": 84820,
+          "slot_start": 27,
+          "slot_end": 120,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "They hope to finish in time for a trade summit between America and the EU on May 28th.",
+      "translation": "他们希望能在5月28日美国与欧盟贸易峰会前及时完成。",
+      "start_ms": 84912,
+      "end_ms": 91620,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "They hope to finish in time for a trade summit between America and the EU on May 28th.",
+          "translation": null,
+          "start_ms": 84912,
+          "end_ms": 91620,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Although negotiators are optimistic, the details are complex enough that they may be hard-pressed to get a deal at all.",
+      "translation": "尽管谈判代表们持乐观态度，但相关细节过于复杂，他们可能很难达成任何协议。",
+      "start_ms": 91696,
+      "end_ms": 99660,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Although negotiators are optimistic,",
+          "translation": null,
+          "start_ms": 91696,
+          "end_ms": 94224,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "the details are complex enough that they may be hard-pressed to get a deal at all.",
+          "translation": null,
+          "start_ms": 94224,
+          "end_ms": 99660,
+          "slot_start": 32,
+          "slot_end": 97,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Why? One difficulty is to construct the agreements.",
+      "translation": "为什么呢？其中一个难点在于如何拟定这些协议。",
+      "start_ms": 99760,
+      "end_ms": 104120,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Why? One difficulty is to construct the agreements.",
+          "translation": null,
+          "start_ms": 99760,
+          "end_ms": 104120,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "The Americans would happily reach one accord on standards for medical devices and then hammer out different pacts covering, say, electronic goods and drug manufacturing.",
+      "translation": "美国人很乐意先就医疗器械标准达成一项协议，随后再分别就电子产品和药品制造等领域敲定不同的协议。",
+      "start_ms": 104368,
+      "end_ms": 115840,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "The Americans would happily reach one accord on standards for medical devices and then hammer out different pacts covering,",
+          "translation": null,
+          "start_ms": 104368,
+          "end_ms": 112070,
+          "slot_start": 0,
+          "slot_end": 104,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "say, electronic goods and drug manufacturing.",
+          "translation": null,
+          "start_ms": 112070,
+          "end_ms": 115840,
+          "slot_start": 104,
+          "slot_end": 142,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "The EU -- following fine continental traditions -- wants agreement on general principles, which could be applied to many types of products and perhaps extended to other countries.",
+      "translation": "欧盟则遵循欧洲大陆的优良传统，希望就总体原则达成一致；这些原则可适用于多种类型的产品，或许还能推广到其他国家。",
+      "start_ms": 116080,
+      "end_ms": 128720,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "The EU -- following fine continental traditions -- wants agreement on general principles,",
+          "translation": null,
+          "start_ms": 116080,
+          "end_ms": 122524,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "which could be applied to many types of products and perhaps extended to other countries.",
+          "translation": null,
+          "start_ms": 122524,
+          "end_ms": 128720,
+          "slot_start": 72,
+          "slot_end": 146,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    }
+  ]
+}

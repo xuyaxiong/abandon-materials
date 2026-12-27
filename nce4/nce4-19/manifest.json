@@ -1,0 +1,385 @@
+{
+  "slug": "nce4-19",
+  "book": "nce4",
+  "lesson": 19,
+  "title": "The Stuff of Dreams",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 158080,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "It is fairly clear that the sleeping period must have some function, and because there is so much of it the function would seem to be important.",
+      "translation": "很明显，睡眠一定具有某种功能，而且由于这种状态持续的时间很长，因此这种功能必定非常重要。",
+      "start_ms": 18032,
+      "end_ms": 28048,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "It is fairly clear that the sleeping period must have some function,",
+          "translation": null,
+          "start_ms": 18032,
+          "end_ms": 23030,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "and because there is so much of it the function would seem to be important.",
+          "translation": null,
+          "start_ms": 23030,
+          "end_ms": 28048,
+          "slot_start": 56,
+          "slot_end": 116,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Speculations about its nature have been going on for literally thousands of years, and one odd finding that makes the problem puzzling is that it looks very much as if sleeping is not simply a matter of giving the body a rest.",
+      "translation": "关于睡眠本质的猜测已经持续了数千年之久，而一个使这个问题令人费解的奇怪发现是：睡眠似乎并不仅仅是让身体休息的过程。",
+      "start_ms": 28660,
+      "end_ms": 44920,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Speculations about its nature have been going on for literally thousands of years,",
+          "translation": null,
+          "start_ms": 28660,
+          "end_ms": 34260,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "and one odd finding that makes the problem puzzling is that it looks very much as if sleeping is not simply a matter of giving the body a rest.",
+          "translation": null,
+          "start_ms": 34880,
+          "end_ms": 44920,
+          "slot_start": 69,
+          "slot_end": 183,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "'Rest', in terms of muscle relaxation and so on, can be achieved by a brief period lying, or even sitting down.",
+      "translation": "从肌肉放松等方面来看，所谓“休息”只需短暂地躺下，甚至坐着就能实现。",
+      "start_ms": 45500,
+      "end_ms": 55100,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "'Rest', in terms of muscle relaxation and so on,",
+          "translation": null,
+          "start_ms": 45500,
+          "end_ms": 49740,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "can be achieved by a brief period lying, or even sitting down.",
+          "translation": null,
+          "start_ms": 49840,
+          "end_ms": 55100,
+          "slot_start": 36,
+          "slot_end": 85,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The body's tissues are self-repairing and self-restoring to a degree, and function best when more or less continuously active.",
+      "translation": "人体组织在一定程度上能够自我修复和自我恢复，而且在或多或少持续活动时功能最佳。",
+      "start_ms": 55408,
+      "end_ms": 65640,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The body's tissues are self-repairing and self-restoring to a degree,",
+          "translation": null,
+          "start_ms": 55408,
+          "end_ms": 60596,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "and function best when more or less continuously active.",
+          "translation": null,
+          "start_ms": 60596,
+          "end_ms": 65640,
+          "slot_start": 56,
+          "slot_end": 103,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "In fact a basic amount of movement occurs during sleep which is specifically concerned with preventing muscle inactivity.",
+      "translation": "事实上，睡眠期间会发生一定量的活动，这些活动专门用于防止肌肉处于不活动状态。",
+      "start_ms": 65968,
+      "end_ms": 74180,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "In fact a basic amount of movement occurs during sleep which is specifically concerned with preventing muscle inactivity.",
+          "translation": null,
+          "start_ms": 65968,
+          "end_ms": 74180,
+          "slot_start": 0,
+          "slot_end": 103,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "If it is not a question of resting the body, then perhaps it is the brain that needs resting?",
+      "translation": "如果睡眠的目的不是为了让身体休息，那么或许大脑才是需要休息的对象？",
+      "start_ms": 75344,
+      "end_ms": 82820,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "If it is not a question of resting the body,",
+          "translation": null,
+          "start_ms": 75344,
+          "end_ms": 78850,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "then perhaps it is the brain that needs resting?",
+          "translation": null,
+          "start_ms": 78850,
+          "end_ms": 82820,
+          "slot_start": 34,
+          "slot_end": 73,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "This might be a plausible hypothesis were it not for two factors.",
+      "translation": "要不是有两个因素，这个假设或许还能成立。",
+      "start_ms": 83312,
+      "end_ms": 88640,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "This might be a plausible hypothesis were it not for two factors.",
+          "translation": null,
+          "start_ms": 83312,
+          "end_ms": 88640,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "First the electroencephalograph (which is simply a device for recording the electrical activity of the brain by attaching electrodes to the scalp) shows that while there is a change in the pattern of activity during sleep, there is no evidence that the total amount of activity is any less.",
+      "translation": "首先，脑电图仪（它只是一种通过将电极贴在头皮上来记录大脑电活动的设备）表明，虽然睡眠期间的活动模式会发生变化，但没有证据表明总体活动量有任何减少。",
+      "start_ms": 89072,
+      "end_ms": 110400,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "First the electroencephalograph (which is simply a device for recording the electrical activity of the brain by attaching electrodes to the scalp) shows that while there is a change in the pattern of activity during sleep,",
+          "translation": null,
+          "start_ms": 89072,
+          "end_ms": 105380,
+          "slot_start": 0,
+          "slot_end": 184,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "there is no evidence that the total amount of activity is any less.",
+          "translation": null,
+          "start_ms": 105460,
+          "end_ms": 110400,
+          "slot_start": 184,
+          "slot_end": 238,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The second factor is more interesting and more fundamental.",
+      "translation": "第二个因素更加有趣，也更为根本。",
+      "start_ms": 111056,
+      "end_ms": 115220,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The second factor is more interesting and more fundamental.",
+          "translation": null,
+          "start_ms": 111056,
+          "end_ms": 115220,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Some years ago an American psychiatrist named William Dement published experiments dealing with the recording of eye-movements during sleep.",
+      "translation": "几年前，一位名叫威廉·德门特的美国精神病学家发表了关于记录睡眠期间眼球运动的实验。",
+      "start_ms": 115696,
+      "end_ms": 126260,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Some years ago an American psychiatrist named William Dement published experiments dealing with the recording of eye-movements during sleep.",
+          "translation": null,
+          "start_ms": 115696,
+          "end_ms": 126260,
+          "slot_start": 0,
+          "slot_end": 120,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "He showed that the average individual's sleep cycle is punctuated with peculiar bursts of eye-movements, some drifting and slow, others jerky and rapid.",
+      "translation": "他表明，普通人的睡眠周期中会不时出现一阵阵奇特的眼球运动：有些缓慢漂移，另一些则急促而快速。",
+      "start_ms": 126576,
+      "end_ms": 139820,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "He showed that the average individual's sleep cycle is punctuated with peculiar bursts of eye-movements,",
+          "translation": null,
+          "start_ms": 126576,
+          "end_ms": 135140,
+          "slot_start": 0,
+          "slot_end": 87,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "some drifting and slow, others jerky and rapid.",
+          "translation": null,
+          "start_ms": 135440,
+          "end_ms": 139820,
+          "slot_start": 87,
+          "slot_end": 125,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "People woken during these periods of eye-movements generally reported that they had been dreaming.",
+      "translation": "在眼球运动期间被唤醒的人通常报告说自己正在做梦。",
+      "start_ms": 139984,
+      "end_ms": 146000,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "People woken during these periods of eye-movements generally reported that they had been dreaming.",
+          "translation": null,
+          "start_ms": 139984,
+          "end_ms": 146000,
+          "slot_start": 0,
+          "slot_end": 83,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "When woken at other times they reported no dreams.",
+      "translation": "在其他时间被唤醒时，他们表示自己没有做梦。",
+      "start_ms": 146576,
+      "end_ms": 150160,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "When woken at other times they reported no dreams.",
+          "translation": null,
+          "start_ms": 146576,
+          "end_ms": 150160,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "If one group of people were disturbed from their eye-movement sleep for several nights on end, and another group were disturbed for an equal period of time but when they were not exhibiting eye-movements, the first group began to show some personality disorders while the others seemed more or less unaffected.",
+      "translation": "如果有一组人的眼球运动睡眠连续几个晚上都被中断，而另一组人在同样长的时间里受到干扰、但干扰发生在他们没有出现眼球运动的时候，那么第一组开始表现出一些人格障碍，而另一组似乎或多或少未受影响。",
+      "start_ms": 150512,
+      "end_ms": 173660,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "If one group of people were disturbed from their eye-movement sleep for several nights on end,",
+          "translation": null,
+          "start_ms": 150512,
+          "end_ms": 156992,
+          "slot_start": 0,
+          "slot_end": 77,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "and another group were disturbed for an equal period of time but when they were not exhibiting eye-movements,",
+          "translation": null,
+          "start_ms": 156992,
+          "end_ms": 164800,
+          "slot_start": 77,
+          "slot_end": 167,
+          "clip": "clips/sentence-14-2.flac"
+        },
+        {
+          "text": "the first group began to show some personality disorders while the others seemed more or less unaffected.",
+          "translation": null,
+          "start_ms": 165168,
+          "end_ms": 173660,
+          "slot_start": 167,
+          "slot_end": 255,
+          "clip": "clips/sentence-14-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "The implications of all this were that it was not the disturbance of sleep that mattered, but the disturbance of dreaming.",
+      "translation": "所有这些现象的含义是：重要的不是睡眠的中断，而是做梦的中断。",
+      "start_ms": 174512,
+      "end_ms": 183420,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "The implications of all this were that it was not the disturbance of sleep that mattered,",
+          "translation": null,
+          "start_ms": 174512,
+          "end_ms": 180360,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "but the disturbance of dreaming.",
+          "translation": null,
+          "start_ms": 180360,
+          "end_ms": 183420,
+          "slot_start": 73,
+          "slot_end": 100,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "slug": "nce4-30",
+  "book": "nce4",
+  "lesson": 30,
+  "title": "Exploring the Sea-Floor",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 180084,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Our knowledge of the oceans a hundred years ago was confined to the two-dimensional shape of the sea surface and the hazards of navigation presented by the irregularities in depth of the shallow water close to the land.",
+      "translation": "一百年前，我们对海洋的了解仅限于海面的二维形态，以及靠近陆地的浅水区水深不均所带来的航行危险。",
+      "start_ms": 17072,
+      "end_ms": 32960,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Our knowledge of the oceans a hundred years ago was confined to the two-dimensional shape of the sea surface and the hazards of navigation presented by the irregularities in depth of the shallow water close to the land.",
+          "translation": null,
+          "start_ms": 17072,
+          "end_ms": 32960,
+          "slot_start": 0,
+          "slot_end": 180,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "The open sea was deep and mysterious, and anyone who gave more than a passing thought to the bottom confines of the oceans probably assumed that the sea-bed was flat.",
+      "translation": "广阔的海洋深邃而神秘，任何稍微认真思考过海洋底部情况的人，很可能都认为海床是平坦的。",
+      "start_ms": 33136,
+      "end_ms": 45392,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "The open sea was deep and mysterious,",
+          "translation": null,
+          "start_ms": 33136,
+          "end_ms": 36520,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "and anyone who gave more than a passing thought to the bottom confines of the oceans probably assumed that the sea-bed was flat.",
+          "translation": null,
+          "start_ms": 36560,
+          "end_ms": 45392,
+          "slot_start": 30,
+          "slot_end": 134,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Sir James Clark Ross had obtained a sounding of over 2,400 fathoms in 1839, but it was not until 1869, when H.M.S. Porcupine was put at the disposal of the Royal Society for several cruises that a series of deep soundings was obtained in the Atlantic and the first samples were collected by dredging the bottom.",
+      "translation": "詹姆斯·克拉克·罗斯爵士在1839年测得的水深超过2400英寻，但直到1869年，英国皇家海军“豪猪”号被交由皇家学会支配，供其进行数次航行，才在大西洋进行了一系列深海测深，并通过疏浚海底采集到首批样本。",
+      "start_ms": 45392,
+      "end_ms": 71080,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Sir James Clark Ross had obtained a sounding of over 2,400 fathoms in 1839,",
+          "translation": null,
+          "start_ms": 45392,
+          "end_ms": 52962,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "but it was not until 1869,",
+          "translation": null,
+          "start_ms": 52962,
+          "end_ms": 55980,
+          "slot_start": 60,
+          "slot_end": 80,
+          "clip": "clips/sentence-03-2.flac"
+        },
+        {
+          "text": "when H.M.S. Porcupine was put at the disposal of the Royal Society for several cruises that a series of deep soundings was obtained in the Atlantic and the first samples were collected by dredging the bottom.",
+          "translation": null,
+          "start_ms": 56000,
+          "end_ms": 71080,
+          "slot_start": 80,
+          "slot_end": 249,
+          "clip": "clips/sentence-03-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Shortly after this the famous H.M.S. Challenger expedition established the study of the sea-floor as a subject worthy of the most qualified physicists and geologists.",
+      "translation": "此后不久，著名的英国皇家海军“挑战者”号考察使海底研究成为一门值得最优秀的物理学家和地质学家研究的学科。",
+      "start_ms": 71536,
+      "end_ms": 83984,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Shortly after this the famous H.M.S. Challenger expedition established the study of the sea-floor as a subject worthy of the most qualified physicists and geologists.",
+          "translation": null,
+          "start_ms": 71536,
+          "end_ms": 83984,
+          "slot_start": 0,
+          "slot_end": 137,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "A burst of activity associated with the laying of submarine cables soon confirmed the Challenger's observation that many parts of the ocean were two to three miles deep, and the existence of underwater features of considerable magnitude.",
+      "translation": "与铺设海底电缆相关的一阵密集活动很快证实了“挑战者”号的观测结果：海洋的许多区域深达两三英里，而且水下存在规模相当大的地貌特征。",
+      "start_ms": 83984,
+      "end_ms": 102060,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "A burst of activity associated with the laying of submarine cables soon confirmed the Challenger's observation that many parts of the ocean were two to three miles deep,",
+          "translation": null,
+          "start_ms": 83984,
+          "end_ms": 97136,
+          "slot_start": 0,
+          "slot_end": 140,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "and the existence of underwater features of considerable magnitude.",
+          "translation": null,
+          "start_ms": 97136,
+          "end_ms": 102060,
+          "slot_start": 140,
+          "slot_end": 198,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Today, enough soundings are available to enable a relief map of the Atlantic to be drawn and we know something of the great variety of the sea bed's topography.",
+      "translation": "如今，已有足够的测深数据可供绘制大西洋海底地形图，我们对海底地形的多样性也有所了解。",
+      "start_ms": 102720,
+      "end_ms": 113620,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Today,",
+          "translation": null,
+          "start_ms": 102720,
+          "end_ms": 103430,
+          "slot_start": 0,
+          "slot_end": 5,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "enough soundings are available to enable a relief map of the Atlantic to be drawn and we know something of the great variety of the sea bed's topography.",
+          "translation": null,
+          "start_ms": 103430,
+          "end_ms": 113620,
+          "slot_start": 5,
+          "slot_end": 129,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Since the sea covers the greater part of the earth's surface, it is quite reasonable to regard the sea floor as the basic form of the crust of the earth, with superimposed upon it the continents, together with the islands and other features of the oceans.",
+      "translation": "由于海洋覆盖了地球表面的大部分，我们完全有理由把海底看作地壳的基本形态，而大陆连同海洋中的岛屿及其他地貌特征则叠加在海底之上。",
+      "start_ms": 114480,
+      "end_ms": 132360,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Since the sea covers the greater part of the earth's surface,",
+          "translation": null,
+          "start_ms": 114480,
+          "end_ms": 118250,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "it is quite reasonable to regard the sea floor as the basic form of the crust of the earth,",
+          "translation": null,
+          "start_ms": 118250,
+          "end_ms": 124690,
+          "slot_start": 49,
+          "slot_end": 121,
+          "clip": "clips/sentence-07-2.flac"
+        },
+        {
+          "text": "with superimposed upon it the continents,",
+          "translation": null,
+          "start_ms": 124690,
+          "end_ms": 128512,
+          "slot_start": 121,
+          "slot_end": 156,
+          "clip": "clips/sentence-07-3.flac"
+        },
+        {
+          "text": "together with the islands and other features of the oceans.",
+          "translation": null,
+          "start_ms": 128512,
+          "end_ms": 132360,
+          "slot_start": 156,
+          "slot_end": 205,
+          "clip": "clips/sentence-07-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "The continents form rugged tablelands which stand nearly three miles above the floor of the open ocean.",
+      "translation": "大陆形成崎岖的高原地带，高出开阔洋底近三英里。",
+      "start_ms": 132820,
+      "end_ms": 140340,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "The continents form rugged tablelands which stand nearly three miles above the floor of the open ocean.",
+          "translation": null,
+          "start_ms": 132820,
+          "end_ms": 140340,
+          "slot_start": 0,
+          "slot_end": 86,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "From the shore line, out to a distance which may be anywhere from a few miles to a few hundred miles, runs the gentle slope of the continental shelf, geologically part of the continents.",
+      "translation": "从海岸线向外，大陆架的平缓斜坡延伸的距离从几英里到几百英里不等；从地质学上看，它属于大陆的一部分。",
+      "start_ms": 140624,
+      "end_ms": 154900,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "From the shore line,",
+          "translation": null,
+          "start_ms": 140624,
+          "end_ms": 143020,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "out to a distance which may be anywhere from a few miles to a few hundred miles,",
+          "translation": null,
+          "start_ms": 143020,
+          "end_ms": 148472,
+          "slot_start": 16,
+          "slot_end": 79,
+          "clip": "clips/sentence-09-2.flac"
+        },
+        {
+          "text": "runs the gentle slope of the continental shelf, geologically part of the continents.",
+          "translation": null,
+          "start_ms": 148472,
+          "end_ms": 154900,
+          "slot_start": 79,
+          "slot_end": 149,
+          "clip": "clips/sentence-09-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "The real dividing line between continents and oceans occurs at the foot of a steeper slope.",
+      "translation": "大陆与海洋之间真正的分界线位于较陡斜坡的坡脚。",
+      "start_ms": 155152,
+      "end_ms": 162220,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "The real dividing line between continents and oceans occurs at the foot of a steeper slope.",
+          "translation": null,
+          "start_ms": 155152,
+          "end_ms": 162220,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "This continental slope usually starts at a place somewhere near the 100-fathom mark and in the course of a few hundred miles reaches the true ocean floor at 2,500-3,500 fathoms.",
+      "translation": "这个大陆坡通常始于水深约100英寻（约183米）处，在延伸数百英里的过程中抵达真正的洋底，那里水深为2500至3500英寻（约4570至6400米）。",
+      "start_ms": 162400,
+      "end_ms": 178220,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "This continental slope usually starts at a place somewhere near the 100-fathom mark and in the course of a few hundred miles reaches the true ocean floor at 2,500-3,500 fathoms.",
+          "translation": null,
+          "start_ms": 162400,
+          "end_ms": 178220,
+          "slot_start": 0,
+          "slot_end": 143,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "The slope averages about 1 in 30, but contains steep, probably vertical, cliffs, and gentle sediment-covered terraces, and near its lower reaches there is a long tailing-off which is almost certainly the result of material transported out to deep water after being eroded from the continental masses.",
+      "translation": "大陆坡的平均坡度约为三十分之一，但其中包含陡峭的、可能垂直的悬崖，以及覆盖着沉积物的平缓阶地；在其下端附近，有一段很长、逐渐变缓的延伸，这几乎肯定是大陆块体受侵蚀后，其物质被搬运至深水区所造成的结果。",
+      "start_ms": 178736,
+      "end_ms": 201000,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "The slope averages about 1 in 30, but contains steep, probably vertical, cliffs,",
+          "translation": null,
+          "start_ms": 178736,
+          "end_ms": 185020,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "and gentle sediment-covered terraces,",
+          "translation": null,
+          "start_ms": 185020,
+          "end_ms": 187826,
+          "slot_start": 64,
+          "slot_end": 96,
+          "clip": "clips/sentence-12-2.flac"
+        },
+        {
+          "text": "and near its lower reaches there is a long tailing-off which is almost certainly the result of material transported out to deep water after being eroded from the continental masses.",
+          "translation": null,
+          "start_ms": 187826,
+          "end_ms": 201000,
+          "slot_start": 96,
+          "slot_end": 246,
+          "clip": "clips/sentence-12-3.flac"
+        }
+      ]
+    }
+  ]
+}

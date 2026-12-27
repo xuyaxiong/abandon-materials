@@ -1,0 +1,264 @@
+{
+  "slug": "nce4-01",
+  "book": "nce4",
+  "lesson": 1,
+  "title": "Finding Fossil Man",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 102416,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "We can read of things that happened 5,000 years ago in the Near East, where people first learned to write.",
+      "translation": "我们可以了解到5000年前发生在近东地区的事情，那里是人们最早学会书写的地方。",
+      "start_ms": 17136,
+      "end_ms": 26224,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "We can read of things that happened 5,000 years ago in the Near East,",
+          "translation": null,
+          "start_ms": 17136,
+          "end_ms": 22820,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "where people first learned to write.",
+          "translation": null,
+          "start_ms": 23120,
+          "end_ms": 26224,
+          "slot_start": 54,
+          "slot_end": 84,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "But there are some parts of the world where even now people cannot write.",
+      "translation": "但是，在世界上的一些地方，直到现在人们仍然不会书写。",
+      "start_ms": 26608,
+      "end_ms": 32816,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "But there are some parts of the world where even now people cannot write.",
+          "translation": null,
+          "start_ms": 26608,
+          "end_ms": 32816,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The only way that they can preserve their history is to recount it as sagas legends handed down from one generation of storytellers to another.",
+      "translation": "他们唯一能够保存自己历史的方式，就是将其作为传奇故事讲述出来，这些传奇由讲故事的人一代代传承下去。",
+      "start_ms": 33072,
+      "end_ms": 45260,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The only way that they can preserve their history is to recount it as sagas legends handed down from one generation of storytellers to another.",
+          "translation": null,
+          "start_ms": 33072,
+          "end_ms": 45260,
+          "slot_start": 0,
+          "slot_end": 118,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "These legends are useful because they can tell us something about migrations of people who lived long ago, but none could write down what they did.",
+      "translation": "这些传说很有用，因为它们能告诉我们一些关于很久以前生活的人们迁徙的情况，但他们中没有人能把自己的所作所为写下来。",
+      "start_ms": 45808,
+      "end_ms": 56860,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "These legends are useful because they can tell us something about migrations of people who lived long ago,",
+          "translation": null,
+          "start_ms": 45808,
+          "end_ms": 53420,
+          "slot_start": 0,
+          "slot_end": 88,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "but none could write down what they did.",
+          "translation": null,
+          "start_ms": 53904,
+          "end_ms": 56860,
+          "slot_start": 88,
+          "slot_end": 120,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Anthropologists wondered where the remote ancestors of the Polynesian peoples now living in the Pacific Islands came from.",
+      "translation": "人类学家一直想知道，如今居住在太平洋岛屿上的波利尼西亚人的远古祖先究竟来自何处。",
+      "start_ms": 57660,
+      "end_ms": 66460,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Anthropologists wondered where the remote ancestors of the Polynesian peoples now living in the Pacific Islands came from.",
+          "translation": null,
+          "start_ms": 57660,
+          "end_ms": 66460,
+          "slot_start": 0,
+          "slot_end": 104,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The sagas of these people explain that some of them came from Indonesia about 2,000 years ago.",
+      "translation": "这些人的传说表明，他们中的一些人大约在2000年前来自印度尼西亚。",
+      "start_ms": 66640,
+      "end_ms": 74360,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The sagas of these people explain that some of them came from Indonesia about 2,000 years ago.",
+          "translation": null,
+          "start_ms": 66640,
+          "end_ms": 74360,
+          "slot_start": 0,
+          "slot_end": 76,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "But the first people who were like ourselves lived so long ago that even their sagas, if they had any, are forgotten.",
+      "translation": "但是，最早与我们相似的那些人生活在太久远的年代，以至于他们的传说——如果有的话——也早已被遗忘了。",
+      "start_ms": 74928,
+      "end_ms": 84960,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "But the first people who were like ourselves lived so long ago that even their sagas,",
+          "translation": null,
+          "start_ms": 74928,
+          "end_ms": 81674,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "if they had any, are forgotten.",
+          "translation": null,
+          "start_ms": 81674,
+          "end_ms": 84960,
+          "slot_start": 69,
+          "slot_end": 93,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "So archaeologists have neither history nor legends to help them to find out where the first 'modern men' came from.",
+      "translation": "因此，考古学家既没有历史记载，也没有传说来帮助他们查明最早的“现代人”来自何处。",
+      "start_ms": 85360,
+      "end_ms": 94360,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "So archaeologists have neither history nor legends to help them to find out where the first 'modern men' came from.",
+          "translation": null,
+          "start_ms": 85360,
+          "end_ms": 94360,
+          "slot_start": 0,
+          "slot_end": 93,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Fortunately, however, ancient men made tools of stone, especially flint, because this is easier to shape than other kinds.",
+      "translation": "然而幸运的是，古代人用石头制作工具，尤其是燧石，因为燧石比其他种类的石头更容易加工成形。",
+      "start_ms": 94512,
+      "end_ms": 105220,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Fortunately, however, ancient men made tools of stone, especially flint,",
+          "translation": null,
+          "start_ms": 94512,
+          "end_ms": 101344,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "because this is easier to shape than other kinds.",
+          "translation": null,
+          "start_ms": 101344,
+          "end_ms": 105220,
+          "slot_start": 59,
+          "slot_end": 99,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "They may also have used wood and skins, but these have rotted away.",
+      "translation": "他们可能还使用过木材和兽皮，但这些材料都已经腐烂掉了。",
+      "start_ms": 105456,
+      "end_ms": 111440,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "They may also have used wood and skins, but these have rotted away.",
+          "translation": null,
+          "start_ms": 105456,
+          "end_ms": 111440,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Stone does not decay, and so the tools of long ago have remained when even the bones of the men who made them have disappeared without trace.",
+      "translation": "石头不会腐烂，因此远古时代的工具留存了下来；而制造这些工具的人连骨头都已消失得无影无踪。",
+      "start_ms": 111824,
+      "end_ms": 123460,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Stone does not decay,",
+          "translation": null,
+          "start_ms": 111824,
+          "end_ms": 114140,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "and so the tools of long ago have remained when even the bones of the men who made them have disappeared without trace.",
+          "translation": null,
+          "start_ms": 114160,
+          "end_ms": 123460,
+          "slot_start": 17,
+          "slot_end": 113,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    }
+  ]
+}

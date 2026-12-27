@@ -1,0 +1,272 @@
+{
+  "slug": "nce4-12",
+  "book": "nce4",
+  "lesson": 12,
+  "title": "Banks and Their Customers",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第4册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 97852,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "When anyone opens a current account at a bank, he is lending the bank money, repayment of which he may demand at any time either in cash or by drawing a cheque in favour of another person.",
+      "translation": "当任何人在银行开立活期账户时，他实际上是在把钱借给银行，他可以随时要求偿还这笔钱，既可以以现金形式，也可以通过开立一张以他人为收款人的支票来要求偿还。",
+      "start_ms": 15216,
+      "end_ms": 28840,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "When anyone opens a current account at a bank, he is lending the bank money,",
+          "translation": null,
+          "start_ms": 15216,
+          "end_ms": 20600,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "repayment of which he may demand at any time either in cash or by drawing a cheque in favour of another person.",
+          "translation": null,
+          "start_ms": 20680,
+          "end_ms": 28840,
+          "slot_start": 60,
+          "slot_end": 149,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Primarily, the banker-customer relationship is that of debtor and creditor-- who is which depending on whether the customer's account is in credit or is overdrawn.",
+      "translation": "从根本上说，银行与客户之间的关系是债务人与债权人的关系——谁是债务人、谁是债权人，取决于客户的账户是处于贷方余额还是透支状态。",
+      "start_ms": 28976,
+      "end_ms": 40276,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Primarily, the banker-customer relationship is that of debtor and creditor--",
+          "translation": null,
+          "start_ms": 28976,
+          "end_ms": 34660,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "who is which depending on whether the customer's account is in credit or is overdrawn.",
+          "translation": null,
+          "start_ms": 34864,
+          "end_ms": 40276,
+          "slot_start": 63,
+          "slot_end": 133,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "But, in addition to that basically simple concept, the bank and its customer owe a large number of obligations to one another.",
+      "translation": "但是，除了这个基本上很简单的概念之外，银行与其客户彼此之间还负有大量义务。",
+      "start_ms": 40276,
+      "end_ms": 48400,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "But, in addition to that basically simple concept,",
+          "translation": null,
+          "start_ms": 40276,
+          "end_ms": 43650,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "the bank and its customer owe a large number of obligations to one another.",
+          "translation": null,
+          "start_ms": 43650,
+          "end_ms": 48400,
+          "slot_start": 41,
+          "slot_end": 102,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Many of these obligations can give rise to problems and complications but a bank customer, unlike, say, a buyer of goods, cannot complain that the law is loaded against him.",
+      "translation": "这些义务中的许多都可能引发问题和复杂情况，但银行客户不同于，比如说，商品购买者，不能抱怨法律对自己不利。",
+      "start_ms": 49392,
+      "end_ms": 62200,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Many of these obligations can give rise to problems and complications but a bank customer,",
+          "translation": null,
+          "start_ms": 49392,
+          "end_ms": 56150,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "unlike, say, a buyer of goods, cannot complain that the law is loaded against him.",
+          "translation": null,
+          "start_ms": 56150,
+          "end_ms": 62200,
+          "slot_start": 75,
+          "slot_end": 139,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The bank must obey its customer's instructions, and not those of anyone else.",
+      "translation": "银行必须遵照客户的指示，而不能听从任何其他人的指示。",
+      "start_ms": 62300,
+      "end_ms": 67516,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The bank must obey its customer's instructions, and not those of anyone else.",
+          "translation": null,
+          "start_ms": 62300,
+          "end_ms": 67516,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "When, for example, a customer first opens an account, he instructs the bank to debit his account only in respect of cheques drawn by himself.",
+      "translation": "例如，当客户首次开立账户时，他会指示银行仅就他本人签发的支票从他的账户中扣款。",
+      "start_ms": 67516,
+      "end_ms": 77360,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "When, for example, a customer first opens an account,",
+          "translation": null,
+          "start_ms": 67516,
+          "end_ms": 71470,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "he instructs the bank to debit his account only in respect of cheques drawn by himself.",
+          "translation": null,
+          "start_ms": 71470,
+          "end_ms": 77360,
+          "slot_start": 42,
+          "slot_end": 113,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "He gives the bank specimens of his signature, and there is a very firm rule that the bank has no right or authority to pay out a customer's money on a cheque on which its customer's signature has been forged.",
+      "translation": "他向银行提供自己的签名样本，并且有一条非常严格的规定：银行无权也没有任何权限凭一张客户签名被伪造的支票支付客户的钱款。",
+      "start_ms": 77584,
+      "end_ms": 91400,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "He gives the bank specimens of his signature,",
+          "translation": null,
+          "start_ms": 77584,
+          "end_ms": 80660,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "and there is a very firm rule that the bank has no right or authority to pay out a customer's money on a cheque on which its customer's signature has been forged.",
+          "translation": null,
+          "start_ms": 80660,
+          "end_ms": 91400,
+          "slot_start": 37,
+          "slot_end": 165,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "It makes no difference that the forgery may have been a very skillful one: the bank must recognize its customer's signature.",
+      "translation": "即使伪造得十分高明，也毫无区别：银行必须识别出自己客户的签名。",
+      "start_ms": 91600,
+      "end_ms": 99740,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "It makes no difference that the forgery may have been a very skillful one:",
+          "translation": null,
+          "start_ms": 91600,
+          "end_ms": 96280,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "the bank must recognize its customer's signature.",
+          "translation": null,
+          "start_ms": 96280,
+          "end_ms": 99740,
+          "slot_start": 60,
+          "slot_end": 101,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "For this reason there is no risk to the customer in the practice, adopted by banks, of printing the customer's name on his cheques.",
+      "translation": "因此，银行采用在支票上印制客户姓名的做法，对客户来说没有任何风险。",
+      "start_ms": 99920,
+      "end_ms": 108704,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "For this reason there is no risk to the customer in the practice,",
+          "translation": null,
+          "start_ms": 99920,
+          "end_ms": 104120,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "adopted by banks, of printing the customer's name on his cheques.",
+          "translation": null,
+          "start_ms": 104120,
+          "end_ms": 108704,
+          "slot_start": 52,
+          "slot_end": 104,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "If this facilitates forgery, it is the bank which will lose, not the customer.",
+      "translation": "如果这种做法便于伪造，那么遭受损失的将是银行，而不是客户。",
+      "start_ms": 108704,
+      "end_ms": 114900,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "If this facilitates forgery, it is the bank which will lose, not the customer.",
+          "translation": null,
+          "start_ms": 108704,
+          "end_ms": 114900,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    }
+  ]
+}
