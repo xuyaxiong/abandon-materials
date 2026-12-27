@@ -3,8 +3,8 @@
   "book": "nce3",
   "lesson": 3,
   "title": "An Unknown Goddess",
-  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
-  "duration_ms": 108500,
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：xushengfeng/rmbw-book 新概念英语课文文本",
+  "duration_ms": 108012,
   "sentences": [
     {
       "idx": 0,
@@ -16,7 +16,7 @@
       "segments": [
         {
           "text": "Some time ago, an interesting discovery was made by archaeologists on the Aegean island of Kea.",
-          "translation": "不久前，考古学家在爱琴海的基阿岛上有了一个有趣的发现。",
+          "translation": null,
           "start_ms": 15920,
           "end_ms": 23620,
           "slot_start": 0,
@@ -28,14 +28,14 @@
     {
       "idx": 1,
       "text": "An American team explored a temple which stands in an ancient city on the promontory of Ayia Irini.",
-      "translation": "一支美国团队探索了一座位于阿伊亚·伊里尼（Ayia Irini）海岬上的一座古城的寺庙。",
+      "translation": "一支美国团队探索了一座寺庙，它坐落在阿伊亚·伊里尼（Ayia Irini）海岬上的一座古城中。",
       "start_ms": 24048,
       "end_ms": 31660,
       "clip": "clips/sentence-02.flac",
       "segments": [
         {
           "text": "An American team explored a temple which stands in an ancient city on the promontory of Ayia Irini.",
-          "translation": "一支美国团队探索了一座位于阿伊亚·伊里尼（Ayia Irini）海岬上的一座古城的寺庙。",
+          "translation": null,
           "start_ms": 24048,
           "end_ms": 31660,
           "slot_start": 0,
@@ -54,7 +54,7 @@
       "segments": [
         {
           "text": "The city at one time must have been prosperous, for it enjoyed a high level of civilization.",
-          "translation": "这座城市曾经一定非常繁荣，因为它拥有高度发达的文明。",
+          "translation": null,
           "start_ms": 32400,
           "end_ms": 38440,
           "slot_start": 0,
@@ -65,15 +65,15 @@
     },
     {
       "idx": 3,
-      "text": "Houses -- often three storeys high -- were built of stone.",
+      "text": "Houses—often three storeys high—were built of stone.",
       "translation": "房屋通常有三层楼高，全部由石头建造而成。",
       "start_ms": 38640,
       "end_ms": 43660,
       "clip": "clips/sentence-04.flac",
       "segments": [
         {
-          "text": "Houses -- often three storeys high -- were built of stone.",
-          "translation": "房屋通常有三层楼高，全部由石头建造而成。",
+          "text": "Houses—often three storeys high—were built of stone.",
+          "translation": null,
           "start_ms": 38640,
           "end_ms": 43660,
           "slot_start": 0,
@@ -85,14 +85,14 @@
     {
       "idx": 4,
       "text": "They had large rooms with beautifully decorated walls.",
-      "translation": "它们拥有宽敞的房间，房间的墙壁装饰得非常精美。",
+      "translation": "这些房屋有宽敞的房间，墙壁装饰得非常精美。",
       "start_ms": 43760,
       "end_ms": 47700,
       "clip": "clips/sentence-05.flac",
       "segments": [
         {
           "text": "They had large rooms with beautifully decorated walls.",
-          "translation": "它们拥有宽敞的房间，房间的墙壁装饰得非常精美。",
+          "translation": null,
           "start_ms": 43760,
           "end_ms": 47700,
           "slot_start": 0,
@@ -110,13 +110,22 @@
       "clip": "clips/sentence-06.flac",
       "segments": [
         {
-          "text": "The city was even equipped with a drainage system, for a great many clay pipes were found beneath the narrow streets.",
-          "translation": "这座城市甚至配备了排水系统；因为在狭窄的街道下方发现了大量的陶土管道。",
+          "text": "The city was even equipped with a drainage system,",
+          "translation": null,
           "start_ms": 48016,
-          "end_ms": 56060,
+          "end_ms": 51784,
           "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "for a great many clay pipes were found beneath the narrow streets.",
+          "translation": null,
+          "start_ms": 51784,
+          "end_ms": 56060,
+          "slot_start": 41,
           "slot_end": 95,
-          "clip": "clips/sentence-06.flac"
+          "clip": "clips/sentence-06-2.flac"
         }
       ]
     },
@@ -125,17 +134,26 @@
       "text": "The temple which the archaeologists explored was used as a place of worship from the fifteenth century B.C. until Roman times.",
       "translation": "考古学家们探索的那座寺庙，从公元前15世纪起就被用作礼拜场所，一直使用到罗马时代。",
       "start_ms": 57136,
-      "end_ms": 66544,
+      "end_ms": 66380,
       "clip": "clips/sentence-07.flac",
       "segments": [
         {
-          "text": "The temple which the archaeologists explored was used as a place of worship from the fifteenth century B.C. until Roman times.",
-          "translation": "考古学家们探索的那座寺庙，从公元前15世纪起就被用作礼拜场所，一直使用到罗马时代。",
+          "text": "The temple which the archaeologists explored was used as a place of worship",
+          "translation": null,
           "start_ms": 57136,
-          "end_ms": 66544,
+          "end_ms": 62266,
           "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "from the fifteenth century B.C. until Roman times.",
+          "translation": null,
+          "start_ms": 62266,
+          "end_ms": 66380,
+          "slot_start": 63,
           "slot_end": 103,
-          "clip": "clips/sentence-07.flac"
+          "clip": "clips/sentence-07-2.flac"
         }
       ]
     },
@@ -149,7 +167,7 @@
       "segments": [
         {
           "text": "In the most sacred room of the temple, clay fragments of fifteen statues were found.",
-          "translation": "在寺庙最神圣的房间里，发现了十五座雕像的陶土碎片。",
+          "translation": null,
           "start_ms": 66832,
           "end_ms": 73620,
           "slot_start": 0,
@@ -161,14 +179,14 @@
     {
       "idx": 8,
       "text": "Each of these represented a goddess and had, at one time, been painted.",
-      "translation": "它们中的每一个都代表一位女神，而且都曾被涂上颜色。",
+      "translation": "这些雕像中的每一尊都代表着一位女神，而且都曾被涂过色。",
       "start_ms": 73872,
       "end_ms": 79460,
       "clip": "clips/sentence-09.flac",
       "segments": [
         {
           "text": "Each of these represented a goddess and had, at one time, been painted.",
-          "translation": "它们中的每一个都代表一位女神，而且都曾被涂上颜色。",
+          "translation": null,
           "start_ms": 73872,
           "end_ms": 79460,
           "slot_start": 0,
@@ -179,19 +197,19 @@
     },
     {
       "idx": 9,
-      "text": "The body of one statue was found among remains dating from the 15th century B.C.",
+      "text": "The body of one statue was found among remains dating from the fifteenth century B.C.",
       "translation": "一尊雕像的躯干是在可追溯至公元前15世纪的遗迹中被发现的。",
       "start_ms": 79856,
-      "end_ms": 86576,
+      "end_ms": 86674,
       "clip": "clips/sentence-10.flac",
       "segments": [
         {
-          "text": "The body of one statue was found among remains dating from the 15th century B.C.",
-          "translation": "一尊雕像的躯干是在可追溯至公元前15世纪的遗迹中被发现的。",
+          "text": "The body of one statue was found among remains dating from the fifteenth century B.C.",
+          "translation": null,
           "start_ms": 79856,
-          "end_ms": 86576,
+          "end_ms": 86674,
           "slot_start": 0,
-          "slot_end": 64,
+          "slot_end": 69,
           "clip": "clips/sentence-10.flac"
         }
       ]
@@ -199,16 +217,16 @@
     {
       "idx": 10,
       "text": "Its missing head happened to be among remains of the fifth century B.C.",
-      "translation": "它缺失的头部恰好也在公元前5世纪的遗迹之中。",
-      "start_ms": 86672,
-      "end_ms": 92100,
+      "translation": "它缺失的头部恰好也在公元前5世纪的遗迹中。",
+      "start_ms": 86674,
+      "end_ms": 91680,
       "clip": "clips/sentence-11.flac",
       "segments": [
         {
           "text": "Its missing head happened to be among remains of the fifth century B.C.",
-          "translation": "它缺失的头部恰好也在公元前5世纪的遗迹之中。",
-          "start_ms": 86672,
-          "end_ms": 92100,
+          "translation": null,
+          "start_ms": 86674,
+          "end_ms": 91680,
           "slot_start": 0,
           "slot_end": 57,
           "clip": "clips/sentence-11.flac"
@@ -218,14 +236,14 @@
     {
       "idx": 11,
       "text": "This head must have been found in Classical times and carefully preserved.",
-      "translation": "这个头部很可能是后来在古典时期被发现的，并且被精心保存了下来。",
+      "translation": "这个头部一定是在古典时代被发现的，并且被精心保存了下来。",
       "start_ms": 92464,
       "end_ms": 97340,
       "clip": "clips/sentence-12.flac",
       "segments": [
         {
           "text": "This head must have been found in Classical times and carefully preserved.",
-          "translation": "这个头部很可能是后来在古典时期被发现的，并且被精心保存了下来。",
+          "translation": null,
           "start_ms": 92464,
           "end_ms": 97340,
           "slot_start": 0,
@@ -237,14 +255,14 @@
     {
       "idx": 12,
       "text": "It was very old and precious even then.",
-      "translation": "即使在那个时候，这尊雕像也已经非常古老且珍贵了。",
+      "translation": "即使在那个时候，它也已经非常古老且珍贵了。",
       "start_ms": 97488,
       "end_ms": 101100,
       "clip": "clips/sentence-13.flac",
       "segments": [
         {
           "text": "It was very old and precious even then.",
-          "translation": "即使在那个时候，这尊雕像也已经非常古老且珍贵了。",
+          "translation": null,
           "start_ms": 97488,
           "end_ms": 101100,
           "slot_start": 0,
@@ -262,13 +280,22 @@
       "clip": "clips/sentence-14.flac",
       "segments": [
         {
-          "text": "When the archaeologists reconstructed the fragments, they were amazed to find that the goddess turned out to be a very modern-looking woman.",
-          "translation": "当考古学家重新拼凑这些碎片时，他们惊讶地发现，这座女神的形象实际上是一位看起来非常现代的女性。",
+          "text": "When the archaeologists reconstructed the fragments,",
+          "translation": null,
           "start_ms": 101584,
-          "end_ms": 110400,
+          "end_ms": 104830,
           "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "they were amazed to find that the goddess turned out to be a very modern-looking woman.",
+          "translation": null,
+          "start_ms": 104830,
+          "end_ms": 110400,
+          "slot_start": 46,
           "slot_end": 116,
-          "clip": "clips/sentence-14.flac"
+          "clip": "clips/sentence-14-2.flac"
         }
       ]
     },
@@ -282,7 +309,7 @@
       "segments": [
         {
           "text": "She stood three feet high and her hands rested on her hips.",
-          "translation": "她的身高约为三英尺（约90厘米），双手叉腰站立。",
+          "translation": null,
           "start_ms": 110704,
           "end_ms": 115152,
           "slot_start": 0,
@@ -301,7 +328,7 @@
       "segments": [
         {
           "text": "She was wearing a full-length skirt which swept the ground.",
-          "translation": "她穿着一条及地的长裙。",
+          "translation": null,
           "start_ms": 115408,
           "end_ms": 119320,
           "slot_start": 0,
@@ -319,13 +346,22 @@
       "clip": "clips/sentence-17.flac",
       "segments": [
         {
-          "text": "Despite her great age, she was very graceful indeed, but, so far, the archaeologists have been unable to discover her identity.",
-          "translation": "尽管年代久远，她的姿态依然十分优雅；不过到目前为止，考古学家还未能确定她的身份。",
+          "text": "Despite her great age, she was very graceful indeed,",
+          "translation": null,
           "start_ms": 119632,
-          "end_ms": 130180,
+          "end_ms": 123872,
           "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "but, so far, the archaeologists have been unable to discover her identity.",
+          "translation": null,
+          "start_ms": 123872,
+          "end_ms": 130180,
+          "slot_start": 42,
           "slot_end": 102,
-          "clip": "clips/sentence-17.flac"
+          "clip": "clips/sentence-17-2.flac"
         }
       ]
     }

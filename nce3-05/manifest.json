@@ -3,20 +3,20 @@
   "book": "nce3",
   "lesson": 5,
   "title": "The Facts",
-  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：xushengfeng/rmbw-book 新概念英语课文文本",
   "duration_ms": 103408,
   "sentences": [
     {
       "idx": 0,
       "text": "Editors of newspapers and magazines often go to extremes to provide their readers with unimportant facts and statistics.",
-      "translation": "报纸和杂志的编辑们常常不遗余力地提供一些对读者来说其实并不重要的事实和统计数据。",
+      "translation": "报纸和杂志的编辑们常常不遗余力地提供一些对读者来说其实并不重要的信息或统计数据。",
       "start_ms": 16320,
       "end_ms": 24460,
       "clip": "clips/sentence-01.flac",
       "segments": [
         {
           "text": "Editors of newspapers and magazines often go to extremes to provide their readers with unimportant facts and statistics.",
-          "translation": "报纸和杂志的编辑们常常不遗余力地提供一些对读者来说其实并不重要的事实和统计数据。",
+          "translation": null,
           "start_ms": 16320,
           "end_ms": 24460,
           "slot_start": 0,
@@ -35,7 +35,7 @@
       "segments": [
         {
           "text": "Last year a journalist had been instructed by a well-known magazine to write an article on the president's palace in a new African republic.",
-          "translation": "去年，一位记者受一家知名杂志的委托，撰写了一篇关于某个新成立的非洲共和国总统官邸的文章。",
+          "translation": null,
           "start_ms": 24760,
           "end_ms": 34280,
           "slot_start": 0,
@@ -54,7 +54,7 @@
       "segments": [
         {
           "text": "When the article arrived, the editor read the first sentence and then refused to publish it.",
-          "translation": "当这篇文章寄到编辑手中时，编辑读了第一句话，随后便决定拒绝发表它。",
+          "translation": null,
           "start_ms": 34780,
           "end_ms": 41680,
           "slot_start": 0,
@@ -65,15 +65,15 @@
     },
     {
       "idx": 3,
-      "text": "The article began: 'Hundreds of steps lead to the high wall which surrounds the president's palace.'",
+      "text": "The article began: 'Hundreds of steps lead to the high wall which surrounds the president's palace'.",
       "translation": "文章的开头是这样的：“数百级台阶通向环绕总统宫殿的高墙。”",
       "start_ms": 42128,
       "end_ms": 49460,
       "clip": "clips/sentence-04.flac",
       "segments": [
         {
-          "text": "The article began: 'Hundreds of steps lead to the high wall which surrounds the president's palace.'",
-          "translation": "文章的开头是这样的：“数百级台阶通向环绕总统宫殿的高墙。”",
+          "text": "The article began: 'Hundreds of steps lead to the high wall which surrounds the president's palace'.",
+          "translation": null,
           "start_ms": 42128,
           "end_ms": 49460,
           "slot_start": 0,
@@ -92,7 +92,7 @@
       "segments": [
         {
           "text": "The editor at once sent the journalist a fax instructing him to find out the exact number of steps and the height of the wall.",
-          "translation": "编辑立即给记者发了一份传真，要求他查明台阶的确切数量以及墙的高度。",
+          "translation": null,
           "start_ms": 49904,
           "end_ms": 59680,
           "slot_start": 0,
@@ -110,13 +110,22 @@
       "clip": "clips/sentence-06.flac",
       "segments": [
         {
-          "text": "The journalist immediately set out to obtain these important facts, but he took a long time to send them.",
-          "translation": "记者立即着手收集这些重要的事实，但他花了很长时间才将这些信息发送出去。",
+          "text": "The journalist immediately set out to obtain these important facts,",
+          "translation": null,
           "start_ms": 60944,
-          "end_ms": 68304,
+          "end_ms": 65552,
           "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "but he took a long time to send them.",
+          "translation": null,
+          "start_ms": 65552,
+          "end_ms": 68304,
+          "slot_start": 57,
           "slot_end": 85,
-          "clip": "clips/sentence-06.flac"
+          "clip": "clips/sentence-06-2.flac"
         }
       ]
     },
@@ -130,7 +139,7 @@
       "segments": [
         {
           "text": "Meanwhile, the editor was getting impatient, for the magazine would soon go to press.",
-          "translation": "与此同时，编辑越来越不耐烦了，因为杂志的印刷工作即将开始。",
+          "translation": null,
           "start_ms": 68336,
           "end_ms": 73620,
           "slot_start": 0,
@@ -149,7 +158,7 @@
       "segments": [
         {
           "text": "He sent the journalist two more faxes, but received no reply.",
-          "translation": "他又给那位记者发了两封传真，但仍然没有收到任何回复。",
+          "translation": null,
           "start_ms": 73904,
           "end_ms": 78920,
           "slot_start": 0,
@@ -167,13 +176,22 @@
       "clip": "clips/sentence-09.flac",
       "segments": [
         {
-          "text": "He sent yet another fax informing the journalist that if he did not reply soon he would be fired.",
-          "translation": "他又发了一封传真，告知那位记者：如果他不能尽快回复，就会被解雇。",
+          "text": "He sent yet another fax",
+          "translation": null,
           "start_ms": 79120,
-          "end_ms": 86100,
+          "end_ms": 81408,
           "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "informing the journalist that if he did not reply soon he would be fired.",
+          "translation": null,
+          "start_ms": 81408,
+          "end_ms": 86100,
+          "slot_start": 19,
           "slot_end": 78,
-          "clip": "clips/sentence-09.flac"
+          "clip": "clips/sentence-09-2.flac"
         }
       ]
     },
@@ -186,13 +204,22 @@
       "clip": "clips/sentence-10.flac",
       "segments": [
         {
-          "text": "When the journalist again failed to reply, the editor reluctantly published the article as it had originally been written.",
-          "translation": "当记者再次没有回复时，编辑无奈之下还是按照文章原本的写法将其发表了。",
+          "text": "When the journalist again failed to reply,",
+          "translation": null,
           "start_ms": 86480,
-          "end_ms": 94860,
+          "end_ms": 89520,
           "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "the editor reluctantly published the article as it had originally been written.",
+          "translation": null,
+          "start_ms": 89776,
+          "end_ms": 94860,
+          "slot_start": 35,
           "slot_end": 102,
-          "clip": "clips/sentence-10.flac"
+          "clip": "clips/sentence-10-2.flac"
         }
       ]
     },
@@ -206,7 +233,7 @@
       "segments": [
         {
           "text": "A week later, the editor at last received a fax from the journalist.",
-          "translation": "一周后，编辑终于收到了那位记者发来的传真。",
+          "translation": null,
           "start_ms": 95280,
           "end_ms": 100440,
           "slot_start": 0,
@@ -225,7 +252,7 @@
       "segments": [
         {
           "text": "Not only had the poor man been arrested, but he had been sent to prison as well.",
-          "translation": "这个可怜的人不仅被逮捕了，还被关进了监狱。",
+          "translation": null,
           "start_ms": 100656,
           "end_ms": 106780,
           "slot_start": 0,
@@ -236,29 +263,38 @@
     },
     {
       "idx": 12,
-      "text": "However, he had at last been allowed to send a fax in which he informed the editor that he had been arrested while counting the 1,084 steps leading to the 15-foot wall which surrounded the president's palace.",
-      "translation": "然而，他终于被允许发送了一份传真，他在传真中告知编辑自己已经被逮捕了。在数着通往环绕总统宫殿的15英尺高围墙的1,084级台阶时。",
+      "text": "However, he had at last been allowed to send a fax in which he informed the editor that he had been arrested while counting the 1,084 steps leading to the fifteen-foot wall which surrounded the president's palace.",
+      "translation": "然而，他终于被允许发送了一份传真，他在传真中告知编辑自己已经被逮捕了。在数着通往环绕总统宫殿的15英尺高的围墙的1,084级台阶时。",
       "start_ms": 106864,
       "end_ms": 124300,
       "clip": "clips/sentence-13.flac",
       "segments": [
         {
-          "text": "However, he had at last been allowed to send a fax in which he informed the editor that he had been arrested",
-          "translation": "然而，他终于被允许发送了一份传真，他在传真中告知编辑自己已经被逮捕了。",
+          "text": "However, he had at last been allowed to send a fax",
+          "translation": null,
           "start_ms": 106864,
-          "end_ms": 115792,
+          "end_ms": 111700,
           "slot_start": 0,
-          "slot_end": 86,
+          "slot_end": 39,
           "clip": "clips/sentence-13-1.flac"
         },
         {
-          "text": "while counting the 1,084 steps leading to the 15-foot wall which surrounded the president's palace.",
-          "translation": "在数着通往环绕总统宫殿的15英尺高围墙的1,084级台阶时。",
-          "start_ms": 115792,
-          "end_ms": 124300,
-          "slot_start": 86,
-          "slot_end": 167,
+          "text": "in which he informed the editor that he had been arrested while counting the 1,084 steps",
+          "translation": null,
+          "start_ms": 111760,
+          "end_ms": 119410,
+          "slot_start": 39,
+          "slot_end": 111,
           "clip": "clips/sentence-13-2.flac"
+        },
+        {
+          "text": "leading to the fifteen-foot wall which surrounded the president's palace.",
+          "translation": null,
+          "start_ms": 119410,
+          "end_ms": 124300,
+          "slot_start": 111,
+          "slot_end": 172,
+          "clip": "clips/sentence-13-3.flac"
         }
       ]
     }
