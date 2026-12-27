@@ -18,7 +18,7 @@
 
 ```bash
 cd ~/workspace/abandon
-uv run python -m app.materials export --slug nce3-01 --repo ~/workspace/abandon-materials
+uv run python -m app.refine --slug nce3-01 --repo ~/workspace/abandon-materials
 ```
 
 ## 导入一课
@@ -27,6 +27,8 @@ uv run python -m app.materials export --slug nce3-01 --repo ~/workspace/abandon-
 cd ~/workspace/abandon
 uv run python -m app.materials import --lesson ~/workspace/abandon-materials/nce3-01
 ```
+
+导入会校验 `transcript.txt` 与 `manifest.json` 的句子一致。
 
 ## 说明
 
