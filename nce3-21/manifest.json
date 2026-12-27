@@ -1,0 +1,501 @@
+{
+  "slug": "nce3-21",
+  "book": "nce3",
+  "lesson": 21,
+  "title": "Daniel Mendoza",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 152612,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Boxing matches were very popular in England two hundred years ago.",
+      "translation": "两百年前，拳击比赛在英格兰非常流行。",
+      "start_ms": 18700,
+      "end_ms": 23000,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Boxing matches were very popular in England two hundred years ago.",
+          "translation": null,
+          "start_ms": 18700,
+          "end_ms": 23000,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "In those days, boxers fought with bare fists for prize money.",
+      "translation": "在那个时候，拳击手们为了奖金而徒手搏斗。",
+      "start_ms": 23216,
+      "end_ms": 28520,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "In those days, boxers fought with bare fists for prize money.",
+          "translation": null,
+          "start_ms": 23216,
+          "end_ms": 28520,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Because of this, they were known as 'prizefighters'.",
+      "translation": "正因如此，他们被称为“职业拳击手”。",
+      "start_ms": 28592,
+      "end_ms": 32880,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Because of this, they were known as 'prizefighters'.",
+          "translation": null,
+          "start_ms": 28592,
+          "end_ms": 32880,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "However, boxing was very crude, for there were no rules and a prizefighter could be seriously injured or even killed during a match.",
+      "translation": "然而，当时的拳击非常粗野，因为没有任何规则，职业拳击手在比赛中可能会受重伤，甚至丧命。",
+      "start_ms": 32920,
+      "end_ms": 44220,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "However, boxing was very crude,",
+          "translation": null,
+          "start_ms": 32920,
+          "end_ms": 36382,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "for there were no rules and a prizefighter could be seriously injured or even killed during a match.",
+          "translation": null,
+          "start_ms": 36382,
+          "end_ms": 44220,
+          "slot_start": 25,
+          "slot_end": 107,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "One of the most colourful figures in boxing history was Daniel Mendoza, who was born in 1764.",
+      "translation": "拳击历史上最富有传奇色彩的人物之一是丹尼尔·门多萨，他出生于1764年。",
+      "start_ms": 44688,
+      "end_ms": 52900,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "One of the most colourful figures in boxing history was Daniel Mendoza,",
+          "translation": null,
+          "start_ms": 44688,
+          "end_ms": 50110,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "who was born in 1764.",
+          "translation": null,
+          "start_ms": 50110,
+          "end_ms": 52900,
+          "slot_start": 59,
+          "slot_end": 75,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The use of gloves was not introduced until 1860, when the Marquis of Queensberry drew up the first set of rules.",
+      "translation": "手套的使用直到1860年才被引入；那一年，昆斯贝里侯爵制定了第一套比赛规则。",
+      "start_ms": 53264,
+      "end_ms": 62000,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The use of gloves was not introduced until 1860,",
+          "translation": null,
+          "start_ms": 53264,
+          "end_ms": 57380,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "when the Marquis of Queensberry drew up the first set of rules.",
+          "translation": null,
+          "start_ms": 57560,
+          "end_ms": 62000,
+          "slot_start": 39,
+          "slot_end": 90,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Though he was technically a prizefighter, Mendoza did much to change crude prizefighting into a sport, for he brought science to the game.",
+      "translation": "虽然严格说来他仍是一名职业拳击手，但门多萨为把粗野的拳击变成一项体育运动做出了很大贡献，因为他把科学技巧带入了这项运动。",
+      "start_ms": 62320,
+      "end_ms": 73180,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Though he was technically a prizefighter,",
+          "translation": null,
+          "start_ms": 62320,
+          "end_ms": 65400,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "Mendoza did much to change crude prizefighting into a sport,",
+          "translation": null,
+          "start_ms": 65620,
+          "end_ms": 70412,
+          "slot_start": 35,
+          "slot_end": 85,
+          "clip": "clips/sentence-07-2.flac"
+        },
+        {
+          "text": "for he brought science to the game.",
+          "translation": null,
+          "start_ms": 70412,
+          "end_ms": 73180,
+          "slot_start": 85,
+          "slot_end": 113,
+          "clip": "clips/sentence-07-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "In his day, Mendoza enjoyed tremendous popularity.",
+      "translation": "在门多萨的时代，他享有极高的声望和广泛的知名度。",
+      "start_ms": 73392,
+      "end_ms": 78098,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "In his day, Mendoza enjoyed tremendous popularity.",
+          "translation": null,
+          "start_ms": 73392,
+          "end_ms": 78098,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "He was adored by rich and poor alike.",
+      "translation": "无论贫富，大家都非常喜爱他。",
+      "start_ms": 78098,
+      "end_ms": 81200,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "He was adored by rich and poor alike.",
+          "translation": null,
+          "start_ms": 78098,
+          "end_ms": 81200,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Mendoza rose to fame swiftly after a boxing match when he was only fourteen years old.",
+      "translation": "门多萨在十四岁参加了一场拳击比赛后，迅速走红。",
+      "start_ms": 81840,
+      "end_ms": 88000,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Mendoza rose to fame swiftly after a boxing match when he was only fourteen years old.",
+          "translation": null,
+          "start_ms": 81840,
+          "end_ms": 88000,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "This attracted the attention of Richard Humphries who was then the most eminent boxer in England.",
+      "translation": "这引起了理查德·汉弗莱斯的注意，他当时是英格兰最著名的拳击手。",
+      "start_ms": 88112,
+      "end_ms": 95540,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "This attracted the attention of Richard Humphries who was then the most eminent boxer in England.",
+          "translation": null,
+          "start_ms": 88112,
+          "end_ms": 95540,
+          "slot_start": 0,
+          "slot_end": 81,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "He offered to train Mendoza and his young pupil was quick to learn.",
+      "translation": "他主动提出训练门多萨，而门多萨这个年轻的学生学得很快。",
+      "start_ms": 95568,
+      "end_ms": 100640,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "He offered to train Mendoza and his young pupil was quick to learn.",
+          "translation": null,
+          "start_ms": 95568,
+          "end_ms": 100640,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "In fact, Mendoza soon became so successful that Humphries turned against him.",
+      "translation": "事实上，门多萨很快就取得了巨大的成功，以至于汉弗莱斯转而与他为敌。",
+      "start_ms": 100656,
+      "end_ms": 107500,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "In fact, Mendoza soon became so successful that Humphries turned against him.",
+          "translation": null,
+          "start_ms": 100656,
+          "end_ms": 107500,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "The two men quarrelled bitterly and it was clear that the argument could only be settled by a fight.",
+      "translation": "这两个人激烈地争吵起来，很明显，这场争执只能通过一场比赛来解决。",
+      "start_ms": 107696,
+      "end_ms": 115380,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "The two men quarrelled bitterly and it was clear that the argument could only be settled by a fight.",
+          "translation": null,
+          "start_ms": 107696,
+          "end_ms": 115380,
+          "slot_start": 0,
+          "slot_end": 81,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "A match was held at Stilton, where both men fought for an hour.",
+      "translation": "比赛在斯蒂尔顿举行，两人打了一个小时。",
+      "start_ms": 116208,
+      "end_ms": 121220,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "A match was held at Stilton, where both men fought for an hour.",
+          "translation": null,
+          "start_ms": 116208,
+          "end_ms": 121220,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "The public bet a great deal of money on Mendoza, but he was defeated.",
+      "translation": "公众在门多萨身上下了大笔赌注，但他却输了。",
+      "start_ms": 121328,
+      "end_ms": 126720,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "The public bet a great deal of money on Mendoza, but he was defeated.",
+          "translation": null,
+          "start_ms": 121328,
+          "end_ms": 126720,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Mendoza met Humphries in the ring on a later occasion and he lost for a second time.",
+      "translation": "后来，门多萨在拳台上与汉弗莱斯再次交锋，结果第二次落败。",
+      "start_ms": 126940,
+      "end_ms": 132860,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Mendoza met Humphries in the ring on a later occasion and he lost for a second time.",
+          "translation": null,
+          "start_ms": 126940,
+          "end_ms": 132860,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "It was not until his third match in 1790 that he finally beat Humphries and became Champion of England.",
+      "translation": "直到1790年的第三场比赛，他才终于击败汉弗莱斯，成为英格兰冠军。",
+      "start_ms": 133616,
+      "end_ms": 142780,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "It was not until his third match in 1790 that he finally beat Humphries and became Champion of England.",
+          "translation": null,
+          "start_ms": 133616,
+          "end_ms": 142780,
+          "slot_start": 0,
+          "slot_end": 84,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "Meanwhile, he founded a highly successful Academy and even Lord Byron became one of his pupils.",
+      "translation": "与此同时，他创办了一所非常成功的学院，甚至连拜伦勋爵也成了他的学生。",
+      "start_ms": 143600,
+      "end_ms": 150880,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "Meanwhile,",
+          "translation": null,
+          "start_ms": 143600,
+          "end_ms": 144400,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "he founded a highly successful Academy and even Lord Byron became one of his pupils.",
+          "translation": null,
+          "start_ms": 144400,
+          "end_ms": 150880,
+          "slot_start": 9,
+          "slot_end": 78,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "He earned enormous sums of money and was paid as much as £100 for a single appearance.",
+      "translation": "他赚了巨额财富，单次出场就能获得高达100英镑的报酬。",
+      "start_ms": 151248,
+      "end_ms": 158820,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "He earned enormous sums of money and was paid as much as £100 for a single appearance.",
+          "translation": null,
+          "start_ms": 151248,
+          "end_ms": 158820,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "Despite this, he was so extravagant that he was always in debt.",
+      "translation": "尽管如此，他生活极其奢侈，因此总是负债累累。",
+      "start_ms": 159504,
+      "end_ms": 164820,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "Despite this, he was so extravagant that he was always in debt.",
+          "translation": null,
+          "start_ms": 159504,
+          "end_ms": 164820,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "After he was defeated by a boxer called Gentleman Jackson, he was quickly forgotten.",
+      "translation": "在被一位名叫“绅士杰克逊”的拳击手击败后，他很快就被人们遗忘了。",
+      "start_ms": 165584,
+      "end_ms": 171800,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "After he was defeated by a boxer called Gentleman Jackson, he was quickly forgotten.",
+          "translation": null,
+          "start_ms": 165584,
+          "end_ms": 171800,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "He was sent to prison for failing to pay his debts and died in poverty in 1836.",
+      "translation": "由于未能偿还债务，他被送进监狱，并于1836年在贫困中去世。",
+      "start_ms": 172176,
+      "end_ms": 178920,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "He was sent to prison for failing to pay his debts and died in poverty in 1836.",
+          "translation": null,
+          "start_ms": 172176,
+          "end_ms": 178920,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    }
+  ]
+}

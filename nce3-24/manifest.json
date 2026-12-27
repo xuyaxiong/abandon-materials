@@ -1,0 +1,519 @@
+{
+  "slug": "nce3-24",
+  "book": "nce3",
+  "lesson": 24,
+  "title": "A Skeleton in the Cupboard",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 141072,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "We often read in novels how a seemingly respectable person or family has some terrible secret which has been concealed from strangers for years.",
+      "translation": "我们在小说中经常看到这样的情节：一个表面上看起来很体面、值得尊敬的人或家庭隐藏着一个可怕的秘密，这个秘密多年来一直被对外人隐瞒着。",
+      "start_ms": 11600,
+      "end_ms": 24140,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "We often read in novels how a seemingly respectable person or family has some terrible secret which has been concealed from strangers for years.",
+          "translation": null,
+          "start_ms": 11600,
+          "end_ms": 24140,
+          "slot_start": 0,
+          "slot_end": 120,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "The English language possesses a vivid saying to describe this sort of situation.",
+      "translation": "英语中有一句非常生动的表达，用来形容这种情况。",
+      "start_ms": 24400,
+      "end_ms": 29900,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "The English language possesses a vivid saying to describe this sort of situation.",
+          "translation": null,
+          "start_ms": 24400,
+          "end_ms": 29900,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The terrible secret is called 'a skeleton in the cupboard'.",
+      "translation": "这个可怕的秘密被称作“柜子里的骷髅”。",
+      "start_ms": 30260,
+      "end_ms": 34780,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The terrible secret is called 'a skeleton in the cupboard'.",
+          "translation": null,
+          "start_ms": 30260,
+          "end_ms": 34780,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "At some dramatic moment in the story, the terrible secret becomes known and a reputation is ruined.",
+      "translation": "在故事中的某个关键时刻，那个可怕的秘密被揭露了，从而导致一个人的声誉彻底毁掉。",
+      "start_ms": 35344,
+      "end_ms": 42380,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "At some dramatic moment in the story,",
+          "translation": null,
+          "start_ms": 35344,
+          "end_ms": 38082,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "the terrible secret becomes known and a reputation is ruined.",
+          "translation": null,
+          "start_ms": 38082,
+          "end_ms": 42380,
+          "slot_start": 30,
+          "slot_end": 81,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The reader's hair stands on end when he reads in the final pages of the novel that the heroine, a dear old lady who had always been so kind to everybody, had, in her youth, poisoned every one of her five husbands.",
+      "translation": "当读者在小说的最后几页读到女主角——一位一直对所有人都非常友善的善良老妇人——年轻时竟然毒死了她的五任丈夫时，不禁毛骨悚然。",
+      "start_ms": 42768,
+      "end_ms": 58520,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The reader's hair stands on end when he reads in the final pages of the novel that the heroine,",
+          "translation": null,
+          "start_ms": 42768,
+          "end_ms": 48940,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "a dear old lady who had always been so kind to everybody, had,",
+          "translation": null,
+          "start_ms": 49008,
+          "end_ms": 54204,
+          "slot_start": 75,
+          "slot_end": 123,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "in her youth, poisoned every one of her five husbands.",
+          "translation": null,
+          "start_ms": 54204,
+          "end_ms": 58520,
+          "slot_start": 123,
+          "slot_end": 166,
+          "clip": "clips/sentence-05-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "It is all very well for such things to occur in fiction.",
+      "translation": "这类事情发生在小说里固然没什么问题。",
+      "start_ms": 59440,
+      "end_ms": 63760,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "It is all very well for such things to occur in fiction.",
+          "translation": null,
+          "start_ms": 59440,
+          "end_ms": 63760,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "To varying degrees, we all have secrets which we do not want even our closest friends to learn, but few of us have skeletons in the cupboard.",
+      "translation": "在不同程度上，我们每个人都有自己不想让最亲密的朋友知道的秘密，但我们中很少有人真正有“柜子里的骷髅”（即不可告人的秘密）。",
+      "start_ms": 64144,
+      "end_ms": 74760,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "To varying degrees,",
+          "translation": null,
+          "start_ms": 64144,
+          "end_ms": 65790,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "we all have secrets which we do not want even our closest friends to learn,",
+          "translation": null,
+          "start_ms": 65790,
+          "end_ms": 71260,
+          "slot_start": 16,
+          "slot_end": 76,
+          "clip": "clips/sentence-07-2.flac"
+        },
+        {
+          "text": "but few of us have skeletons in the cupboard.",
+          "translation": null,
+          "start_ms": 71440,
+          "end_ms": 74760,
+          "slot_start": 76,
+          "slot_end": 112,
+          "clip": "clips/sentence-07-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "The only person I know who has a skeleton in the cupboard is George Carlton, and he is very proud of the fact.",
+      "translation": "我认识的唯一一个有“不可告人秘密”的人是乔治·卡尔顿，而他对此感到非常自豪。",
+      "start_ms": 75152,
+      "end_ms": 83160,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "The only person I know who has a skeleton in the cupboard is George Carlton,",
+          "translation": null,
+          "start_ms": 75152,
+          "end_ms": 80296,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "and he is very proud of the fact.",
+          "translation": null,
+          "start_ms": 80296,
+          "end_ms": 83160,
+          "slot_start": 61,
+          "slot_end": 86,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "George studied medicine in his youth.",
+      "translation": "乔治年轻时学习过医学。",
+      "start_ms": 83620,
+      "end_ms": 86288,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "George studied medicine in his youth.",
+          "translation": null,
+          "start_ms": 83620,
+          "end_ms": 86288,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Instead of becoming a doctor, however, he became a successful writer of detective stories.",
+      "translation": "然而，他并没有成为医生，而是成为了一名成功的侦探小说作家。",
+      "start_ms": 86380,
+      "end_ms": 93240,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Instead of becoming a doctor, however, he became a successful writer of detective stories.",
+          "translation": null,
+          "start_ms": 86380,
+          "end_ms": 93240,
+          "slot_start": 0,
+          "slot_end": 74,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "I once spent an uncomfortable weekend which I shall never forget at his house.",
+      "translation": "我曾在他的家里度过了一个极其不愉快的周末，那个经历我永远都不会忘记。",
+      "start_ms": 93488,
+      "end_ms": 98560,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "I once spent an uncomfortable weekend which I shall never forget at his house.",
+          "translation": null,
+          "start_ms": 93488,
+          "end_ms": 98560,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "George showed me to the guestroom which, he said, was rarely used.",
+      "translation": "乔治带我去了客房，他说这个房间很少有人使用。",
+      "start_ms": 99024,
+      "end_ms": 103560,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "George showed me to the guestroom which, he said, was rarely used.",
+          "translation": null,
+          "start_ms": 99024,
+          "end_ms": 103560,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "He told me to unpack my things and then come down to dinner.",
+      "translation": "他让我先把行李收拾好，然后再下来吃晚饭。",
+      "start_ms": 103664,
+      "end_ms": 107500,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "He told me to unpack my things and then come down to dinner.",
+          "translation": null,
+          "start_ms": 103664,
+          "end_ms": 107500,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "After I had stacked my shirts and underclothes in two empty drawers, I decided to hang one of the two suits I had brought with me in the cupboard.",
+      "translation": "我把衬衫和内衣整理好后，放进了两个空抽屉里；接着，我决定把带来的两套西装中的一套挂在柜子里。",
+      "start_ms": 108016,
+      "end_ms": 118000,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "After I had stacked my shirts and underclothes in two empty drawers,",
+          "translation": null,
+          "start_ms": 108016,
+          "end_ms": 113000,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "I decided to hang one of the two suits I had brought with me in the cupboard.",
+          "translation": null,
+          "start_ms": 113232,
+          "end_ms": 118000,
+          "slot_start": 56,
+          "slot_end": 116,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "I opened the cupboard door and then stood in front of it petrified.",
+      "translation": "我打开了柜子的门，然后站在它前面，吓得动弹不得。",
+      "start_ms": 118096,
+      "end_ms": 122640,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "I opened the cupboard door and then stood in front of it petrified.",
+          "translation": null,
+          "start_ms": 118096,
+          "end_ms": 122640,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "A skeleton was dangling before my eyes.",
+      "translation": "一具骷髅悬挂在我的眼前。",
+      "start_ms": 123024,
+      "end_ms": 126600,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "A skeleton was dangling before my eyes.",
+          "translation": null,
+          "start_ms": 123024,
+          "end_ms": 126600,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "The sudden movement of the door made it sway slightly and it gave me the impression that it was about to leap out at me.",
+      "translation": "门的突然移动使它（骷髅）轻微地摇晃起来，让我觉得它仿佛随时都会朝我扑过来。",
+      "start_ms": 126768,
+      "end_ms": 134760,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "The sudden movement of the door made it sway slightly and it gave me the impression that it was about to leap out at me.",
+          "translation": null,
+          "start_ms": 126768,
+          "end_ms": 134760,
+          "slot_start": 0,
+          "slot_end": 95,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Dropping my suit, I dashed downstairs to tell George.",
+      "translation": "我丢下西装，冲下楼去告诉乔治。",
+      "start_ms": 135020,
+      "end_ms": 139540,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Dropping my suit, I dashed downstairs to tell George.",
+          "translation": null,
+          "start_ms": 135020,
+          "end_ms": 139540,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "This was worse than 'a terrible secret'; this was a real skeleton!",
+      "translation": "这比“一个可怕的秘密”还要糟糕；那简直是一具真正的骷髅！",
+      "start_ms": 140080,
+      "end_ms": 145060,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "This was worse than 'a terrible secret'; this was a real skeleton!",
+          "translation": null,
+          "start_ms": 140080,
+          "end_ms": 145060,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "But George was unsympathetic.",
+      "translation": "但乔治却毫无同情之心。",
+      "start_ms": 145616,
+      "end_ms": 148128,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "But George was unsympathetic.",
+          "translation": null,
+          "start_ms": 145616,
+          "end_ms": 148128,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "'Oh, that,' he said with a smile as if he were talking about an old friend.",
+      "translation": "“哦，那个啊，”他笑着说，仿佛在谈论一个老朋友。",
+      "start_ms": 148128,
+      "end_ms": 154260,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "'Oh, that,",
+          "translation": null,
+          "start_ms": 148128,
+          "end_ms": 149980,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-21-1.flac"
+        },
+        {
+          "text": "he said with a smile as if he were talking about an old friend.",
+          "translation": null,
+          "start_ms": 150064,
+          "end_ms": 154260,
+          "slot_start": 6,
+          "slot_end": 55,
+          "clip": "clips/sentence-21-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "'That's Sebastian.",
+      "translation": "“那是塞巴斯蒂安。”",
+      "start_ms": 154320,
+      "end_ms": 155860,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "'That's Sebastian.",
+          "translation": null,
+          "start_ms": 154320,
+          "end_ms": 155860,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "You forget that I was a medical student once upon a time.'",
+      "translation": "“你忘了，我曾经也是一名医学生。”",
+      "start_ms": 156432,
+      "end_ms": 160460,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "You forget that I was a medical student once upon a time.'",
+          "translation": null,
+          "start_ms": 156432,
+          "end_ms": 160460,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    }
+  ]
+}

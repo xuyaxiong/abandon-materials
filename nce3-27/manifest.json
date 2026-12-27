@@ -1,0 +1,433 @@
+{
+  "slug": "nce3-27",
+  "book": "nce3",
+  "lesson": 27,
+  "title": "Nothing to Sell and Nothing to Buy",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 146196,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "It has been said that everyone lives by selling something.",
+      "translation": "有人说，每个人都是靠出售某种东西谋生的。",
+      "start_ms": 16656,
+      "end_ms": 20900,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "It has been said that everyone lives by selling something.",
+          "translation": null,
+          "start_ms": 16656,
+          "end_ms": 20900,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "In the light of this statement, teachers live by selling knowledge, philosophers by selling wisdom and priests by selling spiritual comfort.",
+      "translation": "根据这一说法，教师靠传授知识谋生，哲学家靠传授智慧谋生，牧师则靠提供精神慰藉谋生。",
+      "start_ms": 20976,
+      "end_ms": 31500,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "In the light of this statement, teachers live by selling knowledge,",
+          "translation": null,
+          "start_ms": 20976,
+          "end_ms": 25622,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "philosophers by selling wisdom and priests by selling spiritual comfort.",
+          "translation": null,
+          "start_ms": 25622,
+          "end_ms": 31500,
+          "slot_start": 55,
+          "slot_end": 117,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Though it may be possible to measure the value of material goods in terms of money, it is extremely difficult to estimate the true value of the services which people perform for us.",
+      "translation": "虽然可以用金钱来衡量物质商品的价值，但要估计人们为我们提供的服务的真正价值却极其困难。",
+      "start_ms": 31632,
+      "end_ms": 46120,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Though it may be possible to measure the value of material goods in terms of money,",
+          "translation": null,
+          "start_ms": 31632,
+          "end_ms": 38122,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "it is extremely difficult to estimate the true value of the services which people perform for us.",
+          "translation": null,
+          "start_ms": 38122,
+          "end_ms": 46120,
+          "slot_start": 67,
+          "slot_end": 147,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "There are times when we would willingly give everything we possess to save our lives, yet we might grudge paying a surgeon a high fee for offering us precisely this service.",
+      "translation": "有时候，为了保住性命，我们愿意舍弃自己拥有的一切，然而对于外科医生提供的正是这种救命的服务，我们却可能舍不得支付高额费用。",
+      "start_ms": 46224,
+      "end_ms": 59500,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "There are times when we would willingly give everything we possess to save our lives,",
+          "translation": null,
+          "start_ms": 46224,
+          "end_ms": 52628,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "yet we might grudge paying a surgeon a high fee for offering us precisely this service.",
+          "translation": null,
+          "start_ms": 52628,
+          "end_ms": 59500,
+          "slot_start": 70,
+          "slot_end": 141,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The conditions of society are such that skills have to be paid for in the same way that goods are paid for at a shop.",
+      "translation": "社会状况就是如此：技能必须像在商店里购买商品一样付费才能获得。",
+      "start_ms": 60080,
+      "end_ms": 68492,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The conditions of society are such that skills have to be paid for in the same way that goods are paid for at a shop.",
+          "translation": null,
+          "start_ms": 60080,
+          "end_ms": 68492,
+          "slot_start": 0,
+          "slot_end": 92,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Everyone has something to sell.",
+      "translation": "每个人都有东西可以出售。",
+      "start_ms": 68492,
+      "end_ms": 71040,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Everyone has something to sell.",
+          "translation": null,
+          "start_ms": 68492,
+          "end_ms": 71040,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Tramps seem to be the only exception to this general rule.",
+      "translation": "流浪汉似乎是这条普遍规律的唯一例外。",
+      "start_ms": 71780,
+      "end_ms": 76240,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Tramps seem to be the only exception to this general rule.",
+          "translation": null,
+          "start_ms": 71780,
+          "end_ms": 76240,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Beggars almost sell themselves as human beings to arouse the pity of passers-by.",
+      "translation": "乞丐几乎是在出卖自己这个人，以博取路人的同情。",
+      "start_ms": 76336,
+      "end_ms": 82380,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Beggars almost sell themselves as human beings to arouse the pity of passers-by.",
+          "translation": null,
+          "start_ms": 76336,
+          "end_ms": 82380,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "But real tramps are not beggars.",
+      "translation": "但真正的流浪汉并不是乞丐。",
+      "start_ms": 82820,
+      "end_ms": 85378,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "But real tramps are not beggars.",
+          "translation": null,
+          "start_ms": 82820,
+          "end_ms": 85378,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "They have nothing to sell and require nothing from others.",
+      "translation": "他们没有什么可出售的，也不向别人索取任何东西。",
+      "start_ms": 85378,
+      "end_ms": 89780,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "They have nothing to sell and require nothing from others.",
+          "translation": null,
+          "start_ms": 85378,
+          "end_ms": 89780,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "In seeking independence, they do not sacrifice their human dignity.",
+      "translation": "在追求独立的过程中，他们并没有牺牲自己的人格尊严。",
+      "start_ms": 89840,
+      "end_ms": 95268,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "In seeking independence, they do not sacrifice their human dignity.",
+          "translation": null,
+          "start_ms": 89840,
+          "end_ms": 95268,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "A tramp may ask you for money, but he will never ask you to feel sorry for him.",
+      "translation": "流浪汉可能会向你要钱，但他绝不会要求你同情他。",
+      "start_ms": 95268,
+      "end_ms": 101160,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "A tramp may ask you for money,",
+          "translation": null,
+          "start_ms": 95268,
+          "end_ms": 97728,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "but he will never ask you to feel sorry for him.",
+          "translation": null,
+          "start_ms": 97728,
+          "end_ms": 101160,
+          "slot_start": 23,
+          "slot_end": 60,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "He has deliberately chosen to lead the life he leads and is fully aware of the consequences.",
+      "translation": "他是主动选择过这样的生活，并且完全清楚这样做的后果。",
+      "start_ms": 101200,
+      "end_ms": 108620,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "He has deliberately chosen to lead the life he leads and is fully aware of the consequences.",
+          "translation": null,
+          "start_ms": 101200,
+          "end_ms": 108620,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "He may never be sure where the next meal is coming from, but he is free from the thousands of anxieties which afflict other people.",
+      "translation": "他可能永远无法确定下一顿饭从哪里来，但他摆脱了困扰其他人的成千上万种焦虑。",
+      "start_ms": 108816,
+      "end_ms": 119300,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "He may never be sure where the next meal is coming from,",
+          "translation": null,
+          "start_ms": 108816,
+          "end_ms": 113360,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "but he is free from the thousands of anxieties which afflict other people.",
+          "translation": null,
+          "start_ms": 113392,
+          "end_ms": 119300,
+          "slot_start": 44,
+          "slot_end": 105,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "His few material possessions make it possible for him to move from place to place with ease.",
+      "translation": "他仅有的一点物质财产使他能够轻松地四处迁移。",
+      "start_ms": 119600,
+      "end_ms": 127120,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "His few material possessions make it possible for him to move from place to place with ease.",
+          "translation": null,
+          "start_ms": 119600,
+          "end_ms": 127120,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "By having to sleep in the open, he gets far closer to the world of nature than most of us ever do.",
+      "translation": "由于不得不在户外露宿，他比我们大多数人更接近大自然的世界。",
+      "start_ms": 127568,
+      "end_ms": 135520,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "By having to sleep in the open,",
+          "translation": null,
+          "start_ms": 127568,
+          "end_ms": 130020,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "he gets far closer to the world of nature than most of us ever do.",
+          "translation": null,
+          "start_ms": 130020,
+          "end_ms": 135520,
+          "slot_start": 24,
+          "slot_end": 75,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "He may hunt, beg, or steal occasionally to keep himself alive; he may even, in times of real need, do a little work; but he will never sacrifice his freedom.",
+      "translation": "他可能会偶尔打猎、乞讨或偷窃来维持生命；在真正需要的时候，他甚至可能干一点活；但他永远不会牺牲自己的自由。",
+      "start_ms": 135856,
+      "end_ms": 149778,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "He may hunt, beg, or steal occasionally to keep himself alive; he may even,",
+          "translation": null,
+          "start_ms": 135856,
+          "end_ms": 142990,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "in times of real need, do a little work;",
+          "translation": null,
+          "start_ms": 142990,
+          "end_ms": 146598,
+          "slot_start": 58,
+          "slot_end": 88,
+          "clip": "clips/sentence-17-2.flac"
+        },
+        {
+          "text": "but he will never sacrifice his freedom.",
+          "translation": null,
+          "start_ms": 146598,
+          "end_ms": 149778,
+          "slot_start": 88,
+          "slot_end": 121,
+          "clip": "clips/sentence-17-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "We often speak of tramps with contempt and put them in the same class as beggars, but how many of us can honestly say that we have not felt a little envious of their simple way of life and their freedom from care?",
+      "translation": "我们常常轻蔑地谈论流浪汉，把他们和乞丐归为一类，但又有多少人能坦率地说，自己从未对他们简单的生活方式和无忧无虑感到过一丝羡慕呢？",
+      "start_ms": 149778,
+      "end_ms": 166400,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "We often speak of tramps with contempt and put them in the same class as beggars,",
+          "translation": null,
+          "start_ms": 149778,
+          "end_ms": 155872,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "but how many of us can honestly say that we have not felt a little envious of their simple way of life and their freedom from care?",
+          "translation": null,
+          "start_ms": 155872,
+          "end_ms": 166400,
+          "slot_start": 65,
+          "slot_end": 169,
+          "clip": "clips/sentence-18-2.flac"
+        }
+      ]
+    }
+  ]
+}

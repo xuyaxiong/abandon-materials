@@ -1,0 +1,453 @@
+{
+  "slug": "nce3-40",
+  "book": "nce3",
+  "lesson": 40,
+  "title": "Who's Who",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 155684,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "It has never been explained why university students seem to enjoy practical jokes more than anyone else.",
+      "translation": "从来没有人解释过，为什么大学生似乎比其他人更喜欢搞恶作剧。",
+      "start_ms": 13880,
+      "end_ms": 22380,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "It has never been explained why university students seem to enjoy practical jokes more than anyone else.",
+          "translation": null,
+          "start_ms": 13880,
+          "end_ms": 22380,
+          "slot_start": 0,
+          "slot_end": 87,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Students specialize in a particular type of practical joke: the hoax.",
+      "translation": "学生们专门搞一种特定类型的恶作剧：骗局。",
+      "start_ms": 22560,
+      "end_ms": 28420,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Students specialize in a particular type of practical joke: the hoax.",
+          "translation": null,
+          "start_ms": 22560,
+          "end_ms": 28420,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Inviting the fire brigade to put out a nonexistent fire is a crude form of deception which no self-respecting student would ever indulge in.",
+      "translation": "邀请消防队去扑灭根本不存在的火灾，是一种拙劣的欺骗手段，任何有自尊心的学生都不会去做这种事。",
+      "start_ms": 28464,
+      "end_ms": 39184,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Inviting the fire brigade to put out a nonexistent fire is a crude form of deception which no self-respecting student would ever indulge in.",
+          "translation": null,
+          "start_ms": 28464,
+          "end_ms": 39184,
+          "slot_start": 0,
+          "slot_end": 115,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Students often create amusing situations which are funny to everyone except the victims.",
+      "translation": "学生们常常制造一些有趣的情境，除了受害者以外，大家都觉得好笑。",
+      "start_ms": 39300,
+      "end_ms": 46360,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Students often create amusing situations which are funny to everyone except the victims.",
+          "translation": null,
+          "start_ms": 39300,
+          "end_ms": 46360,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "When a student recently saw two workmen using a pneumatic drill outside his university, he immediately telephoned the police and informed them that two students dressed up as workmen were tearing up the road with a pneumatic drill.",
+      "translation": "最近，一名学生在自己的大学外面看到两名工人正在使用气动钻机，便立即打电话报警，告诉警方有两名学生装扮成工人，正用气动钻机挖开路面。",
+      "start_ms": 46576,
+      "end_ms": 64240,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "When a student recently saw two workmen using a pneumatic drill outside his university,",
+          "translation": null,
+          "start_ms": 46576,
+          "end_ms": 53638,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "he immediately telephoned the police and informed them that two students dressed up as workmen were tearing up the road with a pneumatic drill.",
+          "translation": null,
+          "start_ms": 53638,
+          "end_ms": 64240,
+          "slot_start": 73,
+          "slot_end": 192,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "As soon as he had hung up, he went over to the workmen and told them that if a policeman ordered them to go away, they were not to take him seriously.",
+      "translation": "他一挂断电话，就走到工人们跟前，告诉他们：如果警察命令他们离开，不要把他当回事。",
+      "start_ms": 64336,
+      "end_ms": 74740,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "As soon as he had hung up,",
+          "translation": null,
+          "start_ms": 64336,
+          "end_ms": 66410,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "he went over to the workmen and told them that if a policeman ordered them to go away,",
+          "translation": null,
+          "start_ms": 66410,
+          "end_ms": 72090,
+          "slot_start": 19,
+          "slot_end": 87,
+          "clip": "clips/sentence-06-2.flac"
+        },
+        {
+          "text": "they were not to take him seriously.",
+          "translation": null,
+          "start_ms": 72090,
+          "end_ms": 74740,
+          "slot_start": 87,
+          "slot_end": 116,
+          "clip": "clips/sentence-06-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "He added that a student had dressed up as a policeman and was playing all sorts of silly jokes on people.",
+      "translation": "他还补充说，有个学生装扮成警察，正在对人们搞各种愚蠢的玩笑。",
+      "start_ms": 74864,
+      "end_ms": 83140,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "He added that a student had dressed up as a policeman and was playing all sorts of silly jokes on people.",
+          "translation": null,
+          "start_ms": 74864,
+          "end_ms": 83140,
+          "slot_start": 0,
+          "slot_end": 84,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Both the police and the workmen were grateful to the student for this piece of advance information.",
+      "translation": "警察和工人们都很感激这名学生事先提供的这一信息。",
+      "start_ms": 83440,
+      "end_ms": 90760,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Both the police and the workmen were grateful to the student for this piece of advance information.",
+          "translation": null,
+          "start_ms": 83440,
+          "end_ms": 90760,
+          "slot_start": 0,
+          "slot_end": 82,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The student hid in an archway nearby where he could watch and hear everything that went on.",
+      "translation": "那个学生躲在附近的一个拱门里，从那里他可以看到并听到发生的一切。",
+      "start_ms": 91280,
+      "end_ms": 98380,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The student hid in an archway nearby where he could watch and hear everything that went on.",
+          "translation": null,
+          "start_ms": 91280,
+          "end_ms": 98380,
+          "slot_start": 0,
+          "slot_end": 74,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Sure enough, a policeman arrived on the scene and politely asked the workmen to go away.",
+      "translation": "果然，一名警察来到了现场，并礼貌地要求工人们离开。",
+      "start_ms": 98420,
+      "end_ms": 105300,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Sure enough,",
+          "translation": null,
+          "start_ms": 98420,
+          "end_ms": 99690,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "a policeman arrived on the scene and politely asked the workmen to go away.",
+          "translation": null,
+          "start_ms": 99690,
+          "end_ms": 105300,
+          "slot_start": 10,
+          "slot_end": 71,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "When he received a very rude reply from one of the workmen, he threatened to remove them by force.",
+      "translation": "当他收到其中一名工人非常粗鲁的回答时，他威胁要强行把他们赶走。",
+      "start_ms": 105456,
+      "end_ms": 112880,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "When he received a very rude reply from one of the workmen,",
+          "translation": null,
+          "start_ms": 105456,
+          "end_ms": 110026,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "he threatened to remove them by force.",
+          "translation": null,
+          "start_ms": 110026,
+          "end_ms": 112880,
+          "slot_start": 47,
+          "slot_end": 78,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "The workmen told him to do as he pleased and the policeman telephoned for help.",
+      "translation": "工人们叫他爱怎么办就怎么办，警察于是打电话请求支援。",
+      "start_ms": 113200,
+      "end_ms": 118672,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "The workmen told him to do as he pleased and the policeman telephoned for help.",
+          "translation": null,
+          "start_ms": 113200,
+          "end_ms": 118672,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Shortly afterwards, four more policemen arrived and remonstrated with the workmen.",
+      "translation": "不久之后，又有四名警察赶到，对工人们提出了抗议。",
+      "start_ms": 118900,
+      "end_ms": 125340,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Shortly afterwards, four more policemen arrived and remonstrated with the workmen.",
+          "translation": null,
+          "start_ms": 118900,
+          "end_ms": 125340,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "As the men refused to stop working, the police attempted to seize the pneumatic drill.",
+      "translation": "由于那些工人拒绝停止工作，警方试图没收那台气动钻机。",
+      "start_ms": 125456,
+      "end_ms": 131960,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "As the men refused to stop working, the police attempted to seize the pneumatic drill.",
+          "translation": null,
+          "start_ms": 125456,
+          "end_ms": 131960,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "The workmen struggled fiercely and one of them lost his temper.",
+      "translation": "工人们激烈地反抗，其中一人大发脾气。",
+      "start_ms": 132560,
+      "end_ms": 137660,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "The workmen struggled fiercely and one of them lost his temper.",
+          "translation": null,
+          "start_ms": 132560,
+          "end_ms": 137660,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "He threatened to call the police.",
+      "translation": "他威胁说要报警。",
+      "start_ms": 137712,
+      "end_ms": 139980,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "He threatened to call the police.",
+          "translation": null,
+          "start_ms": 137712,
+          "end_ms": 139980,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "At this, the police pointed out ironically that this would hardly be necessary as the men were already under arrest.",
+      "translation": "对此，警察讽刺地指出，这根本没必要，因为那些人已经被逮捕了。",
+      "start_ms": 140432,
+      "end_ms": 149620,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "At this,",
+          "translation": null,
+          "start_ms": 140432,
+          "end_ms": 141706,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "the police pointed out ironically that this would hardly be necessary as the men were already under arrest.",
+          "translation": null,
+          "start_ms": 141706,
+          "end_ms": 149620,
+          "slot_start": 6,
+          "slot_end": 95,
+          "clip": "clips/sentence-17-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Pretending to speak seriously, one of the workmen asked if he might make a telephone call before being taken to the station.",
+      "translation": "装出一副认真的样子，其中一名工人问，在被带到警察局之前，他是否可以打个电话。",
+      "start_ms": 150096,
+      "end_ms": 158680,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Pretending to speak seriously,",
+          "translation": null,
+          "start_ms": 150096,
+          "end_ms": 152450,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "one of the workmen asked if he might make a telephone call before being taken to the station.",
+          "translation": null,
+          "start_ms": 152450,
+          "end_ms": 158680,
+          "slot_start": 26,
+          "slot_end": 101,
+          "clip": "clips/sentence-18-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "Permission was granted and a policeman accompanied him to a pay phone.",
+      "translation": "获得了许可后，一名警察陪他走到一部公用电话旁。",
+      "start_ms": 159248,
+      "end_ms": 164440,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "Permission was granted and a policeman accompanied him to a pay phone.",
+          "translation": null,
+          "start_ms": 159248,
+          "end_ms": 164440,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "Only when he saw that the man was actually telephoning the police did he realize that they had all been the victims of a hoax.",
+      "translation": "直到看到那个人真的在给警察打电话时，他才意识到他们所有人都是一个骗局的受害者。",
+      "start_ms": 164752,
+      "end_ms": 174480,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "Only when he saw that the man was actually telephoning the police did he realize that they had all been the victims of a hoax.",
+          "translation": null,
+          "start_ms": 164752,
+          "end_ms": 174480,
+          "slot_start": 0,
+          "slot_end": 101,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    }
+  ]
+}

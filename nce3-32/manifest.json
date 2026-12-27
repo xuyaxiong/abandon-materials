@@ -1,0 +1,462 @@
+{
+  "slug": "nce3-32",
+  "book": "nce3",
+  "lesson": 32,
+  "title": "A Lost Ship",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 133332,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "The salvage operation had been a complete failure.",
+      "translation": "这次打捞作业彻底失败了。",
+      "start_ms": 15088,
+      "end_ms": 18902,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "The salvage operation had been a complete failure.",
+          "translation": null,
+          "start_ms": 15088,
+          "end_ms": 18902,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "The small ship, Elkor, which had been searching the Barents Sea for weeks, was on its way home.",
+      "translation": "那艘名为“Elkor”的小船已经在巴伦支海搜寻了数周，现在正在返航途中。",
+      "start_ms": 18902,
+      "end_ms": 26160,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "The small ship, Elkor, which had been searching the Barents Sea for weeks,",
+          "translation": null,
+          "start_ms": 18902,
+          "end_ms": 24414,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "was on its way home.",
+          "translation": null,
+          "start_ms": 24414,
+          "end_ms": 26160,
+          "slot_start": 59,
+          "slot_end": 74,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "A radio message from the mainland had been received by the ship's captain instructing him to give up the search.",
+      "translation": "船长收到了一则来自大陆的无线电消息，指示他放弃搜寻。",
+      "start_ms": 26384,
+      "end_ms": 33300,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "A radio message from the mainland had been received by the ship's captain instructing him to give up the search.",
+          "translation": null,
+          "start_ms": 26384,
+          "end_ms": 33300,
+          "slot_start": 0,
+          "slot_end": 91,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The captain knew that another attempt would be made later, for the sunken ship he was trying to find had been carrying a precious cargo of gold bullion.",
+      "translation": "船长知道稍后还会再次尝试，因为他正在寻找的那艘沉船当时载着一批贵重的金条。",
+      "start_ms": 34224,
+      "end_ms": 44380,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The captain knew that another attempt would be made later,",
+          "translation": null,
+          "start_ms": 34224,
+          "end_ms": 37868,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "for the sunken ship he was trying to find had been carrying a precious cargo of gold bullion.",
+          "translation": null,
+          "start_ms": 37868,
+          "end_ms": 44380,
+          "slot_start": 48,
+          "slot_end": 123,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Despite the message, the captain of the Elkor decided to try once more.",
+      "translation": "尽管收到了那则消息，埃尔科号（Elkor）的船长还是决定再试一次。",
+      "start_ms": 44944,
+      "end_ms": 50880,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Despite the message, the captain of the Elkor decided to try once more.",
+          "translation": null,
+          "start_ms": 44944,
+          "end_ms": 50880,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The sea bed was scoured with powerful nets and there was tremendous excitement on board when a chest was raised from the bottom.",
+      "translation": "用结实的拖网对海床进行了彻底搜索；当一个箱子从海底被打捞上来时，船上的人兴奋不已。",
+      "start_ms": 51568,
+      "end_ms": 59980,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The sea bed was scoured with powerful nets and there was tremendous excitement on board when a chest was raised from the bottom.",
+          "translation": null,
+          "start_ms": 51568,
+          "end_ms": 59980,
+          "slot_start": 0,
+          "slot_end": 105,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Though the crew were at first under the impression that the lost ship had been found, the contents of the chest proved them wrong.",
+      "translation": "虽然船员们最初以为那艘失踪的船只已经被找到了，但箱子里的物品证明他们错了。",
+      "start_ms": 60432,
+      "end_ms": 68980,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Though the crew were at first under the impression that the lost ship had been found,",
+          "translation": null,
+          "start_ms": 60432,
+          "end_ms": 65520,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "the contents of the chest proved them wrong.",
+          "translation": null,
+          "start_ms": 65680,
+          "end_ms": 68980,
+          "slot_start": 69,
+          "slot_end": 105,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "What they had in fact found was a ship which had been sunk many years before.",
+      "translation": "他们实际上发现的是一艘多年前就已经沉没的船只。",
+      "start_ms": 69200,
+      "end_ms": 74360,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "What they had in fact found was a ship which had been sunk many years before.",
+          "translation": null,
+          "start_ms": 69200,
+          "end_ms": 74360,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The chest contained the personal belongings of a seaman, Alan Fielding.",
+      "translation": "这个箱子里装着水手艾伦·菲尔丁的个人物品。",
+      "start_ms": 75280,
+      "end_ms": 80460,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The chest contained the personal belongings of a seaman, Alan Fielding.",
+          "translation": null,
+          "start_ms": 75280,
+          "end_ms": 80460,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "There were books, clothing and photographs, together with letters which the seaman had once received from his wife.",
+      "translation": "箱子里有书籍、衣物和照片，还有那位水手曾经收到妻子寄来的信件。",
+      "start_ms": 80464,
+      "end_ms": 87700,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "There were books, clothing and photographs,",
+          "translation": null,
+          "start_ms": 80464,
+          "end_ms": 83542,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "together with letters which the seaman had once received from his wife.",
+          "translation": null,
+          "start_ms": 83542,
+          "end_ms": 87700,
+          "slot_start": 36,
+          "slot_end": 95,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "The captain of the Elkor ordered his men to salvage as much as possible from the wreck.",
+      "translation": "埃尔科号（Elkor）的船长命令船员们从残骸中尽可能多地打捞物品。",
+      "start_ms": 88016,
+      "end_ms": 93640,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "The captain of the Elkor ordered his men to salvage as much as possible from the wreck.",
+          "translation": null,
+          "start_ms": 88016,
+          "end_ms": 93640,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Nothing of value was found, but the numerous items which were brought to the surface proved to be of great interest.",
+      "translation": "没有发现任何有价值的东西，但被打捞上来的众多物品都引起了极大的兴趣。",
+      "start_ms": 94000,
+      "end_ms": 101300,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Nothing of value was found,",
+          "translation": null,
+          "start_ms": 94000,
+          "end_ms": 96216,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "but the numerous items which were brought to the surface proved to be of great interest.",
+          "translation": null,
+          "start_ms": 96216,
+          "end_ms": 101300,
+          "slot_start": 22,
+          "slot_end": 94,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "From a heavy gun that was raised, the captain realized that the ship must have been a cruiser.",
+      "translation": "从一门被打捞上来的重炮，船长意识到这艘船一定曾是一艘巡洋舰。",
+      "start_ms": 101424,
+      "end_ms": 107340,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "From a heavy gun that was raised,",
+          "translation": null,
+          "start_ms": 101424,
+          "end_ms": 103820,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "the captain realized that the ship must have been a cruiser.",
+          "translation": null,
+          "start_ms": 103820,
+          "end_ms": 107340,
+          "slot_start": 26,
+          "slot_end": 75,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "In another chest, which contained the belongings of a ship's officer, there was an unfinished letter which had been written on March 14th, 1943.",
+      "translation": "另一个箱子装着一名船上官员的个人物品，里面还有一封写于1943年3月14日的未写完的信。",
+      "start_ms": 107664,
+      "end_ms": 118460,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "In another chest, which contained the belongings of a ship's officer,",
+          "translation": null,
+          "start_ms": 107664,
+          "end_ms": 112420,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "there was an unfinished letter which had been written on March 14th, 1943.",
+          "translation": null,
+          "start_ms": 112420,
+          "end_ms": 118460,
+          "slot_start": 56,
+          "slot_end": 116,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "The captain learnt from the letter that the name of the lost ship was the Karen.",
+      "translation": "从这封信中，船长得知那艘失踪船只的名字叫“Karen”。",
+      "start_ms": 119664,
+      "end_ms": 124720,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "The captain learnt from the letter that the name of the lost ship was the Karen.",
+          "translation": null,
+          "start_ms": 119664,
+          "end_ms": 124720,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "The most valuable find of all was the ship's log book, parts of which it was still possible to read.",
+      "translation": "所有发现中最有价值的是那艘船的航海日志，其中有些部分仍然可以辨认出来。",
+      "start_ms": 124912,
+      "end_ms": 132540,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "The most valuable find of all was the ship's log book,",
+          "translation": null,
+          "start_ms": 124912,
+          "end_ms": 128760,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "parts of which it was still possible to read.",
+          "translation": null,
+          "start_ms": 129232,
+          "end_ms": 132540,
+          "slot_start": 42,
+          "slot_end": 78,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "From this the captain was able to piece together all the information that had come to light.",
+      "translation": "据此，船长得以把已经查明的所有信息拼凑起来。",
+      "start_ms": 133072,
+      "end_ms": 138500,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "From this the captain was able to piece together all the information that had come to light.",
+          "translation": null,
+          "start_ms": 133072,
+          "end_ms": 138500,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "The Karen had been sailing in a convoy to Russia when she was torpedoed by an enemy submarine.",
+      "translation": "“Karen”号当时正随一支护航船队驶往俄罗斯，途中被敌方潜艇发射的鱼雷击中。",
+      "start_ms": 138768,
+      "end_ms": 145000,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "The Karen had been sailing in a convoy to Russia when she was torpedoed by an enemy submarine.",
+          "translation": null,
+          "start_ms": 138768,
+          "end_ms": 145000,
+          "slot_start": 0,
+          "slot_end": 76,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "This was later confirmed by a naval official at the Ministry of Defence after the Elkor had returned home.",
+      "translation": "后来，在“Elkor”号返航后，这一点得到了国防部一名海军官员的证实。",
+      "start_ms": 145328,
+      "end_ms": 152440,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "This was later confirmed by a naval official at the Ministry of Defence after the Elkor had returned home.",
+          "translation": null,
+          "start_ms": 145328,
+          "end_ms": 152440,
+          "slot_start": 0,
+          "slot_end": 87,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "All the items that were found were sent to the War Museum.",
+      "translation": "所有发现的物品都被送到了战争博物馆。",
+      "start_ms": 152816,
+      "end_ms": 156440,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "All the items that were found were sent to the War Museum.",
+          "translation": null,
+          "start_ms": 152816,
+          "end_ms": 156440,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    }
+  ]
+}

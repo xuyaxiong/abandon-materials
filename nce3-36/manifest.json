@@ -1,0 +1,507 @@
+{
+  "slug": "nce3-36",
+  "book": "nce3",
+  "lesson": 36,
+  "title": "A Chance in a Million",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 162444,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "We are less credulous than we used to be.",
+      "translation": "我们不再像过去那样容易轻信他人或事物了。",
+      "start_ms": 13200,
+      "end_ms": 16700,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "We are less credulous than we used to be.",
+          "translation": null,
+          "start_ms": 13200,
+          "end_ms": 16700,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "In the nineteenth century, a novelist would bring his story to a conclusion by presenting his readers with a series of coincidences -- most of them wildly improbable.",
+      "translation": "在十九世纪，小说家会通过向读者呈现一系列巧合来为故事收尾——这些巧合大多极不可能发生。",
+      "start_ms": 16816,
+      "end_ms": 29820,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "In the nineteenth century,",
+          "translation": null,
+          "start_ms": 16816,
+          "end_ms": 18992,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "a novelist would bring his story to a conclusion by presenting his readers with a series of coincidences --",
+          "translation": null,
+          "start_ms": 18992,
+          "end_ms": 26540,
+          "slot_start": 22,
+          "slot_end": 109,
+          "clip": "clips/sentence-02-2.flac"
+        },
+        {
+          "text": "most of them wildly improbable.",
+          "translation": null,
+          "start_ms": 26832,
+          "end_ms": 29820,
+          "slot_start": 109,
+          "slot_end": 135,
+          "clip": "clips/sentence-02-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Readers happily accepted the fact that an obscure maidservant was really the hero's mother.",
+      "translation": "读者们欣然接受了这样一个事实：那位默默无闻的女仆其实就是男主人公的母亲。",
+      "start_ms": 30060,
+      "end_ms": 37320,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Readers happily accepted the fact that an obscure maidservant was really the hero's mother.",
+          "translation": null,
+          "start_ms": 30060,
+          "end_ms": 37320,
+          "slot_start": 0,
+          "slot_end": 76,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "A long-lost brother, who was presumed dead, was really alive all the time and wickedly plotting to bring about the hero's downfall.",
+      "translation": "一个失散多年、被认为已经死去的兄弟，其实一直活着，而且心怀恶意地策划着要让男主人公身败名裂。",
+      "start_ms": 37424,
+      "end_ms": 47888,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "A long-lost brother, who was presumed dead,",
+          "translation": null,
+          "start_ms": 37424,
+          "end_ms": 41222,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "was really alive all the time and wickedly plotting to bring about the hero's downfall.",
+          "translation": null,
+          "start_ms": 41222,
+          "end_ms": 47888,
+          "slot_start": 34,
+          "slot_end": 105,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "And so on.",
+      "translation": "诸如此类。",
+      "start_ms": 47888,
+      "end_ms": 49480,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "And so on.",
+          "translation": null,
+          "start_ms": 47888,
+          "end_ms": 49480,
+          "slot_start": 0,
+          "slot_end": 7,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Modern readers would find such naive solutions totally unacceptable.",
+      "translation": "现代读者会觉得这种天真的解决办法完全不可接受。",
+      "start_ms": 49680,
+      "end_ms": 55340,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Modern readers would find such naive solutions totally unacceptable.",
+          "translation": null,
+          "start_ms": 49680,
+          "end_ms": 55340,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Yet, in real life, circumstances do sometimes conspire to bring about coincidences which anyone but a nineteenth century novelist would find incredible.",
+      "translation": "然而，在现实生活中，种种情况有时确实会交织在一起，促成一些巧合，而这些巧合除了十九世纪小说家之外，任何人都会觉得难以置信。",
+      "start_ms": 55840,
+      "end_ms": 68360,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Yet, in real life,",
+          "translation": null,
+          "start_ms": 55840,
+          "end_ms": 57980,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "circumstances do sometimes conspire to bring about coincidences which anyone but a nineteenth century novelist would find incredible.",
+          "translation": null,
+          "start_ms": 58320,
+          "end_ms": 68360,
+          "slot_start": 13,
+          "slot_end": 128,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "When I was a boy, my grandfather told me how a German taxi driver, Franz Bussman, found a brother who was thought to have been killed twenty years before.",
+      "translation": "我小时候，祖父给我讲过，德国出租车司机弗朗茨·布斯曼是如何找到一个被认为二十年前就已丧生的兄弟的。",
+      "start_ms": 69040,
+      "end_ms": 80740,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "When I was a boy, my grandfather told me how a German taxi driver,",
+          "translation": null,
+          "start_ms": 69040,
+          "end_ms": 74600,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "Franz Bussman, found a brother who was thought to have been killed twenty years before.",
+          "translation": null,
+          "start_ms": 74760,
+          "end_ms": 80740,
+          "slot_start": 51,
+          "slot_end": 122,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "While on a walking tour with his wife, he stopped to talk to a workman.",
+      "translation": "他和妻子一起徒步旅行时，停下脚步和一位工人攀谈。",
+      "start_ms": 81120,
+      "end_ms": 86560,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "While on a walking tour with his wife, he stopped to talk to a workman.",
+          "translation": null,
+          "start_ms": 81120,
+          "end_ms": 86560,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "After they had gone on, Mrs. Bussman commented on the workman's close resemblance to her husband and even suggested that he might be his brother.",
+      "translation": "他们继续往前走后，布斯曼夫人说那个工人和她丈夫长得非常像，甚至猜测他可能就是她丈夫的兄弟。",
+      "start_ms": 86640,
+      "end_ms": 97740,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "After they had gone on,",
+          "translation": null,
+          "start_ms": 86640,
+          "end_ms": 88750,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "Mrs. Bussman commented on the workman's close resemblance to her husband and even suggested that he might be his brother.",
+          "translation": null,
+          "start_ms": 88750,
+          "end_ms": 97740,
+          "slot_start": 18,
+          "slot_end": 117,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Franz poured scorn on the idea, pointing out that his brother had been killed in action during the war.",
+      "translation": "弗朗茨对这个想法嗤之以鼻，并指出他的兄弟已经在战争中阵亡。",
+      "start_ms": 98448,
+      "end_ms": 106400,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Franz poured scorn on the idea,",
+          "translation": null,
+          "start_ms": 98448,
+          "end_ms": 101720,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "pointing out that his brother had been killed in action during the war.",
+          "translation": null,
+          "start_ms": 101776,
+          "end_ms": 106400,
+          "slot_start": 25,
+          "slot_end": 83,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Though Mrs. Bussman was fully acquainted with this story, she thought that there was a chance in a million that she might be right.",
+      "translation": "尽管布斯曼夫人对此事了如指掌，她仍觉得自己可能是对的，只不过这种可能性仅有百万分之一。",
+      "start_ms": 107056,
+      "end_ms": 116280,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Though Mrs. Bussman was fully acquainted with this story,",
+          "translation": null,
+          "start_ms": 107056,
+          "end_ms": 111360,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "she thought that there was a chance in a million that she might be right.",
+          "translation": null,
+          "start_ms": 111376,
+          "end_ms": 116280,
+          "slot_start": 47,
+          "slot_end": 105,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "A few days later, she sent a boy to the workman to ask him if his name was Hans Bussman.",
+      "translation": "几天后，她派了一个男孩去问那位工人，他的名字是不是汉斯·布斯曼。",
+      "start_ms": 116752,
+      "end_ms": 124100,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "A few days later,",
+          "translation": null,
+          "start_ms": 116752,
+          "end_ms": 118570,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "she sent a boy to the workman to ask him if his name was Hans Bussman.",
+          "translation": null,
+          "start_ms": 118570,
+          "end_ms": 124100,
+          "slot_start": 13,
+          "slot_end": 67,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Needless to say, the man's name was Hans Bussman and he really was Franz's long-lost brother.",
+      "translation": "不用说，那人的名字正是汉斯·布斯曼，他确实就是弗朗茨失散多年的兄弟。",
+      "start_ms": 124688,
+      "end_ms": 133040,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Needless to say,",
+          "translation": null,
+          "start_ms": 124688,
+          "end_ms": 126426,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "the man's name was Hans Bussman and he really was Franz's long-lost brother.",
+          "translation": null,
+          "start_ms": 126426,
+          "end_ms": 133040,
+          "slot_start": 13,
+          "slot_end": 73,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "When the brothers were reunited, Hans explained how it was that he was still alive.",
+      "translation": "兄弟俩重逢后，汉斯解释了自己为什么还活着。",
+      "start_ms": 133648,
+      "end_ms": 139480,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "When the brothers were reunited, Hans explained how it was that he was still alive.",
+          "translation": null,
+          "start_ms": 133648,
+          "end_ms": 139480,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "After having been wounded towards the end of the war, he had been sent to hospital and was separated from his unit.",
+      "translation": "他在战争接近尾声时受了伤，随后被送进医院，并与自己的部队分开了。",
+      "start_ms": 140016,
+      "end_ms": 149260,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "After having been wounded towards the end of the war,",
+          "translation": null,
+          "start_ms": 140016,
+          "end_ms": 144020,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "he had been sent to hospital and was separated from his unit.",
+          "translation": null,
+          "start_ms": 144400,
+          "end_ms": 149260,
+          "slot_start": 43,
+          "slot_end": 92,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "The hospital had been bombed and Hans had made his way back into Western Germany on foot.",
+      "translation": "医院遭到了轰炸，汉斯徒步返回了德国西部。",
+      "start_ms": 149552,
+      "end_ms": 156860,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "The hospital had been bombed and Hans had made his way back into Western Germany on foot.",
+          "translation": null,
+          "start_ms": 149552,
+          "end_ms": 156860,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Meanwhile, his unit was lost and all records of him had been destroyed.",
+      "translation": "与此同时，他的部队下落不明，有关他的所有记录也已被销毁。",
+      "start_ms": 157296,
+      "end_ms": 162980,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Meanwhile, his unit was lost and all records of him had been destroyed.",
+          "translation": null,
+          "start_ms": 157296,
+          "end_ms": 162980,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "Hans returned to his family home, but the house had been bombed and no one in the neighbourhood knew what had become of the inhabitants.",
+      "translation": "汉斯回到了老家，但房子已经被炸毁，街坊邻里没有人知道那里原来的住户后来怎么样了。",
+      "start_ms": 163540,
+      "end_ms": 172440,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "Hans returned to his family home,",
+          "translation": null,
+          "start_ms": 163540,
+          "end_ms": 166180,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "but the house had been bombed and no one in the neighbourhood knew what had become of the inhabitants.",
+          "translation": null,
+          "start_ms": 166180,
+          "end_ms": 172440,
+          "slot_start": 27,
+          "slot_end": 110,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "Assuming that his family had been killed during an air raid, Hans settled down in a village fifty miles away where he had remained ever since.",
+      "translation": "汉斯以为家人都已在一次空袭中遇难，便在五十英里外的一个村庄安顿下来，此后一直住在那里。",
+      "start_ms": 172720,
+      "end_ms": 183080,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "Assuming that his family had been killed during an air raid,",
+          "translation": null,
+          "start_ms": 172720,
+          "end_ms": 176640,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-20-1.flac"
+        },
+        {
+          "text": "Hans settled down in a village fifty miles away where he had remained ever since.",
+          "translation": null,
+          "start_ms": 176720,
+          "end_ms": 183080,
+          "slot_start": 49,
+          "slot_end": 115,
+          "clip": "clips/sentence-20-2.flac"
+        }
+      ]
+    }
+  ]
+}

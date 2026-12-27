@@ -1,0 +1,509 @@
+{
+  "slug": "nce3-22",
+  "book": "nce3",
+  "lesson": 22,
+  "title": "By Heart",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 148212,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Some plays are so successful that they run for years on end.",
+      "translation": "有些剧目非常成功，以至于可以连续上演多年。",
+      "start_ms": 17008,
+      "end_ms": 22092,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Some plays are so successful that they run for years on end.",
+          "translation": null,
+          "start_ms": 17008,
+          "end_ms": 22092,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "In many ways, this is unfortunate for the poor actors who are required to go on repeating the same lines night after night.",
+      "translation": "在很多方面，这对那些可怜的演员来说是不幸的——他们不得不夜复一夜地重复同样的台词。",
+      "start_ms": 22092,
+      "end_ms": 32432,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "In many ways,",
+          "translation": null,
+          "start_ms": 22092,
+          "end_ms": 23584,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "this is unfortunate for the poor actors who are required to go on repeating the same lines night after night.",
+          "translation": null,
+          "start_ms": 23584,
+          "end_ms": 32432,
+          "slot_start": 10,
+          "slot_end": 99,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "One would expect them to know their parts by heart and never have cause to falter.",
+      "translation": "人们会以为他们早已把台词牢记在心，绝不会有什么卡壳的时候。",
+      "start_ms": 32624,
+      "end_ms": 38720,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "One would expect them to know their parts by heart and never have cause to falter.",
+          "translation": null,
+          "start_ms": 32624,
+          "end_ms": 38720,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Yet this is not always the case.",
+      "translation": "然而，情况并不总是如此。",
+      "start_ms": 38768,
+      "end_ms": 41740,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Yet this is not always the case.",
+          "translation": null,
+          "start_ms": 38768,
+          "end_ms": 41740,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "A famous actor in a highly successful play was once cast in the role of an aristocrat who had been imprisoned in the Bastille for twenty years.",
+      "translation": "一部非常成功的戏剧中的一位著名演员，曾饰演一位被关押在巴士底狱长达二十年的贵族。",
+      "start_ms": 42448,
+      "end_ms": 53860,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "A famous actor in a highly successful play was once cast in the role of an aristocrat who had been imprisoned in the Bastille for twenty years.",
+          "translation": null,
+          "start_ms": 42448,
+          "end_ms": 53860,
+          "slot_start": 0,
+          "slot_end": 116,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "In the last act, a gaoler would always come on to the stage with a letter which he would hand to the prisoner.",
+      "translation": "在最后一幕中，总会有一个狱卒走上舞台，把一封信交给囚犯。",
+      "start_ms": 53936,
+      "end_ms": 62580,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "In the last act,",
+          "translation": null,
+          "start_ms": 53936,
+          "end_ms": 55600,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "a gaoler would always come on to the stage with a letter which he would hand to the prisoner.",
+          "translation": null,
+          "start_ms": 55800,
+          "end_ms": 62580,
+          "slot_start": 12,
+          "slot_end": 86,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Even though the noble was expected to read the letter at each performance, he always insisted that it should be written out in full.",
+      "translation": "尽管这位贵族在每场演出时都要读这封信，他却总是坚持信要完整地写出来。",
+      "start_ms": 63024,
+      "end_ms": 72020,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Even though the noble was expected to read the letter at each performance,",
+          "translation": null,
+          "start_ms": 63024,
+          "end_ms": 67790,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "he always insisted that it should be written out in full.",
+          "translation": null,
+          "start_ms": 67790,
+          "end_ms": 72020,
+          "slot_start": 61,
+          "slot_end": 107,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "One night, the gaoler decided to play a joke on his colleague to find out if, after so many performances, he had managed to learn the contents of the letter by heart.",
+      "translation": "一天晚上，狱卒决定捉弄一下他的同事，想看看经过这么多场演出后，他是否已经熟记了信的内容。",
+      "start_ms": 72496,
+      "end_ms": 84780,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "One night,",
+          "translation": null,
+          "start_ms": 72496,
+          "end_ms": 73660,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "the gaoler decided to play a joke on his colleague to find out if,",
+          "translation": null,
+          "start_ms": 73660,
+          "end_ms": 78390,
+          "slot_start": 8,
+          "slot_end": 60,
+          "clip": "clips/sentence-08-2.flac"
+        },
+        {
+          "text": "after so many performances,",
+          "translation": null,
+          "start_ms": 78390,
+          "end_ms": 80440,
+          "slot_start": 60,
+          "slot_end": 83,
+          "clip": "clips/sentence-08-3.flac"
+        },
+        {
+          "text": "he had managed to learn the contents of the letter by heart.",
+          "translation": null,
+          "start_ms": 80440,
+          "end_ms": 84780,
+          "slot_start": 83,
+          "slot_end": 131,
+          "clip": "clips/sentence-08-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The curtain went up on the final act of the play and revealed the aristocrat sitting alone behind bars in his dark cell.",
+      "translation": "最后一幕的帷幕升起，露出那位贵族独自坐在黑暗牢房的铁栅栏后面。",
+      "start_ms": 85136,
+      "end_ms": 94480,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The curtain went up on the final act of the play and revealed the aristocrat sitting alone behind bars in his dark cell.",
+          "translation": null,
+          "start_ms": 85136,
+          "end_ms": 94480,
+          "slot_start": 0,
+          "slot_end": 97,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Just then, the gaoler appeared with the precious letter in his hands.",
+      "translation": "就在这时，狱卒出现了，手里拿着那封珍贵的信。",
+      "start_ms": 94800,
+      "end_ms": 100012,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Just then, the gaoler appeared with the precious letter in his hands.",
+          "translation": null,
+          "start_ms": 94800,
+          "end_ms": 100012,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "He entered the cell and presented the letter to the aristocrat.",
+      "translation": "他走进牢房，把信交给了那位贵族。",
+      "start_ms": 100012,
+      "end_ms": 104760,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "He entered the cell and presented the letter to the aristocrat.",
+          "translation": null,
+          "start_ms": 100012,
+          "end_ms": 104760,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "But the copy he gave him had not been written out in full as usual.",
+      "translation": "但他交给贵族的那份抄本并没有像往常那样完整地写出来。",
+      "start_ms": 104848,
+      "end_ms": 110040,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "But the copy he gave him had not been written out in full as usual.",
+          "translation": null,
+          "start_ms": 104848,
+          "end_ms": 110040,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "It was simply a blank sheet of paper.",
+      "translation": "那只是一张空白的纸而已。",
+      "start_ms": 110096,
+      "end_ms": 113540,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "It was simply a blank sheet of paper.",
+          "translation": null,
+          "start_ms": 110096,
+          "end_ms": 113540,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "The gaoler looked on eagerly, anxious to see if his fellow actor had at last learnt his lines.",
+      "translation": "狱卒急切地在一旁看着，很想看看他的同台演员是否终于记住了自己的台词。",
+      "start_ms": 113808,
+      "end_ms": 121580,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "The gaoler looked on eagerly,",
+          "translation": null,
+          "start_ms": 113808,
+          "end_ms": 116330,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "anxious to see if his fellow actor had at last learnt his lines.",
+          "translation": null,
+          "start_ms": 116330,
+          "end_ms": 121580,
+          "slot_start": 24,
+          "slot_end": 75,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "The noble stared at the blank sheet of paper for a few seconds.",
+      "translation": "那位贵族盯着那张空白的纸看了几秒钟。",
+      "start_ms": 121936,
+      "end_ms": 126980,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "The noble stared at the blank sheet of paper for a few seconds.",
+          "translation": null,
+          "start_ms": 121936,
+          "end_ms": 126980,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Then, squinting his eyes, he said: 'The light is dim.",
+      "translation": "然后，他眯起眼睛说：“光线太暗了。",
+      "start_ms": 127120,
+      "end_ms": 133576,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Then, squinting his eyes, he said: 'The light is dim.",
+          "translation": null,
+          "start_ms": 127120,
+          "end_ms": 133576,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Read the letter to me.'",
+      "translation": "把信读给我听吧。”",
+      "start_ms": 133576,
+      "end_ms": 135824,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Read the letter to me.'",
+          "translation": null,
+          "start_ms": 133576,
+          "end_ms": 135824,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "And he promptly handed the sheet of paper to the gaoler.",
+      "translation": "于是，他立刻把那张纸交给了狱卒。",
+      "start_ms": 135824,
+      "end_ms": 139860,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "And he promptly handed the sheet of paper to the gaoler.",
+          "translation": null,
+          "start_ms": 135824,
+          "end_ms": 139860,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "Finding that he could not remember a word of the letter either, the gaoler replied: 'The light is indeed dim, sire.",
+      "translation": "狱卒发现自己也一个字都想不起信的内容，便回答说：“光线确实很暗，大人。",
+      "start_ms": 140144,
+      "end_ms": 149880,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "Finding that he could not remember a word of the letter either, the gaoler replied:",
+          "translation": null,
+          "start_ms": 140144,
+          "end_ms": 146420,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "'The light is indeed dim, sire.",
+          "translation": null,
+          "start_ms": 146672,
+          "end_ms": 149880,
+          "slot_start": 67,
+          "slot_end": 90,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "I must get my glasses.'",
+      "translation": "我得去拿我的眼镜。”",
+      "start_ms": 149880,
+      "end_ms": 152160,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "I must get my glasses.'",
+          "translation": null,
+          "start_ms": 149880,
+          "end_ms": 152160,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "With this, he hurried off the stage.",
+      "translation": "说完，他便匆忙走下了舞台。",
+      "start_ms": 152240,
+      "end_ms": 155760,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "With this, he hurried off the stage.",
+          "translation": null,
+          "start_ms": 152240,
+          "end_ms": 155760,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "Much to the aristocrat's amusement, the gaoler returned a few moments later with a pair of glasses and the usual copy of the letter which he proceeded to read to the prisoner.",
+      "translation": "令那位贵族感到十分好笑的是，过了一会儿，狱卒拿着一副眼镜和往常那份信回来了，随后便读给囚犯听。",
+      "start_ms": 156048,
+      "end_ms": 169400,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "Much to the aristocrat's amusement,",
+          "translation": null,
+          "start_ms": 156048,
+          "end_ms": 158670,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-22-1.flac"
+        },
+        {
+          "text": "the gaoler returned a few moments later with a pair of glasses and the usual copy of the letter which he proceeded to read to the prisoner.",
+          "translation": null,
+          "start_ms": 158670,
+          "end_ms": 169400,
+          "slot_start": 29,
+          "slot_end": 141,
+          "clip": "clips/sentence-22-2.flac"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "slug": "nce3-37",
+  "book": "nce3",
+  "lesson": 37,
+  "title": "The Westhaven Express",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 155192,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "We have learnt to expect that trains will be punctual.",
+      "translation": "我们已经习惯了火车会准点到达这一情况。",
+      "start_ms": 13712,
+      "end_ms": 18092,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "We have learnt to expect that trains will be punctual.",
+          "translation": null,
+          "start_ms": 13712,
+          "end_ms": 18092,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "After years of conditioning, most of us have developed an unshakable faith in railway timetables.",
+      "translation": "经过多年的习惯养成，我们大多数人都对铁路时刻表产生了不可动摇的信任。",
+      "start_ms": 18092,
+      "end_ms": 25620,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "After years of conditioning, most of us have developed an unshakable faith in railway timetables.",
+          "translation": null,
+          "start_ms": 18092,
+          "end_ms": 25620,
+          "slot_start": 0,
+          "slot_end": 81,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Ships may be delayed by storms; flights may be cancelled because of bad weather, but trains must be on time.",
+      "translation": "船只可能会因为风暴而延误；航班可能会因为恶劣天气而被取消；但火车必须准时运行。",
+      "start_ms": 26000,
+      "end_ms": 35200,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Ships may be delayed by storms; flights may be cancelled because of bad weather,",
+          "translation": null,
+          "start_ms": 26000,
+          "end_ms": 32070,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "but trains must be on time.",
+          "translation": null,
+          "start_ms": 32070,
+          "end_ms": 35200,
+          "slot_start": 65,
+          "slot_end": 86,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Only an exceptionally heavy snowfall might temporarily dislocate railway services.",
+      "translation": "只有异常大的降雪才可能暂时打乱铁路服务。",
+      "start_ms": 35920,
+      "end_ms": 42640,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Only an exceptionally heavy snowfall might temporarily dislocate railway services.",
+          "translation": null,
+          "start_ms": 35920,
+          "end_ms": 42640,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "It is all too easy to blame the railway authorities when something does go wrong.",
+      "translation": "当出现问题时，人们很容易将责任归咎于铁路管理部门。",
+      "start_ms": 43000,
+      "end_ms": 49160,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "It is all too easy to blame the railway authorities when something does go wrong.",
+          "translation": null,
+          "start_ms": 43000,
+          "end_ms": 49160,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The truth is that when mistakes occur, they are more likely to be ours than theirs.",
+      "translation": "事实上，当错误发生时，这些错误更有可能是我们自己造成的，而不是他们的。",
+      "start_ms": 49232,
+      "end_ms": 55680,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The truth is that when mistakes occur,",
+          "translation": null,
+          "start_ms": 49232,
+          "end_ms": 52132,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "they are more likely to be ours than theirs.",
+          "translation": null,
+          "start_ms": 52132,
+          "end_ms": 55680,
+          "slot_start": 31,
+          "slot_end": 66,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "After consulting my railway timetable, I noted with satisfaction that there was an express train to Westhaven.",
+      "translation": "在查阅了铁路时刻表后，我满意地发现有一趟开往西黑文的特快列车。",
+      "start_ms": 56304,
+      "end_ms": 65440,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "After consulting my railway timetable,",
+          "translation": null,
+          "start_ms": 56304,
+          "end_ms": 59460,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "I noted with satisfaction that there was an express train to Westhaven.",
+          "translation": null,
+          "start_ms": 59480,
+          "end_ms": 65440,
+          "slot_start": 33,
+          "slot_end": 92,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "It went direct from my local station and the journey lasted a mere hour and seventeen minutes.",
+      "translation": "它从我就近的车站直达，全程仅耗时一小时十七分钟。",
+      "start_ms": 65648,
+      "end_ms": 73240,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "It went direct from my local station and the journey lasted a mere hour and seventeen minutes.",
+          "translation": null,
+          "start_ms": 65648,
+          "end_ms": 73240,
+          "slot_start": 0,
+          "slot_end": 77,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "When I boarded the train, I could not help noticing that a great many local people got on as well.",
+      "translation": "当我登上火车时，我不禁注意到许多当地人也上了车。",
+      "start_ms": 73264,
+      "end_ms": 80700,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "When I boarded the train,",
+          "translation": null,
+          "start_ms": 73264,
+          "end_ms": 75100,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "I could not help noticing that a great many local people got on as well.",
+          "translation": null,
+          "start_ms": 75100,
+          "end_ms": 80700,
+          "slot_start": 20,
+          "slot_end": 77,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "At the time, this did not strike me as odd.",
+      "translation": "当时，我并没有觉得这有什么奇怪的。",
+      "start_ms": 80784,
+      "end_ms": 84650,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "At the time, this did not strike me as odd.",
+          "translation": null,
+          "start_ms": 80784,
+          "end_ms": 84650,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "I reflected that there must be a great many people besides myself who wished to take advantage of this excellent service.",
+      "translation": "我想，除了我之外，肯定还有很多人希望利用这项优质服务。",
+      "start_ms": 84650,
+      "end_ms": 93100,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "I reflected that there must be a great many people besides myself who wished to take advantage of this excellent service.",
+          "translation": null,
+          "start_ms": 84650,
+          "end_ms": 93100,
+          "slot_start": 0,
+          "slot_end": 100,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Neither was I surprised when the train stopped at Widley, a tiny station a few miles along the line.",
+      "translation": "当火车在威德利这个位于铁路线上几英里外的小站停下时，我也没有感到惊讶。",
+      "start_ms": 93100,
+      "end_ms": 100980,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Neither was I surprised when the train stopped at Widley,",
+          "translation": null,
+          "start_ms": 93100,
+          "end_ms": 97200,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "a tiny station a few miles along the line.",
+          "translation": null,
+          "start_ms": 97232,
+          "end_ms": 100980,
+          "slot_start": 47,
+          "slot_end": 80,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Even a mighty express train can be held up by signals.",
+      "translation": "即使是一列强劲的特快列车，也可能被信号灯耽搁。",
+      "start_ms": 101360,
+      "end_ms": 105340,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Even a mighty express train can be held up by signals.",
+          "translation": null,
+          "start_ms": 101360,
+          "end_ms": 105340,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "But when the train dawdled at station after station, I began to wonder.",
+      "translation": "但是当火车在一个又一个车站上缓慢停留、迟迟不前时，我开始感到疑惑了。",
+      "start_ms": 105616,
+      "end_ms": 111480,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "But when the train dawdled at station after station, I began to wonder.",
+          "translation": null,
+          "start_ms": 105616,
+          "end_ms": 111480,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "It suddenly dawned on me that this express was not roaring down the line at ninety miles an hour, but barely chugging along at thirty.",
+      "translation": "我突然意识到：这列特快并不是以每小时九十英里的速度在铁轨上飞驰，而只是以每小时三十英里的速度缓慢前行。",
+      "start_ms": 111696,
+      "end_ms": 122080,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "It suddenly dawned on me that this express was not roaring down the line at ninety miles an hour,",
+          "translation": null,
+          "start_ms": 111696,
+          "end_ms": 119182,
+          "slot_start": 0,
+          "slot_end": 78,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "but barely chugging along at thirty.",
+          "translation": null,
+          "start_ms": 119182,
+          "end_ms": 122080,
+          "slot_start": 78,
+          "slot_end": 108,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "One hour and seventeen minutes passed and we had not even covered half the distance.",
+      "translation": "一小时十七分钟过去了，我们甚至还没有走完一半的路程。",
+      "start_ms": 122544,
+      "end_ms": 129000,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "One hour and seventeen minutes passed and we had not even covered half the distance.",
+          "translation": null,
+          "start_ms": 122544,
+          "end_ms": 129000,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "I asked a passenger if this was the Westhaven Express, but he had not even heard of it.",
+      "translation": "我问一位乘客这是不是西黑文特快，但他甚至从未听说过这趟车。",
+      "start_ms": 129488,
+      "end_ms": 136100,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "I asked a passenger if this was the Westhaven Express,",
+          "translation": null,
+          "start_ms": 129488,
+          "end_ms": 133482,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "but he had not even heard of it.",
+          "translation": null,
+          "start_ms": 133482,
+          "end_ms": 136100,
+          "slot_start": 44,
+          "slot_end": 68,
+          "clip": "clips/sentence-17-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "I determined to lodge a complaint as soon as we arrived.",
+      "translation": "我决定一到站就提出投诉。",
+      "start_ms": 136208,
+      "end_ms": 140480,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "I determined to lodge a complaint as soon as we arrived.",
+          "translation": null,
+          "start_ms": 136208,
+          "end_ms": 140480,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "Two hours later, I was talking angrily to the station master at Westhaven.",
+      "translation": "两小时后，我在西黑文愤怒地与车站站长交谈。",
+      "start_ms": 140752,
+      "end_ms": 146680,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "Two hours later, I was talking angrily to the station master at Westhaven.",
+          "translation": null,
+          "start_ms": 140752,
+          "end_ms": 146680,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "When he denied the train's existence, I borrowed his copy of the timetable.",
+      "translation": "当他否认这趟列车的存在时，我借来了他那本时刻表。",
+      "start_ms": 147024,
+      "end_ms": 152740,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "When he denied the train's existence, I borrowed his copy of the timetable.",
+          "translation": null,
+          "start_ms": 147024,
+          "end_ms": 152740,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "There was a note of triumph in my voice when I told him that it was there in black and white.",
+      "translation": "当我告诉他那上面白纸黑字写得清清楚楚时，我的声音里带着一丝胜利的喜悦。",
+      "start_ms": 153136,
+      "end_ms": 159840,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "There was a note of triumph in my voice when I told him that it was there in black and white.",
+          "translation": null,
+          "start_ms": 153136,
+          "end_ms": 159840,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "Glancing at it briefly, he told me to look again.",
+      "translation": "他匆匆瞥了一眼后，让我再看一遍。",
+      "start_ms": 160160,
+      "end_ms": 164340,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "Glancing at it briefly, he told me to look again.",
+          "translation": null,
+          "start_ms": 160160,
+          "end_ms": 164340,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "A tiny asterisk conducted me to a footnote at the bottom of the page.",
+      "translation": "一个微小的星号把我引到了页面底部的脚注。",
+      "start_ms": 164720,
+      "end_ms": 170694,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "A tiny asterisk conducted me to a footnote at the bottom of the page.",
+          "translation": null,
+          "start_ms": 164720,
+          "end_ms": 170694,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "It said: 'This service has been suspended.'",
+      "translation": "脚注上写着：“该服务已被暂停。”",
+      "start_ms": 170694,
+      "end_ms": 175020,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "It said: 'This service has been suspended.'",
+          "translation": null,
+          "start_ms": 170694,
+          "end_ms": 175020,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-24.flac"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,519 @@
+{
+  "slug": "nce3-29",
+  "book": "nce3",
+  "lesson": 29,
+  "title": "Funny or Not",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 156108,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Whether we find a joke funny or not largely depends on where we have been brought up.",
+      "translation": "我们是否觉得某个笑话好笑，很大程度上取决于我们的成长环境。",
+      "start_ms": 14160,
+      "end_ms": 20656,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Whether we find a joke funny or not largely depends on where we have been brought up.",
+          "translation": null,
+          "start_ms": 14160,
+          "end_ms": 20656,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "The sense of humour is mysteriously bound up with national characteristics.",
+      "translation": "幽默感与民族特性有着某种神秘的联系。",
+      "start_ms": 20820,
+      "end_ms": 26680,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "The sense of humour is mysteriously bound up with national characteristics.",
+          "translation": null,
+          "start_ms": 20820,
+          "end_ms": 26680,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "A Frenchman, for instance, might find it hard to laugh at a Russian joke.",
+      "translation": "例如，一个法国人可能会觉得很难对一个俄罗斯笑话发笑。",
+      "start_ms": 27248,
+      "end_ms": 32766,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "A Frenchman, for instance, might find it hard to laugh at a Russian joke.",
+          "translation": null,
+          "start_ms": 27248,
+          "end_ms": 32766,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "In the same way, a Russian might fail to see anything amusing in a joke which would make an Englishman laugh to tears.",
+      "translation": "同样地，一个俄罗斯人可能看不出某个笑话有什么好笑之处，而这个笑话却会让英国人笑出眼泪。",
+      "start_ms": 32766,
+      "end_ms": 41940,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "In the same way,",
+          "translation": null,
+          "start_ms": 32766,
+          "end_ms": 34320,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "a Russian might fail to see anything amusing in a joke which would make an Englishman laugh to tears.",
+          "translation": null,
+          "start_ms": 34320,
+          "end_ms": 41940,
+          "slot_start": 12,
+          "slot_end": 94,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Most funny stories are based on comic situations.",
+      "translation": "大多数有趣的故事都是基于滑稽的情境创作的。",
+      "start_ms": 43080,
+      "end_ms": 47540,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Most funny stories are based on comic situations.",
+          "translation": null,
+          "start_ms": 43080,
+          "end_ms": 47540,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "In spite of national differences, certain funny situations have a universal appeal.",
+      "translation": "尽管存在民族差异，但某些有趣的情境却具有普遍的吸引力。",
+      "start_ms": 47632,
+      "end_ms": 54140,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "In spite of national differences, certain funny situations have a universal appeal.",
+          "translation": null,
+          "start_ms": 47632,
+          "end_ms": 54140,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "No matter where you live, you would find it difficult not to laugh at, say, Charlie Chaplin's early films.",
+      "translation": "无论你住在哪里，比方说，你都很难不对查理·卓别林的早期电影发笑。",
+      "start_ms": 54224,
+      "end_ms": 62800,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "No matter where you live, you would find it difficult not to laugh at, say,",
+          "translation": null,
+          "start_ms": 54224,
+          "end_ms": 60400,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "Charlie Chaplin's early films.",
+          "translation": null,
+          "start_ms": 60400,
+          "end_ms": 62800,
+          "slot_start": 58,
+          "slot_end": 83,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "However, a new type of humour, which stems largely from the U.S., has recently come into fashion.",
+      "translation": "然而，最近一种主要源自美国的新型幽默开始流行起来。",
+      "start_ms": 63160,
+      "end_ms": 71160,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "However, a new type of humour, which stems largely from the U.S.,",
+          "translation": null,
+          "start_ms": 63160,
+          "end_ms": 68688,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "has recently come into fashion.",
+          "translation": null,
+          "start_ms": 68688,
+          "end_ms": 71160,
+          "slot_start": 49,
+          "slot_end": 75,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "It is called 'sick humour'.",
+      "translation": "它被称为“病态幽默”。",
+      "start_ms": 71220,
+      "end_ms": 73880,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "It is called 'sick humour'.",
+          "translation": null,
+          "start_ms": 71220,
+          "end_ms": 73880,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Comedians base their jokes on tragic situations like violent death or serious accidents.",
+      "translation": "喜剧演员把笑话建立在诸如暴力死亡或严重事故之类的悲剧性情境上。",
+      "start_ms": 74300,
+      "end_ms": 82160,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Comedians base their jokes on tragic situations like violent death or serious accidents.",
+          "translation": null,
+          "start_ms": 74300,
+          "end_ms": 82160,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Many people find this sort of joke distasteful.",
+      "translation": "很多人觉得这种类型的笑话很令人反感。",
+      "start_ms": 82352,
+      "end_ms": 86860,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Many people find this sort of joke distasteful.",
+          "translation": null,
+          "start_ms": 82352,
+          "end_ms": 86860,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "The following example of 'sick humour' will enable you to judge for yourself.",
+      "translation": "下面这个“病态幽默”的例子可以让你自己判断。",
+      "start_ms": 86992,
+      "end_ms": 92800,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "The following example of 'sick humour' will enable you to judge for yourself.",
+          "translation": null,
+          "start_ms": 86992,
+          "end_ms": 92800,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "A man who had broken his right leg was taken to hospital a few weeks before Christmas.",
+      "translation": "一名右腿骨折的男子在圣诞节前几周被送往医院。",
+      "start_ms": 93620,
+      "end_ms": 100040,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "A man who had broken his right leg was taken to hospital a few weeks before Christmas.",
+          "translation": null,
+          "start_ms": 93620,
+          "end_ms": 100040,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "From the moment he arrived there, he kept on pestering his doctor to tell him when he would be able to go home.",
+      "translation": "从他到达那里的那一刻起，他就一直缠着医生，要医生告诉他什么时候能够回家。",
+      "start_ms": 100272,
+      "end_ms": 108440,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "From the moment he arrived there,",
+          "translation": null,
+          "start_ms": 100272,
+          "end_ms": 102660,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "he kept on pestering his doctor to tell him when he would be able to go home.",
+          "translation": null,
+          "start_ms": 102660,
+          "end_ms": 108440,
+          "slot_start": 27,
+          "slot_end": 87,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "He dreaded having to spend Christmas in hospital.",
+      "translation": "他非常害怕不得不在医院里度过圣诞节。",
+      "start_ms": 108496,
+      "end_ms": 112280,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "He dreaded having to spend Christmas in hospital.",
+          "translation": null,
+          "start_ms": 108496,
+          "end_ms": 112280,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Though the doctor did his best, the patient's recovery was slow.",
+      "translation": "尽管医生尽了最大努力，患者的康复进程仍然很缓慢。",
+      "start_ms": 112400,
+      "end_ms": 117420,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Though the doctor did his best, the patient's recovery was slow.",
+          "translation": null,
+          "start_ms": 112400,
+          "end_ms": 117420,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "On Christmas Day, the man still had his right leg in plaster.",
+      "translation": "在圣诞节那天，那个人的右腿仍然打着石膏。",
+      "start_ms": 117620,
+      "end_ms": 122780,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "On Christmas Day, the man still had his right leg in plaster.",
+          "translation": null,
+          "start_ms": 117620,
+          "end_ms": 122780,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "He spent a miserable day in bed thinking of all the fun he was missing.",
+      "translation": "他在床上度过了痛苦的一天，一直在想着自己错过的所有乐趣。",
+      "start_ms": 123376,
+      "end_ms": 128840,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "He spent a miserable day in bed thinking of all the fun he was missing.",
+          "translation": null,
+          "start_ms": 123376,
+          "end_ms": 128840,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "The following day, however, the doctor consoled him by telling him that his chances of being able to leave hospital in time for New Year celebrations were good.",
+      "translation": "然而，第二天医生安慰他说，他能够及时出院参加新年庆祝活动的可能性很大。",
+      "start_ms": 129136,
+      "end_ms": 140900,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "The following day, however,",
+          "translation": null,
+          "start_ms": 129136,
+          "end_ms": 131280,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "the doctor consoled him by telling him that his chances of being able to leave hospital in time for New Year celebrations were good.",
+          "translation": null,
+          "start_ms": 131280,
+          "end_ms": 140900,
+          "slot_start": 22,
+          "slot_end": 130,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "The man took heart and, sure enough, on New Year's' Eve he was able to hobble along to a party.",
+      "translation": "那个人振作起来，果然在除夕夜一瘸一拐地赶去参加了一个聚会。",
+      "start_ms": 141200,
+      "end_ms": 149080,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "The man took heart and, sure enough,",
+          "translation": null,
+          "start_ms": 141200,
+          "end_ms": 144368,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-20-1.flac"
+        },
+        {
+          "text": "on New Year's' Eve he was able to hobble along to a party.",
+          "translation": null,
+          "start_ms": 144368,
+          "end_ms": 149080,
+          "slot_start": 28,
+          "slot_end": 71,
+          "clip": "clips/sentence-20-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "To compensate for his unpleasant experiences in hospital, the man drank a little more than was good for him.",
+      "translation": "为了弥补他在医院里的不愉快经历，那个人喝得稍微多了一些，超出了对他有益的程度。",
+      "start_ms": 149360,
+      "end_ms": 157780,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "To compensate for his unpleasant experiences in hospital,",
+          "translation": null,
+          "start_ms": 149360,
+          "end_ms": 154260,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-21-1.flac"
+        },
+        {
+          "text": "the man drank a little more than was good for him.",
+          "translation": null,
+          "start_ms": 154320,
+          "end_ms": 157780,
+          "slot_start": 49,
+          "slot_end": 88,
+          "clip": "clips/sentence-21-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "In the process, he enjoyed himself thoroughly and kept telling everybody how much he hated hospitals.",
+      "translation": "在这个过程中，他玩得非常开心，还不停地告诉所有人他有多讨厌医院。",
+      "start_ms": 157968,
+      "end_ms": 166280,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "In the process,",
+          "translation": null,
+          "start_ms": 157968,
+          "end_ms": 159426,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-22-1.flac"
+        },
+        {
+          "text": "he enjoyed himself thoroughly and kept telling everybody how much he hated hospitals.",
+          "translation": null,
+          "start_ms": 159426,
+          "end_ms": 166280,
+          "slot_start": 12,
+          "slot_end": 84,
+          "clip": "clips/sentence-22-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "He was still mumbling something about hospitals at the end of the party when he slipped on a piece of ice and broke his left leg.",
+      "translation": "派对结束时，他还在嘟囔着医院的事，这时他踩到一块冰滑倒，摔断了左腿。",
+      "start_ms": 166832,
+      "end_ms": 177120,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "He was still mumbling something about hospitals at the end of the party when he slipped on a piece of ice and broke his left leg.",
+          "translation": null,
+          "start_ms": 166832,
+          "end_ms": 177120,
+          "slot_start": 0,
+          "slot_end": 103,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    }
+  ]
+}

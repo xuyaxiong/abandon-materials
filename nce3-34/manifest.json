@@ -1,0 +1,491 @@
+{
+  "slug": "nce3-34",
+  "book": "nce3",
+  "lesson": 34,
+  "title": "A Happy Discovery",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 158828,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Antique shops exert a peculiar fascination on a great many people.",
+      "translation": "古董店对许多人来说具有独特的吸引力。",
+      "start_ms": 14280,
+      "end_ms": 19760,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Antique shops exert a peculiar fascination on a great many people.",
+          "translation": null,
+          "start_ms": 14280,
+          "end_ms": 19760,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "The more expensive kind of antique shop where rare objects are beautifully displayed in glass cases to keep them free from dust is usually a forbidding place.",
+      "translation": "那种价格较高的古董店——稀有物品被精心陈列在玻璃展柜中，以免积尘——通常是个令人望而生畏的地方。",
+      "start_ms": 20880,
+      "end_ms": 34000,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "The more expensive kind of antique shop where rare objects are beautifully displayed in glass cases to keep them free from dust is usually a forbidding place.",
+          "translation": null,
+          "start_ms": 20880,
+          "end_ms": 34000,
+          "slot_start": 0,
+          "slot_end": 131,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "But no one has to muster up courage to enter a less pretentious antique shop.",
+      "translation": "不过，进入那些不那么讲究排场的古董店时，根本不需要鼓起勇气。",
+      "start_ms": 34320,
+      "end_ms": 40960,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "But no one has to muster up courage to enter a less pretentious antique shop.",
+          "translation": null,
+          "start_ms": 34320,
+          "end_ms": 40960,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "There is always hope that in its labyrinth of musty, dark, disordered rooms a real rarity will be found amongst the piles of assorted junk that litter the floors.",
+      "translation": "总有一种希望：在那充满霉味、黑暗且杂乱无章的房间里，人们或许能在散落在地板上的各种杂物堆中找到某件真正珍贵的东西。",
+      "start_ms": 41360,
+      "end_ms": 54080,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "There is always hope that in its labyrinth of musty, dark,",
+          "translation": null,
+          "start_ms": 41360,
+          "end_ms": 46530,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "disordered rooms a real rarity will be found amongst the piles of assorted junk that litter the floors.",
+          "translation": null,
+          "start_ms": 46530,
+          "end_ms": 54080,
+          "slot_start": 46,
+          "slot_end": 131,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "No one discovers a rarity by chance.",
+      "translation": "没有人是偶然发现稀有物品的。",
+      "start_ms": 54768,
+      "end_ms": 58240,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "No one discovers a rarity by chance.",
+          "translation": null,
+          "start_ms": 54768,
+          "end_ms": 58240,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "A truly dedicated bargain hunter must have patience, and above all, the ability to recognize the worth of something when he sees it.",
+      "translation": "一个真正热衷于寻找便宜货的人，必须具备耐心；最重要的是，当他看到某样东西时，要能认识到它的价值。",
+      "start_ms": 58960,
+      "end_ms": 69240,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "A truly dedicated bargain hunter must have patience, and above all,",
+          "translation": null,
+          "start_ms": 58960,
+          "end_ms": 64410,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "the ability to recognize the worth of something when he sees it.",
+          "translation": null,
+          "start_ms": 64410,
+          "end_ms": 69240,
+          "slot_start": 55,
+          "slot_end": 107,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "To do this, he must be at least as knowledgeable as the dealer.",
+      "translation": "为了做到这一点，他至少要和古董商一样内行。",
+      "start_ms": 69392,
+      "end_ms": 75160,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "To do this, he must be at least as knowledgeable as the dealer.",
+          "translation": null,
+          "start_ms": 69392,
+          "end_ms": 75160,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Like a scientist bent on making a discovery, he must cherish the hope that one day he will be amply rewarded.",
+      "translation": "就像一位决心有所发现的科学家一样，他必须怀有这样的希望：总有一天他会得到丰厚的回报。",
+      "start_ms": 75408,
+      "end_ms": 84580,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Like a scientist bent on making a discovery,",
+          "translation": null,
+          "start_ms": 75408,
+          "end_ms": 79000,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "he must cherish the hope that one day he will be amply rewarded.",
+          "translation": null,
+          "start_ms": 79056,
+          "end_ms": 84580,
+          "slot_start": 36,
+          "slot_end": 87,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "My old friend, Frank Halliday, is just such a person.",
+      "translation": "我的老朋友弗兰克·霍利迪，就是这样的一个人。",
+      "start_ms": 84880,
+      "end_ms": 90240,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "My old friend, Frank Halliday, is just such a person.",
+          "translation": null,
+          "start_ms": 84880,
+          "end_ms": 90240,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "He has often described to me how he picked up a masterpiece for a mere £50.",
+      "translation": "他经常跟我讲述自己是如何以仅仅50英镑的价格买到了一件杰作的。",
+      "start_ms": 90576,
+      "end_ms": 96600,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "He has often described to me how he picked up a masterpiece for a mere £50.",
+          "translation": null,
+          "start_ms": 90576,
+          "end_ms": 96600,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "One Saturday morning, Frank visited an antique shop in my neighbourhood.",
+      "translation": "一个星期六的早晨，弗兰克去了我家附近的一家古董店。",
+      "start_ms": 97200,
+      "end_ms": 103080,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "One Saturday morning, Frank visited an antique shop in my neighbourhood.",
+          "translation": null,
+          "start_ms": 97200,
+          "end_ms": 103080,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "As he had never been there before, he found a great deal to interest him.",
+      "translation": "由于他以前从未去过那里，他觉得有许多东西令他感兴趣。",
+      "start_ms": 103824,
+      "end_ms": 109560,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "As he had never been there before, he found a great deal to interest him.",
+          "translation": null,
+          "start_ms": 103824,
+          "end_ms": 109560,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "The morning passed rapidly and Frank was about to leave when he noticed a large packing case lying on the floor.",
+      "translation": "早晨过得很快，弗兰克正准备离开时，他注意到地上放着一个大包装箱。",
+      "start_ms": 109936,
+      "end_ms": 118540,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "The morning passed rapidly and Frank was about to leave when he noticed a large packing case lying on the floor.",
+          "translation": null,
+          "start_ms": 109936,
+          "end_ms": 118540,
+          "slot_start": 0,
+          "slot_end": 91,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "The dealer told him that it had just come in, but that he could not be bothered to open it.",
+      "translation": "古董商告诉他，这件东西刚送到，但他懒得打开它。",
+      "start_ms": 118960,
+      "end_ms": 125240,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "The dealer told him that it had just come in,",
+          "translation": null,
+          "start_ms": 118960,
+          "end_ms": 122220,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "but that he could not be bothered to open it.",
+          "translation": null,
+          "start_ms": 122220,
+          "end_ms": 125240,
+          "slot_start": 35,
+          "slot_end": 70,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Frank begged him to do so and the dealer reluctantly prised it open.",
+      "translation": "弗兰克恳求他打开，古董商不情愿地把箱子撬开了。",
+      "start_ms": 126032,
+      "end_ms": 131680,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Frank begged him to do so and the dealer reluctantly prised it open.",
+          "translation": null,
+          "start_ms": 126032,
+          "end_ms": 131680,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "The contents were disappointing.",
+      "translation": "里面的东西令人失望。",
+      "start_ms": 131856,
+      "end_ms": 134320,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "The contents were disappointing.",
+          "translation": null,
+          "start_ms": 131856,
+          "end_ms": 134320,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Apart from an interesting-looking carved dagger, the box was full of crockery, much of it broken.",
+      "translation": "除了一把看上去颇有意思的雕花匕首，箱子里装满了陶器，其中大部分已经破碎。",
+      "start_ms": 134512,
+      "end_ms": 142040,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Apart from an interesting-looking carved dagger, the box was full of crockery,",
+          "translation": null,
+          "start_ms": 134512,
+          "end_ms": 140620,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "much of it broken.",
+          "translation": null,
+          "start_ms": 140620,
+          "end_ms": 142040,
+          "slot_start": 64,
+          "slot_end": 78,
+          "clip": "clips/sentence-17-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Frank gently lifted the crockery out of the box and suddenly noticed a miniature painting at the bottom of the packing case.",
+      "translation": "弗兰克轻轻地把陶器从箱子里取出来，突然发现包装箱底部有一幅微型画。",
+      "start_ms": 142820,
+      "end_ms": 152100,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Frank gently lifted the crockery out of the box and suddenly noticed a miniature painting at the bottom of the packing case.",
+          "translation": null,
+          "start_ms": 142820,
+          "end_ms": 152100,
+          "slot_start": 0,
+          "slot_end": 102,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "As its composition and line reminded him of an Italian painting he knew well, he decided to buy it.",
+      "translation": "由于这幅画的构图和线条让他联想到一幅他非常熟悉的意大利画作，他决定买下它。",
+      "start_ms": 152816,
+      "end_ms": 160944,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "As its composition and line reminded him of an Italian painting he knew well,",
+          "translation": null,
+          "start_ms": 152816,
+          "end_ms": 159030,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "he decided to buy it.",
+          "translation": null,
+          "start_ms": 159030,
+          "end_ms": 160944,
+          "slot_start": 63,
+          "slot_end": 79,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "Glancing at it briefly, the dealer told him that it was worth £50.",
+      "translation": "古董商匆匆看了一眼，告诉他这幅画值50英镑。",
+      "start_ms": 162064,
+      "end_ms": 167220,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "Glancing at it briefly, the dealer told him that it was worth £50.",
+          "translation": null,
+          "start_ms": 162064,
+          "end_ms": 167220,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "Frank could hardly conceal his excitement, for he knew that he had made a real discovery.",
+      "translation": "弗兰克几乎无法掩饰自己的兴奋之情，因为他知道自己发现了一件真正的珍宝。",
+      "start_ms": 168000,
+      "end_ms": 174820,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "Frank could hardly conceal his excitement,",
+          "translation": null,
+          "start_ms": 168000,
+          "end_ms": 171100,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-21-1.flac"
+        },
+        {
+          "text": "for he knew that he had made a real discovery.",
+          "translation": null,
+          "start_ms": 171408,
+          "end_ms": 174820,
+          "slot_start": 36,
+          "slot_end": 72,
+          "clip": "clips/sentence-21-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "The tiny painting proved to be an unknown masterpiece by Correggio and was worth hundreds of thousands of pounds.",
+      "translation": "后来发现，这幅小小的画作是科雷乔（Correggio）的一幅不为人知的杰作，价值数十万英镑。",
+      "start_ms": 175152,
+      "end_ms": 184420,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "The tiny painting proved to be an unknown masterpiece by Correggio and was worth hundreds of thousands of pounds.",
+          "translation": null,
+          "start_ms": 175152,
+          "end_ms": 184420,
+          "slot_start": 0,
+          "slot_end": 94,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    }
+  ]
+}

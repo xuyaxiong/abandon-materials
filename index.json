@@ -171,6 +171,166 @@
       "title": "Pioneer Pilots",
       "sentence_count": 17,
       "duration_ms": 116276
+    },
+    {
+      "slug": "nce3-21",
+      "book": "nce3",
+      "lesson": 21,
+      "title": "Daniel Mendoza",
+      "sentence_count": 23,
+      "duration_ms": 152612
+    },
+    {
+      "slug": "nce3-22",
+      "book": "nce3",
+      "lesson": 22,
+      "title": "By Heart",
+      "sentence_count": 22,
+      "duration_ms": 148212
+    },
+    {
+      "slug": "nce3-23",
+      "book": "nce3",
+      "lesson": 23,
+      "title": "One Man's Meat is Another Man's Poison",
+      "sentence_count": 20,
+      "duration_ms": 147596
+    },
+    {
+      "slug": "nce3-24",
+      "book": "nce3",
+      "lesson": 24,
+      "title": "A Skeleton in the Cupboard",
+      "sentence_count": 23,
+      "duration_ms": 141072
+    },
+    {
+      "slug": "nce3-25",
+      "book": "nce3",
+      "lesson": 25,
+      "title": "The Cutty Sark",
+      "sentence_count": 21,
+      "duration_ms": 156056
+    },
+    {
+      "slug": "nce3-26",
+      "book": "nce3",
+      "lesson": 26,
+      "title": "Wanted a Large Biscuit Tin",
+      "sentence_count": 22,
+      "duration_ms": 148784
+    },
+    {
+      "slug": "nce3-27",
+      "book": "nce3",
+      "lesson": 27,
+      "title": "Nothing to Sell and Nothing to Buy",
+      "sentence_count": 18,
+      "duration_ms": 146196
+    },
+    {
+      "slug": "nce3-28",
+      "book": "nce3",
+      "lesson": 28,
+      "title": "Five Pounds Too Dear",
+      "sentence_count": 21,
+      "duration_ms": 152532
+    },
+    {
+      "slug": "nce3-29",
+      "book": "nce3",
+      "lesson": 29,
+      "title": "Funny or Not",
+      "sentence_count": 23,
+      "duration_ms": 156108
+    },
+    {
+      "slug": "nce3-30",
+      "book": "nce3",
+      "lesson": 30,
+      "title": "The Death of a Ghost",
+      "sentence_count": 25,
+      "duration_ms": 143352
+    },
+    {
+      "slug": "nce3-31",
+      "book": "nce3",
+      "lesson": 31,
+      "title": "A Lovable Eccentric",
+      "sentence_count": 21,
+      "duration_ms": 159132
+    },
+    {
+      "slug": "nce3-32",
+      "book": "nce3",
+      "lesson": 32,
+      "title": "A Lost Ship",
+      "sentence_count": 20,
+      "duration_ms": 133332
+    },
+    {
+      "slug": "nce3-33",
+      "book": "nce3",
+      "lesson": 33,
+      "title": "A Day to Remember",
+      "sentence_count": 24,
+      "duration_ms": 157372
+    },
+    {
+      "slug": "nce3-34",
+      "book": "nce3",
+      "lesson": 34,
+      "title": "A Happy Discovery",
+      "sentence_count": 22,
+      "duration_ms": 158828
+    },
+    {
+      "slug": "nce3-35",
+      "book": "nce3",
+      "lesson": 35,
+      "title": "Justice was Done",
+      "sentence_count": 20,
+      "duration_ms": 157224
+    },
+    {
+      "slug": "nce3-36",
+      "book": "nce3",
+      "lesson": 36,
+      "title": "A Chance in a Million",
+      "sentence_count": 20,
+      "duration_ms": 162444
+    },
+    {
+      "slug": "nce3-37",
+      "book": "nce3",
+      "lesson": 37,
+      "title": "The Westhaven Express",
+      "sentence_count": 24,
+      "duration_ms": 155192
+    },
+    {
+      "slug": "nce3-38",
+      "book": "nce3",
+      "lesson": 38,
+      "title": "The First Calendar",
+      "sentence_count": 19,
+      "duration_ms": 155628
+    },
+    {
+      "slug": "nce3-39",
+      "book": "nce3",
+      "lesson": 39,
+      "title": "Nothing to Worry About",
+      "sentence_count": 23,
+      "duration_ms": 157668
+    },
+    {
+      "slug": "nce3-40",
+      "book": "nce3",
+      "lesson": 40,
+      "title": "Who's Who",
+      "sentence_count": 20,
+      "duration_ms": 155684
     }
   ]
 }

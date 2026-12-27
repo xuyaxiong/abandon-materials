@@ -1,0 +1,557 @@
+{
+  "slug": "nce3-30",
+  "book": "nce3",
+  "lesson": 30,
+  "title": "The Death of a Ghost",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 143352,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "For years, villagers believed that Endley Farm was haunted.",
+      "translation": "多年来，村民们一直相信恩德利农场有鬼魂出没。",
+      "start_ms": 13456,
+      "end_ms": 18300,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "For years, villagers believed that Endley Farm was haunted.",
+          "translation": null,
+          "start_ms": 13456,
+          "end_ms": 18300,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "The farm was owned by two brothers, Joe and Bob Cox.",
+      "translation": "这个农场由两兄弟共同拥有，他们分别是乔和鲍勃·考克斯。",
+      "start_ms": 18576,
+      "end_ms": 23100,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "The farm was owned by two brothers, Joe and Bob Cox.",
+          "translation": null,
+          "start_ms": 18576,
+          "end_ms": 23100,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "They employed a few farmhands, but no one was willing to work there long.",
+      "translation": "他们雇了一些农场工人，但没有人愿意在那里长期工作。",
+      "start_ms": 23376,
+      "end_ms": 28620,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "They employed a few farmhands, but no one was willing to work there long.",
+          "translation": null,
+          "start_ms": 23376,
+          "end_ms": 28620,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Every time a worker gave up his job, he told the same story.",
+      "translation": "每次有工人辞职时，他都会讲述同一个故事。",
+      "start_ms": 28944,
+      "end_ms": 33980,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Every time a worker gave up his job, he told the same story.",
+          "translation": null,
+          "start_ms": 28944,
+          "end_ms": 33980,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Farm labourers said that they always woke up to find that work had been done overnight.",
+      "translation": "农场工人表示，他们每天醒来后都会发现：前一晚的工作已经全部完成了。",
+      "start_ms": 34780,
+      "end_ms": 40860,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Farm labourers said that they always woke up to find that work had been done overnight.",
+          "translation": null,
+          "start_ms": 34780,
+          "end_ms": 40860,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Hay had been cut and cowsheds had been cleaned.",
+      "translation": "干草已经被割下，牛棚也已经被清理干净了。",
+      "start_ms": 41520,
+      "end_ms": 45340,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Hay had been cut and cowsheds had been cleaned.",
+          "translation": null,
+          "start_ms": 41520,
+          "end_ms": 45340,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "A farm worker, who stayed up all night claimed to have seen a figure cutting corn in the moonlight.",
+      "translation": "一位整夜未眠的农场工人声称，他在月光下看到一个人影正在收割玉米。",
+      "start_ms": 45744,
+      "end_ms": 53020,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "A farm worker,",
+          "translation": null,
+          "start_ms": 45744,
+          "end_ms": 47136,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "who stayed up all night claimed to have seen a figure cutting corn in the moonlight.",
+          "translation": null,
+          "start_ms": 47136,
+          "end_ms": 53020,
+          "slot_start": 11,
+          "slot_end": 79,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "In time, it became an accepted fact that the Cox brothers employed a conscientious ghost that did most of their work for them.",
+      "translation": "随着时间的推移，人们逐渐接受了这样一个事实：考克斯兄弟雇了一个“尽职尽责”的幽灵，这个幽灵为他们完成了大部分工作。",
+      "start_ms": 53296,
+      "end_ms": 62580,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "In time,",
+          "translation": null,
+          "start_ms": 53296,
+          "end_ms": 54536,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "it became an accepted fact that the Cox brothers employed a conscientious ghost that did most of their work for them.",
+          "translation": null,
+          "start_ms": 54536,
+          "end_ms": 62580,
+          "slot_start": 6,
+          "slot_end": 102,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "No one suspected that there might be someone else on the farm who had never been seen.",
+      "translation": "没有人怀疑农场里可能还有另一个从未被任何人发现过的人。",
+      "start_ms": 63696,
+      "end_ms": 69600,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "No one suspected that there might be someone else on the farm who had never been seen.",
+          "translation": null,
+          "start_ms": 63696,
+          "end_ms": 69600,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "This was indeed the case.",
+      "translation": "事实确实如此。",
+      "start_ms": 69712,
+      "end_ms": 72180,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "This was indeed the case.",
+          "translation": null,
+          "start_ms": 69712,
+          "end_ms": 72180,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "A short time ago, villagers were astonished to learn that the ghost of Endley had died.",
+      "translation": "不久前，村民们惊讶地得知，恩德利的鬼魂去世了。",
+      "start_ms": 72464,
+      "end_ms": 79260,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "A short time ago,",
+          "translation": null,
+          "start_ms": 72464,
+          "end_ms": 74210,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "villagers were astonished to learn that the ghost of Endley had died.",
+          "translation": null,
+          "start_ms": 74210,
+          "end_ms": 79260,
+          "slot_start": 13,
+          "slot_end": 70,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Everyone went to the funeral, for the 'ghost' was none other than Eric Cox, a third brother who was supposed to have died as a young man.",
+      "translation": "大家都参加了葬礼，因为那个“鬼魂”不是别人，正是埃里克·考克斯，也就是家里的第三个兄弟，人们本以为他年轻时就已经去世了。",
+      "start_ms": 79696,
+      "end_ms": 90840,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Everyone went to the funeral, for the 'ghost' was none other than Eric Cox,",
+          "translation": null,
+          "start_ms": 79696,
+          "end_ms": 86242,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "a third brother who was supposed to have died as a young man.",
+          "translation": null,
+          "start_ms": 86242,
+          "end_ms": 90840,
+          "slot_start": 58,
+          "slot_end": 106,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "After the funeral, Joe and Bob revealed a secret which they had kept for over fifty years.",
+      "translation": "葬礼结束后，乔和鲍勃透露了一个他们保守了五十多年的秘密。",
+      "start_ms": 91088,
+      "end_ms": 98640,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "After the funeral,",
+          "translation": null,
+          "start_ms": 91088,
+          "end_ms": 92850,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "Joe and Bob revealed a secret which they had kept for over fifty years.",
+          "translation": null,
+          "start_ms": 92850,
+          "end_ms": 98640,
+          "slot_start": 15,
+          "slot_end": 72,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Eric had been the eldest son of the family, very much older than his two brothers.",
+      "translation": "埃里克是家里的长子，比他的两个弟弟年纪大很多。",
+      "start_ms": 99152,
+      "end_ms": 104940,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Eric had been the eldest son of the family,",
+          "translation": null,
+          "start_ms": 99152,
+          "end_ms": 102160,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "very much older than his two brothers.",
+          "translation": null,
+          "start_ms": 102160,
+          "end_ms": 104940,
+          "slot_start": 34,
+          "slot_end": 65,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "He had been obliged to join the army during the Second World War.",
+      "translation": "在第二次世界大战期间，他被迫加入了军队。",
+      "start_ms": 105168,
+      "end_ms": 109780,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "He had been obliged to join the army during the Second World War.",
+          "translation": null,
+          "start_ms": 105168,
+          "end_ms": 109780,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "As he hated army life, he decided to desert his regiment.",
+      "translation": "由于他厌恶军队生活，他决定逃离自己的部队。",
+      "start_ms": 109936,
+      "end_ms": 114860,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "As he hated army life, he decided to desert his regiment.",
+          "translation": null,
+          "start_ms": 109936,
+          "end_ms": 114860,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "When he learnt that he would be sent abroad, he returned to the farm and his father hid him until the end of the war.",
+      "translation": "当他得知自己将被派往国外时，他回到了农场，他的父亲把他藏了起来，直到战争结束。",
+      "start_ms": 115792,
+      "end_ms": 123680,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "When he learnt that he would be sent abroad,",
+          "translation": null,
+          "start_ms": 115792,
+          "end_ms": 118680,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "he returned to the farm and his father hid him until the end of the war.",
+          "translation": null,
+          "start_ms": 118680,
+          "end_ms": 123680,
+          "slot_start": 35,
+          "slot_end": 91,
+          "clip": "clips/sentence-17-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Fearing the authorities, Eric remained in hiding after the war as well.",
+      "translation": "由于害怕当局，埃里克在战争结束后也仍然躲藏着。",
+      "start_ms": 124176,
+      "end_ms": 129820,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Fearing the authorities, Eric remained in hiding after the war as well.",
+          "translation": null,
+          "start_ms": 124176,
+          "end_ms": 129820,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "His father told everybody that Eric had been killed in action.",
+      "translation": "他的父亲告诉所有人，埃里克在战斗中牺牲了。",
+      "start_ms": 130032,
+      "end_ms": 134080,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "His father told everybody that Eric had been killed in action.",
+          "translation": null,
+          "start_ms": 130032,
+          "end_ms": 134080,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "The only other people who knew the secret were Joe and Bob.",
+      "translation": "除了他们的父亲外，其他知道这个秘密的人只有乔和鲍勃。",
+      "start_ms": 134672,
+      "end_ms": 138920,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "The only other people who knew the secret were Joe and Bob.",
+          "translation": null,
+          "start_ms": 134672,
+          "end_ms": 138920,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "They did not even tell their wives.",
+      "translation": "他们甚至都没有告诉自己的妻子。",
+      "start_ms": 139220,
+      "end_ms": 142020,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "They did not even tell their wives.",
+          "translation": null,
+          "start_ms": 139220,
+          "end_ms": 142020,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "When their father died, they thought it their duty to keep Eric in hiding.",
+      "translation": "当他们的父亲去世后，他们认为让埃里克继续躲藏是自己的责任。",
+      "start_ms": 142416,
+      "end_ms": 147240,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "When their father died, they thought it their duty to keep Eric in hiding.",
+          "translation": null,
+          "start_ms": 142416,
+          "end_ms": 147240,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "All these years, Eric had lived as a recluse.",
+      "translation": "这些年来，埃里克一直过着隐居的生活。",
+      "start_ms": 147376,
+      "end_ms": 151960,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "All these years, Eric had lived as a recluse.",
+          "translation": null,
+          "start_ms": 147376,
+          "end_ms": 151960,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "He used to sleep during the day and work at night, quite unaware of the fact that he had become the ghost of Endley.",
+      "translation": "他过去常常白天睡觉、晚上工作，完全没有意识到自己已经成了恩德利的“幽灵”。",
+      "start_ms": 152336,
+      "end_ms": 160100,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "He used to sleep during the day and work at night,",
+          "translation": null,
+          "start_ms": 152336,
+          "end_ms": 155464,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-24-1.flac"
+        },
+        {
+          "text": "quite unaware of the fact that he had become the ghost of Endley.",
+          "translation": null,
+          "start_ms": 155464,
+          "end_ms": 160100,
+          "slot_start": 39,
+          "slot_end": 91,
+          "clip": "clips/sentence-24-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 24,
+      "text": "When he died, however, his brothers found it impossible to keep the secret any longer.",
+      "translation": "然而，当他去世后，他的兄弟们发现再也无法保守这个秘密了。",
+      "start_ms": 160304,
+      "end_ms": 166560,
+      "clip": "clips/sentence-25.flac",
+      "segments": [
+        {
+          "text": "When he died, however, his brothers found it impossible to keep the secret any longer.",
+          "translation": null,
+          "start_ms": 160304,
+          "end_ms": 166560,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-25.flac"
+        }
+      ]
+    }
+  ]
+}

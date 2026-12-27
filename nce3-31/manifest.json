@@ -1,0 +1,508 @@
+{
+  "slug": "nce3-31",
+  "book": "nce3",
+  "lesson": 31,
+  "title": "A Lovable Eccentric",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 159132,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "True eccentrics never deliberately set out to draw attention to themselves.",
+      "translation": "真正的怪人从不刻意去吸引别人的注意。",
+      "start_ms": 16112,
+      "end_ms": 21640,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "True eccentrics never deliberately set out to draw attention to themselves.",
+          "translation": null,
+          "start_ms": 16112,
+          "end_ms": 21640,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "They disregard social conventions without being conscious that they are doing anything extraordinary.",
+      "translation": "他们无视社会习俗，却没有意识到自己正在做什么不寻常的事。",
+      "start_ms": 21840,
+      "end_ms": 29120,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "They disregard social conventions without being conscious that they are doing anything extraordinary.",
+          "translation": null,
+          "start_ms": 21840,
+          "end_ms": 29120,
+          "slot_start": 0,
+          "slot_end": 88,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "This invariably wins them the love and respect of others, for they add colour to the dull routine of everyday life.",
+      "translation": "这总会为他们赢得他人的喜爱和尊重，因为他们为平淡的日常生活增添了色彩。",
+      "start_ms": 29392,
+      "end_ms": 39380,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "This invariably wins them the love and respect of others,",
+          "translation": null,
+          "start_ms": 29392,
+          "end_ms": 34352,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "for they add colour to the dull routine of everyday life.",
+          "translation": null,
+          "start_ms": 34352,
+          "end_ms": 39380,
+          "slot_start": 47,
+          "slot_end": 93,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Up to the time of his death, Richard Colson was one of the most notable figures in our town.",
+      "translation": "直到去世，理查德·科尔森一直是我们镇上最杰出的人物之一。",
+      "start_ms": 40240,
+      "end_ms": 47480,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Up to the time of his death,",
+          "translation": null,
+          "start_ms": 40240,
+          "end_ms": 42600,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "Richard Colson was one of the most notable figures in our town.",
+          "translation": null,
+          "start_ms": 42600,
+          "end_ms": 47480,
+          "slot_start": 21,
+          "slot_end": 72,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "He was a shrewd and wealthy businessman, but most people in the town hardly knew anything about this side of his life.",
+      "translation": "他是一位精明富有的商人，但镇上大多数人对他这一面的生活几乎一无所知。",
+      "start_ms": 47536,
+      "end_ms": 56560,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "He was a shrewd and wealthy businessman,",
+          "translation": null,
+          "start_ms": 47536,
+          "end_ms": 50716,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "but most people in the town hardly knew anything about this side of his life.",
+          "translation": null,
+          "start_ms": 50716,
+          "end_ms": 56560,
+          "slot_start": 33,
+          "slot_end": 95,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "He was known to us all as Dickie and his eccentricity had become legendary long before he died.",
+      "translation": "我们都叫他迪基，他的古怪行为早在他去世之前就已经成为传奇。",
+      "start_ms": 56816,
+      "end_ms": 65180,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "He was known to us all as Dickie and his eccentricity had become legendary long before he died.",
+          "translation": null,
+          "start_ms": 56816,
+          "end_ms": 65180,
+          "slot_start": 0,
+          "slot_end": 77,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Dickie disliked snobs intensely.",
+      "translation": "迪基极其讨厌势利小人。",
+      "start_ms": 65560,
+      "end_ms": 68580,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Dickie disliked snobs intensely.",
+          "translation": null,
+          "start_ms": 65560,
+          "end_ms": 68580,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Though he owned a large car, he hardly ever used it, preferring always to go on foot.",
+      "translation": "尽管他有一辆大汽车，却几乎从不使用，总是宁愿步行。",
+      "start_ms": 68592,
+      "end_ms": 75360,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Though he owned a large car, he hardly ever used it,",
+          "translation": null,
+          "start_ms": 68592,
+          "end_ms": 72758,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "preferring always to go on foot.",
+          "translation": null,
+          "start_ms": 72758,
+          "end_ms": 75360,
+          "slot_start": 40,
+          "slot_end": 66,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Even when it was raining heavily, he refused to carry an umbrella.",
+      "translation": "即使下着大雨，他也拒绝带伞。",
+      "start_ms": 75480,
+      "end_ms": 80460,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Even when it was raining heavily, he refused to carry an umbrella.",
+          "translation": null,
+          "start_ms": 75480,
+          "end_ms": 80460,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "One day, he walked into an expensive shop after having been caught in a particularly heavy shower.",
+      "translation": "有一天，他被一场特别大的阵雨淋湿后，走进了一家价格昂贵的商店。",
+      "start_ms": 80784,
+      "end_ms": 88540,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "One day,",
+          "translation": null,
+          "start_ms": 80784,
+          "end_ms": 81916,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "he walked into an expensive shop after having been caught in a particularly heavy shower.",
+          "translation": null,
+          "start_ms": 81916,
+          "end_ms": 88540,
+          "slot_start": 6,
+          "slot_end": 80,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "He wanted to buy a £300 watch for his wife, but he was in such a bedraggled condition that an assistant refused to serve him.",
+      "translation": "他想给妻子买一块300英镑的手表，但他当时浑身湿透、狼狈不堪，店员因此拒绝为他服务。",
+      "start_ms": 88816,
+      "end_ms": 100140,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "He wanted to buy a £300 watch for his wife,",
+          "translation": null,
+          "start_ms": 88816,
+          "end_ms": 93642,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "but he was in such a bedraggled condition that an assistant refused to serve him.",
+          "translation": null,
+          "start_ms": 93642,
+          "end_ms": 100140,
+          "slot_start": 32,
+          "slot_end": 98,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Dickie left the shop without a word and returned carrying a large cloth bag.",
+      "translation": "迪基一言不发地离开商店，回来时拿着一个大布袋。",
+      "start_ms": 100540,
+      "end_ms": 106860,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Dickie left the shop without a word and returned carrying a large cloth bag.",
+          "translation": null,
+          "start_ms": 100540,
+          "end_ms": 106860,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "As it was extremely heavy, he dumped it on the counter.",
+      "translation": "由于它非常重，他把它扔在了柜台上。",
+      "start_ms": 106864,
+      "end_ms": 111240,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "As it was extremely heavy, he dumped it on the counter.",
+          "translation": null,
+          "start_ms": 106864,
+          "end_ms": 111240,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "The assistant asked him to leave, but Dickie paid no attention to him and requested to see the manager.",
+      "translation": "店员让他离开，但迪基毫不理会，要求见经理。",
+      "start_ms": 111440,
+      "end_ms": 119260,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "The assistant asked him to leave,",
+          "translation": null,
+          "start_ms": 111440,
+          "end_ms": 113944,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "but Dickie paid no attention to him and requested to see the manager.",
+          "translation": null,
+          "start_ms": 113944,
+          "end_ms": 119260,
+          "slot_start": 27,
+          "slot_end": 83,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Recognizing who the customer was, the manager was most apologetic and reprimanded the assistant severely.",
+      "translation": "认出这位顾客是谁后，经理十分抱歉，并严厉斥责了店员。",
+      "start_ms": 119820,
+      "end_ms": 128880,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Recognizing who the customer was, the manager was most apologetic and reprimanded the assistant severely.",
+          "translation": null,
+          "start_ms": 119820,
+          "end_ms": 128880,
+          "slot_start": 0,
+          "slot_end": 89,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "When Dickie was given the watch, he presented the assistant with the cloth bag.",
+      "translation": "当迪基拿到手表时，他把那个布袋递给了店员。",
+      "start_ms": 129328,
+      "end_ms": 135180,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "When Dickie was given the watch, he presented the assistant with the cloth bag.",
+          "translation": null,
+          "start_ms": 129328,
+          "end_ms": 135180,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "It contained £300 in pennies.",
+      "translation": "里面装着300英镑的便士硬币。",
+      "start_ms": 135280,
+      "end_ms": 140156,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "It contained £300 in pennies.",
+          "translation": null,
+          "start_ms": 135280,
+          "end_ms": 140156,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "He insisted on the assistant's counting the money before he left -- 30,000 pennies in all!",
+      "translation": "他坚持要店员在他离开前数清这些钱——总共30,000枚便士！",
+      "start_ms": 140156,
+      "end_ms": 147940,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "He insisted on the assistant's counting the money before he left --",
+          "translation": null,
+          "start_ms": 140156,
+          "end_ms": 144940,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "30,000 pennies in all!",
+          "translation": null,
+          "start_ms": 145140,
+          "end_ms": 147940,
+          "slot_start": 53,
+          "slot_end": 70,
+          "clip": "clips/sentence-18-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "On another occasion, he invited a number of important critics to see his private collection of modern paintings.",
+      "translation": "另一次，他邀请了几位重要评论家来参观他的私人现代画收藏。",
+      "start_ms": 148208,
+      "end_ms": 156520,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "On another occasion,",
+          "translation": null,
+          "start_ms": 148208,
+          "end_ms": 149898,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "he invited a number of important critics to see his private collection of modern paintings.",
+          "translation": null,
+          "start_ms": 149898,
+          "end_ms": 156520,
+          "slot_start": 17,
+          "slot_end": 93,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "This exhibition received a great deal of attention in the press, for though the pictures were supposed to be the work of famous artists, they had in fact been painted by Dickie.",
+      "translation": "这次展览在媒体上引起了极大关注，因为尽管这些画作本应出自著名艺术家之手，实际上却是迪基画的。",
+      "start_ms": 156912,
+      "end_ms": 170280,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "This exhibition received a great deal of attention in the press,",
+          "translation": null,
+          "start_ms": 156912,
+          "end_ms": 161400,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-20-1.flac"
+        },
+        {
+          "text": "for though the pictures were supposed to be the work of famous artists,",
+          "translation": null,
+          "start_ms": 161400,
+          "end_ms": 166216,
+          "slot_start": 53,
+          "slot_end": 111,
+          "clip": "clips/sentence-20-2.flac"
+        },
+        {
+          "text": "they had in fact been painted by Dickie.",
+          "translation": null,
+          "start_ms": 166216,
+          "end_ms": 170280,
+          "slot_start": 111,
+          "slot_end": 143,
+          "clip": "clips/sentence-20-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "It took him four years to stage this elaborate joke simply to prove that critics do not always know what they are talking about.",
+      "translation": "他花了四年时间策划这个精心设计的玩笑，只是为了证明评论家并不总是明白自己在说什么。",
+      "start_ms": 170288,
+      "end_ms": 180380,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "It took him four years to stage this elaborate joke simply to prove that critics do not always know what they are talking about.",
+          "translation": null,
+          "start_ms": 170288,
+          "end_ms": 180380,
+          "slot_start": 0,
+          "slot_end": 104,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    }
+  ]
+}

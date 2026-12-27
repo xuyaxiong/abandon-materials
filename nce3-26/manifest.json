@@ -1,0 +1,509 @@
+{
+  "slug": "nce3-26",
+  "book": "nce3",
+  "lesson": 26,
+  "title": "Wanted a Large Biscuit Tin",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 148784,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "No one can avoid being influenced by advertisements.",
+      "translation": "没有人能够避免受广告的影响。",
+      "start_ms": 14992,
+      "end_ms": 19000,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "No one can avoid being influenced by advertisements.",
+          "translation": null,
+          "start_ms": 14992,
+          "end_ms": 19000,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Much as we may pride ourselves on our good taste, we are no longer free to choose the things we want, for advertising exerts a subtle influence on us.",
+      "translation": "尽管我们可能为自己的好品味感到自豪，但我们已不再能自由选择自己想要的东西，因为广告对我们产生了潜移默化的影响。",
+      "start_ms": 19344,
+      "end_ms": 30260,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Much as we may pride ourselves on our good taste,",
+          "translation": null,
+          "start_ms": 19344,
+          "end_ms": 22972,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "we are no longer free to choose the things we want,",
+          "translation": null,
+          "start_ms": 22972,
+          "end_ms": 26400,
+          "slot_start": 39,
+          "slot_end": 79,
+          "clip": "clips/sentence-02-2.flac"
+        },
+        {
+          "text": "for advertising exerts a subtle influence on us.",
+          "translation": null,
+          "start_ms": 26400,
+          "end_ms": 30260,
+          "slot_start": 79,
+          "slot_end": 119,
+          "clip": "clips/sentence-02-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "In their efforts to persuade us to buy this or that product, advertisers have made a close study of human nature and have classified all our little weaknesses.",
+      "translation": "广告商为了说服我们购买这种或那种产品，深入研究了人性，并把我们种种小弱点分门别类。",
+      "start_ms": 30640,
+      "end_ms": 41620,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "In their efforts to persuade us to buy this or that product,",
+          "translation": null,
+          "start_ms": 30640,
+          "end_ms": 34860,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "advertisers have made a close study of human nature and have classified all our little weaknesses.",
+          "translation": null,
+          "start_ms": 35460,
+          "end_ms": 41620,
+          "slot_start": 48,
+          "slot_end": 130,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Advertisers discovered years ago that all of us love to get something for nothing.",
+      "translation": "多年前，广告商就发现，我们人人都喜欢免费得到东西。",
+      "start_ms": 43200,
+      "end_ms": 48380,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Advertisers discovered years ago that all of us love to get something for nothing.",
+          "translation": null,
+          "start_ms": 43200,
+          "end_ms": 48380,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "An advertisement which begins with the magic word FREE can rarely go wrong.",
+      "translation": "任何以“免费”这个有魔力的词开头的广告，几乎都不会失败。",
+      "start_ms": 48656,
+      "end_ms": 55180,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "An advertisement which begins with the magic word FREE can rarely go wrong.",
+          "translation": null,
+          "start_ms": 48656,
+          "end_ms": 55180,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "These days, advertisers not only offer free samples, but free cars, free houses, and free trips round the world as well.",
+      "translation": "如今，广告商不仅提供免费样品，还提供免费汽车、免费房子和免费环球旅行。",
+      "start_ms": 55504,
+      "end_ms": 65880,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "These days, advertisers not only offer free samples, but free cars, free houses,",
+          "translation": null,
+          "start_ms": 55504,
+          "end_ms": 62700,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "and free trips round the world as well.",
+          "translation": null,
+          "start_ms": 62880,
+          "end_ms": 65880,
+          "slot_start": 64,
+          "slot_end": 95,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "They devise hundreds of competitions which will enable us to win huge sums of money.",
+      "translation": "他们设计了数百种比赛，使我们能够赢得巨额奖金。",
+      "start_ms": 66480,
+      "end_ms": 72300,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "They devise hundreds of competitions which will enable us to win huge sums of money.",
+          "translation": null,
+          "start_ms": 66480,
+          "end_ms": 72300,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Radio and television have made it possible for advertisers to capture the attention of millions of people in this way.",
+      "translation": "广播和电视使广告商能够以这种方式吸引数百万人的注意力。",
+      "start_ms": 72432,
+      "end_ms": 80220,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Radio and television have made it possible for advertisers to capture the attention of millions of people in this way.",
+          "translation": null,
+          "start_ms": 72432,
+          "end_ms": 80220,
+          "slot_start": 0,
+          "slot_end": 98,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "During a radio programme, a company of biscuit manufacturers once asked listeners to bake biscuits and send them to their factory.",
+      "translation": "在一次广播节目中，一家饼干制造公司曾请听众烤制饼干并送到他们的工厂。",
+      "start_ms": 80880,
+      "end_ms": 90120,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "During a radio programme,",
+          "translation": null,
+          "start_ms": 80880,
+          "end_ms": 82880,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "a company of biscuit manufacturers once asked listeners to bake biscuits and send them to their factory.",
+          "translation": null,
+          "start_ms": 82928,
+          "end_ms": 90120,
+          "slot_start": 21,
+          "slot_end": 108,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "They offered to pay $10 a pound for the biggest biscuit baked by a listener.",
+      "translation": "他们提出，对听众烤制的最大一块饼干按每磅10美元付款。",
+      "start_ms": 90960,
+      "end_ms": 96440,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "They offered to pay $10 a pound for the biggest biscuit baked by a listener.",
+          "translation": null,
+          "start_ms": 90960,
+          "end_ms": 96440,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "The response to this competition was tremendous.",
+      "translation": "这次比赛的反响非常热烈。",
+      "start_ms": 96784,
+      "end_ms": 100220,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "The response to this competition was tremendous.",
+          "translation": null,
+          "start_ms": 96784,
+          "end_ms": 100220,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Before long, biscuits of all shapes and sizes began arriving at the factory.",
+      "translation": "没过多久，各种形状和大小的饼干开始陆续送到工厂。",
+      "start_ms": 100496,
+      "end_ms": 106740,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Before long, biscuits of all shapes and sizes began arriving at the factory.",
+          "translation": null,
+          "start_ms": 100496,
+          "end_ms": 106740,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "One lady brought in a biscuit on a wheelbarrow.",
+      "translation": "一位女士用手推车推来了一块饼干。",
+      "start_ms": 106768,
+      "end_ms": 110076,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "One lady brought in a biscuit on a wheelbarrow.",
+          "translation": null,
+          "start_ms": 106768,
+          "end_ms": 110076,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "It weighed nearly 500 pounds.",
+      "translation": "它重近500磅。",
+      "start_ms": 110076,
+      "end_ms": 112880,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "It weighed nearly 500 pounds.",
+          "translation": null,
+          "start_ms": 110076,
+          "end_ms": 112880,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "A little later, a man came along with a biscuit which occupied the whole boot of his car.",
+      "translation": "稍后，一位男士带来了一块饼干，这块饼干占满了他汽车的后备箱。",
+      "start_ms": 113072,
+      "end_ms": 119840,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "A little later,",
+          "translation": null,
+          "start_ms": 113072,
+          "end_ms": 114402,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "a man came along with a biscuit which occupied the whole boot of his car.",
+          "translation": null,
+          "start_ms": 114402,
+          "end_ms": 119840,
+          "slot_start": 12,
+          "slot_end": 70,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "All the biscuits that were sent were carefully weighed.",
+      "translation": "所有送来的饼干都经过了仔细称重。",
+      "start_ms": 120368,
+      "end_ms": 123992,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "All the biscuits that were sent were carefully weighed.",
+          "translation": null,
+          "start_ms": 120368,
+          "end_ms": 123992,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "The largest was 713 pounds.",
+      "translation": "最大的一块重达713磅。",
+      "start_ms": 123992,
+      "end_ms": 127860,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "The largest was 713 pounds.",
+          "translation": null,
+          "start_ms": 123992,
+          "end_ms": 127860,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "It seemed certain that this would win the prize.",
+      "translation": "看起来它肯定能赢得这个奖项。",
+      "start_ms": 128176,
+      "end_ms": 131700,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "It seemed certain that this would win the prize.",
+          "translation": null,
+          "start_ms": 128176,
+          "end_ms": 131700,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "But just before the competition closed, a lorry arrived at the factory with a truly colossal biscuit which weighed 2,400 pounds.",
+      "translation": "但就在比赛即将结束之前，一辆卡车载着一块硕大无比的饼干来到工厂，这块饼干重达2400磅。",
+      "start_ms": 132016,
+      "end_ms": 143580,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "But just before the competition closed,",
+          "translation": null,
+          "start_ms": 132016,
+          "end_ms": 135300,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "a lorry arrived at the factory with a truly colossal biscuit which weighed 2,400 pounds.",
+          "translation": null,
+          "start_ms": 135300,
+          "end_ms": 143580,
+          "slot_start": 33,
+          "slot_end": 105,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "It had been baked by a college student who had used over 1,000 pounds of flour, 800 pounds of sugar, 200 pounds of fat, and 400 pounds of various other ingredients.",
+      "translation": "这块饼干由一名大学生烤制，他用了1000多磅面粉、800磅糖、200磅油脂和400磅各种其他配料。",
+      "start_ms": 144080,
+      "end_ms": 157740,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "It had been baked by a college student who had used over 1,000 pounds of flour,",
+          "translation": null,
+          "start_ms": 144080,
+          "end_ms": 149700,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-20-1.flac"
+        },
+        {
+          "text": "800 pounds of sugar, 200 pounds of fat, and 400 pounds of various other ingredients.",
+          "translation": null,
+          "start_ms": 149780,
+          "end_ms": 157740,
+          "slot_start": 62,
+          "slot_end": 129,
+          "clip": "clips/sentence-20-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "It was so heavy that a crane had to be used to remove it from the lorry.",
+      "translation": "它太重了，必须使用起重机才能把它从卡车上卸下来。",
+      "start_ms": 157904,
+      "end_ms": 163080,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "It was so heavy that a crane had to be used to remove it from the lorry.",
+          "translation": null,
+          "start_ms": 157904,
+          "end_ms": 163080,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "The manufacturers had to pay more money than they had anticipated, for they bought the biscuit from the student for $24,000.",
+      "translation": "制造商不得不支付比预期更多的钱，因为他们以24,000美元的价格从那名学生手中买下了这块饼干。",
+      "start_ms": 163664,
+      "end_ms": 172160,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "The manufacturers had to pay more money than they had anticipated,",
+          "translation": null,
+          "start_ms": 163664,
+          "end_ms": 168060,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-22-1.flac"
+        },
+        {
+          "text": "for they bought the biscuit from the student for $24,000.",
+          "translation": null,
+          "start_ms": 168060,
+          "end_ms": 172160,
+          "slot_start": 55,
+          "slot_end": 100,
+          "clip": "clips/sentence-22-2.flac"
+        }
+      ]
+    }
+  ]
+}

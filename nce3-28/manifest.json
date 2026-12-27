@@ -1,0 +1,508 @@
+{
+  "slug": "nce3-28",
+  "book": "nce3",
+  "lesson": 28,
+  "title": "Five Pounds Too Dear",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 152532,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Small boats loaded with wares sped to the great liner as she was entering the harbour.",
+      "translation": "当那艘大型客轮驶入港口时，载满货物的小船迅速朝它驶去。",
+      "start_ms": 16540,
+      "end_ms": 22820,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Small boats loaded with wares sped to the great liner as she was entering the harbour.",
+          "translation": null,
+          "start_ms": 16540,
+          "end_ms": 22820,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Before she had anchored, the men from the boats had climbed on board and the decks were soon covered with colourful rugs from Persia, silks from India, copper coffee pots, and beautiful handmade silverware.",
+      "translation": "在它抛锚之前，小船上的人就已经爬上了客轮，甲板上很快便摆满了来自波斯的彩色地毯、来自印度的丝绸、铜制咖啡壶以及精美的手工银器。",
+      "start_ms": 23312,
+      "end_ms": 39540,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Before she had anchored,",
+          "translation": null,
+          "start_ms": 23312,
+          "end_ms": 25248,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "the men from the boats had climbed on board and the decks were soon covered with colourful rugs from Persia,",
+          "translation": null,
+          "start_ms": 25248,
+          "end_ms": 32900,
+          "slot_start": 20,
+          "slot_end": 108,
+          "clip": "clips/sentence-02-2.flac"
+        },
+        {
+          "text": "silks from India, copper coffee pots, and beautiful handmade silverware.",
+          "translation": null,
+          "start_ms": 33240,
+          "end_ms": 39540,
+          "slot_start": 108,
+          "slot_end": 168,
+          "clip": "clips/sentence-02-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "It was difficult not to be tempted.",
+      "translation": "很难抗拒这种诱惑。",
+      "start_ms": 39760,
+      "end_ms": 42500,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "It was difficult not to be tempted.",
+          "translation": null,
+          "start_ms": 39760,
+          "end_ms": 42500,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Many of the tourists on board had begun bargaining with the tradesmen, but I decided not to buy anything until I had disembarked.",
+      "translation": "船上的许多游客已经开始与商贩讨价还价，但我决定在下船之前不买任何东西。",
+      "start_ms": 42960,
+      "end_ms": 52656,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Many of the tourists on board had begun bargaining with the tradesmen,",
+          "translation": null,
+          "start_ms": 42960,
+          "end_ms": 47554,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "but I decided not to buy anything until I had disembarked.",
+          "translation": null,
+          "start_ms": 47554,
+          "end_ms": 52656,
+          "slot_start": 58,
+          "slot_end": 105,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "I had no sooner got off the ship than I was assailed by a man who wanted to sell me a diamond ring.",
+      "translation": "我刚下船，就立刻被一个想向我推销钻石戒指的男人缠住了。",
+      "start_ms": 53232,
+      "end_ms": 61000,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "I had no sooner got off the ship than I was assailed by a man who wanted to sell me a diamond ring.",
+          "translation": null,
+          "start_ms": 53232,
+          "end_ms": 61000,
+          "slot_start": 0,
+          "slot_end": 76,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "I had no intention of buying one, but I could not conceal the fact that I was impressed by the size of the diamonds.",
+      "translation": "我本无意购买，但我无法掩饰这样一个事实：这些钻石的大小令我印象深刻。",
+      "start_ms": 61808,
+      "end_ms": 70480,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "I had no intention of buying one,",
+          "translation": null,
+          "start_ms": 61808,
+          "end_ms": 64686,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "but I could not conceal the fact that I was impressed by the size of the diamonds.",
+          "translation": null,
+          "start_ms": 64686,
+          "end_ms": 70480,
+          "slot_start": 26,
+          "slot_end": 91,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Some of them were as big as marbles.",
+      "translation": "其中一些有弹珠那么大。",
+      "start_ms": 71120,
+      "end_ms": 74140,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Some of them were as big as marbles.",
+          "translation": null,
+          "start_ms": 71120,
+          "end_ms": 74140,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "The man went to great lengths to prove that the diamonds were real.",
+      "translation": "那个人想方设法证明这些钻石是真的。",
+      "start_ms": 74288,
+      "end_ms": 79320,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "The man went to great lengths to prove that the diamonds were real.",
+          "translation": null,
+          "start_ms": 74288,
+          "end_ms": 79320,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "As we were walking past a shop, he held a diamond firmly against the window and made a deep impression in the glass.",
+      "translation": "当我们走过一家商店时，他把一颗钻石紧紧抵在橱窗上，在玻璃上留下了一道很深的印痕。",
+      "start_ms": 79568,
+      "end_ms": 88040,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "As we were walking past a shop,",
+          "translation": null,
+          "start_ms": 79568,
+          "end_ms": 82050,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "he held a diamond firmly against the window and made a deep impression in the glass.",
+          "translation": null,
+          "start_ms": 82050,
+          "end_ms": 88040,
+          "slot_start": 24,
+          "slot_end": 92,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "It took me over half an hour to get rid of him.",
+      "translation": "我花了半个多小时才摆脱他。",
+      "start_ms": 88592,
+      "end_ms": 92100,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "It took me over half an hour to get rid of him.",
+          "translation": null,
+          "start_ms": 88592,
+          "end_ms": 92100,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "The next man to approach me was selling expensive pens and watches.",
+      "translation": "下一个走到我面前的人正在推销昂贵的钢笔和手表。",
+      "start_ms": 92624,
+      "end_ms": 97460,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "The next man to approach me was selling expensive pens and watches.",
+          "translation": null,
+          "start_ms": 92624,
+          "end_ms": 97460,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "I examined one of the pens closely.",
+      "translation": "我仔细检查了其中一支钢笔。",
+      "start_ms": 97776,
+      "end_ms": 100740,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "I examined one of the pens closely.",
+          "translation": null,
+          "start_ms": 97776,
+          "end_ms": 100740,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "It certainly looked genuine.",
+      "translation": "它看起来确实像真品。",
+      "start_ms": 100752,
+      "end_ms": 103200,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "It certainly looked genuine.",
+          "translation": null,
+          "start_ms": 100752,
+          "end_ms": 103200,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "At the base of the gold cap, the words 'made in the U.S.A' had been neatly inscribed.",
+      "translation": "在金笔帽的底部，工工整整地刻着“美国制造”这几个字。",
+      "start_ms": 103472,
+      "end_ms": 111500,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "At the base of the gold cap,",
+          "translation": null,
+          "start_ms": 103472,
+          "end_ms": 105760,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "the words 'made in the U.S.A' had been neatly inscribed.",
+          "translation": null,
+          "start_ms": 105760,
+          "end_ms": 111500,
+          "slot_start": 21,
+          "slot_end": 63,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "The man said that the pen was worth £50, but as a special favour, he would let me have it for £30.",
+      "translation": "那个人说这支笔值50英镑，但作为特别优惠，他愿意以30英镑卖给我。",
+      "start_ms": 112048,
+      "end_ms": 120840,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "The man said that the pen was worth £50, but as a special favour,",
+          "translation": null,
+          "start_ms": 112048,
+          "end_ms": 117936,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "he would let me have it for £30.",
+          "translation": null,
+          "start_ms": 117936,
+          "end_ms": 120840,
+          "slot_start": 49,
+          "slot_end": 72,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "I shook my head and held up five fingers indicating that I was willing to pay £5.",
+      "translation": "我摇了摇头，竖起五根手指，表示我愿意付5英镑。",
+      "start_ms": 121904,
+      "end_ms": 128820,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "I shook my head and held up five fingers indicating that I was willing to pay £5.",
+          "translation": null,
+          "start_ms": 121904,
+          "end_ms": 128820,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Gesticulating wildly, the man acted as if he found my offer outrageous, but he eventually reduced the price to £10.",
+      "translation": "那个男人拼命地比划着手势，仿佛觉得我的出价太离谱，但他最终还是把价格降到了10英镑。",
+      "start_ms": 130360,
+      "end_ms": 141440,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Gesticulating wildly, the man acted as if he found my offer outrageous,",
+          "translation": null,
+          "start_ms": 130360,
+          "end_ms": 136920,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "but he eventually reduced the price to £10.",
+          "translation": null,
+          "start_ms": 137136,
+          "end_ms": 141440,
+          "slot_start": 58,
+          "slot_end": 92,
+          "clip": "clips/sentence-17-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Shrugging my shoulders, I began to walk away when, a moment later, he ran after me and thrust the pen into my hands.",
+      "translation": "我耸了耸肩，刚要走开，这时，过了一会儿，他追上来把钢笔塞进了我手里。",
+      "start_ms": 142288,
+      "end_ms": 152300,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Shrugging my shoulders, I began to walk away when, a moment later,",
+          "translation": null,
+          "start_ms": 142288,
+          "end_ms": 147722,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "he ran after me and thrust the pen into my hands.",
+          "translation": null,
+          "start_ms": 147722,
+          "end_ms": 152300,
+          "slot_start": 52,
+          "slot_end": 90,
+          "clip": "clips/sentence-18-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "Though he kept throwing up his arms in despair, he readily accepted the £5 I gave him.",
+      "translation": "尽管他不停地绝望地挥舞双臂，但他还是欣然接受了我给他的5英镑。",
+      "start_ms": 153040,
+      "end_ms": 160080,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "Though he kept throwing up his arms in despair,",
+          "translation": null,
+          "start_ms": 153040,
+          "end_ms": 156360,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "he readily accepted the £5 I gave him.",
+          "translation": null,
+          "start_ms": 156360,
+          "end_ms": 160080,
+          "slot_start": 38,
+          "slot_end": 67,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "I felt especially pleased with my wonderful bargain -- until I got back to the ship.",
+      "translation": "我对这笔绝妙的交易感到特别满意——直到我回到船上。",
+      "start_ms": 160208,
+      "end_ms": 167160,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "I felt especially pleased with my wonderful bargain -- until I got back to the ship.",
+          "translation": null,
+          "start_ms": 160208,
+          "end_ms": 167160,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "No matter how hard I tried, it was impossible to fill this beautiful pen with ink and to this day it has never written a single word!",
+      "translation": "无论我多么努力，都无法给这支漂亮的钢笔灌进墨水；直到今天，它也没写出过一个字！",
+      "start_ms": 167472,
+      "end_ms": 179520,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "No matter how hard I tried,",
+          "translation": null,
+          "start_ms": 167472,
+          "end_ms": 170200,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-21-1.flac"
+        },
+        {
+          "text": "it was impossible to fill this beautiful pen with ink and to this day it has never written a single word!",
+          "translation": null,
+          "start_ms": 170256,
+          "end_ms": 179520,
+          "slot_start": 21,
+          "slot_end": 105,
+          "clip": "clips/sentence-21-2.flac"
+        }
+      ]
+    }
+  ]
+}

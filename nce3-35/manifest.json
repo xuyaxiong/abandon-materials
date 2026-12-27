@@ -1,0 +1,471 @@
+{
+  "slug": "nce3-35",
+  "book": "nce3",
+  "lesson": 35,
+  "title": "Justice was Done",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 157224,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "The word justice is usually associated with courts of law.",
+      "translation": "“正义”这个词通常与法庭联系在一起。",
+      "start_ms": 19536,
+      "end_ms": 25100,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "The word justice is usually associated with courts of law.",
+          "translation": null,
+          "start_ms": 19536,
+          "end_ms": 25100,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "We might say that justice has been done when a man's innocence or guilt has been proved beyond doubt.",
+      "translation": "我们可以说，当一个人的清白或罪行被确凿无疑地证明时，正义就得到了伸张。",
+      "start_ms": 25136,
+      "end_ms": 32700,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "We might say that justice has been done when a man's innocence or guilt has been proved beyond doubt.",
+          "translation": null,
+          "start_ms": 25136,
+          "end_ms": 32700,
+          "slot_start": 0,
+          "slot_end": 81,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Justice is part of the complex machinery of the law.",
+      "translation": "正义是法律这一复杂体系的一部分。",
+      "start_ms": 33220,
+      "end_ms": 37240,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Justice is part of the complex machinery of the law.",
+          "translation": null,
+          "start_ms": 33220,
+          "end_ms": 37240,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Those who seek it undertake an arduous journey and can never be sure that they will find it.",
+      "translation": "那些追寻它的人，必须踏上一段艰辛的旅程；而且他们永远无法确定自己是否真的能够找到它。",
+      "start_ms": 37540,
+      "end_ms": 44656,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Those who seek it undertake an arduous journey and can never be sure that they will find it.",
+          "translation": null,
+          "start_ms": 37540,
+          "end_ms": 44656,
+          "slot_start": 0,
+          "slot_end": 74,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Judges, however wise or eminent, are human and can make mistakes.",
+      "translation": "然而，无论法官多么明智或德高望重，他们终究也是人，因此也可能会犯错。",
+      "start_ms": 44900,
+      "end_ms": 50440,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Judges, however wise or eminent, are human and can make mistakes.",
+          "translation": null,
+          "start_ms": 44900,
+          "end_ms": 50440,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "There are rare instances when justice almost ceases to be an abstract concept.",
+      "translation": "在极少数情况下，正义几乎不再是一个抽象的概念。",
+      "start_ms": 50864,
+      "end_ms": 57480,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "There are rare instances when justice almost ceases to be an abstract concept.",
+          "translation": null,
+          "start_ms": 50864,
+          "end_ms": 57480,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Reward or punishment are meted out quite independent of human interference.",
+      "translation": "奖励或惩罚的施行完全不受人为干预。",
+      "start_ms": 57940,
+      "end_ms": 63880,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Reward or punishment are meted out quite independent of human interference.",
+          "translation": null,
+          "start_ms": 57940,
+          "end_ms": 63880,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "At such times, justice acts like a living force.",
+      "translation": "在这样的时刻，正义就像一股鲜活的力量。",
+      "start_ms": 63984,
+      "end_ms": 68920,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "At such times, justice acts like a living force.",
+          "translation": null,
+          "start_ms": 63984,
+          "end_ms": 68920,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "When we use a phrase like 'it serves him right', we are, in part, admitting that a certain set of circumstances has enabled justice to act of its own accord.",
+      "translation": "当我们使用“这是他应得的”这样的说法时，在某种程度上是在承认，某些特定的情况使正义能够自行发挥作用。",
+      "start_ms": 69140,
+      "end_ms": 82840,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "When we use a phrase like 'it serves him right', we are, in part,",
+          "translation": null,
+          "start_ms": 69140,
+          "end_ms": 75120,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "admitting that a certain set of circumstances has enabled justice to act of its own accord.",
+          "translation": null,
+          "start_ms": 75120,
+          "end_ms": 82840,
+          "slot_start": 47,
+          "slot_end": 122,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "When a thief was caught on the premises of a large jewellery store one morning, the shop assistants must have found it impossible to resist the temptation to say 'it serves him right.'",
+      "translation": "一天早晨，一个小偷在一家大型珠宝店的店内被抓获时，店员们肯定忍不住想说：“他活该。”",
+      "start_ms": 83504,
+      "end_ms": 97040,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "When a thief was caught on the premises of a large jewellery store one morning,",
+          "translation": null,
+          "start_ms": 83504,
+          "end_ms": 89268,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "the shop assistants must have found it impossible to resist the temptation to say 'it serves him right.'",
+          "translation": null,
+          "start_ms": 89268,
+          "end_ms": 97040,
+          "slot_start": 64,
+          "slot_end": 148,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "The shop was an old converted house with many large, disused fireplaces and tall, narrow chimneys.",
+      "translation": "这家商店是一栋经过改造的旧房子，里面有许多大型、已经废弃的壁炉，以及高而狭窄的烟囱。",
+      "start_ms": 97360,
+      "end_ms": 105580,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "The shop was an old converted house with many large, disused fireplaces and tall,",
+          "translation": null,
+          "start_ms": 97360,
+          "end_ms": 104220,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "narrow chimneys.",
+          "translation": null,
+          "start_ms": 104220,
+          "end_ms": 105580,
+          "slot_start": 66,
+          "slot_end": 80,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Towards midday, a girl heard a muffled cry coming from behind one of the walls.",
+      "translation": "临近中午时分，一个女孩听到从一面墙后面传来低沉的喊声。",
+      "start_ms": 105776,
+      "end_ms": 112300,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Towards midday, a girl heard a muffled cry coming from behind one of the walls.",
+          "translation": null,
+          "start_ms": 105776,
+          "end_ms": 112300,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "As the cry was repeated several times, she ran to tell the manager who promptly rang up the fire brigade.",
+      "translation": "当那喊声重复了几次后，她跑去告诉经理，经理立刻给消防队打了电话。",
+      "start_ms": 112528,
+      "end_ms": 120560,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "As the cry was repeated several times,",
+          "translation": null,
+          "start_ms": 112528,
+          "end_ms": 115600,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "she ran to tell the manager who promptly rang up the fire brigade.",
+          "translation": null,
+          "start_ms": 115600,
+          "end_ms": 120560,
+          "slot_start": 31,
+          "slot_end": 84,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "The cry had certainly come from one of the chimneys, but as there were so many of them, the fire fighters could not be certain which one it was.",
+      "translation": "那喊声肯定是从其中一根烟囱里传出来的，但由于烟囱太多，消防员无法确定到底是哪一根。",
+      "start_ms": 120784,
+      "end_ms": 131560,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "The cry had certainly come from one of the chimneys,",
+          "translation": null,
+          "start_ms": 120784,
+          "end_ms": 124388,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "but as there were so many of them,",
+          "translation": null,
+          "start_ms": 124388,
+          "end_ms": 127060,
+          "slot_start": 42,
+          "slot_end": 68,
+          "clip": "clips/sentence-14-2.flac"
+        },
+        {
+          "text": "the fire fighters could not be certain which one it was.",
+          "translation": null,
+          "start_ms": 127060,
+          "end_ms": 131560,
+          "slot_start": 68,
+          "slot_end": 113,
+          "clip": "clips/sentence-14-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "They located the right chimney by tapping at the walls and listening for the man's cries.",
+      "translation": "他们通过敲击墙壁并聆听那个人的呼喊声，找到了正确的烟囱。",
+      "start_ms": 131920,
+      "end_ms": 138960,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "They located the right chimney by tapping at the walls and listening for the man's cries.",
+          "translation": null,
+          "start_ms": 131920,
+          "end_ms": 138960,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "After chipping through a wall which was eighteen inches thick, they found that a man had been trapped in the chimney.",
+      "translation": "在凿穿一堵十八英寸厚的墙之后，他们发现一名男子被困在烟囱里。",
+      "start_ms": 139312,
+      "end_ms": 148000,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "After chipping through a wall which was eighteen inches thick,",
+          "translation": null,
+          "start_ms": 139312,
+          "end_ms": 143990,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "they found that a man had been trapped in the chimney.",
+          "translation": null,
+          "start_ms": 143990,
+          "end_ms": 148000,
+          "slot_start": 52,
+          "slot_end": 95,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "As it was extremely narrow, the man was unable to move, but the fire fighters were eventually able to free him by cutting a huge hole in the wall.",
+      "translation": "由于烟囱非常狭窄，那名男子无法动弹，但消防员最终在墙上凿出一个大洞，把他救了出来。",
+      "start_ms": 148080,
+      "end_ms": 160200,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "As it was extremely narrow, the man was unable to move,",
+          "translation": null,
+          "start_ms": 148080,
+          "end_ms": 152918,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "but the fire fighters were eventually able to free him by cutting a huge hole in the wall.",
+          "translation": null,
+          "start_ms": 152918,
+          "end_ms": 160200,
+          "slot_start": 43,
+          "slot_end": 115,
+          "clip": "clips/sentence-17-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "The sorry-looking, blackened figure that emerged, admitted at once that he had tried to break into the shop during the night but had got stuck in the chimney.",
+      "translation": "那个钻出来的、浑身熏黑、狼狈不堪的人立刻承认，他夜里曾试图闯入这家商店，却被卡在了烟囱里。",
+      "start_ms": 160496,
+      "end_ms": 172910,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "The sorry-looking, blackened figure that emerged,",
+          "translation": null,
+          "start_ms": 160496,
+          "end_ms": 164340,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "admitted at once that he had tried to break into the shop during the night but had got stuck in the chimney.",
+          "translation": null,
+          "start_ms": 164340,
+          "end_ms": 172910,
+          "slot_start": 41,
+          "slot_end": 127,
+          "clip": "clips/sentence-18-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "He had been there for nearly ten hours.",
+      "translation": "他已经在那里待了将近十个小时了。",
+      "start_ms": 172910,
+      "end_ms": 176660,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "He had been there for nearly ten hours.",
+          "translation": null,
+          "start_ms": 172910,
+          "end_ms": 176660,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "Justice had been done even before the man was handed over to the police.",
+      "translation": "甚至在那名男子被交给警方之前，正义就已经得到了伸张。",
+      "start_ms": 176912,
+      "end_ms": 182040,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "Justice had been done even before the man was handed over to the police.",
+          "translation": null,
+          "start_ms": 176912,
+          "end_ms": 182040,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    }
+  ]
+}

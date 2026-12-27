@@ -1,0 +1,434 @@
+{
+  "slug": "nce3-38",
+  "book": "nce3",
+  "lesson": 38,
+  "title": "The First Calendar",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 155628,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Future historians will be in a unique position when they come to record the history of our own times.",
+      "translation": "未来的历史学家在记录我们这个时代的历史时，将会处于一个非常独特的地位。",
+      "start_ms": 20272,
+      "end_ms": 27780,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Future historians will be in a unique position when they come to record the history of our own times.",
+          "translation": null,
+          "start_ms": 20272,
+          "end_ms": 27780,
+          "slot_start": 0,
+          "slot_end": 82,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "They will hardly know which facts to select from the great mass of evidence that steadily accumulates.",
+      "translation": "他们几乎无法从不断积累的大量证据中判断出应该选择哪些事实。",
+      "start_ms": 28304,
+      "end_ms": 36540,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "They will hardly know which facts to select from the great mass of evidence that steadily accumulates.",
+          "translation": null,
+          "start_ms": 28304,
+          "end_ms": 36540,
+          "slot_start": 0,
+          "slot_end": 85,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "What is more, they will not have to rely solely on the written word.",
+      "translation": "此外，他们将不必仅仅依赖书面文字。",
+      "start_ms": 36784,
+      "end_ms": 42320,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "What is more, they will not have to rely solely on the written word.",
+          "translation": null,
+          "start_ms": 36784,
+          "end_ms": 42320,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Films, videos, CDs and CD-ROMS are just some of the bewildering amount of information they will have.",
+      "translation": "电影、视频、CD以及CD-ROM只是他们将拥有的令人眼花缭乱的大量信息中的一部分。",
+      "start_ms": 42620,
+      "end_ms": 51800,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Films, videos,",
+          "translation": null,
+          "start_ms": 42620,
+          "end_ms": 44340,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "CDs and CD-ROMS are just some of the bewildering amount of information they will have.",
+          "translation": null,
+          "start_ms": 44660,
+          "end_ms": 51800,
+          "slot_start": 11,
+          "slot_end": 81,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "They will be able, as it were, to see and hear us in action.",
+      "translation": "可以说，他们将能够看到我们的活动并听到我们的声音。",
+      "start_ms": 52080,
+      "end_ms": 57640,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "They will be able, as it were, to see and hear us in action.",
+          "translation": null,
+          "start_ms": 52080,
+          "end_ms": 57640,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "But the historian attempting to reconstruct the distant past is always faced with a difficult task.",
+      "translation": "但是，试图重建遥远过去的历史学家总是面临着一项艰巨的任务。",
+      "start_ms": 58608,
+      "end_ms": 66380,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "But the historian attempting to reconstruct the distant past is always faced with a difficult task.",
+          "translation": null,
+          "start_ms": 58608,
+          "end_ms": 66380,
+          "slot_start": 0,
+          "slot_end": 83,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "He has to deduce what he can from the few scanty clues available.",
+      "translation": "他必须从仅有的少量零散线索中尽可能地进行推断。",
+      "start_ms": 66672,
+      "end_ms": 71780,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "He has to deduce what he can from the few scanty clues available.",
+          "translation": null,
+          "start_ms": 66672,
+          "end_ms": 71780,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Even seemingly insignificant remains can shed interesting light on the history of early man.",
+      "translation": "即使看似微不足道的遗物，也能为了解早期人类的历史提供有趣的线索。",
+      "start_ms": 72272,
+      "end_ms": 80040,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Even seemingly insignificant remains can shed interesting light on the history of early man.",
+          "translation": null,
+          "start_ms": 72272,
+          "end_ms": 80040,
+          "slot_start": 0,
+          "slot_end": 78,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Up to now, historians have assumed that calendars came into being with the advent of agriculture, for then man was faced with a real need to understand something about the seasons.",
+      "translation": "到目前为止，历史学家们一直认为，日历是随着农业的出现而产生的，因为那时人类确实迫切需要了解季节的一些情况。",
+      "start_ms": 80368,
+      "end_ms": 94960,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Up to now,",
+          "translation": null,
+          "start_ms": 80368,
+          "end_ms": 81884,
+          "slot_start": 0,
+          "slot_end": 7,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "historians have assumed that calendars came into being with the advent of agriculture,",
+          "translation": null,
+          "start_ms": 81884,
+          "end_ms": 88320,
+          "slot_start": 7,
+          "slot_end": 80,
+          "clip": "clips/sentence-09-2.flac"
+        },
+        {
+          "text": "for then man was faced with a real need to understand something about the seasons.",
+          "translation": null,
+          "start_ms": 88400,
+          "end_ms": 94960,
+          "slot_start": 80,
+          "slot_end": 147,
+          "clip": "clips/sentence-09-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Recent scientific evidence seems to indicate that this assumption is incorrect.",
+      "translation": "最近的科学证据似乎表明，这一假设是不正确的。",
+      "start_ms": 95280,
+      "end_ms": 102100,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Recent scientific evidence seems to indicate that this assumption is incorrect.",
+          "translation": null,
+          "start_ms": 95280,
+          "end_ms": 102100,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Historians have long been puzzled by dots, lines and symbols which have been engraved on walls, bones, and the ivory tusks of mammoths.",
+      "translation": "历史学家们长期以来一直对刻在墙壁、骨头以及猛犸象牙上的点、线和符号感到困惑。",
+      "start_ms": 102672,
+      "end_ms": 114224,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Historians have long been puzzled by dots,",
+          "translation": null,
+          "start_ms": 102672,
+          "end_ms": 106140,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "lines and symbols which have been engraved on walls, bones,",
+          "translation": null,
+          "start_ms": 106140,
+          "end_ms": 111632,
+          "slot_start": 35,
+          "slot_end": 83,
+          "clip": "clips/sentence-11-2.flac"
+        },
+        {
+          "text": "and the ivory tusks of mammoths.",
+          "translation": null,
+          "start_ms": 111632,
+          "end_ms": 114224,
+          "slot_start": 83,
+          "slot_end": 109,
+          "clip": "clips/sentence-11-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "The nomads who made these markings lived by hunting and fishing during the last Ice Age which began about 35,000 B.C. and ended about 10,000 B.C.",
+      "translation": "留下这些标记的游牧民在末次冰期以狩猎和捕鱼为生；末次冰期大约始于公元前35000年，结束于公元前10000年。",
+      "start_ms": 114672,
+      "end_ms": 128460,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "The nomads who made these markings lived by hunting and fishing during the last Ice Age which began about 35,000 B.C. and ended about 10,000 B.C.",
+          "translation": null,
+          "start_ms": 114672,
+          "end_ms": 128460,
+          "slot_start": 0,
+          "slot_end": 114,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "By correlating markings made in various parts of the world, historians have been able to read this difficult code.",
+      "translation": "通过将世界各地所留下的标记进行关联分析，历史学家们已经能够解读这种难懂的代码。",
+      "start_ms": 128976,
+      "end_ms": 137580,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "By correlating markings made in various parts of the world,",
+          "translation": null,
+          "start_ms": 128976,
+          "end_ms": 133320,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "historians have been able to read this difficult code.",
+          "translation": null,
+          "start_ms": 134000,
+          "end_ms": 137580,
+          "slot_start": 49,
+          "slot_end": 94,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "They have found that it is connected with the passage of days and the phases of the moon.",
+      "translation": "他们发现，它与日子的推移以及月亮的盈亏有关。",
+      "start_ms": 137840,
+      "end_ms": 144060,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "They have found that it is connected with the passage of days and the phases of the moon.",
+          "translation": null,
+          "start_ms": 137840,
+          "end_ms": 144060,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "It is, in fact, a primitive type of calendar.",
+      "translation": "事实上，这是一种原始类型的日历。",
+      "start_ms": 144144,
+      "end_ms": 148320,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "It is, in fact, a primitive type of calendar.",
+          "translation": null,
+          "start_ms": 144144,
+          "end_ms": 148320,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "It has long been known that the hunting scenes depicted on walls were not simply a form of artistic expression.",
+      "translation": "人们早就知道，墙上描绘的狩猎场景并非仅仅是一种艺术表达形式。",
+      "start_ms": 148912,
+      "end_ms": 156960,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "It has long been known that the hunting scenes depicted on walls were not simply a form of artistic expression.",
+          "translation": null,
+          "start_ms": 148912,
+          "end_ms": 156960,
+          "slot_start": 0,
+          "slot_end": 91,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "They had a definite meaning, for they were as near as early man could get to writing.",
+      "translation": "它们具有明确的含义，因为它们是早期人类所能达到的最接近书写的形式。",
+      "start_ms": 157104,
+      "end_ms": 163460,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "They had a definite meaning,",
+          "translation": null,
+          "start_ms": 157104,
+          "end_ms": 159280,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "for they were as near as early man could get to writing.",
+          "translation": null,
+          "start_ms": 159312,
+          "end_ms": 163460,
+          "slot_start": 23,
+          "slot_end": 67,
+          "clip": "clips/sentence-17-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "It is possible that there is a definite relation between these paintings and the markings that sometimes accompany them.",
+      "translation": "这些画作与有时伴随它们出现的标记之间可能存在某种明确的联系。",
+      "start_ms": 163632,
+      "end_ms": 172760,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "It is possible that there is a definite relation between these paintings and the markings that sometimes accompany them.",
+          "translation": null,
+          "start_ms": 163632,
+          "end_ms": 172760,
+          "slot_start": 0,
+          "slot_end": 101,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "It seems that man was making a real effort to understand the seasons 20,000 years earlier than has been supposed.",
+      "translation": "看来，早在人们原先认为的时间之前两万年，人类就已经在切实努力理解季节的变化了。",
+      "start_ms": 173264,
+      "end_ms": 182940,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "It seems that man was making a real effort to understand the seasons 20,000 years earlier than has been supposed.",
+          "translation": null,
+          "start_ms": 173264,
+          "end_ms": 182940,
+          "slot_start": 0,
+          "slot_end": 92,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    }
+  ]
+}

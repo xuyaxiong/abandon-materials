@@ -1,0 +1,508 @@
+{
+  "slug": "nce3-25",
+  "book": "nce3",
+  "lesson": 25,
+  "title": "The Cutty Sark",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 156056,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "One of the most famous sailing ships of the nineteenth century, the Cutty Sark, can still be seen at Greenwich.",
+      "translation": "作为19世纪最著名的帆船之一，“卡蒂萨克”号至今仍可在格林尼治看到。",
+      "start_ms": 15856,
+      "end_ms": 23800,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "One of the most famous sailing ships of the nineteenth century, the Cutty Sark,",
+          "translation": null,
+          "start_ms": 15856,
+          "end_ms": 21460,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "can still be seen at Greenwich.",
+          "translation": null,
+          "start_ms": 21460,
+          "end_ms": 23800,
+          "slot_start": 64,
+          "slot_end": 89,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "She stands on dry land and is visited by thousands of people each year.",
+      "translation": "她矗立在陆地上，每年都有成千上万的人前来参观。",
+      "start_ms": 24048,
+      "end_ms": 29920,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "She stands on dry land and is visited by thousands of people each year.",
+          "translation": null,
+          "start_ms": 24048,
+          "end_ms": 29920,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "She serves as an impressive reminder of the great ships of the past.",
+      "translation": "她令人难忘地唤起人们对过去那些伟大船只的记忆。",
+      "start_ms": 30040,
+      "end_ms": 35660,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "She serves as an impressive reminder of the great ships of the past.",
+          "translation": null,
+          "start_ms": 30040,
+          "end_ms": 35660,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Before they were replaced by steamships, sailing vessels like the Cutty Sark were used to carry tea from China and wool from Australia.",
+      "translation": "在它们被蒸汽船取代之前，像“卡蒂萨克”号这样的帆船曾被用来从中国运输茶叶，从澳大利亚运输羊毛。",
+      "start_ms": 35760,
+      "end_ms": 46700,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Before they were replaced by steamships,",
+          "translation": null,
+          "start_ms": 35760,
+          "end_ms": 38814,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "sailing vessels like the Cutty Sark were used to carry tea from China and wool from Australia.",
+          "translation": null,
+          "start_ms": 38814,
+          "end_ms": 46700,
+          "slot_start": 34,
+          "slot_end": 111,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The Cutty Sark was one of the fastest sailing ships that has ever been built.",
+      "translation": "“卡蒂萨克”号是有史以来建造的最快的帆船之一。",
+      "start_ms": 46960,
+      "end_ms": 52860,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The Cutty Sark was one of the fastest sailing ships that has ever been built.",
+          "translation": null,
+          "start_ms": 46960,
+          "end_ms": 52860,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The only other ship to match her was the Thermopylae.",
+      "translation": "唯一能与她相媲美的船只是“塞莫皮莱”号。",
+      "start_ms": 52880,
+      "end_ms": 57700,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The only other ship to match her was the Thermopylae.",
+          "translation": null,
+          "start_ms": 52880,
+          "end_ms": 57700,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Both these ships set out from Shanghai on June 18th, 1872 on an exciting race to England.",
+      "translation": "这两艘船都于1872年6月18日从上海出发，参加了一场前往英国的激动人心的竞赛。",
+      "start_ms": 57808,
+      "end_ms": 67180,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Both these ships set out from Shanghai on June 18th,",
+          "translation": null,
+          "start_ms": 57808,
+          "end_ms": 62460,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "1872 on an exciting race to England.",
+          "translation": null,
+          "start_ms": 62460,
+          "end_ms": 67180,
+          "slot_start": 42,
+          "slot_end": 71,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "This race, which went on for exactly four months, was the last of its kind.",
+      "translation": "这场比赛持续了整整四个月，是同类比赛中的最后一场。",
+      "start_ms": 67504,
+      "end_ms": 74278,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "This race, which went on for exactly four months, was the last of its kind.",
+          "translation": null,
+          "start_ms": 67504,
+          "end_ms": 74278,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "It marked the end of the great tradition of ships with sails and the beginning of a new era.",
+      "translation": "它标志着帆船这一伟大传统的终结，以及一个新时代的开始。",
+      "start_ms": 74278,
+      "end_ms": 81900,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "It marked the end of the great tradition of ships with sails and the beginning of a new era.",
+          "translation": null,
+          "start_ms": 74278,
+          "end_ms": 81900,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "The first of the two ships to reach Java after the race had begun was the Thermopylae, but on the Indian Ocean, the Cutty Sark took the lead.",
+      "translation": "比赛开始后，两艘船中最先抵达爪哇的是“塞莫皮莱”号，但在印度洋上，“卡蒂萨克”号取得了领先。",
+      "start_ms": 82192,
+      "end_ms": 93500,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "The first of the two ships to reach Java after the race had begun was the Thermopylae,",
+          "translation": null,
+          "start_ms": 82192,
+          "end_ms": 89128,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "but on the Indian Ocean, the Cutty Sark took the lead.",
+          "translation": null,
+          "start_ms": 89128,
+          "end_ms": 93500,
+          "slot_start": 69,
+          "slot_end": 111,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "It seemed certain that she would be the first ship home, but during the race she had a lot of bad luck.",
+      "translation": "看来她肯定会成为第一艘返航的船，但在比赛中，她遭遇了许多倒霉事。",
+      "start_ms": 93552,
+      "end_ms": 101320,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "It seemed certain that she would be the first ship home,",
+          "translation": null,
+          "start_ms": 93552,
+          "end_ms": 97424,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "but during the race she had a lot of bad luck.",
+          "translation": null,
+          "start_ms": 97424,
+          "end_ms": 101320,
+          "slot_start": 45,
+          "slot_end": 80,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "In August, she was struck by a very heavy storm during which her rudder was torn away.",
+      "translation": "八月份，她遭遇了一场猛烈的风暴，风暴中她的舵被扯掉了。",
+      "start_ms": 101392,
+      "end_ms": 108880,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "In August,",
+          "translation": null,
+          "start_ms": 101392,
+          "end_ms": 102400,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "she was struck by a very heavy storm during which her rudder was torn away.",
+          "translation": null,
+          "start_ms": 102400,
+          "end_ms": 108880,
+          "slot_start": 8,
+          "slot_end": 68,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "The Cutty Sark rolled from side to side and it became impossible to steer her.",
+      "translation": "“卡蒂萨克”号左右摇晃，根本无法再操控它。",
+      "start_ms": 109040,
+      "end_ms": 115300,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "The Cutty Sark rolled from side to side and it became impossible to steer her.",
+          "translation": null,
+          "start_ms": 109040,
+          "end_ms": 115300,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "A temporary rudder was made on board from spare planks and it was fitted with great difficulty.",
+      "translation": "他们在船上用备用木板制作了一个临时舵，费了很大劲才把它装上。",
+      "start_ms": 115600,
+      "end_ms": 123040,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "A temporary rudder was made on board from spare planks and it was fitted with great difficulty.",
+          "translation": null,
+          "start_ms": 115600,
+          "end_ms": 123040,
+          "slot_start": 0,
+          "slot_end": 78,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "This greatly reduced the speed of the ship, for there was a danger that if she travelled too quickly, this rudder would be torn away as well.",
+      "translation": "这大大降低了船速，因为存在危险：如果船行驶得太快，这个舵也会被扯掉。",
+      "start_ms": 123312,
+      "end_ms": 133820,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "This greatly reduced the speed of the ship,",
+          "translation": null,
+          "start_ms": 123312,
+          "end_ms": 126540,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "for there was a danger that if she travelled too quickly,",
+          "translation": null,
+          "start_ms": 126540,
+          "end_ms": 130686,
+          "slot_start": 35,
+          "slot_end": 81,
+          "clip": "clips/sentence-15-2.flac"
+        },
+        {
+          "text": "this rudder would be torn away as well.",
+          "translation": null,
+          "start_ms": 130686,
+          "end_ms": 133820,
+          "slot_start": 81,
+          "slot_end": 112,
+          "clip": "clips/sentence-15-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Because of this, the Cutty Sark lost her lead.",
+      "translation": "正因如此，“卡蒂萨克”号失去了领先优势。",
+      "start_ms": 134128,
+      "end_ms": 138160,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Because of this, the Cutty Sark lost her lead.",
+          "translation": null,
+          "start_ms": 134128,
+          "end_ms": 138160,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "After crossing the Equator, the captain called in at a port to have a new rudder fitted, but by now the Thermopylae was over five hundred miles ahead.",
+      "translation": "越过赤道后，船长停靠在一个港口，让人装上一个新舵，但此时“塞莫皮莱”号已经领先了五百多英里。",
+      "start_ms": 138416,
+      "end_ms": 150560,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "After crossing the Equator,",
+          "translation": null,
+          "start_ms": 138416,
+          "end_ms": 140710,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "the captain called in at a port to have a new rudder fitted,",
+          "translation": null,
+          "start_ms": 140710,
+          "end_ms": 145218,
+          "slot_start": 23,
+          "slot_end": 70,
+          "clip": "clips/sentence-17-2.flac"
+        },
+        {
+          "text": "but by now the Thermopylae was over five hundred miles ahead.",
+          "translation": null,
+          "start_ms": 145218,
+          "end_ms": 150560,
+          "slot_start": 70,
+          "slot_end": 120,
+          "clip": "clips/sentence-17-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Though the new rudder was fitted at tremendous speed, it was impossible for the Cutty Sark to win.",
+      "translation": "尽管新舵装得非常迅速，“卡蒂萨克”号已不可能获胜。",
+      "start_ms": 150680,
+      "end_ms": 158400,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Though the new rudder was fitted at tremendous speed,",
+          "translation": null,
+          "start_ms": 150680,
+          "end_ms": 154642,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "it was impossible for the Cutty Sark to win.",
+          "translation": null,
+          "start_ms": 154642,
+          "end_ms": 158400,
+          "slot_start": 44,
+          "slot_end": 79,
+          "clip": "clips/sentence-18-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "She arrived in England a week after the Thermopylae.",
+      "translation": "“卡蒂萨克”号在“塞莫皮莱”号之后一周才抵达英格兰。",
+      "start_ms": 158832,
+      "end_ms": 162960,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "She arrived in England a week after the Thermopylae.",
+          "translation": null,
+          "start_ms": 158832,
+          "end_ms": 162960,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "Even this was remarkable, considering that she had had so many delays.",
+      "translation": "考虑到她途中经历了那么多延误，这一成绩已经非常了不起了。",
+      "start_ms": 163040,
+      "end_ms": 168600,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "Even this was remarkable, considering that she had had so many delays.",
+          "translation": null,
+          "start_ms": 163040,
+          "end_ms": 168600,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "There is no doubt that if she had not lost her rudder she would have won the race easily.",
+      "translation": "毫无疑问，如果她的舵没有丢失，她本可以轻松赢得比赛。",
+      "start_ms": 168944,
+      "end_ms": 175780,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "There is no doubt that if she had not lost her rudder she would have won the race easily.",
+          "translation": null,
+          "start_ms": 168944,
+          "end_ms": 175780,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    }
+  ]
+}
