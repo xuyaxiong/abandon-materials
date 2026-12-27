@@ -1,0 +1,228 @@
+{
+  "slug": "nce2-36",
+  "book": "nce2",
+  "lesson": 36,
+  "title": "Across the Channel",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 60912,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Debbie Hart is going to swim across the English Channel tomorrow.",
+      "translation": "黛比·哈特明天将游过英吉利海峡。",
+      "start_ms": 14288,
+      "end_ms": 19500,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Debbie Hart is going to swim across the English Channel tomorrow.",
+          "translation": null,
+          "start_ms": 14288,
+          "end_ms": 19500,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "She is going to set out from the French coast at five o'clock in the morning.",
+      "translation": "她将于早上五点从法国海岸出发。",
+      "start_ms": 20080,
+      "end_ms": 25560,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "She is going to set out from the French coast at five o'clock in the morning.",
+          "translation": null,
+          "start_ms": 20080,
+          "end_ms": 25560,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Debbie is only eleven years old and she hopes to set up a new world record.",
+      "translation": "黛比只有十一岁，她希望能创造一项新的世界纪录。",
+      "start_ms": 26256,
+      "end_ms": 32740,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Debbie is only eleven years old and she hopes to set up a new world record.",
+          "translation": null,
+          "start_ms": 26256,
+          "end_ms": 32740,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "She is a strong swimmer and many people feel that she is sure to succeed.",
+      "translation": "她是个游泳能力很强的运动员，很多人都认为她一定会成功。",
+      "start_ms": 33140,
+      "end_ms": 39220,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "She is a strong swimmer and many people feel that she is sure to succeed.",
+          "translation": null,
+          "start_ms": 33140,
+          "end_ms": 39220,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Debbie's father will set out with her in a small boat.",
+      "translation": "黛比的父亲会和她一起乘一艘小船出发。",
+      "start_ms": 39840,
+      "end_ms": 44432,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Debbie's father will set out with her in a small boat.",
+          "translation": null,
+          "start_ms": 39840,
+          "end_ms": 44432,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Mr. Hart has trained his daughter for years.",
+      "translation": "哈特先生多年来一直在训练他的女儿。",
+      "start_ms": 44660,
+      "end_ms": 48440,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Mr. Hart has trained his daughter for years.",
+          "translation": null,
+          "start_ms": 44660,
+          "end_ms": 48440,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Tomorrow he will be watching her anxiously as she swims the long distance to England.",
+      "translation": "明天，当她游过漫长的距离前往英格兰时，他会焦急地注视着她。",
+      "start_ms": 48848,
+      "end_ms": 56020,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Tomorrow he will be watching her anxiously as she swims the long distance to England.",
+          "translation": null,
+          "start_ms": 48848,
+          "end_ms": 56020,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Debbie intends to take short rests every two hours.",
+      "translation": "黛比打算每两小时休息一会儿。",
+      "start_ms": 56740,
+      "end_ms": 61160,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Debbie intends to take short rests every two hours.",
+          "translation": null,
+          "start_ms": 56740,
+          "end_ms": 61160,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "She will have something to drink but she will not eat any solid food.",
+      "translation": "她会有东西喝，但她不会吃任何固体食物。",
+      "start_ms": 61360,
+      "end_ms": 66700,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "She will have something to drink but she will not eat any solid food.",
+          "translation": null,
+          "start_ms": 61360,
+          "end_ms": 66700,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Most of Debbie's school friends will be waiting for her on the English coast.",
+      "translation": "黛比的大多数同学都会在英格兰的海岸边等待着她。",
+      "start_ms": 67300,
+      "end_ms": 72760,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Most of Debbie's school friends will be waiting for her on the English coast.",
+          "translation": null,
+          "start_ms": 67300,
+          "end_ms": 72760,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Among them will be Debbie's mother, who swam the Channel herself when she was a girl.",
+      "translation": "其中会有黛比的母亲，她小时候也曾自己游过英吉利海峡。",
+      "start_ms": 73008,
+      "end_ms": 79900,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Among them will be Debbie's mother,",
+          "translation": null,
+          "start_ms": 73008,
+          "end_ms": 75680,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "who swam the Channel herself when she was a girl.",
+          "translation": null,
+          "start_ms": 76016,
+          "end_ms": 79900,
+          "slot_start": 28,
+          "slot_end": 67,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    }
+  ]
+}

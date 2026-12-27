@@ -1,0 +1,332 @@
+{
+  "slug": "nce2-26",
+  "book": "nce2",
+  "lesson": 26,
+  "title": "The Best Art Critics",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 72188,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "I am an art student and I paint a lot of pictures.",
+      "translation": "我是一名艺术专业的学生，经常画很多画。",
+      "start_ms": 15664,
+      "end_ms": 20700,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "I am an art student and I paint a lot of pictures.",
+          "translation": null,
+          "start_ms": 15664,
+          "end_ms": 20700,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Many people pretend that they understand modern art.",
+      "translation": "很多人假装自己理解现代艺术。",
+      "start_ms": 21200,
+      "end_ms": 26064,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Many people pretend that they understand modern art.",
+          "translation": null,
+          "start_ms": 21200,
+          "end_ms": 26064,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "They always tell you what a picture is 'about'.",
+      "translation": "他们总是告诉你一幅画“讲述”的是什么。",
+      "start_ms": 26064,
+      "end_ms": 30316,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "They always tell you what a picture is 'about'.",
+          "translation": null,
+          "start_ms": 26064,
+          "end_ms": 30316,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Of course, many pictures are not 'about' anything.",
+      "translation": "当然，很多画并没有“表达”任何内容。",
+      "start_ms": 30316,
+      "end_ms": 35046,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Of course, many pictures are not 'about' anything.",
+          "translation": null,
+          "start_ms": 30316,
+          "end_ms": 35046,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "They are just pretty patterns.",
+      "translation": "它们只不过是一些漂亮的图案罢了。",
+      "start_ms": 35046,
+      "end_ms": 37440,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "They are just pretty patterns.",
+          "translation": null,
+          "start_ms": 35046,
+          "end_ms": 37440,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "We like them in the same way that we like pretty curtain material.",
+      "translation": "我们喜欢它们，就像我们喜欢漂亮的窗帘面料一样。",
+      "start_ms": 37744,
+      "end_ms": 43100,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "We like them in the same way that we like pretty curtain material.",
+          "translation": null,
+          "start_ms": 37744,
+          "end_ms": 43100,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "I think that young children often appreciate modern pictures better than anyone else.",
+      "translation": "我认为，年幼的孩子往往比任何人都更懂得欣赏现代画。",
+      "start_ms": 43888,
+      "end_ms": 51744,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "I think that young children often appreciate modern pictures better than anyone else.",
+          "translation": null,
+          "start_ms": 43888,
+          "end_ms": 51744,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "They notice more.",
+      "translation": "他们能注意到更多。",
+      "start_ms": 51744,
+      "end_ms": 53520,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "They notice more.",
+          "translation": null,
+          "start_ms": 51744,
+          "end_ms": 53520,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "My sister is only seven, but she always tells me whether my pictures are good or not.",
+      "translation": "我妹妹才七岁，但她总是会告诉我我的画好不好。",
+      "start_ms": 53936,
+      "end_ms": 61968,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "My sister is only seven,",
+          "translation": null,
+          "start_ms": 53936,
+          "end_ms": 56766,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "but she always tells me whether my pictures are good or not.",
+          "translation": null,
+          "start_ms": 56766,
+          "end_ms": 61968,
+          "slot_start": 19,
+          "slot_end": 67,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "She came into my room yesterday.",
+      "translation": "她昨天进了我的房间。",
+      "start_ms": 62384,
+      "end_ms": 65120,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "She came into my room yesterday.",
+          "translation": null,
+          "start_ms": 62384,
+          "end_ms": 65120,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "'What are you doing?' she asked.",
+      "translation": "“你在做什么？”她问。",
+      "start_ms": 65616,
+      "end_ms": 68780,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "'What are you doing?' she asked.",
+          "translation": null,
+          "start_ms": 65616,
+          "end_ms": 68780,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "'I'm hanging this picture on the wall,' I answered. 'It's a new one. Do you like it?'",
+      "translation": "“我在把这幅画挂在墙上，”我回答说，“这是一幅新画。你喜欢吗？”",
+      "start_ms": 69040,
+      "end_ms": 76840,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "'I'm hanging this picture on the wall,",
+          "translation": null,
+          "start_ms": 69040,
+          "end_ms": 72300,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "I answered. 'It's a new one. Do you like it?'",
+          "translation": null,
+          "start_ms": 72304,
+          "end_ms": 76840,
+          "slot_start": 29,
+          "slot_end": 59,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "She looked at it critically for a moment.",
+      "translation": "她带着挑剔的眼光看了一会儿。",
+      "start_ms": 77168,
+      "end_ms": 80752,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "She looked at it critically for a moment.",
+          "translation": null,
+          "start_ms": 77168,
+          "end_ms": 80752,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "'It's all right,' she said, 'but isn't it upside down?'",
+      "translation": "“还行吧，”她说，“不过它不是倒挂了吗？”",
+      "start_ms": 80752,
+      "end_ms": 86120,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "'It's all right,' she said, 'but isn't it upside down?'",
+          "translation": null,
+          "start_ms": 80752,
+          "end_ms": 86120,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "I looked at it again.",
+      "translation": "我又看了一遍。",
+      "start_ms": 86640,
+      "end_ms": 88724,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "I looked at it again.",
+          "translation": null,
+          "start_ms": 86640,
+          "end_ms": 88724,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "She was right! It was!",
+      "translation": "她说得对！确实倒挂了！",
+      "start_ms": 88724,
+      "end_ms": 91880,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "She was right! It was!",
+          "translation": null,
+          "start_ms": 88724,
+          "end_ms": 91880,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    }
+  ]
+}

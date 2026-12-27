@@ -1,0 +1,199 @@
+{
+  "slug": "nce2-37",
+  "book": "nce2",
+  "lesson": 37,
+  "title": "The Olympic Games",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 63640,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "The Olympic Games will be held in our country in four years' time.",
+      "translation": "奥运会将于四年后在我们国家举行。",
+      "start_ms": 16656,
+      "end_ms": 21960,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "The Olympic Games will be held in our country in four years' time.",
+          "translation": null,
+          "start_ms": 16656,
+          "end_ms": 21960,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "As a great many people will be visiting the country, the government will be building new hotels, an immense stadium, and a new Olympic-standard swimming pool.",
+      "translation": "由于大批人将访问这个国家，政府将建造新的酒店、一座巨大的体育场，以及一个符合奥运标准的新游泳池。",
+      "start_ms": 22256,
+      "end_ms": 35680,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "As a great many people will be visiting the country,",
+          "translation": null,
+          "start_ms": 22256,
+          "end_ms": 26560,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "the government will be building new hotels, an immense stadium,",
+          "translation": null,
+          "start_ms": 26640,
+          "end_ms": 32110,
+          "slot_start": 42,
+          "slot_end": 94,
+          "clip": "clips/sentence-02-2.flac"
+        },
+        {
+          "text": "and a new Olympic-standard swimming pool.",
+          "translation": null,
+          "start_ms": 32110,
+          "end_ms": 35680,
+          "slot_start": 94,
+          "slot_end": 128,
+          "clip": "clips/sentence-02-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "They will also be building new roads and a special railway line.",
+      "translation": "他们还将修建新的道路和一条专门的铁路线。",
+      "start_ms": 36016,
+      "end_ms": 41420,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "They will also be building new roads and a special railway line.",
+          "translation": null,
+          "start_ms": 36016,
+          "end_ms": 41420,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The Games will be held just outside the capital and the whole area will be called 'Olympic City'.",
+      "translation": "这届奥运会将在首都近郊举行，整个地区将被称为“奥林匹克城”。",
+      "start_ms": 41776,
+      "end_ms": 49740,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The Games will be held just outside the capital and the whole area will be called 'Olympic City'.",
+          "translation": null,
+          "start_ms": 41776,
+          "end_ms": 49740,
+          "slot_start": 0,
+          "slot_end": 77,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Workers will have completed the new roads by the end of this year.",
+      "translation": "到今年年底，工人们将完成新道路的建设。",
+      "start_ms": 50300,
+      "end_ms": 55280,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Workers will have completed the new roads by the end of this year.",
+          "translation": null,
+          "start_ms": 50300,
+          "end_ms": 55280,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "By the end of next year, they will have finished work on the new stadium.",
+      "translation": "到明年年底，他们将完成新体育场的建设工作。",
+      "start_ms": 55472,
+      "end_ms": 61260,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "By the end of next year, they will have finished work on the new stadium.",
+          "translation": null,
+          "start_ms": 55472,
+          "end_ms": 61260,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "The fantastic modern buildings have been designed by Kurt Gunter.",
+      "translation": "这些令人惊叹的现代建筑是由库尔特·冈特设计的。",
+      "start_ms": 61744,
+      "end_ms": 67260,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "The fantastic modern buildings have been designed by Kurt Gunter.",
+          "translation": null,
+          "start_ms": 61744,
+          "end_ms": 67260,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Everybody will be watching anxiously as the new buildings go up.",
+      "translation": "随着新建筑拔地而起，每个人都会焦急地注视着。",
+      "start_ms": 68112,
+      "end_ms": 73380,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Everybody will be watching anxiously as the new buildings go up.",
+          "translation": null,
+          "start_ms": 68112,
+          "end_ms": 73380,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "We are all very excited and are looking forward to the Olympic Games because they have never been held before in this country.",
+      "translation": "我们都非常兴奋，也都很期待奥运会，因为奥运会以前从未在这个国家举办过。",
+      "start_ms": 74288,
+      "end_ms": 84280,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "We are all very excited and are looking forward to the Olympic Games because they have never been held before in this country.",
+          "translation": null,
+          "start_ms": 74288,
+          "end_ms": 84280,
+          "slot_start": 0,
+          "slot_end": 103,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "slug": "nce2-59",
+  "book": "nce2",
+  "lesson": 59,
+  "title": "In or Out",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 76404,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Our dog, Rex, used to sit outside our front gate and bark.",
+      "translation": "我们的狗雷克斯过去常常坐在前门外面，然后吠叫。",
+      "start_ms": 15184,
+      "end_ms": 21968,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Our dog, Rex, used to sit outside our front gate and bark.",
+          "translation": null,
+          "start_ms": 15184,
+          "end_ms": 21968,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Every time he wanted to come into the garden he would bark until someone opened the gate.",
+      "translation": "每次他想进入花园时，都会不停地吠叫，直到有人打开大门。",
+      "start_ms": 22224,
+      "end_ms": 29420,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Every time he wanted to come into the garden he would bark until someone opened the gate.",
+          "translation": null,
+          "start_ms": 22224,
+          "end_ms": 29420,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "As the neighbours complained of the noise, my husband spent weeks training him to press his paw on the latch to let himself in.",
+      "translation": "由于邻居们对噪音表示不满，我丈夫花了数周时间训练这只狗：让它用爪子按住门锁，从而自己能够进入家门。",
+      "start_ms": 30064,
+      "end_ms": 41328,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "As the neighbours complained of the noise,",
+          "translation": null,
+          "start_ms": 30064,
+          "end_ms": 33280,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "my husband spent weeks training him to press his paw on the latch to let himself in.",
+          "translation": null,
+          "start_ms": 33560,
+          "end_ms": 41328,
+          "slot_start": 35,
+          "slot_end": 102,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Rex soon became an expert at opening the gate.",
+      "translation": "雷克斯很快就成为了打开那扇门的专家。",
+      "start_ms": 41400,
+      "end_ms": 45904,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Rex soon became an expert at opening the gate.",
+          "translation": null,
+          "start_ms": 41400,
+          "end_ms": 45904,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "However, when I was going out shopping last week, I noticed him in the garden near the gate.",
+      "translation": "然而，上周我去购物的时候，我在大门附近的花园里看到了他。",
+      "start_ms": 45936,
+      "end_ms": 54288,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "However, when I was going out shopping last week,",
+          "translation": null,
+          "start_ms": 45936,
+          "end_ms": 50600,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "I noticed him in the garden near the gate.",
+          "translation": null,
+          "start_ms": 50608,
+          "end_ms": 54288,
+          "slot_start": 39,
+          "slot_end": 72,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "This time he was barking so that someone would let him out!",
+      "translation": "这次他大声吠叫，就是为了有人能放他出去！",
+      "start_ms": 54512,
+      "end_ms": 59344,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "This time he was barking so that someone would let him out!",
+          "translation": null,
+          "start_ms": 54512,
+          "end_ms": 59344,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Since then, he has developed another bad habit.",
+      "translation": "从那以后，他又养成了一个坏习惯。",
+      "start_ms": 59760,
+      "end_ms": 64496,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Since then, he has developed another bad habit.",
+          "translation": null,
+          "start_ms": 59760,
+          "end_ms": 64496,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "As soon as he opens the gate from the outside, he comes into the garden and waits until the gate shuts.",
+      "translation": "他一从外面打开大门，就走进花园，然后等待大门关上。",
+      "start_ms": 64752,
+      "end_ms": 73520,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "As soon as he opens the gate from the outside,",
+          "translation": null,
+          "start_ms": 64752,
+          "end_ms": 68620,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "he comes into the garden and waits until the gate shuts.",
+          "translation": null,
+          "start_ms": 68688,
+          "end_ms": 73520,
+          "slot_start": 36,
+          "slot_end": 81,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Then he sits and barks until someone lets him out.",
+      "translation": "然后他就坐着，不停地叫，直到有人放他出去。",
+      "start_ms": 73776,
+      "end_ms": 78192,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Then he sits and barks until someone lets him out.",
+          "translation": null,
+          "start_ms": 73776,
+          "end_ms": 78192,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "After this he immediately lets himself in and begins barking again.",
+      "translation": "之后，他立刻自己进了门，又开始吠叫起来。",
+      "start_ms": 78288,
+      "end_ms": 85340,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "After this he immediately lets himself in and begins barking again.",
+          "translation": null,
+          "start_ms": 78288,
+          "end_ms": 85340,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Yesterday my husband removed the gate and Rex got so annoyed we have not seen him since.",
+      "translation": "昨天我丈夫把那道门拆掉了，结果雷克斯非常生气，从那以后我们就再也没见过它了。",
+      "start_ms": 85980,
+      "end_ms": 94480,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Yesterday my husband removed the gate and Rex got so annoyed we have not seen him since.",
+          "translation": null,
+          "start_ms": 85980,
+          "end_ms": 94480,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    }
+  ]
+}

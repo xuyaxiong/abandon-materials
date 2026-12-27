@@ -1,0 +1,190 @@
+{
+  "slug": "nce2-18",
+  "book": "nce2",
+  "lesson": 18,
+  "title": "He Often does This",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 47556,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "After I had had lunch at a village pub, I looked for my bag.",
+      "translation": "在一家乡村酒吧吃过午饭后，我开始寻找我的包。",
+      "start_ms": 13968,
+      "end_ms": 20420,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "After I had had lunch at a village pub, I looked for my bag.",
+          "translation": null,
+          "start_ms": 13968,
+          "end_ms": 20420,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I had left it on a chair beside the door and now it wasn't there!",
+      "translation": "我之前把它放在门旁边的椅子上，但现在它不见了！",
+      "start_ms": 20656,
+      "end_ms": 26520,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I had left it on a chair beside the door and now it wasn't there!",
+          "translation": null,
+          "start_ms": 20656,
+          "end_ms": 26520,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "As I was looking for it, the landlord came in.",
+      "translation": "就在我找包的时候，店主走了进来。",
+      "start_ms": 27120,
+      "end_ms": 31600,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "As I was looking for it, the landlord came in.",
+          "translation": null,
+          "start_ms": 27120,
+          "end_ms": 31600,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "'Did you have a good meal?' he asked.",
+      "translation": "“你吃得怎么样？”他问道。",
+      "start_ms": 32144,
+      "end_ms": 35680,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "'Did you have a good meal?' he asked.",
+          "translation": null,
+          "start_ms": 32144,
+          "end_ms": 35680,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "'Yes, thank you,' I answered, 'but I can't pay the bill. I haven't got my bag.'",
+      "translation": "“是的，谢谢您，”我回答道，“但我没法付账。我的包不在身边。”",
+      "start_ms": 35680,
+      "end_ms": 43560,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "'Yes, thank you,' I answered,",
+          "translation": null,
+          "start_ms": 35680,
+          "end_ms": 38696,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "'but I can't pay the bill. I haven't got my bag.'",
+          "translation": null,
+          "start_ms": 38696,
+          "end_ms": 43560,
+          "slot_start": 20,
+          "slot_end": 53,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The landlord smiled and immediately went out.",
+      "translation": "店主笑了笑，立刻走了出去。",
+      "start_ms": 44016,
+      "end_ms": 48464,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The landlord smiled and immediately went out.",
+          "translation": null,
+          "start_ms": 44016,
+          "end_ms": 48464,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "In a few minutes he returned with my bag and gave it back to me.",
+      "translation": "几分钟后，他拿着我的包回来了，并把它交还给了我。",
+      "start_ms": 48496,
+      "end_ms": 54480,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "In a few minutes he returned with my bag and gave it back to me.",
+          "translation": null,
+          "start_ms": 48496,
+          "end_ms": 54480,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "'I'm very sorry,' he said.",
+      "translation": "“我非常抱歉，”他说。",
+      "start_ms": 54608,
+      "end_ms": 57780,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "'I'm very sorry,' he said.",
+          "translation": null,
+          "start_ms": 54608,
+          "end_ms": 57780,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "'My dog had taken it into the garden. He often does this!'",
+      "translation": "“我的狗把它叼到花园里去了。它经常这样！”",
+      "start_ms": 58160,
+      "end_ms": 63900,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "'My dog had taken it into the garden. He often does this!'",
+          "translation": null,
+          "start_ms": 58160,
+          "end_ms": 63900,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    }
+  ]
+}

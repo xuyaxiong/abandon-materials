@@ -1,0 +1,226 @@
+{
+  "slug": "nce2-96",
+  "book": "nce2",
+  "lesson": 96,
+  "title": "The Dead Return",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 81120,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "A Festival for the Dead is held once a year in Japan.",
+      "translation": "在日本，每年都会举行一次“亡灵节”（Festival for the Dead）。",
+      "start_ms": 17040,
+      "end_ms": 21740,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "A Festival for the Dead is held once a year in Japan.",
+          "translation": null,
+          "start_ms": 17040,
+          "end_ms": 21740,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "This festival is a cheerful occasion, for on this day, the dead are said to return to their homes and they are welcomed by the living.",
+      "translation": "这个节日是个欢乐的场合，因为据说在这一天，死者会回到家中，生者会迎接他们。",
+      "start_ms": 22448,
+      "end_ms": 33320,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "This festival is a cheerful occasion, for on this day,",
+          "translation": null,
+          "start_ms": 22448,
+          "end_ms": 27488,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "the dead are said to return to their homes and they are welcomed by the living.",
+          "translation": null,
+          "start_ms": 27488,
+          "end_ms": 33320,
+          "slot_start": 43,
+          "slot_end": 106,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "As they are expected to be hungry after their long journey, food is laid out for them.",
+      "translation": "由于预计他们在长途旅行后会感到饥饿，所以已经为他们摆好了食物。",
+      "start_ms": 34032,
+      "end_ms": 41260,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "As they are expected to be hungry after their long journey,",
+          "translation": null,
+          "start_ms": 34032,
+          "end_ms": 38660,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "food is laid out for them.",
+          "translation": null,
+          "start_ms": 38920,
+          "end_ms": 41260,
+          "slot_start": 48,
+          "slot_end": 68,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Specially-made lanterns are hung outside each house to help the dead to find their way.",
+      "translation": "每户人家的外面都挂着特制的灯笼，以帮助逝者找到回家的路。",
+      "start_ms": 41580,
+      "end_ms": 48580,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Specially-made lanterns are hung outside each house to help the dead to find their way.",
+          "translation": null,
+          "start_ms": 41580,
+          "end_ms": 48580,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "All night long, people dance and sing.",
+      "translation": "整晚，人们都在跳舞和唱歌。",
+      "start_ms": 49520,
+      "end_ms": 53520,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "All night long, people dance and sing.",
+          "translation": null,
+          "start_ms": 49520,
+          "end_ms": 53520,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "In the early morning the food that had been laid out for the dead is thrown into a river or into the sea as it is considered unlucky for anyone living to eat it.",
+      "translation": "清晨时分，那些原本为死者摆好的食物会被扔进河里或海里，因为人们认为生者吃它会带来厄运。",
+      "start_ms": 53776,
+      "end_ms": 68368,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "In the early morning the food that had been laid out for the dead is thrown into a river or into the sea as it is considered unlucky for anyone living to eat it.",
+          "translation": null,
+          "start_ms": 53776,
+          "end_ms": 68368,
+          "slot_start": 0,
+          "slot_end": 127,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "In towns that are near the sea, the tiny lanterns which had been hung in the streets the night before, are placed into the water when the festival is over.",
+      "translation": "在那些靠近海边的小镇上，前一晚挂在街上的那些小灯笼会在节日结束后被放入水中。",
+      "start_ms": 68944,
+      "end_ms": 81380,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "In towns that are near the sea,",
+          "translation": null,
+          "start_ms": 68944,
+          "end_ms": 71734,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "the tiny lanterns which had been hung in the streets the night before,",
+          "translation": null,
+          "start_ms": 71734,
+          "end_ms": 77280,
+          "slot_start": 24,
+          "slot_end": 81,
+          "clip": "clips/sentence-07-2.flac"
+        },
+        {
+          "text": "are placed into the water when the festival is over.",
+          "translation": null,
+          "start_ms": 77488,
+          "end_ms": 81380,
+          "slot_start": 81,
+          "slot_end": 123,
+          "clip": "clips/sentence-07-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Thousands of lanterns slowly drift out to sea guiding the dead on their return journey to the other world.",
+      "translation": "成千上万的灯笼缓缓漂向大海，为逝者指引返回另一个世界的道路。",
+      "start_ms": 81808,
+      "end_ms": 90800,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Thousands of lanterns slowly drift out to sea guiding the dead on their return journey to the other world.",
+          "translation": null,
+          "start_ms": 81808,
+          "end_ms": 90800,
+          "slot_start": 0,
+          "slot_end": 87,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "This is a moving spectacle, for crowds of people stand on the shore watching the lanterns drifting away until they can be seen no more.",
+      "translation": "这是一场令人感动的场面，成群的人站在岸边，看着那些灯笼渐渐远去，直到再也看不见。",
+      "start_ms": 91280,
+      "end_ms": 102580,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "This is a moving spectacle,",
+          "translation": null,
+          "start_ms": 91280,
+          "end_ms": 93740,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "for crowds of people stand on the shore watching the lanterns drifting away until they can be seen no more.",
+          "translation": null,
+          "start_ms": 94000,
+          "end_ms": 102580,
+          "slot_start": 22,
+          "slot_end": 109,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    }
+  ]
+}

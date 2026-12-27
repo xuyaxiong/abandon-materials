@@ -1,0 +1,236 @@
+{
+  "slug": "nce2-67",
+  "book": "nce2",
+  "lesson": 67,
+  "title": "Volcanoes",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 80628,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Haroun Tazieff, the Polish scientist, has spent his lifetime studying active volcanoes and deep caves in all parts of the world.",
+      "translation": "波兰科学家哈鲁恩·塔齐夫（Haroun Tazieff）毕生致力于研究世界各地的活火山和深洞穴。",
+      "start_ms": 15440,
+      "end_ms": 26920,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Haroun Tazieff, the Polish scientist,",
+          "translation": null,
+          "start_ms": 15440,
+          "end_ms": 19174,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "has spent his lifetime studying active volcanoes and deep caves in all parts of the world.",
+          "translation": null,
+          "start_ms": 19174,
+          "end_ms": 26920,
+          "slot_start": 31,
+          "slot_end": 105,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "In 1948, he went to Lake Kivu in the Congo to observe a new volcano which he later named Kituro.",
+      "translation": "1948年，他前往刚果的基伍湖（Lake Kivu），去观察一座新出现的火山，后来他将其命名为“基图罗”（Kituro）。",
+      "start_ms": 27536,
+      "end_ms": 37840,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "In 1948,",
+          "translation": null,
+          "start_ms": 27536,
+          "end_ms": 29320,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "he went to Lake Kivu in the Congo to observe a new volcano which he later named Kituro.",
+          "translation": null,
+          "start_ms": 29488,
+          "end_ms": 37840,
+          "slot_start": 6,
+          "slot_end": 75,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Tazieff was able to set up his camp very close to the volcano while it was erupting violently.",
+      "translation": "塔齐夫能够在火山剧烈喷发的时候，把营地搭建得离火山非常近。",
+      "start_ms": 39440,
+      "end_ms": 47920,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Tazieff was able to set up his camp very close to the volcano while it was erupting violently.",
+          "translation": null,
+          "start_ms": 39440,
+          "end_ms": 47920,
+          "slot_start": 0,
+          "slot_end": 76,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Though he managed to take a number of brilliant photographs, he could not stay near the volcano for very long.",
+      "translation": "尽管他拍到了许多精彩的照片，但他无法在火山附近停留太久。",
+      "start_ms": 48944,
+      "end_ms": 57780,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Though he managed to take a number of brilliant photographs,",
+          "translation": null,
+          "start_ms": 48944,
+          "end_ms": 53420,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "he could not stay near the volcano for very long.",
+          "translation": null,
+          "start_ms": 53552,
+          "end_ms": 57780,
+          "slot_start": 50,
+          "slot_end": 89,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "He noticed that a river of liquid rock was coming towards him.",
+      "translation": "他注意到一股由熔岩组成的“液体岩流”正朝他袭来。",
+      "start_ms": 58480,
+      "end_ms": 63560,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "He noticed that a river of liquid rock was coming towards him.",
+          "translation": null,
+          "start_ms": 58480,
+          "end_ms": 63560,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "It threatened to surround him completely, but Tazieff managed to escape just in time.",
+      "translation": "它眼看就要把他完全包围，但塔齐夫还是及时逃脱了。",
+      "start_ms": 63600,
+      "end_ms": 71700,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "It threatened to surround him completely, but Tazieff managed to escape just in time.",
+          "translation": null,
+          "start_ms": 63600,
+          "end_ms": 71700,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "He waited until the volcano became quiet and he was able to return two days later.",
+      "translation": "他一直等到火山平静下来，两天后才得以返回。",
+      "start_ms": 72464,
+      "end_ms": 79880,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "He waited until the volcano became quiet and he was able to return two days later.",
+          "translation": null,
+          "start_ms": 72464,
+          "end_ms": 79880,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "This time, he managed to climb into the mouth of Kituro so that he could take photographs and measure temperatures.",
+      "translation": "这一次，他设法爬进了基图罗火山的火山口，以便拍照并测量温度。",
+      "start_ms": 80144,
+      "end_ms": 90000,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "This time,",
+          "translation": null,
+          "start_ms": 80144,
+          "end_ms": 81620,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "he managed to climb into the mouth of Kituro so that he could take photographs and measure temperatures.",
+          "translation": null,
+          "start_ms": 81648,
+          "end_ms": 90000,
+          "slot_start": 8,
+          "slot_end": 94,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Tazieff has often risked his life in this way.",
+      "translation": "塔齐夫经常以这种方式冒着生命危险。",
+      "start_ms": 90720,
+      "end_ms": 94880,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Tazieff has often risked his life in this way.",
+          "translation": null,
+          "start_ms": 90720,
+          "end_ms": 94880,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "He has been able to tell us more about active volcanoes than any man alive.",
+      "translation": "关于活火山，他比任何在世的人都能告诉我们更多。",
+      "start_ms": 95344,
+      "end_ms": 102260,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "He has been able to tell us more about active volcanoes than any man alive.",
+          "translation": null,
+          "start_ms": 95344,
+          "end_ms": 102260,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    }
+  ]
+}

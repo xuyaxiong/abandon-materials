@@ -1,0 +1,247 @@
+{
+  "slug": "nce2-54",
+  "book": "nce2",
+  "lesson": 54,
+  "title": "Sticky Fingers",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 79572,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "After breakfast, I sent the children to school and then I went to the shops.",
+      "translation": "早餐后，我送孩子们去了学校，然后去了商店。",
+      "start_ms": 15504,
+      "end_ms": 22140,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "After breakfast, I sent the children to school and then I went to the shops.",
+          "translation": null,
+          "start_ms": 15504,
+          "end_ms": 22140,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "It was still early when I returned home.",
+      "translation": "我回到家时，时间还早。",
+      "start_ms": 22704,
+      "end_ms": 26320,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "It was still early when I returned home.",
+          "translation": null,
+          "start_ms": 22704,
+          "end_ms": 26320,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The children were at school, my husband was at work and the house was quiet.",
+      "translation": "孩子们都在学校，我丈夫也在上班，家里一片安静。",
+      "start_ms": 26992,
+      "end_ms": 33424,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The children were at school, my husband was at work and the house was quiet.",
+          "translation": null,
+          "start_ms": 26992,
+          "end_ms": 33424,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "So I decided to make some meat pies.",
+      "translation": "所以我决定做一些肉馅派。",
+      "start_ms": 33712,
+      "end_ms": 37440,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "So I decided to make some meat pies.",
+          "translation": null,
+          "start_ms": 33712,
+          "end_ms": 37440,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "In a short time I was busy mixing butter and flour and my hands were soon covered with sticky pastry.",
+      "translation": "没过多久，我就忙着搅拌黄油和面粉，很快我的双手就沾满了黏糊糊的面团。",
+      "start_ms": 38032,
+      "end_ms": 47020,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "In a short time I was busy mixing butter and flour and my hands were soon covered with sticky pastry.",
+          "translation": null,
+          "start_ms": 38032,
+          "end_ms": 47020,
+          "slot_start": 0,
+          "slot_end": 81,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "At exactly that moment, the telephone rang.",
+      "translation": "就在那一刻，电话响了。",
+      "start_ms": 47632,
+      "end_ms": 52220,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "At exactly that moment, the telephone rang.",
+          "translation": null,
+          "start_ms": 47632,
+          "end_ms": 52220,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Nothing could have been more annoying.",
+      "translation": "没有什么比这更让人恼火了。",
+      "start_ms": 52944,
+      "end_ms": 56120,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Nothing could have been more annoying.",
+          "translation": null,
+          "start_ms": 52944,
+          "end_ms": 56120,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "I picked up the receiver between two sticky fingers and was dismayed when I recognized the voice of Helen Bates.",
+      "translation": "我用两根黏糊糊的手指拿起听筒，听出是海伦·贝茨的声音时，感到很沮丧。",
+      "start_ms": 56432,
+      "end_ms": 66200,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "I picked up the receiver between two sticky fingers and was dismayed when I recognized the voice of Helen Bates.",
+          "translation": null,
+          "start_ms": 56432,
+          "end_ms": 66200,
+          "slot_start": 0,
+          "slot_end": 92,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "It took me ten minutes to persuade her to ring back later. At last I hung up the receiver.",
+      "translation": "我花了十分钟才说服她稍后再打来。最后我终于挂断了电话。",
+      "start_ms": 67664,
+      "end_ms": 76420,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "It took me ten minutes to persuade her to ring back later. At last I hung up the receiver.",
+          "translation": null,
+          "start_ms": 67664,
+          "end_ms": 76420,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "What a mess! There was pastry on my fingers, on the telephone, and on the doorknobs.",
+      "translation": "真是一团糟！我的手指上、电话上，还有门把手上都沾满了面团。",
+      "start_ms": 76848,
+      "end_ms": 86040,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "What a mess! There was pastry on my fingers, on the telephone,",
+          "translation": null,
+          "start_ms": 76848,
+          "end_ms": 84002,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "and on the doorknobs.",
+          "translation": null,
+          "start_ms": 84002,
+          "end_ms": 86040,
+          "slot_start": 48,
+          "slot_end": 65,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "I had no sooner got back to the kitchen than the doorbell rang loud enough to wake the dead.",
+      "translation": "我刚回到厨房，门铃就响了，声音大得足以把死人吵醒。",
+      "start_ms": 86672,
+      "end_ms": 94860,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "I had no sooner got back to the kitchen than the doorbell rang loud enough to wake the dead.",
+          "translation": null,
+          "start_ms": 86672,
+          "end_ms": 94860,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "This time it was the postman and he wanted me to sign for a registered letter!",
+      "translation": "这次是邮递员，他要我签收一封挂号信！",
+      "start_ms": 95536,
+      "end_ms": 102040,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "This time it was the postman and he wanted me to sign for a registered letter!",
+          "translation": null,
+          "start_ms": 95536,
+          "end_ms": 102040,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    }
+  ]
+}

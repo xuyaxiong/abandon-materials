@@ -1,0 +1,208 @@
+{
+  "slug": "nce2-29",
+  "book": "nce2",
+  "lesson": 29,
+  "title": "Taxi",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 74036,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Captain Ben Fawcett has bought an unusual taxi and has begun a new service.",
+      "translation": "本·福塞特船长买了一辆与众不同的出租车，并开始提供一项新的服务。",
+      "start_ms": 15408,
+      "end_ms": 22600,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Captain Ben Fawcett has bought an unusual taxi and has begun a new service.",
+          "translation": null,
+          "start_ms": 15408,
+          "end_ms": 22600,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "The 'taxi' is a small Swiss aeroplane called a 'Pilatus Porter'.",
+      "translation": "这架“出租车”是一架小型瑞士飞机，名叫“皮拉图斯·波特”。",
+      "start_ms": 23056,
+      "end_ms": 28820,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "The 'taxi' is a small Swiss aeroplane called a 'Pilatus Porter'.",
+          "translation": null,
+          "start_ms": 23056,
+          "end_ms": 28820,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "This wonderful plane can carry seven passengers.",
+      "translation": "这架出色的飞机可以搭载七名乘客。",
+      "start_ms": 29424,
+      "end_ms": 33740,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "This wonderful plane can carry seven passengers.",
+          "translation": null,
+          "start_ms": 29424,
+          "end_ms": 33740,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The most surprising thing about it, however, is that it can land anywhere: on snow, water, or even on a ploughed field.",
+      "translation": "然而，最令人惊讶的是：它可以在任何地方降落——无论是雪地上、水面上，还是已经翻耕过的田地里。",
+      "start_ms": 34080,
+      "end_ms": 46180,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The most surprising thing about it, however, is that it can land anywhere: on snow,",
+          "translation": null,
+          "start_ms": 34080,
+          "end_ms": 42482,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "water, or even on a ploughed field.",
+          "translation": null,
+          "start_ms": 42482,
+          "end_ms": 46180,
+          "slot_start": 65,
+          "slot_end": 92,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Captain Fawcett's first passenger was a doctor who flew from Birmingham to a lonely village in the Welsh mountains.",
+      "translation": "福塞特船长的第一位乘客是一位医生，他乘飞机从伯明翰飞往威尔士山区的一个偏僻村庄。",
+      "start_ms": 46900,
+      "end_ms": 56100,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Captain Fawcett's first passenger was a doctor who flew from Birmingham to a lonely village in the Welsh mountains.",
+          "translation": null,
+          "start_ms": 46900,
+          "end_ms": 56100,
+          "slot_start": 0,
+          "slot_end": 95,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Since then, Captain Fawcett has flown passengers to many unusual places.",
+      "translation": "从那以后，福塞特船长已经送乘客去过许多不寻常的地方。",
+      "start_ms": 56592,
+      "end_ms": 63620,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Since then, Captain Fawcett has flown passengers to many unusual places.",
+          "translation": null,
+          "start_ms": 56592,
+          "end_ms": 63620,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Once he landed on the roof of a block of flats and on another occasion, he landed in a deserted car park.",
+      "translation": "有一次，他降落在一栋公寓楼的屋顶上；另一次，他降落在一个废弃的停车场里。",
+      "start_ms": 64176,
+      "end_ms": 74160,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Once he landed on the roof of a block of flats and on another occasion,",
+          "translation": null,
+          "start_ms": 64176,
+          "end_ms": 70982,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "he landed in a deserted car park.",
+          "translation": null,
+          "start_ms": 70982,
+          "end_ms": 74160,
+          "slot_start": 56,
+          "slot_end": 82,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Captain Fawcett has just refused a strange request from a businessman.",
+      "translation": "福塞特船长刚刚拒绝了一位商人的奇怪请求。",
+      "start_ms": 74600,
+      "end_ms": 80320,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Captain Fawcett has just refused a strange request from a businessman.",
+          "translation": null,
+          "start_ms": 74600,
+          "end_ms": 80320,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The man wanted to fly to Rockall, a lonely island in the Atlantic Ocean, but Captain Fawcett did not take him because the trip was too dangerous.",
+      "translation": "这个人想去大西洋上一座孤寂的岛屿——罗卡尔岛，但福塞特船长没有带他，因为这次旅程太危险了。",
+      "start_ms": 80848,
+      "end_ms": 93580,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The man wanted to fly to Rockall, a lonely island in the Atlantic Ocean,",
+          "translation": null,
+          "start_ms": 80848,
+          "end_ms": 87920,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "but Captain Fawcett did not take him because the trip was too dangerous.",
+          "translation": null,
+          "start_ms": 87952,
+          "end_ms": 93580,
+          "slot_start": 57,
+          "slot_end": 116,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    }
+  ]
+}

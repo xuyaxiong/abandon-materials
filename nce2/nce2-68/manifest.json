@@ -1,0 +1,294 @@
+{
+  "slug": "nce2-68",
+  "book": "nce2",
+  "lesson": 68,
+  "title": "Persistent",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 78736,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "I crossed the street to avoid meeting him but he saw me and came running towards me.",
+      "translation": "我穿过马路想避开他，但他看到了我，然后跑了过来。",
+      "start_ms": 17296,
+      "end_ms": 24720,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "I crossed the street to avoid meeting him but he saw me and came running towards me.",
+          "translation": null,
+          "start_ms": 17296,
+          "end_ms": 24720,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "It was no use pretending that I had not seen him, so I waved to him.",
+      "translation": "假装没看见他是没用的，所以我向他挥了挥手。",
+      "start_ms": 24912,
+      "end_ms": 31940,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "It was no use pretending that I had not seen him,",
+          "translation": null,
+          "start_ms": 24912,
+          "end_ms": 29608,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "so I waved to him.",
+          "translation": null,
+          "start_ms": 29608,
+          "end_ms": 31940,
+          "slot_start": 38,
+          "slot_end": 51,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "I never enjoy meeting Nigel Dykes.",
+      "translation": "我从来都不喜欢见到尼格尔·戴克斯。",
+      "start_ms": 32240,
+      "end_ms": 36436,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "I never enjoy meeting Nigel Dykes.",
+          "translation": null,
+          "start_ms": 32240,
+          "end_ms": 36436,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "He never has anything to do.",
+      "translation": "他总是无事可做。",
+      "start_ms": 36436,
+      "end_ms": 39840,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "He never has anything to do.",
+          "translation": null,
+          "start_ms": 36436,
+          "end_ms": 39840,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "No matter how busy you are, he always insists on coming with you.",
+      "translation": "无论你有多忙，他总是坚持要跟着你。",
+      "start_ms": 40016,
+      "end_ms": 46960,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "No matter how busy you are, he always insists on coming with you.",
+          "translation": null,
+          "start_ms": 40016,
+          "end_ms": 46960,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "I had to think of a way of preventing him from following me around all morning.",
+      "translation": "我得想办法阻止他一整个早上都跟着我。",
+      "start_ms": 47440,
+      "end_ms": 53740,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "I had to think of a way of preventing him from following me around all morning.",
+          "translation": null,
+          "start_ms": 47440,
+          "end_ms": 53740,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "'Hello, Nigel,' I said. 'Fancy meeting you here!'",
+      "translation": "“你好，尼格尔，”我说，“真没想到在这里遇见你！”",
+      "start_ms": 54480,
+      "end_ms": 59880,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "'Hello, Nigel,' I said. 'Fancy meeting you here!'",
+          "translation": null,
+          "start_ms": 54480,
+          "end_ms": 59880,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "'Hi, Elizabeth,' Nigel answered. 'I was just wondering how to spend the morning--until I saw you.",
+      "translation": "“嗨，伊丽莎白，”尼格尔回答，“我正琢磨着这个上午该怎么打发呢——直到我看到了你。”",
+      "start_ms": 60240,
+      "end_ms": 70220,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "'Hi, Elizabeth,",
+          "translation": null,
+          "start_ms": 60240,
+          "end_ms": 61960,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "Nigel answered. 'I was just wondering how to spend the morning--until I saw you.",
+          "translation": null,
+          "start_ms": 62080,
+          "end_ms": 70220,
+          "slot_start": 11,
+          "slot_end": 73,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "You're not busy doing anything, are you?'",
+      "translation": "你没什么事情要忙吧？",
+      "start_ms": 70480,
+      "end_ms": 73940,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "You're not busy doing anything, are you?'",
+          "translation": null,
+          "start_ms": 70480,
+          "end_ms": 73940,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "'No, not at all,' I answered. 'I'm going to...'",
+      "translation": "“不，一点也不忙，”我回答道，“我正要去……”",
+      "start_ms": 74224,
+      "end_ms": 79440,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "'No, not at all,' I answered. 'I'm going to...'",
+          "translation": null,
+          "start_ms": 74224,
+          "end_ms": 79440,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "'Would you mind my coming with you?' he asked, before I had finished speaking.",
+      "translation": "“你介意我跟你一起去吗？”我话还没说完，他就问道。",
+      "start_ms": 79536,
+      "end_ms": 86040,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "'Would you mind my coming with you?' he asked, before I had finished speaking.",
+          "translation": null,
+          "start_ms": 79536,
+          "end_ms": 86040,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "'Not at all,' I lied, 'but I'm going to the dentist.'",
+      "translation": "“不介意，”我撒谎说，“不过我要去看牙医。”",
+      "start_ms": 86160,
+      "end_ms": 91660,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "'Not at all,' I lied, 'but I'm going to the dentist.'",
+          "translation": null,
+          "start_ms": 86160,
+          "end_ms": 91660,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "'Then I'll come with you,' he answered.",
+      "translation": "“那我就跟你一起去。”他回答道。",
+      "start_ms": 92240,
+      "end_ms": 95500,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "'Then I'll come with you,' he answered.",
+          "translation": null,
+          "start_ms": 92240,
+          "end_ms": 95500,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "'There's always plenty to read in the waiting room!'",
+      "translation": "“候诊室里总是有很多东西可以读！”",
+      "start_ms": 95780,
+      "end_ms": 99900,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "'There's always plenty to read in the waiting room!'",
+          "translation": null,
+          "start_ms": 95780,
+          "end_ms": 99900,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    }
+  ]
+}

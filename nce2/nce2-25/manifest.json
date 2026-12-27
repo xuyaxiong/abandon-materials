@@ -1,0 +1,314 @@
+{
+  "slug": "nce2-25",
+  "book": "nce2",
+  "lesson": 25,
+  "title": "Do the English Speak English",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 74136,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "I arrived in London at last.",
+      "translation": "我终于到了伦敦。",
+      "start_ms": 17392,
+      "end_ms": 20540,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "I arrived in London at last.",
+          "translation": null,
+          "start_ms": 17392,
+          "end_ms": 20540,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "The railway station was big, black and dark.",
+      "translation": "火车站又大又黑，显得非常阴暗。",
+      "start_ms": 20720,
+      "end_ms": 25840,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "The railway station was big, black and dark.",
+          "translation": null,
+          "start_ms": 20720,
+          "end_ms": 25840,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "I did not know the way to my hotel, so I asked a porter.",
+      "translation": "我不知道怎么去我的酒店，于是我问了一个行李搬运工。",
+      "start_ms": 26032,
+      "end_ms": 31820,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "I did not know the way to my hotel, so I asked a porter.",
+          "translation": null,
+          "start_ms": 26032,
+          "end_ms": 31820,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "I not only spoke English very carefully, but very clearly as well.",
+      "translation": "我说英语不仅非常小心、非常仔细，而且也非常清晰。",
+      "start_ms": 32272,
+      "end_ms": 39340,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "I not only spoke English very carefully, but very clearly as well.",
+          "translation": null,
+          "start_ms": 32272,
+          "end_ms": 39340,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The porter, however, could not understand me.",
+      "translation": "然而，那个行李搬运工却听不懂我。",
+      "start_ms": 39856,
+      "end_ms": 43860,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The porter, however, could not understand me.",
+          "translation": null,
+          "start_ms": 39856,
+          "end_ms": 43860,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "I repeated my question several times and at last he understood.",
+      "translation": "我重复了几次我的问题，最后他才明白了。",
+      "start_ms": 44144,
+      "end_ms": 50640,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "I repeated my question several times and at last he understood.",
+          "translation": null,
+          "start_ms": 44144,
+          "end_ms": 50640,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "He answered me, but he spoke neither slowly nor clearly.",
+      "translation": "他回答了我，但他说得既不慢也不清晰。",
+      "start_ms": 51056,
+      "end_ms": 56440,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "He answered me, but he spoke neither slowly nor clearly.",
+          "translation": null,
+          "start_ms": 51056,
+          "end_ms": 56440,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "'I am a foreigner,' I said.",
+      "translation": "“我是外国人，”我说。",
+      "start_ms": 57072,
+      "end_ms": 60580,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "'I am a foreigner,' I said.",
+          "translation": null,
+          "start_ms": 57072,
+          "end_ms": 60580,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Then he spoke slowly, but I could not understand him.",
+      "translation": "然后他说得很慢，但我还是听不懂他。",
+      "start_ms": 60816,
+      "end_ms": 66340,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Then he spoke slowly, but I could not understand him.",
+          "translation": null,
+          "start_ms": 60816,
+          "end_ms": 66340,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "My teacher never spoke English like that!",
+      "translation": "我的老师从来都不会那样说英语！",
+      "start_ms": 66800,
+      "end_ms": 71120,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "My teacher never spoke English like that!",
+          "translation": null,
+          "start_ms": 66800,
+          "end_ms": 71120,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "The porter and I looked at each other and smiled.",
+      "translation": "那个行李搬运工和我对视了一眼，然后都笑了。",
+      "start_ms": 71376,
+      "end_ms": 75300,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "The porter and I looked at each other and smiled.",
+          "translation": null,
+          "start_ms": 71376,
+          "end_ms": 75300,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Then he said something and I understood it.",
+      "translation": "接着他说了些什么，我听懂了。",
+      "start_ms": 75600,
+      "end_ms": 79408,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Then he said something and I understood it.",
+          "translation": null,
+          "start_ms": 75600,
+          "end_ms": 79408,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "'You'll soon learn English!' he said.",
+      "translation": "“你很快就能学会英语的！”他说。",
+      "start_ms": 79792,
+      "end_ms": 83600,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "'You'll soon learn English!' he said.",
+          "translation": null,
+          "start_ms": 79792,
+          "end_ms": 83600,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "I wonder.",
+      "translation": "我怀疑。",
+      "start_ms": 84048,
+      "end_ms": 85520,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "I wonder.",
+          "translation": null,
+          "start_ms": 84048,
+          "end_ms": 85520,
+          "slot_start": 0,
+          "slot_end": 7,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "In England, each person speaks a different language.",
+      "translation": "在英格兰，每个人说着不同的语言。",
+      "start_ms": 86224,
+      "end_ms": 90800,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "In England, each person speaks a different language.",
+          "translation": null,
+          "start_ms": 86224,
+          "end_ms": 90800,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "The English understand each other, but I don't understand them!",
+      "translation": "英国人之间可以互相理解，但我却听不懂他们的话！",
+      "start_ms": 90992,
+      "end_ms": 97180,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "The English understand each other, but I don't understand them!",
+          "translation": null,
+          "start_ms": 90992,
+          "end_ms": 97180,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    }
+  ]
+}

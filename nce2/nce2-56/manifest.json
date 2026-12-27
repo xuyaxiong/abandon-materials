@@ -1,0 +1,247 @@
+{
+  "slug": "nce2-56",
+  "book": "nce2",
+  "lesson": 56,
+  "title": "Faster Than Sound",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 75376,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Once a year, a race is held for old cars.",
+      "translation": "每年都会举办一场专为老爷车设计的比赛。",
+      "start_ms": 15184,
+      "end_ms": 19980,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Once a year, a race is held for old cars.",
+          "translation": null,
+          "start_ms": 15184,
+          "end_ms": 19980,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "A lot of cars entered for this race last year and there was a great deal of excitement just before it began.",
+      "translation": "去年有大量的汽车参加了这场比赛，比赛开始前大家都充满了兴奋之情。",
+      "start_ms": 20592,
+      "end_ms": 29620,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "A lot of cars entered for this race last year and there was a great deal of excitement just before it began.",
+          "translation": null,
+          "start_ms": 20592,
+          "end_ms": 29620,
+          "slot_start": 0,
+          "slot_end": 86,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "One of the most handsome cars was a Rolls-Royce Silver Ghost.",
+      "translation": "其中最引人注目的汽车之一是劳斯莱斯银魅（Rolls-Royce Silver Ghost）。",
+      "start_ms": 30400,
+      "end_ms": 35920,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "One of the most handsome cars was a Rolls-Royce Silver Ghost.",
+          "translation": null,
+          "start_ms": 30400,
+          "end_ms": 35920,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The most unusual car was a Benz which had only three wheels.",
+      "translation": "最不寻常的汽车是一辆只有三个轮子的奔驰（Benz）汽车。",
+      "start_ms": 36336,
+      "end_ms": 42680,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The most unusual car was a Benz which had only three wheels.",
+          "translation": null,
+          "start_ms": 36336,
+          "end_ms": 42680,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Built in 1885, it was the oldest car taking part.",
+      "translation": "这辆汽车建于1885年，是参赛车辆中历史最悠久的一辆。",
+      "start_ms": 43200,
+      "end_ms": 49328,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Built in 1885, it was the oldest car taking part.",
+          "translation": null,
+          "start_ms": 43200,
+          "end_ms": 49328,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "After a great many loud explosions, the race began.",
+      "translation": "在许多巨大的爆炸声之后，比赛终于开始了。",
+      "start_ms": 49840,
+      "end_ms": 55040,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "After a great many loud explosions, the race began.",
+          "translation": null,
+          "start_ms": 49840,
+          "end_ms": 55040,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Many of the cars broke down on the course and some drivers spent more time under their cars than in them!",
+      "translation": "许多汽车在赛道上发生了故障；有些司机花在检查汽车故障上的时间，甚至比他们实际驾驶汽车的时间还要长！",
+      "start_ms": 55760,
+      "end_ms": 64740,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Many of the cars broke down on the course and some drivers spent more time under their cars than in them!",
+          "translation": null,
+          "start_ms": 55760,
+          "end_ms": 64740,
+          "slot_start": 0,
+          "slot_end": 84,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "A few cars, however, completed the race.",
+      "translation": "然而，还是有几辆车完成了比赛。",
+      "start_ms": 65520,
+      "end_ms": 69140,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "A few cars, however, completed the race.",
+          "translation": null,
+          "start_ms": 65520,
+          "end_ms": 69140,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The winning car reached a speed of forty miles an hour -- much faster than any of its rivals.",
+      "translation": "获胜的汽车达到了每小时40英里的速度——这比它的所有竞争对手都要快得多。",
+      "start_ms": 69360,
+      "end_ms": 77660,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The winning car reached a speed of forty miles an hour --",
+          "translation": null,
+          "start_ms": 69360,
+          "end_ms": 74232,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "much faster than any of its rivals.",
+          "translation": null,
+          "start_ms": 74232,
+          "end_ms": 77660,
+          "slot_start": 44,
+          "slot_end": 72,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "It sped downhill at the end of the race and its driver had a lot of trouble trying to stop it.",
+      "translation": "在比赛结束时，这辆车飞快地冲下了山坡，它的驾驶员费了很大劲才设法让它停下来。",
+      "start_ms": 78128,
+      "end_ms": 85424,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "It sped downhill at the end of the race and its driver had a lot of trouble trying to stop it.",
+          "translation": null,
+          "start_ms": 78128,
+          "end_ms": 85424,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "The race gave everyone a great deal of pleasure.",
+      "translation": "这场比赛给大家带来了极大的乐趣。",
+      "start_ms": 85744,
+      "end_ms": 89780,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "The race gave everyone a great deal of pleasure.",
+          "translation": null,
+          "start_ms": 85744,
+          "end_ms": 89780,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "It was very different from modern car races but no less exciting.",
+      "translation": "这与现代的汽车比赛非常不同，但同样令人兴奋。",
+      "start_ms": 89872,
+      "end_ms": 96000,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "It was very different from modern car races but no less exciting.",
+          "translation": null,
+          "start_ms": 89872,
+          "end_ms": 96000,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    }
+  ]
+}

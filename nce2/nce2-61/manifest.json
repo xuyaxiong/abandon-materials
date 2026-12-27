@@ -1,0 +1,217 @@
+{
+  "slug": "nce2-61",
+  "book": "nce2",
+  "lesson": 61,
+  "title": "Trouble with the Hubble",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 76016,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "The Hubble telescope was launched into space by NASA on April 20, 1990 at a cost of over a billion dollars.",
+      "translation": "哈勃望远镜由美国国家航空航天局于1990年4月20日发射升空，耗资超过10亿美元。",
+      "start_ms": 16752,
+      "end_ms": 28000,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "The Hubble telescope was launched into space by NASA on April 20,",
+          "translation": null,
+          "start_ms": 16752,
+          "end_ms": 22980,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "1990 at a cost of over a billion dollars.",
+          "translation": null,
+          "start_ms": 22980,
+          "end_ms": 28000,
+          "slot_start": 53,
+          "slot_end": 85,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Right from the start there was trouble with the Hubble.",
+      "translation": "从一开始，哈勃望远镜就遇到了麻烦。",
+      "start_ms": 28368,
+      "end_ms": 32920,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Right from the start there was trouble with the Hubble.",
+          "translation": null,
+          "start_ms": 28368,
+          "end_ms": 32920,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The pictures it sent us were very disappointing because its main mirror was faulty!",
+      "translation": "它发给我们的照片非常令人失望，因为它的主镜有故障！",
+      "start_ms": 33520,
+      "end_ms": 40420,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The pictures it sent us were very disappointing because its main mirror was faulty!",
+          "translation": null,
+          "start_ms": 33520,
+          "end_ms": 40420,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "NASA is now going to put the telescope right, so it will soon be sending up four astronauts to repair it.",
+      "translation": "美国国家航空航天局现在打算修好这台望远镜，因此很快就会派出四名宇航员去维修它。",
+      "start_ms": 41160,
+      "end_ms": 50416,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "NASA is now going to put the telescope right,",
+          "translation": null,
+          "start_ms": 41160,
+          "end_ms": 45120,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "so it will soon be sending up four astronauts to repair it.",
+          "translation": null,
+          "start_ms": 45120,
+          "end_ms": 50416,
+          "slot_start": 36,
+          "slot_end": 83,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The shuttle Endeavour will be taking the astronauts to the Hubble.",
+      "translation": "“奋进号”航天飞机将把宇航员送往哈勃望远镜所在的位置。",
+      "start_ms": 50864,
+      "end_ms": 55480,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The shuttle Endeavour will be taking the astronauts to the Hubble.",
+          "translation": null,
+          "start_ms": 50864,
+          "end_ms": 55480,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "A robot-arm from the Endeavour will grab the telescope and hold it while the astronauts make the necessary repairs.",
+      "translation": "“奋进号”航天飞机的机械臂会抓住望远镜并固定住它，同时宇航员进行必要的维修。",
+      "start_ms": 55984,
+      "end_ms": 65460,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "A robot-arm from the Endeavour will grab the telescope and hold it while the astronauts make the necessary repairs.",
+          "translation": null,
+          "start_ms": 55984,
+          "end_ms": 65460,
+          "slot_start": 0,
+          "slot_end": 95,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Of course, the Hubble is above the earth's atmosphere, so it will soon be sending us the clearest pictures of the stars and distant galaxies that we have ever seen.",
+      "translation": "当然，哈勃望远镜位于地球大气层之外，因此它很快就会向我们传回我们所见过的最清晰的恒星和遥远星系图像。",
+      "start_ms": 66040,
+      "end_ms": 80000,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Of course, the Hubble is above the earth's atmosphere,",
+          "translation": null,
+          "start_ms": 66040,
+          "end_ms": 70740,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "so it will soon be sending us the clearest pictures of the stars and distant galaxies that we have ever seen.",
+          "translation": null,
+          "start_ms": 70928,
+          "end_ms": 80000,
+          "slot_start": 43,
+          "slot_end": 131,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "The Hubble will tell us a great deal about the age and size of the universe.",
+      "translation": "哈勃望远镜将告诉我们大量关于宇宙年龄和规模的信息。",
+      "start_ms": 80400,
+      "end_ms": 86760,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "The Hubble will tell us a great deal about the age and size of the universe.",
+          "translation": null,
+          "start_ms": 80400,
+          "end_ms": 86760,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "By the time you read this, the Hubble's eagle eye will have sent us thousands and thousands of wonderful pictures.",
+      "translation": "等到你读到这篇文章时，哈勃望远镜那“鹰一般的目光”已经为我们传回了成千上万张精彩的图片。",
+      "start_ms": 87472,
+      "end_ms": 97120,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "By the time you read this,",
+          "translation": null,
+          "start_ms": 87472,
+          "end_ms": 90160,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "the Hubble's eagle eye will have sent us thousands and thousands of wonderful pictures.",
+          "translation": null,
+          "start_ms": 90240,
+          "end_ms": 97120,
+          "slot_start": 20,
+          "slot_end": 92,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    }
+  ]
+}

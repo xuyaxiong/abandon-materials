@@ -1,0 +1,284 @@
+{
+  "slug": "nce2-78",
+  "book": "nce2",
+  "lesson": 78,
+  "title": "The Last One",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 91144,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "After reading an article entitled 'Cigarette Smoking and Your Health' I lit a cigarette to calm my nerves.",
+      "translation": "在读完一篇题为《吸烟与健康》的文章后，我点燃了一支烟来缓解自己的紧张情绪。",
+      "start_ms": 15440,
+      "end_ms": 25500,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "After reading an article entitled 'Cigarette Smoking and Your Health' I lit a cigarette to calm my nerves.",
+          "translation": null,
+          "start_ms": 15440,
+          "end_ms": 25500,
+          "slot_start": 0,
+          "slot_end": 86,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I smoked with concentration and pleasure as I was sure that this would be my last cigarette.",
+      "translation": "我专注而愉悦地抽着这支烟，因为我知道这将是我的最后一支烟了。",
+      "start_ms": 25904,
+      "end_ms": 34320,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I smoked with concentration and pleasure as I was sure that this would be my last cigarette.",
+          "translation": null,
+          "start_ms": 25904,
+          "end_ms": 34320,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "For a whole week I did not smoke at all and during this time my wife suffered terribly.",
+      "translation": "整整一个星期里，我都没有抽烟；而在这期间，我的妻子却承受了极大的痛苦。",
+      "start_ms": 34768,
+      "end_ms": 43040,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "For a whole week I did not smoke at all and during this time my wife suffered terribly.",
+          "translation": null,
+          "start_ms": 34768,
+          "end_ms": 43040,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "I had all the usual symptoms of someone giving up smoking: a bad temper and an enormous appetite.",
+      "translation": "我出现了所有典型的戒烟后症状：脾气变得暴躁，食欲变得异常旺盛。",
+      "start_ms": 43536,
+      "end_ms": 52900,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "I had all the usual symptoms of someone giving up smoking:",
+          "translation": null,
+          "start_ms": 43536,
+          "end_ms": 48940,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "a bad temper and an enormous appetite.",
+          "translation": null,
+          "start_ms": 49104,
+          "end_ms": 52900,
+          "slot_start": 47,
+          "slot_end": 78,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "My friends kept on offering me cigarettes and cigars.",
+      "translation": "我的朋友们一直不停地给我递香烟和雪茄。",
+      "start_ms": 53488,
+      "end_ms": 58340,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "My friends kept on offering me cigarettes and cigars.",
+          "translation": null,
+          "start_ms": 53488,
+          "end_ms": 58340,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "They made no effort to hide their amusement whenever I produced a packet of sweets from my pocket.",
+      "translation": "每当我从口袋里掏出一包糖果时，他们总是毫不掩饰地觉得好笑。",
+      "start_ms": 58832,
+      "end_ms": 67160,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "They made no effort to hide their amusement whenever I produced a packet of sweets from my pocket.",
+          "translation": null,
+          "start_ms": 58832,
+          "end_ms": 67160,
+          "slot_start": 0,
+          "slot_end": 80,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "After seven days of this I went to a party.",
+      "translation": "这样过了七天后，我去参加了一个聚会。",
+      "start_ms": 67952,
+      "end_ms": 72200,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "After seven days of this I went to a party.",
+          "translation": null,
+          "start_ms": 67952,
+          "end_ms": 72200,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Everybody around me was smoking and I felt extremely uncomfortable.",
+      "translation": "我周围的每个人都在抽烟，这让我感到非常不舒服。",
+      "start_ms": 72720,
+      "end_ms": 78740,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Everybody around me was smoking and I felt extremely uncomfortable.",
+          "translation": null,
+          "start_ms": 72720,
+          "end_ms": 78740,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "When my old friend Brian urged me to accept a cigarette, it was more than I could bear.",
+      "translation": "当我的老朋友布莱恩劝我接一支烟时，我真的再也无法忍受了。",
+      "start_ms": 79472,
+      "end_ms": 87960,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "When my old friend Brian urged me to accept a cigarette,",
+          "translation": null,
+          "start_ms": 79472,
+          "end_ms": 84560,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "it was more than I could bear.",
+          "translation": null,
+          "start_ms": 84752,
+          "end_ms": 87960,
+          "slot_start": 45,
+          "slot_end": 68,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "I took one guiltily, lit it and smoked with satisfaction.",
+      "translation": "我带着一丝内疚感拿了一支烟，点燃它后，心满意足地抽了起来。",
+      "start_ms": 88880,
+      "end_ms": 94600,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "I took one guiltily, lit it and smoked with satisfaction.",
+          "translation": null,
+          "start_ms": 88880,
+          "end_ms": 94600,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "My wife was delighted that things had returned to normal once more.",
+      "translation": "我的妻子很高兴，因为一切又恢复了正常。",
+      "start_ms": 95376,
+      "end_ms": 100980,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "My wife was delighted that things had returned to normal once more.",
+          "translation": null,
+          "start_ms": 95376,
+          "end_ms": 100980,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Anyway, as Brian pointed out, it is the easiest thing in the world to give up smoking.",
+      "translation": "无论如何，正如布莱恩指出的那样，戒烟其实是世界上最容易的事情。",
+      "start_ms": 101328,
+      "end_ms": 109420,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Anyway, as Brian pointed out,",
+          "translation": null,
+          "start_ms": 101328,
+          "end_ms": 104838,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "it is the easiest thing in the world to give up smoking.",
+          "translation": null,
+          "start_ms": 104838,
+          "end_ms": 109420,
+          "slot_start": 23,
+          "slot_end": 67,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "He himself has done it lots of times!",
+      "translation": "他自己就做过很多次了！",
+      "start_ms": 109680,
+      "end_ms": 113360,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "He himself has done it lots of times!",
+          "translation": null,
+          "start_ms": 109680,
+          "end_ms": 113360,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    }
+  ]
+}

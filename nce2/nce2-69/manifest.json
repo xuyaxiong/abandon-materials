@@ -1,0 +1,247 @@
+{
+  "slug": "nce2-69",
+  "book": "nce2",
+  "lesson": 69,
+  "title": "But not Murder",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 75364,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "I was being tested for a driving licence for the third time.",
+      "translation": "这是我第三次参加驾照考试了。",
+      "start_ms": 17712,
+      "end_ms": 22700,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "I was being tested for a driving licence for the third time.",
+          "translation": null,
+          "start_ms": 17712,
+          "end_ms": 22700,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I had been asked to drive in heavy traffic and had done so successfully.",
+      "translation": "我曾被要求在繁忙的交通中驾驶，而且我也成功完成了这项任务。",
+      "start_ms": 23024,
+      "end_ms": 29160,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I had been asked to drive in heavy traffic and had done so successfully.",
+          "translation": null,
+          "start_ms": 23024,
+          "end_ms": 29160,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "After having been instructed to drive out of town, I began to acquire confidence.",
+      "translation": "在接到开车出城的指令后，我开始渐渐有了信心。",
+      "start_ms": 29840,
+      "end_ms": 37120,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "After having been instructed to drive out of town, I began to acquire confidence.",
+          "translation": null,
+          "start_ms": 29840,
+          "end_ms": 37120,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Sure that I had passed, I was almost beginning to enjoy my test.",
+      "translation": "我确信自己已经通过了，几乎开始享受这次考试了。",
+      "start_ms": 37616,
+      "end_ms": 44160,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Sure that I had passed, I was almost beginning to enjoy my test.",
+          "translation": null,
+          "start_ms": 37616,
+          "end_ms": 44160,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The examiner must have been pleased with my performance, for he smiled and said, 'Just one more thing, Mr. Eames.",
+      "translation": "考官一定对我的表现很满意，因为他微笑着说道：“还有一件事，埃姆斯先生。",
+      "start_ms": 44688,
+      "end_ms": 54820,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The examiner must have been pleased with my performance, for he smiled and said,",
+          "translation": null,
+          "start_ms": 44688,
+          "end_ms": 51120,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "'Just one more thing, Mr. Eames.",
+          "translation": null,
+          "start_ms": 51312,
+          "end_ms": 54820,
+          "slot_start": 65,
+          "slot_end": 88,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Let us suppose that a child suddenly crosses the road in front of you.",
+      "translation": "假设突然有一个孩子在你面前横穿马路。",
+      "start_ms": 55344,
+      "end_ms": 61340,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Let us suppose that a child suddenly crosses the road in front of you.",
+          "translation": null,
+          "start_ms": 55344,
+          "end_ms": 61340,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "As soon as I tap on the window, you must stop within five feet.'",
+      "translation": "我一敲车窗，你就必须在五英尺内停下来。”",
+      "start_ms": 61424,
+      "end_ms": 67440,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "As soon as I tap on the window, you must stop within five feet.'",
+          "translation": null,
+          "start_ms": 61424,
+          "end_ms": 67440,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "I continued driving and after some time, the examiner tapped loudly.",
+      "translation": "我继续开车，过了一会儿，考官大声敲了敲车窗。",
+      "start_ms": 68016,
+      "end_ms": 73720,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "I continued driving and after some time, the examiner tapped loudly.",
+          "translation": null,
+          "start_ms": 68016,
+          "end_ms": 73720,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Though the sound could be heard clearly, it took me a long time to react.",
+      "translation": "虽然那个声音听得非常清楚，但我还是花了很长时间才做出反应。",
+      "start_ms": 74320,
+      "end_ms": 80780,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Though the sound could be heard clearly, it took me a long time to react.",
+          "translation": null,
+          "start_ms": 74320,
+          "end_ms": 80780,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "I suddenly pressed the brake pedal hard and we were both thrown forward.",
+      "translation": "我突然猛踩刹车，结果我们俩都被向前甩了出去。",
+      "start_ms": 81296,
+      "end_ms": 86940,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "I suddenly pressed the brake pedal hard and we were both thrown forward.",
+          "translation": null,
+          "start_ms": 81296,
+          "end_ms": 86940,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "The examiner looked at me sadly.",
+      "translation": "考官悲伤地看着我。",
+      "start_ms": 87280,
+      "end_ms": 90300,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "The examiner looked at me sadly.",
+          "translation": null,
+          "start_ms": 87280,
+          "end_ms": 90300,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "'Mr. Eames,' he said, in a mournful voice, 'you have just killed that child!'",
+      "translation": "“埃姆斯先生，”他用悲痛的声音说道，“你刚刚害死了那个孩子！”",
+      "start_ms": 90896,
+      "end_ms": 98340,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "'Mr. Eames,' he said, in a mournful voice, 'you have just killed that child!'",
+          "translation": null,
+          "start_ms": 90896,
+          "end_ms": 98340,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "slug": "nce2-22",
+  "book": "nce2",
+  "lesson": 22,
+  "title": "A Glass Envelope",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 45912,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "My daughter, Jane, never dreamed of receiving a letter from a girl of her own age in Holland.",
+      "translation": "我的女儿简，从未想过会收到来自荷兰的一个同龄女孩的信。",
+      "start_ms": 16400,
+      "end_ms": 25260,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "My daughter, Jane,",
+          "translation": null,
+          "start_ms": 16400,
+          "end_ms": 18660,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "never dreamed of receiving a letter from a girl of her own age in Holland.",
+          "translation": null,
+          "start_ms": 18660,
+          "end_ms": 25260,
+          "slot_start": 14,
+          "slot_end": 73,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Last year, we were travelling across the Channel and Jane put a piece of paper with her name and address on it into a bottle.",
+      "translation": "去年，我们横渡英吉利海峡时，简把一张写有她名字和地址的纸条放进了一个瓶子里。",
+      "start_ms": 26576,
+      "end_ms": 37000,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Last year,",
+          "translation": null,
+          "start_ms": 26576,
+          "end_ms": 27994,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "we were travelling across the Channel and Jane put a piece of paper with her name and address on it into a bottle.",
+          "translation": null,
+          "start_ms": 27994,
+          "end_ms": 37000,
+          "slot_start": 8,
+          "slot_end": 99,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "She threw the bottle into the sea.",
+      "translation": "她把瓶子扔进了海里。",
+      "start_ms": 37392,
+      "end_ms": 40600,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "She threw the bottle into the sea.",
+          "translation": null,
+          "start_ms": 37392,
+          "end_ms": 40600,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "She never thought of it again, but ten months later, she received a letter from a girl in Holland.",
+      "translation": "她再也没有想起过这件事，但十个月后，她收到了一封来自荷兰女孩的信。",
+      "start_ms": 40848,
+      "end_ms": 49200,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "She never thought of it again, but ten months later,",
+          "translation": null,
+          "start_ms": 40848,
+          "end_ms": 45754,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "she received a letter from a girl in Holland.",
+          "translation": null,
+          "start_ms": 45754,
+          "end_ms": 49200,
+          "slot_start": 41,
+          "slot_end": 77,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Both girls write to each other regularly now.",
+      "translation": "现在，这两个女孩定期互相写信。",
+      "start_ms": 49648,
+      "end_ms": 53740,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Both girls write to each other regularly now.",
+          "translation": null,
+          "start_ms": 49648,
+          "end_ms": 53740,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "However, they have decided to use the post office.",
+      "translation": "然而，她们决定使用邮局。",
+      "start_ms": 53904,
+      "end_ms": 59000,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "However, they have decided to use the post office.",
+          "translation": null,
+          "start_ms": 53904,
+          "end_ms": 59000,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Letters will cost a little more, but they will certainly travel faster.",
+      "translation": "信件的费用会稍高一些，但传递速度肯定会更快。",
+      "start_ms": 59740,
+      "end_ms": 65620,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Letters will cost a little more, but they will certainly travel faster.",
+          "translation": null,
+          "start_ms": 59740,
+          "end_ms": 65620,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    }
+  ]
+}

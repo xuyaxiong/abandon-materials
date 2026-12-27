@@ -1,0 +1,314 @@
+{
+  "slug": "nce2-01",
+  "book": "nce2",
+  "lesson": 1,
+  "title": "A Private Conversation",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 52716,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Last week I went to the theatre.",
+      "translation": "上周我去看戏了。",
+      "start_ms": 15600,
+      "end_ms": 18960,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Last week I went to the theatre.",
+          "translation": null,
+          "start_ms": 15600,
+          "end_ms": 18960,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I had a very good seat.",
+      "translation": "我的座位非常好。",
+      "start_ms": 19088,
+      "end_ms": 21824,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I had a very good seat.",
+          "translation": null,
+          "start_ms": 19088,
+          "end_ms": 21824,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The play was very interesting.",
+      "translation": "这出戏非常有趣。",
+      "start_ms": 21824,
+      "end_ms": 24480,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The play was very interesting.",
+          "translation": null,
+          "start_ms": 21824,
+          "end_ms": 24480,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "I did not enjoy it.",
+      "translation": "我并不喜欢它。",
+      "start_ms": 24752,
+      "end_ms": 27120,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "I did not enjoy it.",
+          "translation": null,
+          "start_ms": 24752,
+          "end_ms": 27120,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "A young man and a young woman were sitting behind me.",
+      "translation": "一个年轻男子和一个年轻女子坐在我后面。",
+      "start_ms": 27152,
+      "end_ms": 31640,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "A young man and a young woman were sitting behind me.",
+          "translation": null,
+          "start_ms": 27152,
+          "end_ms": 31640,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "They were talking loudly.",
+      "translation": "他们说话的声音很大。",
+      "start_ms": 31664,
+      "end_ms": 33980,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "They were talking loudly.",
+          "translation": null,
+          "start_ms": 31664,
+          "end_ms": 33980,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "I got very angry.",
+      "translation": "我非常生气。",
+      "start_ms": 34288,
+      "end_ms": 36920,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "I got very angry.",
+          "translation": null,
+          "start_ms": 34288,
+          "end_ms": 36920,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "I could not hear the actors.",
+      "translation": "我听不到演员们的声音。",
+      "start_ms": 37104,
+      "end_ms": 40020,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "I could not hear the actors.",
+          "translation": null,
+          "start_ms": 37104,
+          "end_ms": 40020,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "I turned round.",
+      "translation": "我转过身来。",
+      "start_ms": 40336,
+      "end_ms": 42140,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "I turned round.",
+          "translation": null,
+          "start_ms": 40336,
+          "end_ms": 42140,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "I looked at the man and the woman angrily.",
+      "translation": "我愤怒地瞪着那个男人和那个女人。",
+      "start_ms": 42512,
+      "end_ms": 46300,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "I looked at the man and the woman angrily.",
+          "translation": null,
+          "start_ms": 42512,
+          "end_ms": 46300,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "They did not pay any attention.",
+      "translation": "他们根本没有理会。",
+      "start_ms": 46928,
+      "end_ms": 50000,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "They did not pay any attention.",
+          "translation": null,
+          "start_ms": 46928,
+          "end_ms": 50000,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "In the end, I could not bear it.",
+      "translation": "最后，我实在无法忍受下去了。",
+      "start_ms": 50352,
+      "end_ms": 54560,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "In the end, I could not bear it.",
+          "translation": null,
+          "start_ms": 50352,
+          "end_ms": 54560,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "I turned round again.",
+      "translation": "我又转过身去。",
+      "start_ms": 54672,
+      "end_ms": 56800,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "I turned round again.",
+          "translation": null,
+          "start_ms": 54672,
+          "end_ms": 56800,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "'I can't hear a word!' I said angrily.",
+      "translation": "“我一个字都听不见！”我愤怒地说道。",
+      "start_ms": 57136,
+      "end_ms": 62680,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "'I can't hear a word!' I said angrily.",
+          "translation": null,
+          "start_ms": 57136,
+          "end_ms": 62680,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "'It's none of your business,' the young man said rudely.",
+      "translation": "“这不关你的事，”那个年轻人粗鲁地说道。",
+      "start_ms": 63120,
+      "end_ms": 68720,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "'It's none of your business,' the young man said rudely.",
+          "translation": null,
+          "start_ms": 63120,
+          "end_ms": 68720,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "'This is a private conversation!'",
+      "translation": "“这可是私人谈话！”",
+      "start_ms": 68720,
+      "end_ms": 71820,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "'This is a private conversation!'",
+          "translation": null,
+          "start_ms": 68720,
+          "end_ms": 71820,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    }
+  ]
+}

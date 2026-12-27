@@ -1,0 +1,352 @@
+{
+  "slug": "nce2-02",
+  "book": "nce2",
+  "lesson": 2,
+  "title": "Breakfast or Lunch",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 53956,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "It was Sunday.",
+      "translation": "那是星期天。",
+      "start_ms": 15696,
+      "end_ms": 17400,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "It was Sunday.",
+          "translation": null,
+          "start_ms": 15696,
+          "end_ms": 17400,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I never get up early on Sundays.",
+      "translation": "我从来不在周日早起。",
+      "start_ms": 17680,
+      "end_ms": 21300,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I never get up early on Sundays.",
+          "translation": null,
+          "start_ms": 17680,
+          "end_ms": 21300,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "I sometimes stay in bed until lunchtime.",
+      "translation": "有时候我会一直躺在床上，直到午餐时间才起床。",
+      "start_ms": 21744,
+      "end_ms": 26020,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "I sometimes stay in bed until lunchtime.",
+          "translation": null,
+          "start_ms": 21744,
+          "end_ms": 26020,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Last Sunday I got up very late.",
+      "translation": "上周日，我起得很晚。",
+      "start_ms": 26512,
+      "end_ms": 30340,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Last Sunday I got up very late.",
+          "translation": null,
+          "start_ms": 26512,
+          "end_ms": 30340,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "I looked out of the window.",
+      "translation": "我望向了窗外。",
+      "start_ms": 30768,
+      "end_ms": 33040,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "I looked out of the window.",
+          "translation": null,
+          "start_ms": 30768,
+          "end_ms": 33040,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "It was dark outside.",
+      "translation": "外面一片漆黑。",
+      "start_ms": 33136,
+      "end_ms": 35340,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "It was dark outside.",
+          "translation": null,
+          "start_ms": 33136,
+          "end_ms": 35340,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "'What a day!' I thought.",
+      "translation": "“多么糟糕的一天啊！”我想。",
+      "start_ms": 35536,
+      "end_ms": 39120,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "'What a day!' I thought.",
+          "translation": null,
+          "start_ms": 35536,
+          "end_ms": 39120,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "'It's raining again.'",
+      "translation": "“又下雨了。”",
+      "start_ms": 39312,
+      "end_ms": 41600,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "'It's raining again.'",
+          "translation": null,
+          "start_ms": 39312,
+          "end_ms": 41600,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Just then, the telephone rang.",
+      "translation": "就在这时，电话响了。",
+      "start_ms": 42288,
+      "end_ms": 45480,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Just then, the telephone rang.",
+          "translation": null,
+          "start_ms": 42288,
+          "end_ms": 45480,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "It was my aunt Lucy.",
+      "translation": "那是我的阿姨露西。",
+      "start_ms": 45744,
+      "end_ms": 47960,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "It was my aunt Lucy.",
+          "translation": null,
+          "start_ms": 45744,
+          "end_ms": 47960,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "'I've just arrived by train,' she said.",
+      "translation": "“我刚乘火车到达的，”她说。",
+      "start_ms": 48720,
+      "end_ms": 52680,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "'I've just arrived by train,' she said.",
+          "translation": null,
+          "start_ms": 48720,
+          "end_ms": 52680,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "'I'm coming to see you.'",
+      "translation": "“我这就来看你。”",
+      "start_ms": 52784,
+      "end_ms": 55180,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "'I'm coming to see you.'",
+          "translation": null,
+          "start_ms": 52784,
+          "end_ms": 55180,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "'But I'm still having breakfast,' I said.",
+      "translation": "“但我还在吃早餐呢，”我说。",
+      "start_ms": 55696,
+      "end_ms": 59940,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "'But I'm still having breakfast,' I said.",
+          "translation": null,
+          "start_ms": 55696,
+          "end_ms": 59940,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "'What are you doing?' she asked.",
+      "translation": "“你在做什么？”她问。",
+      "start_ms": 60240,
+      "end_ms": 63440,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "'What are you doing?' she asked.",
+          "translation": null,
+          "start_ms": 60240,
+          "end_ms": 63440,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "'I'm having breakfast,' I repeated.",
+      "translation": "“我在吃早餐，”我重复道。",
+      "start_ms": 63540,
+      "end_ms": 66960,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "'I'm having breakfast,' I repeated.",
+          "translation": null,
+          "start_ms": 63540,
+          "end_ms": 66960,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "'Dear me,' she said.",
+      "translation": "“天哪，”她说。",
+      "start_ms": 67340,
+      "end_ms": 70060,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "'Dear me,' she said.",
+          "translation": null,
+          "start_ms": 67340,
+          "end_ms": 70060,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "'Do you always get up so late?",
+      "translation": "“你总是起这么晚吗？",
+      "start_ms": 70096,
+      "end_ms": 73060,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "'Do you always get up so late?",
+          "translation": null,
+          "start_ms": 70096,
+          "end_ms": 73060,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "It's one o'clock!'",
+      "translation": "现在都一点钟了！”",
+      "start_ms": 73072,
+      "end_ms": 74940,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "It's one o'clock!'",
+          "translation": null,
+          "start_ms": 73072,
+          "end_ms": 74940,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    }
+  ]
+}

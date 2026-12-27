@@ -1,0 +1,199 @@
+{
+  "slug": "nce2-71",
+  "book": "nce2",
+  "lesson": 71,
+  "title": "A Famous Clock",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 75124,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "When you visit London, one of the first things you will see is Big Ben, the famous clock which can be heard all over the world on the B.B.C.",
+      "translation": "当你游览伦敦时，你最先看到的东西之一就是大本钟，这座著名的钟通过英国广播公司（BBC）的广播，让全世界都能听到它的钟声。",
+      "start_ms": 15056,
+      "end_ms": 28272,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "When you visit London, one of the first things you will see is Big Ben,",
+          "translation": null,
+          "start_ms": 15056,
+          "end_ms": 21660,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "the famous clock which can be heard all over the world on the B.B.C.",
+          "translation": null,
+          "start_ms": 21712,
+          "end_ms": 28272,
+          "slot_start": 55,
+          "slot_end": 107,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "If the Houses of Parliament had not been burned down in 1834, the great clock would never have been erected.",
+      "translation": "如果议会大厦没有在1834年被烧毁，这座宏伟的钟就绝不会被建造起来。",
+      "start_ms": 28752,
+      "end_ms": 38900,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "If the Houses of Parliament had not been burned down in 1834,",
+          "translation": null,
+          "start_ms": 28752,
+          "end_ms": 34940,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "the great clock would never have been erected.",
+          "translation": null,
+          "start_ms": 35056,
+          "end_ms": 38900,
+          "slot_start": 49,
+          "slot_end": 87,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Big Ben takes its name from Sir Benjamin Hall who was responsible for the making of the clock when the new Houses of Parliament were being built.",
+      "translation": "大本钟的名字来源于本杰明·霍尔爵士，他在新议会大厦建造期间负责这座钟的制造工作。",
+      "start_ms": 39568,
+      "end_ms": 51664,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Big Ben takes its name from Sir Benjamin Hall who was responsible for the making of the clock when the new Houses of Parliament were being built.",
+          "translation": null,
+          "start_ms": 39568,
+          "end_ms": 51664,
+          "slot_start": 0,
+          "slot_end": 118,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "It is not only of immense size, but is extremely accurate as well.",
+      "translation": "它不仅体积庞大，而且走时极其准确。",
+      "start_ms": 52176,
+      "end_ms": 59440,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "It is not only of immense size, but is extremely accurate as well.",
+          "translation": null,
+          "start_ms": 52176,
+          "end_ms": 59440,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Officials from Greenwich Observatory have the clock checked twice a day.",
+      "translation": "格林尼治天文台的官员每天让人对这座钟检查两次。",
+      "start_ms": 60480,
+      "end_ms": 66420,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Officials from Greenwich Observatory have the clock checked twice a day.",
+          "translation": null,
+          "start_ms": 60480,
+          "end_ms": 66420,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "On the B.B.C. you can hear the clock when it is actually striking because microphones are connected to the clock tower.",
+      "translation": "在BBC的广播中，当钟声实际敲响时，你可以听到它，因为麦克风连接在钟楼上。",
+      "start_ms": 66832,
+      "end_ms": 76700,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "On the B.B.C. you can hear the clock when it is actually striking because microphones are connected to the clock tower.",
+          "translation": null,
+          "start_ms": 66832,
+          "end_ms": 76700,
+          "slot_start": 0,
+          "slot_end": 95,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Big Ben has rarely gone wrong.",
+      "translation": "大本钟很少出故障。",
+      "start_ms": 77104,
+      "end_ms": 80540,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Big Ben has rarely gone wrong.",
+          "translation": null,
+          "start_ms": 77104,
+          "end_ms": 80540,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Once, however, it failed to give the correct time.",
+      "translation": "然而有一次，它没能报出准确的时间。",
+      "start_ms": 80784,
+      "end_ms": 85420,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Once, however, it failed to give the correct time.",
+          "translation": null,
+          "start_ms": 80784,
+          "end_ms": 85420,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "A painter who had been working on the tower hung a pot of paint on one of the hands and slowed it down!",
+      "translation": "一位一直在钟楼上工作的油漆工把一罐油漆挂在了一根指针上，把钟拖慢了！",
+      "start_ms": 85680,
+      "end_ms": 94200,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "A painter who had been working on the tower hung a pot of paint on one of the hands and slowed it down!",
+          "translation": null,
+          "start_ms": 85680,
+          "end_ms": 94200,
+          "slot_start": 0,
+          "slot_end": 80,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    }
+  ]
+}

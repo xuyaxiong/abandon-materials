@@ -1,0 +1,217 @@
+{
+  "slug": "nce2-89",
+  "book": "nce2",
+  "lesson": 89,
+  "title": "A Slip of the Tongue",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 82284,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "People will do anything to see a free show--even if it is a bad one.",
+      "translation": "人们会不惜一切代价去看一场免费的演出——哪怕这场演出很糟糕。",
+      "start_ms": 16368,
+      "end_ms": 23500,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "People will do anything to see a free show--even if it is a bad one.",
+          "translation": null,
+          "start_ms": 16368,
+          "end_ms": 23500,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "When the news got round that a comedy show would be presented at our local cinema by the P. and U. Bird Seed Company, we all rushed to see it.",
+      "translation": "当消息传开，说 P 和 U 鸟籽公司要在我们当地的电影院上演一场喜剧演出时，我们都纷纷赶去看。",
+      "start_ms": 24112,
+      "end_ms": 36624,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "When the news got round that a comedy show would be presented at our local cinema by the P. and U. Bird Seed Company,",
+          "translation": null,
+          "start_ms": 24112,
+          "end_ms": 33898,
+          "slot_start": 0,
+          "slot_end": 91,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "we all rushed to see it.",
+          "translation": null,
+          "start_ms": 33898,
+          "end_ms": 36624,
+          "slot_start": 91,
+          "slot_end": 109,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "We had to queue for hours to get in and there must have been several hundred people present just before the show began.",
+      "translation": "我们不得不排几个小时的队才能进场，演出开始前现场肯定有好几百人。",
+      "start_ms": 36816,
+      "end_ms": 46160,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "We had to queue for hours to get in and there must have been several hundred people present just before the show began.",
+          "translation": null,
+          "start_ms": 36816,
+          "end_ms": 46160,
+          "slot_start": 0,
+          "slot_end": 96,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Unfortunately, the show was one of the dullest we have ever seen.",
+      "translation": "不幸的是，这是我们看过的最无聊的演出之一。",
+      "start_ms": 46832,
+      "end_ms": 52500,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Unfortunately, the show was one of the dullest we have ever seen.",
+          "translation": null,
+          "start_ms": 46832,
+          "end_ms": 52500,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Those who failed to get in need not have felt disappointed, as many of the artistes who should have appeared did not come.",
+      "translation": "那些没能进场的人本来不必感到失望，因为许多本应登台的艺人并没有来。",
+      "start_ms": 53072,
+      "end_ms": 63840,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Those who failed to get in need not have felt disappointed,",
+          "translation": null,
+          "start_ms": 53072,
+          "end_ms": 58520,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "as many of the artistes who should have appeared did not come.",
+          "translation": null,
+          "start_ms": 58704,
+          "end_ms": 63840,
+          "slot_start": 48,
+          "slot_end": 98,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The only funny things we heard that evening came from the advertiser at the beginning of the programme.",
+      "translation": "那天晚上我们听到的唯一有趣的内容，来自节目开始时的那位广告商。",
+      "start_ms": 64336,
+      "end_ms": 72360,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The only funny things we heard that evening came from the advertiser at the beginning of the programme.",
+          "translation": null,
+          "start_ms": 64336,
+          "end_ms": 72360,
+          "slot_start": 0,
+          "slot_end": 85,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "He was obviously very nervous and for some minutes stood awkwardly before the microphone.",
+      "translation": "他显然非常紧张，在麦克风前尴尬地站了好几分钟。",
+      "start_ms": 72464,
+      "end_ms": 80180,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "He was obviously very nervous and for some minutes stood awkwardly before the microphone.",
+          "translation": null,
+          "start_ms": 72464,
+          "end_ms": 80180,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "As soon as he opened his mouth, everyone burst out laughing.",
+      "translation": "他一开口，大家便哄堂大笑。",
+      "start_ms": 80848,
+      "end_ms": 86680,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "As soon as he opened his mouth, everyone burst out laughing.",
+          "translation": null,
+          "start_ms": 80848,
+          "end_ms": 86680,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "We all know what the poor man should have said, but what he actually said was: 'This is the Poo and Ee Seed Bird Company. Good ladies, evening and gentlemen!'",
+      "translation": "我们都知道这个可怜的人本应该说什么，但他实际说的是：“这里是‘普和伊籽鸟公司’。女士们好，晚上先生们！”",
+      "start_ms": 87472,
+      "end_ms": 102760,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "We all know what the poor man should have said,",
+          "translation": null,
+          "start_ms": 87472,
+          "end_ms": 91560,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "but what he actually said was:",
+          "translation": null,
+          "start_ms": 91696,
+          "end_ms": 94900,
+          "slot_start": 37,
+          "slot_end": 61,
+          "clip": "clips/sentence-09-2.flac"
+        },
+        {
+          "text": "'This is the Poo and Ee Seed Bird Company. Good ladies, evening and gentlemen!'",
+          "translation": null,
+          "start_ms": 95248,
+          "end_ms": 102760,
+          "slot_start": 61,
+          "slot_end": 122,
+          "clip": "clips/sentence-09-3.flac"
+        }
+      ]
+    }
+  ]
+}

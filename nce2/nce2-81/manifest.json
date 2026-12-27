@@ -1,0 +1,293 @@
+{
+  "slug": "nce2-81",
+  "book": "nce2",
+  "lesson": 81,
+  "title": "Escape",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 85704,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "When he had killed the guard, the prisoner of war quickly dragged him into the bushes.",
+      "translation": "当他杀死了那个卫兵后，这名战俘立刻把他拖进了灌木丛中。",
+      "start_ms": 14448,
+      "end_ms": 21300,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "When he had killed the guard,",
+          "translation": null,
+          "start_ms": 14448,
+          "end_ms": 16960,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "the prisoner of war quickly dragged him into the bushes.",
+          "translation": null,
+          "start_ms": 17040,
+          "end_ms": 21300,
+          "slot_start": 23,
+          "slot_end": 69,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Working rapidly in the darkness, he soon changed into the dead man's clothes.",
+      "translation": "他在黑暗中迅速行动，很快就换上了死者的衣服。",
+      "start_ms": 21840,
+      "end_ms": 28340,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Working rapidly in the darkness, he soon changed into the dead man's clothes.",
+          "translation": null,
+          "start_ms": 21840,
+          "end_ms": 28340,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Now, dressed in a blue uniform and with a rifle over his shoulder, the prisoner marched boldly up and down in front of the camp.",
+      "translation": "现在，这名囚犯穿着蓝色制服，肩上扛着一把步枪，在营地前大胆地来回走动。",
+      "start_ms": 28752,
+      "end_ms": 40080,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Now, dressed in a blue uniform and with a rifle over his shoulder,",
+          "translation": null,
+          "start_ms": 28752,
+          "end_ms": 35200,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "the prisoner marched boldly up and down in front of the camp.",
+          "translation": null,
+          "start_ms": 35312,
+          "end_ms": 40080,
+          "slot_start": 52,
+          "slot_end": 101,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "He could hear shouting in the camp itself.",
+      "translation": "他能听到营地里传来的喊叫声。",
+      "start_ms": 40656,
+      "end_ms": 43920,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "He could hear shouting in the camp itself.",
+          "translation": null,
+          "start_ms": 40656,
+          "end_ms": 43920,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Lights were blazing and men were running here and there: they had just discovered that a prisoner had escaped.",
+      "translation": "灯火通明，人们四处奔跑：他们刚刚发现有一名囚犯逃走了。",
+      "start_ms": 44340,
+      "end_ms": 53360,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Lights were blazing and men were running here and there:",
+          "translation": null,
+          "start_ms": 44340,
+          "end_ms": 48940,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "they had just discovered that a prisoner had escaped.",
+          "translation": null,
+          "start_ms": 49136,
+          "end_ms": 53360,
+          "slot_start": 46,
+          "slot_end": 90,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "At that moment, a large black car with four officers inside it, stopped at the camp gates.",
+      "translation": "就在那一刻，一辆里面坐着四名军官的黑色大轿车停在了营地门口。",
+      "start_ms": 53872,
+      "end_ms": 62320,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "At that moment, a large black car with four officers inside it,",
+          "translation": null,
+          "start_ms": 53872,
+          "end_ms": 59968,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "stopped at the camp gates.",
+          "translation": null,
+          "start_ms": 59968,
+          "end_ms": 62320,
+          "slot_start": 50,
+          "slot_end": 71,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "The officers got out and the prisoner stood to attention and saluted as they passed.",
+      "translation": "军官们下了车，当他们走过时，这名囚犯立正敬礼。",
+      "start_ms": 63440,
+      "end_ms": 70200,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "The officers got out and the prisoner stood to attention and saluted as they passed.",
+          "translation": null,
+          "start_ms": 63440,
+          "end_ms": 70200,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "When they had gone the driver of the car came towards him.",
+      "translation": "当他们离开后，那辆车的司机朝他走了过来。",
+      "start_ms": 71088,
+      "end_ms": 76180,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "When they had gone the driver of the car came towards him.",
+          "translation": null,
+          "start_ms": 71088,
+          "end_ms": 76180,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The man obviously wanted to talk.",
+      "translation": "那人显然想说话。",
+      "start_ms": 76368,
+      "end_ms": 79792,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The man obviously wanted to talk.",
+          "translation": null,
+          "start_ms": 76368,
+          "end_ms": 79792,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "He was rather elderly with grey hair and clear blue eyes.",
+      "translation": "他年纪较大，头发灰白，有一双清澈的蓝眼睛。",
+      "start_ms": 79952,
+      "end_ms": 85320,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "He was rather elderly with grey hair and clear blue eyes.",
+          "translation": null,
+          "start_ms": 79952,
+          "end_ms": 85320,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "The prisoner felt sorry for him, but there was nothing else he could do.",
+      "translation": "囚犯很同情他，但他没有别的办法。",
+      "start_ms": 85584,
+      "end_ms": 91640,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "The prisoner felt sorry for him, but there was nothing else he could do.",
+          "translation": null,
+          "start_ms": 85584,
+          "end_ms": 91640,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "As the man came near the prisoner knocked him to the ground with a sharp blow.",
+      "translation": "当那人走近时，囚犯一记猛击把他打倒在地。",
+      "start_ms": 92176,
+      "end_ms": 98860,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "As the man came near the prisoner knocked him to the ground with a sharp blow.",
+          "translation": null,
+          "start_ms": 92176,
+          "end_ms": 98860,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Then, jumping into the car, he drove off as quickly as he could.",
+      "translation": "随后，他跳进车里，尽可能快地开车离开了。",
+      "start_ms": 99312,
+      "end_ms": 106220,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Then, jumping into the car, he drove off as quickly as he could.",
+          "translation": null,
+          "start_ms": 99312,
+          "end_ms": 106220,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    }
+  ]
+}

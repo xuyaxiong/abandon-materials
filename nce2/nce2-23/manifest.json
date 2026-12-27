@@ -1,0 +1,219 @@
+{
+  "slug": "nce2-23",
+  "book": "nce2",
+  "lesson": 23,
+  "title": "A New House",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 48856,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "I had a letter from my sister yesterday.",
+      "translation": "我昨天收到了姐姐的一封信。",
+      "start_ms": 14960,
+      "end_ms": 18560,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "I had a letter from my sister yesterday.",
+          "translation": null,
+          "start_ms": 14960,
+          "end_ms": 18560,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "She lives in Nigeria.",
+      "translation": "她住在尼日利亚。",
+      "start_ms": 18960,
+      "end_ms": 21220,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "She lives in Nigeria.",
+          "translation": null,
+          "start_ms": 18960,
+          "end_ms": 21220,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "In her letter, she said that she would come to England next year.",
+      "translation": "在她的信中，她说她明年会来英格兰。",
+      "start_ms": 21936,
+      "end_ms": 27440,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "In her letter, she said that she would come to England next year.",
+          "translation": null,
+          "start_ms": 21936,
+          "end_ms": 27440,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "If she comes, she will get a surprise.",
+      "translation": "如果她来了，她会得到一个惊喜。",
+      "start_ms": 28048,
+      "end_ms": 31780,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "If she comes, she will get a surprise.",
+          "translation": null,
+          "start_ms": 28048,
+          "end_ms": 31780,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "We are now living in a beautiful new house in the country.",
+      "translation": "我们现在住在乡下的一栋漂亮的新房子里。",
+      "start_ms": 32240,
+      "end_ms": 37140,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "We are now living in a beautiful new house in the country.",
+          "translation": null,
+          "start_ms": 32240,
+          "end_ms": 37140,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Work on it had begun before my sister left.",
+      "translation": "在我姐姐离开之前，这栋房子的工程就已经开始了。",
+      "start_ms": 37520,
+      "end_ms": 42128,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Work on it had begun before my sister left.",
+          "translation": null,
+          "start_ms": 37520,
+          "end_ms": 42128,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "The house was completed five months ago.",
+      "translation": "这栋房子是在五个月前建成的。",
+      "start_ms": 42256,
+      "end_ms": 45800,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "The house was completed five months ago.",
+          "translation": null,
+          "start_ms": 42256,
+          "end_ms": 45800,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "In my letter, I told her that she could stay with us.",
+      "translation": "在我的信里，我告诉她可以和我们一起住。",
+      "start_ms": 46192,
+      "end_ms": 51060,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "In my letter, I told her that she could stay with us.",
+          "translation": null,
+          "start_ms": 46192,
+          "end_ms": 51060,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The house has many large rooms and there is a lovely garden.",
+      "translation": "这栋房子有很多宽敞的房间，还有一个非常漂亮的花园。",
+      "start_ms": 51184,
+      "end_ms": 56520,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The house has many large rooms and there is a lovely garden.",
+          "translation": null,
+          "start_ms": 51184,
+          "end_ms": 56520,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "It is a very modern house, so it looks strange to some people.",
+      "translation": "这是一栋非常现代化的房子，因此有些人会觉得它看起来很奇怪。",
+      "start_ms": 57040,
+      "end_ms": 63040,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "It is a very modern house, so it looks strange to some people.",
+          "translation": null,
+          "start_ms": 57040,
+          "end_ms": 63040,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "It must be the only modern house in the district.",
+      "translation": "这肯定是该地区唯一一座现代化的房屋了。",
+      "start_ms": 63376,
+      "end_ms": 67880,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "It must be the only modern house in the district.",
+          "translation": null,
+          "start_ms": 63376,
+          "end_ms": 67880,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    }
+  ]
+}

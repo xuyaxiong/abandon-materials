@@ -1,0 +1,245 @@
+{
+  "slug": "nce2-91",
+  "book": "nce2",
+  "lesson": 91,
+  "title": "Three Men in a Basket",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 80490,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "A pilot noticed a balloon which seemed to be making for a Royal Air Force station nearby.",
+      "translation": "一名飞行员注意到一个气球，它似乎正朝附近的一个英国皇家空军基地飞去。",
+      "start_ms": 16016,
+      "end_ms": 23220,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "A pilot noticed a balloon which seemed to be making for a Royal Air Force station nearby.",
+          "translation": null,
+          "start_ms": 16016,
+          "end_ms": 23220,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "He informed the station at once, but no one there was able to explain the mystery.",
+      "translation": "他立即通知了基地，然而那里没有人能够解开这个谜团。",
+      "start_ms": 23760,
+      "end_ms": 30880,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "He informed the station at once,",
+          "translation": null,
+          "start_ms": 23760,
+          "end_ms": 26814,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "but no one there was able to explain the mystery.",
+          "translation": null,
+          "start_ms": 26814,
+          "end_ms": 30880,
+          "slot_start": 26,
+          "slot_end": 65,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The officer in the control tower was very angry when he heard the news, because balloons can be a great danger to aircraft.",
+      "translation": "控制塔里的军官听到这个消息时非常生气，因为气球对飞机来说可能构成很大的危险。",
+      "start_ms": 31504,
+      "end_ms": 42256,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The officer in the control tower was very angry when he heard the news,",
+          "translation": null,
+          "start_ms": 31504,
+          "end_ms": 37500,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "because balloons can be a great danger to aircraft.",
+          "translation": null,
+          "start_ms": 37552,
+          "end_ms": 42256,
+          "slot_start": 57,
+          "slot_end": 99,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "He said that someone might be spying on the station and the pilot was ordered to keep track of the strange object.",
+      "translation": "他说可能有人在监视这个基地，因此飞行员被命令密切关注那个奇怪的物体。",
+      "start_ms": 42480,
+      "end_ms": 51248,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "He said that someone might be spying on the station and the pilot was ordered to keep track of the strange object.",
+          "translation": null,
+          "start_ms": 42480,
+          "end_ms": 51248,
+          "slot_start": 0,
+          "slot_end": 92,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The pilot managed to circle the balloon for some time.",
+      "translation": "飞行员设法绕着气球盘旋了一段时间。",
+      "start_ms": 51760,
+      "end_ms": 56120,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The pilot managed to circle the balloon for some time.",
+          "translation": null,
+          "start_ms": 51760,
+          "end_ms": 56120,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "He could make out three men in a basket under it and one of them was holding a pair of binoculars.",
+      "translation": "他能辨认出气球下方的吊篮里有三个人，其中一人正拿着一副双筒望远镜。",
+      "start_ms": 56336,
+      "end_ms": 64120,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "He could make out three men in a basket under it and one of them was holding a pair of binoculars.",
+          "translation": null,
+          "start_ms": 56336,
+          "end_ms": 64120,
+          "slot_start": 0,
+          "slot_end": 77,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "When the balloon was over the station, the pilot saw one of the men taking photographs.",
+      "translation": "当气球飞到基地上空时，飞行员看到其中一个人正在拍照。",
+      "start_ms": 64592,
+      "end_ms": 71320,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "When the balloon was over the station,",
+          "translation": null,
+          "start_ms": 64592,
+          "end_ms": 67480,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "the pilot saw one of the men taking photographs.",
+          "translation": null,
+          "start_ms": 67580,
+          "end_ms": 71320,
+          "slot_start": 31,
+          "slot_end": 70,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Soon afterwards, the balloon began to descend and it landed near an airfield.",
+      "translation": "不久之后，气球开始下降，并降落在了一个机场附近。",
+      "start_ms": 71824,
+      "end_ms": 78500,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Soon afterwards, the balloon began to descend and it landed near an airfield.",
+          "translation": null,
+          "start_ms": 71824,
+          "end_ms": 78500,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The police were called in, but they could not arrest anyone, for the basket contained two Members of Parliament and the Commanding Officer of the station!",
+      "translation": "警察被叫来了，但他们没能逮捕任何人，因为那个吊篮里有两名国会议员以及该基地的指挥官！",
+      "start_ms": 78960,
+      "end_ms": 90580,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The police were called in, but they could not arrest anyone,",
+          "translation": null,
+          "start_ms": 78960,
+          "end_ms": 83738,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "for the basket contained two Members of Parliament and the Commanding Officer of the station!",
+          "translation": null,
+          "start_ms": 83738,
+          "end_ms": 90580,
+          "slot_start": 48,
+          "slot_end": 126,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "As the Commanding Officer explained later, one half of the station did not know what the other half was doing!",
+      "translation": "正如指挥官后来解释的那样，该基地的一半人员根本不知道另一半在做什么！",
+      "start_ms": 91312,
+      "end_ms": 100790,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "As the Commanding Officer explained later,",
+          "translation": null,
+          "start_ms": 91312,
+          "end_ms": 94660,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "one half of the station did not know what the other half was doing!",
+          "translation": null,
+          "start_ms": 94928,
+          "end_ms": 100790,
+          "slot_start": 36,
+          "slot_end": 89,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    }
+  ]
+}

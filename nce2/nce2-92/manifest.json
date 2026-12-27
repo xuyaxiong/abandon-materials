@@ -1,0 +1,330 @@
+{
+  "slug": "nce2-92",
+  "book": "nce2",
+  "lesson": 92,
+  "title": "Asking for Trouble",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 87328,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "It must have been about two in the morning when I returned home.",
+      "translation": "我回到家时，大概已经是凌晨两点左右了。",
+      "start_ms": 17072,
+      "end_ms": 21880,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "It must have been about two in the morning when I returned home.",
+          "translation": null,
+          "start_ms": 17072,
+          "end_ms": 21880,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I tried to wake up my wife by ringing the doorbell, but she was fast asleep, so I got a ladder from the shed in the garden, put it against the wall, and began climbing towards the bedroom window.",
+      "translation": "我试着按门铃叫醒我的妻子，但她睡得很熟，于是我从花园里的棚屋里拿了一把梯子，把它靠在墙上，然后开始往卧室的窗户爬去。",
+      "start_ms": 22448,
+      "end_ms": 37840,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I tried to wake up my wife by ringing the doorbell,",
+          "translation": null,
+          "start_ms": 22448,
+          "end_ms": 26480,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "but she was fast asleep,",
+          "translation": null,
+          "start_ms": 26544,
+          "end_ms": 29008,
+          "slot_start": 40,
+          "slot_end": 59,
+          "clip": "clips/sentence-02-2.flac"
+        },
+        {
+          "text": "so I got a ladder from the shed in the garden,",
+          "translation": null,
+          "start_ms": 29008,
+          "end_ms": 32560,
+          "slot_start": 59,
+          "slot_end": 94,
+          "clip": "clips/sentence-02-3.flac"
+        },
+        {
+          "text": "put it against the wall, and began climbing towards the bedroom window.",
+          "translation": null,
+          "start_ms": 32592,
+          "end_ms": 37840,
+          "slot_start": 94,
+          "slot_end": 152,
+          "clip": "clips/sentence-02-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "I was almost there when a sarcastic voice below said.",
+      "translation": "我快爬到窗户的时候，下面传来一个讽刺的声音：",
+      "start_ms": 38256,
+      "end_ms": 43560,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "I was almost there when a sarcastic voice below said.",
+          "translation": null,
+          "start_ms": 38256,
+          "end_ms": 43560,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "'I don't think the windows need cleaning at this time of the night.'",
+      "translation": "‘我觉得这个时候窗户并不需要清洁。’",
+      "start_ms": 44048,
+      "end_ms": 49080,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "'I don't think the windows need cleaning at this time of the night.'",
+          "translation": null,
+          "start_ms": 44048,
+          "end_ms": 49080,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "I looked down and nearly fell off the ladder when I saw a policeman.",
+      "translation": "我往下看，差点从梯子上掉下来，因为看到了一个警察。",
+      "start_ms": 49744,
+      "end_ms": 55240,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "I looked down and nearly fell off the ladder when I saw a policeman.",
+          "translation": null,
+          "start_ms": 49744,
+          "end_ms": 55240,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "I immediately regretted answering in the way I did, but I said, 'I enjoy cleaning windows at night.'",
+      "translation": "我立刻后悔自己之前的回答方式，但还是说：‘我喜欢在晚上清洁窗户。’",
+      "start_ms": 56080,
+      "end_ms": 66800,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "I immediately regretted answering in the way I did, but I said,",
+          "translation": null,
+          "start_ms": 56080,
+          "end_ms": 62840,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "'I enjoy cleaning windows at night.'",
+          "translation": null,
+          "start_ms": 63376,
+          "end_ms": 66800,
+          "slot_start": 50,
+          "slot_end": 78,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "'So do I,' answered the policeman in the same tone.",
+      "translation": "‘我也是，’警察用同样的语气回答道。",
+      "start_ms": 67568,
+      "end_ms": 72340,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "'So do I,' answered the policeman in the same tone.",
+          "translation": null,
+          "start_ms": 67568,
+          "end_ms": 72340,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Excuse my interrupting you.",
+      "translation": "抱歉打扰你了。",
+      "start_ms": 73040,
+      "end_ms": 75902,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Excuse my interrupting you.",
+          "translation": null,
+          "start_ms": 73040,
+          "end_ms": 75902,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "I hate to interrupt a man when he's busy working, but would you mind coming with me to the station?'",
+      "translation": "“我很不想在一个人忙于工作的时候打扰他，但你能跟我去一趟警察局吗？”",
+      "start_ms": 75902,
+      "end_ms": 84540,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "I hate to interrupt a man when he's busy working,",
+          "translation": null,
+          "start_ms": 75902,
+          "end_ms": 80380,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "but would you mind coming with me to the station?'",
+          "translation": null,
+          "start_ms": 80720,
+          "end_ms": 84540,
+          "slot_start": 38,
+          "slot_end": 77,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "'Well, I'd prefer to stay here,' I said.",
+      "translation": "“嗯，我宁愿待在这里，”我说。",
+      "start_ms": 85488,
+      "end_ms": 90220,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "'Well, I'd prefer to stay here,' I said.",
+          "translation": null,
+          "start_ms": 85488,
+          "end_ms": 90220,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "'You see, I've forgotten my key.'",
+      "translation": "“你知道的，我忘带钥匙了。”",
+      "start_ms": 90320,
+      "end_ms": 93300,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "'You see, I've forgotten my key.'",
+          "translation": null,
+          "start_ms": 90320,
+          "end_ms": 93300,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "'Your what?' he called.",
+      "translation": "“你的什么？”他喊道。",
+      "start_ms": 93808,
+      "end_ms": 96820,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "'Your what?' he called.",
+          "translation": null,
+          "start_ms": 93808,
+          "end_ms": 96820,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "'My key,' I shouted.",
+      "translation": "“我的钥匙！”我大声回答。",
+      "start_ms": 96940,
+      "end_ms": 100280,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "'My key,' I shouted.",
+          "translation": null,
+          "start_ms": 96940,
+          "end_ms": 100280,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Fortunately, the shouting woke up my wife who opened the window just as the policeman had started to climb towards me.",
+      "translation": "幸运的是，我的喊声吵醒了我的妻子，就在警察开始朝我爬过来的时候，她打开了窗户。",
+      "start_ms": 100848,
+      "end_ms": 111088,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Fortunately,",
+          "translation": null,
+          "start_ms": 100848,
+          "end_ms": 102220,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "the shouting woke up my wife who opened the window just as the policeman had started to climb towards me.",
+          "translation": null,
+          "start_ms": 102480,
+          "end_ms": 111088,
+          "slot_start": 11,
+          "slot_end": 96,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    }
+  ]
+}

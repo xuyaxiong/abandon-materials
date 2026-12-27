@@ -1,0 +1,263 @@
+{
+  "slug": "nce2-82",
+  "book": "nce2",
+  "lesson": 82,
+  "title": "Monster or Fish",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 87604,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Fishermen and sailors sometimes claim to have seen monsters in the sea.",
+      "translation": "渔民和水手们有时声称在海上看到了怪物。",
+      "start_ms": 14992,
+      "end_ms": 21080,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Fishermen and sailors sometimes claim to have seen monsters in the sea.",
+          "translation": null,
+          "start_ms": 14992,
+          "end_ms": 21080,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Though people have often laughed at stories told by seamen, it is now known that many of these 'monsters' which have at times been sighted are simply strange fish.",
+      "translation": "虽然人们常常嘲笑水手们讲述的故事，但现在人们知道，许多不时被目击到的“怪物”其实只是奇怪的鱼而已。",
+      "start_ms": 21640,
+      "end_ms": 35320,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Though people have often laughed at stories told by seamen,",
+          "translation": null,
+          "start_ms": 21640,
+          "end_ms": 26600,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "it is now known that many of these 'monsters' which have at times been sighted are simply strange fish.",
+          "translation": null,
+          "start_ms": 26768,
+          "end_ms": 35320,
+          "slot_start": 49,
+          "slot_end": 131,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Occasionally, unusual creatures are washed to the shore, but they are rarely caught out at sea.",
+      "translation": "偶尔，一些不寻常的生物会被冲上岸，但在海上捉到它们的情况非常罕见。",
+      "start_ms": 37220,
+      "end_ms": 44920,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Occasionally, unusual creatures are washed to the shore,",
+          "translation": null,
+          "start_ms": 37220,
+          "end_ms": 41580,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "but they are rarely caught out at sea.",
+          "translation": null,
+          "start_ms": 41712,
+          "end_ms": 44920,
+          "slot_start": 47,
+          "slot_end": 77,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Some time ago, however, a peculiar fish was caught near Madagascar.",
+      "translation": "然而，不久前，在马达加斯加附近捕获了一条奇特的鱼。",
+      "start_ms": 45424,
+      "end_ms": 52220,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Some time ago, however, a peculiar fish was caught near Madagascar.",
+          "translation": null,
+          "start_ms": 45424,
+          "end_ms": 52220,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "A small fishing boat was carried miles out to sea by the powerful fish as it pulled on the line.",
+      "translation": "这条力气很大的鱼一边拉着钓线，一边把一条小渔船拖到了几英里外的海上。",
+      "start_ms": 53040,
+      "end_ms": 61280,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "A small fishing boat was carried miles out to sea by the powerful fish as it pulled on the line.",
+          "translation": null,
+          "start_ms": 53040,
+          "end_ms": 61280,
+          "slot_start": 0,
+          "slot_end": 76,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Realizing that this was no ordinary fish, the fisherman made every effort not to damage it in any way.",
+      "translation": "意识到这绝不是一条普通的鱼，渔民竭尽全力避免对它造成任何伤害。",
+      "start_ms": 61936,
+      "end_ms": 72080,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Realizing that this was no ordinary fish,",
+          "translation": null,
+          "start_ms": 61936,
+          "end_ms": 66360,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "the fisherman made every effort not to damage it in any way.",
+          "translation": null,
+          "start_ms": 66560,
+          "end_ms": 72080,
+          "slot_start": 34,
+          "slot_end": 82,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "When it was eventually brought to shore, it was found to be over thirteen feet long.",
+      "translation": "当这条鱼最终被带到岸上时，人们发现它身长超过十三英尺。",
+      "start_ms": 73328,
+      "end_ms": 81220,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "When it was eventually brought to shore,",
+          "translation": null,
+          "start_ms": 73328,
+          "end_ms": 76640,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "it was found to be over thirteen feet long.",
+          "translation": null,
+          "start_ms": 76720,
+          "end_ms": 81220,
+          "slot_start": 33,
+          "slot_end": 67,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "It had a head like a horse big blue eyes, shining silver skin, and a bright red tail.",
+      "translation": "它长着马一样的头、大大的蓝眼睛、闪亮的银色鱼皮和鲜红的尾巴。",
+      "start_ms": 81584,
+      "end_ms": 90640,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "It had a head like a horse big blue eyes, shining silver skin,",
+          "translation": null,
+          "start_ms": 81584,
+          "end_ms": 88360,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "and a bright red tail.",
+          "translation": null,
+          "start_ms": 88360,
+          "end_ms": 90640,
+          "slot_start": 48,
+          "slot_end": 65,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The fish, which has since been sent to a museum where it is being examined by a scientist, is called an oarfish.",
+      "translation": "这条鱼后来被送到一家博物馆，目前正由一位科学家检查，它被称为桨鱼。",
+      "start_ms": 91216,
+      "end_ms": 101020,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The fish,",
+          "translation": null,
+          "start_ms": 91216,
+          "end_ms": 92442,
+          "slot_start": 0,
+          "slot_end": 7,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "which has since been sent to a museum where it is being examined by a scientist,",
+          "translation": null,
+          "start_ms": 92442,
+          "end_ms": 98686,
+          "slot_start": 7,
+          "slot_end": 71,
+          "clip": "clips/sentence-09-2.flac"
+        },
+        {
+          "text": "is called an oarfish.",
+          "translation": null,
+          "start_ms": 98686,
+          "end_ms": 101020,
+          "slot_start": 71,
+          "slot_end": 88,
+          "clip": "clips/sentence-09-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Such creatures have rarely been seen alive by man as they live at a depth of six hundred feet.",
+      "translation": "由于这种生物生活在六百英尺深的海域，人类很少见到活体。",
+      "start_ms": 101616,
+      "end_ms": 109820,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Such creatures have rarely been seen alive by man as they live at a depth of six hundred feet.",
+          "translation": null,
+          "start_ms": 101616,
+          "end_ms": 109820,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    }
+  ]
+}

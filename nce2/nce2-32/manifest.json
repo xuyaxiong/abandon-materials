@@ -1,0 +1,208 @@
+{
+  "slug": "nce2-32",
+  "book": "nce2",
+  "lesson": 32,
+  "title": "Shopping Made Easy",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 69560,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "People are not so honest as they once were.",
+      "translation": "人们不像从前那么诚实了。",
+      "start_ms": 14384,
+      "end_ms": 18220,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "People are not so honest as they once were.",
+          "translation": null,
+          "start_ms": 14384,
+          "end_ms": 18220,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "The temptation to steal is greater than ever before--especially in large shops.",
+      "translation": "偷窃的诱惑比以往任何时候都大——尤其是在大型商店里。",
+      "start_ms": 18448,
+      "end_ms": 26160,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "The temptation to steal is greater than ever before--especially in large shops.",
+          "translation": null,
+          "start_ms": 18448,
+          "end_ms": 26160,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "A detective recently watched a well-dressed woman who always went into a large store on Monday mornings.",
+      "translation": "最近，一名侦探观察了一位衣着考究的女士，她总是在周一早上走进一家大型商店。",
+      "start_ms": 26736,
+      "end_ms": 35120,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "A detective recently watched a well-dressed woman who always went into a large store on Monday mornings.",
+          "translation": null,
+          "start_ms": 26736,
+          "end_ms": 35120,
+          "slot_start": 0,
+          "slot_end": 86,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "One Monday, there were fewer people in the shop than usual when the woman came in, so it was easier for the detective to watch her.",
+      "translation": "一个星期一，那位女士走进商店时，店里的人比平时少，因此侦探更容易观察她了。",
+      "start_ms": 35568,
+      "end_ms": 47860,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "One Monday,",
+          "translation": null,
+          "start_ms": 35568,
+          "end_ms": 37120,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "there were fewer people in the shop than usual when the woman came in,",
+          "translation": null,
+          "start_ms": 37136,
+          "end_ms": 42960,
+          "slot_start": 9,
+          "slot_end": 65,
+          "clip": "clips/sentence-04-2.flac"
+        },
+        {
+          "text": "so it was easier for the detective to watch her.",
+          "translation": null,
+          "start_ms": 43216,
+          "end_ms": 47860,
+          "slot_start": 65,
+          "slot_end": 103,
+          "clip": "clips/sentence-04-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The woman first bought a few small articles.",
+      "translation": "这位女士先买了几件小商品。",
+      "start_ms": 48304,
+      "end_ms": 52420,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The woman first bought a few small articles.",
+          "translation": null,
+          "start_ms": 48304,
+          "end_ms": 52420,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "After a little time, she chose one of the most expensive dresses in the shop and handed it to an assistant who wrapped it up for her as quickly as possible.",
+      "translation": "过了一会儿，她选中了店里最昂贵的连衣裙之一，把它交给一名店员，店员尽快替她包好了。",
+      "start_ms": 52656,
+      "end_ms": 66400,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "After a little time,",
+          "translation": null,
+          "start_ms": 52656,
+          "end_ms": 54730,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "she chose one of the most expensive dresses in the shop and handed it to an assistant who wrapped it up for her as quickly as possible.",
+          "translation": null,
+          "start_ms": 54730,
+          "end_ms": 66400,
+          "slot_start": 16,
+          "slot_end": 124,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Then the woman simply took the parcel and walked out of the shop without paying.",
+      "translation": "然后，那个女人直接拿起包裹，没付钱就走出了商店。",
+      "start_ms": 66864,
+      "end_ms": 74260,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Then the woman simply took the parcel and walked out of the shop without paying.",
+          "translation": null,
+          "start_ms": 66864,
+          "end_ms": 74260,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "When she was arrested, the detective found out that the shop assistant was her daughter.",
+      "translation": "当她被逮捕时，侦探发现那名店员其实是她的女儿。",
+      "start_ms": 75056,
+      "end_ms": 82200,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "When she was arrested, the detective found out that the shop assistant was her daughter.",
+          "translation": null,
+          "start_ms": 75056,
+          "end_ms": 82200,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The girl 'gave' her mother a free dress once a week!",
+      "translation": "这个女孩每周都“送”给她母亲一条免费连衣裙！",
+      "start_ms": 82704,
+      "end_ms": 87640,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The girl 'gave' her mother a free dress once a week!",
+          "translation": null,
+          "start_ms": 82704,
+          "end_ms": 87640,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    }
+  ]
+}

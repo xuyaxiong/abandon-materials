@@ -1,0 +1,237 @@
+{
+  "slug": "nce2-57",
+  "book": "nce2",
+  "lesson": 57,
+  "title": "Can I Help You, Madam",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 77140,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "A woman in jeans stood at the window of an expensive shop.",
+      "translation": "一个穿着牛仔裤的女人站在一家高档商店的橱窗前。",
+      "start_ms": 14736,
+      "end_ms": 20016,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "A woman in jeans stood at the window of an expensive shop.",
+          "translation": null,
+          "start_ms": 14736,
+          "end_ms": 20016,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Though she hesitated for a moment, she finally went in and asked to see a dress that was in the window.",
+      "translation": "虽然她犹豫了一会儿，但最终还是走了进去，要求看那件展示在橱窗里的连衣裙。",
+      "start_ms": 20336,
+      "end_ms": 29260,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Though she hesitated for a moment,",
+          "translation": null,
+          "start_ms": 20336,
+          "end_ms": 23450,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "she finally went in and asked to see a dress that was in the window.",
+          "translation": null,
+          "start_ms": 23450,
+          "end_ms": 29260,
+          "slot_start": 28,
+          "slot_end": 81,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The assistant who served her did not like the way she was dressed.",
+      "translation": "为她服务的店员不喜欢她当时穿的衣服。",
+      "start_ms": 30000,
+      "end_ms": 35160,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The assistant who served her did not like the way she was dressed.",
+          "translation": null,
+          "start_ms": 30000,
+          "end_ms": 35160,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Glancing at her scornfully, he told her that the dress was sold.",
+      "translation": "他轻蔑地瞥了她一眼，告诉她那条连衣裙已经卖掉了。",
+      "start_ms": 35560,
+      "end_ms": 41140,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Glancing at her scornfully, he told her that the dress was sold.",
+          "translation": null,
+          "start_ms": 35560,
+          "end_ms": 41140,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The woman walked out of the shop angrily and decided to punish the assistant next day.",
+      "translation": "那个女人愤怒地走出商店，并决定第二天要报复那个店员。",
+      "start_ms": 41552,
+      "end_ms": 48320,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The woman walked out of the shop angrily and decided to punish the assistant next day.",
+          "translation": null,
+          "start_ms": 41552,
+          "end_ms": 48320,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "She returned to the shop the following morning dressed in a fur coat, with a handbag in one hand and a long umbrella in the other.",
+      "translation": "第二天早上，她穿着一件皮草大衣回到那家商店，一只手拿着手提包，另一只手拿着一把长伞。",
+      "start_ms": 48496,
+      "end_ms": 58980,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "She returned to the shop the following morning dressed in a fur coat,",
+          "translation": null,
+          "start_ms": 48496,
+          "end_ms": 53936,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "with a handbag in one hand and a long umbrella in the other.",
+          "translation": null,
+          "start_ms": 53936,
+          "end_ms": 58980,
+          "slot_start": 56,
+          "slot_end": 103,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "After seeking out the rude assistant, she asked for the same dress.",
+      "translation": "找到那个粗鲁的店员后，她要求看同一条连衣裙。",
+      "start_ms": 59728,
+      "end_ms": 65460,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "After seeking out the rude assistant, she asked for the same dress.",
+          "translation": null,
+          "start_ms": 59728,
+          "end_ms": 65460,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Not realizing who she was, the assistant was eager to serve her this time.",
+      "translation": "这次店员没有认出她是谁，十分热切地想为她服务。",
+      "start_ms": 65872,
+      "end_ms": 72980,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Not realizing who she was, the assistant was eager to serve her this time.",
+          "translation": null,
+          "start_ms": 65872,
+          "end_ms": 72980,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "With great difficulty, he climbed into the shop window to get the dress.",
+      "translation": "他费了很大的劲才爬进商店的橱窗里去拿那条连衣裙。",
+      "start_ms": 73456,
+      "end_ms": 79260,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "With great difficulty, he climbed into the shop window to get the dress.",
+          "translation": null,
+          "start_ms": 73456,
+          "end_ms": 79260,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "As soon as she saw it, the woman said she did not like it.",
+      "translation": "她一看到那条连衣裙，就说自己不喜欢。",
+      "start_ms": 80112,
+      "end_ms": 85540,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "As soon as she saw it, the woman said she did not like it.",
+          "translation": null,
+          "start_ms": 80112,
+          "end_ms": 85540,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "She enjoyed herself making the assistant bring almost everything in the window before finally buying the dress she had first asked for.",
+      "translation": "她很享受让店员把橱窗里几乎所有的东西都拿出来，最后才买下她一开始要求看的那条连衣裙。",
+      "start_ms": 85808,
+      "end_ms": 96680,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "She enjoyed herself making the assistant bring almost everything in the window before finally buying the dress she had first asked for.",
+          "translation": null,
+          "start_ms": 85808,
+          "end_ms": 96680,
+          "slot_start": 0,
+          "slot_end": 113,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    }
+  ]
+}

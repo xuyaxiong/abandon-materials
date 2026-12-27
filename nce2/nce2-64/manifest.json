@@ -1,0 +1,237 @@
+{
+  "slug": "nce2-64",
+  "book": "nce2",
+  "lesson": 64,
+  "title": "The Channel Tunnel",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 79780,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "In 1858, a French engineer, Aime Thome de Gamond, arrived in England with a plan for a 21-mile tunnel under the English Channel.",
+      "translation": "1858年，法国工程师艾姆·托姆·德·加蒙带着一项在英吉利海峡下修建一条21英里隧道的计划来到英国。",
+      "start_ms": 14352,
+      "end_ms": 27140,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "In 1858, a French engineer, Aime Thome de Gamond,",
+          "translation": null,
+          "start_ms": 14352,
+          "end_ms": 20592,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "arrived in England with a plan for a 21-mile tunnel under the English Channel.",
+          "translation": null,
+          "start_ms": 20592,
+          "end_ms": 27140,
+          "slot_start": 38,
+          "slot_end": 101,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "He said that it would be possible to build a platform in the centre of the Channel.",
+      "translation": "他说，在海峡中央建造一个平台是可行的。",
+      "start_ms": 27376,
+      "end_ms": 33500,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "He said that it would be possible to build a platform in the centre of the Channel.",
+          "translation": null,
+          "start_ms": 27376,
+          "end_ms": 33500,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "This platform would serve as a port and a railway station.",
+      "translation": "这个平台将同时充当港口和火车站。",
+      "start_ms": 33920,
+      "end_ms": 38980,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "This platform would serve as a port and a railway station.",
+          "translation": null,
+          "start_ms": 33920,
+          "end_ms": 38980,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The tunnel would be well-ventilated if tall chimneys were built above sea level.",
+      "translation": "如果在海平面上方建造高耸的烟囱，这条隧道就会通风良好。",
+      "start_ms": 39344,
+      "end_ms": 45580,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The tunnel would be well-ventilated if tall chimneys were built above sea level.",
+          "translation": null,
+          "start_ms": 39344,
+          "end_ms": 45580,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "In 1860, a better plan was put forward by an Englishman, William Low.",
+      "translation": "1860年，一位名叫威廉·洛的英国人提出了一个更好的方案。",
+      "start_ms": 46064,
+      "end_ms": 53420,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "In 1860, a better plan was put forward by an Englishman, William Low.",
+          "translation": null,
+          "start_ms": 46064,
+          "end_ms": 53420,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "He suggested that a double railway-tunnel should be built.",
+      "translation": "他建议修建一条双线铁路隧道。",
+      "start_ms": 53648,
+      "end_ms": 58288,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "He suggested that a double railway-tunnel should be built.",
+          "translation": null,
+          "start_ms": 53648,
+          "end_ms": 58288,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "This would solve the problem of ventilation for if a train entered this tunnel, it would draw in fresh air behind it.",
+      "translation": "这可以解决通风问题，因为火车进入这条隧道时，会在身后吸入新鲜空气。",
+      "start_ms": 58540,
+      "end_ms": 68240,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "This would solve the problem of ventilation for if a train entered this tunnel,",
+          "translation": null,
+          "start_ms": 58540,
+          "end_ms": 64914,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "it would draw in fresh air behind it.",
+          "translation": null,
+          "start_ms": 64914,
+          "end_ms": 68240,
+          "slot_start": 65,
+          "slot_end": 94,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Forty-two years later a tunnel was actually begun.",
+      "translation": "四十二年后，这条隧道真的动工了。",
+      "start_ms": 68688,
+      "end_ms": 73240,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Forty-two years later a tunnel was actually begun.",
+          "translation": null,
+          "start_ms": 68688,
+          "end_ms": 73240,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "If, at the time, the British had not feared invasion, it would have been completed.",
+      "translation": "如果当时英国人不担心遭到入侵，这条隧道就会完工了。",
+      "start_ms": 73648,
+      "end_ms": 81340,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "If, at the time, the British had not feared invasion, it would have been completed.",
+          "translation": null,
+          "start_ms": 73648,
+          "end_ms": 81340,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "The world had to wait almost another 100 years for the Channel Tunnel.",
+      "translation": "世界又等待了近100年，才等来英吉利海峡隧道。",
+      "start_ms": 81808,
+      "end_ms": 87960,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "The world had to wait almost another 100 years for the Channel Tunnel.",
+          "translation": null,
+          "start_ms": 81808,
+          "end_ms": 87960,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "It was officially opened on March 7, 1994, finally connecting Britain to the European continent.",
+      "translation": "它于1994年3月7日正式启用，终于将英国与欧洲大陆连接了起来。",
+      "start_ms": 88320,
+      "end_ms": 97800,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "It was officially opened on March 7, 1994, finally connecting Britain to the European continent.",
+          "translation": null,
+          "start_ms": 88320,
+          "end_ms": 97800,
+          "slot_start": 0,
+          "slot_end": 79,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    }
+  ]
+}

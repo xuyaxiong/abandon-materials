@@ -1,0 +1,227 @@
+{
+  "slug": "nce2-34",
+  "book": "nce2",
+  "lesson": 34,
+  "title": "Quick Work",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 64520,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Dan Robinson has been worried all week.",
+      "translation": "丹·罗宾逊整个星期都一直很担心。",
+      "start_ms": 16240,
+      "end_ms": 20280,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Dan Robinson has been worried all week.",
+          "translation": null,
+          "start_ms": 16240,
+          "end_ms": 20280,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Last Tuesday he received a letter from the local police.",
+      "translation": "上周二，他收到了一封当地警方寄来的信。",
+      "start_ms": 20680,
+      "end_ms": 25520,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Last Tuesday he received a letter from the local police.",
+          "translation": null,
+          "start_ms": 20680,
+          "end_ms": 25520,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "In the letter he was asked to call at the station.",
+      "translation": "在信中，他被要求去警察局一趟。",
+      "start_ms": 25872,
+      "end_ms": 30320,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "In the letter he was asked to call at the station.",
+          "translation": null,
+          "start_ms": 25872,
+          "end_ms": 30320,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Dan wondered why he was wanted by the police, but he went to the station yesterday and now he is not worried anymore.",
+      "translation": "丹想知道警方为什么找他，但他昨天还是去了警察局，现在他不再担心了。",
+      "start_ms": 30576,
+      "end_ms": 41580,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Dan wondered why he was wanted by the police,",
+          "translation": null,
+          "start_ms": 30576,
+          "end_ms": 34880,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "but he went to the station yesterday and now he is not worried anymore.",
+          "translation": null,
+          "start_ms": 35408,
+          "end_ms": 41580,
+          "slot_start": 36,
+          "slot_end": 93,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "At the station, he was told by a smiling policeman that his bicycle had been found.",
+      "translation": "在警察局里，一位面带微笑的警察告诉他，他的自行车已经被找到了。",
+      "start_ms": 41872,
+      "end_ms": 49700,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "At the station,",
+          "translation": null,
+          "start_ms": 41872,
+          "end_ms": 43474,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "he was told by a smiling policeman that his bicycle had been found.",
+          "translation": null,
+          "start_ms": 43474,
+          "end_ms": 49700,
+          "slot_start": 12,
+          "slot_end": 66,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Five days ago, the policeman told him, the bicycle was picked up in a small village four hundred miles away.",
+      "translation": "警察告诉他，五天前，这辆自行车是在四百英里外的一个小村庄里被捡到的。",
+      "start_ms": 50416,
+      "end_ms": 60660,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Five days ago, the policeman told him,",
+          "translation": null,
+          "start_ms": 50416,
+          "end_ms": 54478,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "the bicycle was picked up in a small village four hundred miles away.",
+          "translation": null,
+          "start_ms": 54478,
+          "end_ms": 60660,
+          "slot_start": 30,
+          "slot_end": 86,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "It is now being sent to his home by train.",
+      "translation": "现在它正被火车运往他的家中。",
+      "start_ms": 60944,
+      "end_ms": 65020,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "It is now being sent to his home by train.",
+          "translation": null,
+          "start_ms": 60944,
+          "end_ms": 65020,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Dan was most surprised when he heard the news.",
+      "translation": "丹听到这个消息时感到极为惊讶。",
+      "start_ms": 65580,
+      "end_ms": 69900,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Dan was most surprised when he heard the news.",
+          "translation": null,
+          "start_ms": 65580,
+          "end_ms": 69900,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "He was amused too, because he never expected the bicycle to be found.",
+      "translation": "他也觉得好笑，因为他从未料到那辆自行车会被找到。",
+      "start_ms": 70128,
+      "end_ms": 77580,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "He was amused too, because he never expected the bicycle to be found.",
+          "translation": null,
+          "start_ms": 70128,
+          "end_ms": 77580,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "It was stolen twenty years ago when Dan was a boy of fifteen!",
+      "translation": "它是在二十年前被偷走的，当时丹还是个十五岁的男孩！",
+      "start_ms": 78032,
+      "end_ms": 84300,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "It was stolen twenty years ago when Dan was a boy of fifteen!",
+          "translation": null,
+          "start_ms": 78032,
+          "end_ms": 84300,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    }
+  ]
+}

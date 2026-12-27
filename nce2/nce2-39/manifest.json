@@ -1,0 +1,189 @@
+{
+  "slug": "nce2-39",
+  "book": "nce2",
+  "lesson": 39,
+  "title": "Am I All Right",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 69812,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "While John Gilbert was in hospital, he asked his doctor to tell him whether his operation had been successful, but the doctor refused to do so.",
+      "translation": "在约翰·吉尔伯特住院期间，他请求医生告诉他手术是否成功，但医生拒绝这样做。",
+      "start_ms": 16112,
+      "end_ms": 29340,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "While John Gilbert was in hospital,",
+          "translation": null,
+          "start_ms": 16112,
+          "end_ms": 19454,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "he asked his doctor to tell him whether his operation had been successful,",
+          "translation": null,
+          "start_ms": 19454,
+          "end_ms": 25640,
+          "slot_start": 29,
+          "slot_end": 90,
+          "clip": "clips/sentence-01-2.flac"
+        },
+        {
+          "text": "but the doctor refused to do so.",
+          "translation": null,
+          "start_ms": 25904,
+          "end_ms": 29340,
+          "slot_start": 90,
+          "slot_end": 115,
+          "clip": "clips/sentence-01-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "The following day, the patient asked for a bedside telephone.",
+      "translation": "第二天，这位病人要求配备一部床边电话。",
+      "start_ms": 29776,
+      "end_ms": 35120,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "The following day, the patient asked for a bedside telephone.",
+          "translation": null,
+          "start_ms": 29776,
+          "end_ms": 35120,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "When he was alone, he telephoned the hospital exchange and asked for Doctor Millington.",
+      "translation": "当他独自一人时，他打电话给医院总机，要求接通米林顿医生。",
+      "start_ms": 35504,
+      "end_ms": 43500,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "When he was alone, he telephoned the hospital exchange and asked for Doctor Millington.",
+          "translation": null,
+          "start_ms": 35504,
+          "end_ms": 43500,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "When the doctor answered the phone, Mr. Gilbert said he was inquiring about a certain patient, a Mr. John Gilbert.",
+      "translation": "当医生接电话时，吉尔伯特先生说，他正在打听一位病人的情况，一位名叫约翰·吉尔伯特的先生。",
+      "start_ms": 44080,
+      "end_ms": 54896,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "When the doctor answered the phone,",
+          "translation": null,
+          "start_ms": 44080,
+          "end_ms": 46660,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "Mr. Gilbert said he was inquiring about a certain patient, a Mr. John Gilbert.",
+          "translation": null,
+          "start_ms": 46840,
+          "end_ms": 54896,
+          "slot_start": 29,
+          "slot_end": 90,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "He asked if Mr. Gilbert's operation had been successful and the doctor told him that it had been.",
+      "translation": "他询问吉尔伯特先生的手术是否成功，医生告诉他确实成功了。",
+      "start_ms": 55120,
+      "end_ms": 63580,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "He asked if Mr. Gilbert's operation had been successful and the doctor told him that it had been.",
+          "translation": null,
+          "start_ms": 55120,
+          "end_ms": 63580,
+          "slot_start": 0,
+          "slot_end": 77,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "He then asked when Mr. Gilbert would be allowed to go home and the doctor told him that he would have to stay in hospital for another two weeks.",
+      "translation": "他接着问吉尔伯特先生什么时候可以获准回家，医生告诉他，他还得在医院再住两周。",
+      "start_ms": 64528,
+      "end_ms": 76020,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "He then asked when Mr. Gilbert would be allowed to go home and the doctor told him that he would have to stay in hospital for another two weeks.",
+          "translation": null,
+          "start_ms": 64528,
+          "end_ms": 76020,
+          "slot_start": 0,
+          "slot_end": 114,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Then Dr. Millington asked the caller if he was a relative of the patient.",
+      "translation": "然后，米林顿医生问来电者是不是那位病人的亲属。",
+      "start_ms": 76624,
+      "end_ms": 82960,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Then Dr. Millington asked the caller if he was a relative of the patient.",
+          "translation": null,
+          "start_ms": 76624,
+          "end_ms": 82960,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "'No,' the patient answered, 'I am Mr. John Gilbert.'",
+      "translation": "“不，”病人回答道，“我是约翰·吉尔伯特先生。”",
+      "start_ms": 83120,
+      "end_ms": 89260,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "'No,' the patient answered, 'I am Mr. John Gilbert.'",
+          "translation": null,
+          "start_ms": 83120,
+          "end_ms": 89260,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    }
+  ]
+}

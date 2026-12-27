@@ -1,0 +1,217 @@
+{
+  "slug": "nce2-65",
+  "book": "nce2",
+  "lesson": 65,
+  "title": "Jumbo Versus the Police",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 74716,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Last Christmas, the circus owner, Jimmy Gates, decided to take some presents to a children's hospital.",
+      "translation": "去年圣诞节，马戏团老板吉米·盖茨决定把一些礼物送到儿童医院去。",
+      "start_ms": 17456,
+      "end_ms": 26240,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Last Christmas, the circus owner, Jimmy Gates,",
+          "translation": null,
+          "start_ms": 17456,
+          "end_ms": 21920,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "decided to take some presents to a children's hospital.",
+          "translation": null,
+          "start_ms": 22100,
+          "end_ms": 26240,
+          "slot_start": 37,
+          "slot_end": 82,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Dressed up as Father Christmas and accompanied by a 'guard of honour' of six pretty girls, he set off down the main street of the city riding a baby elephant called Jumbo.",
+      "translation": "他装扮成圣诞老人，在六位漂亮女孩组成的“仪仗队”陪同下，骑着一头名叫“Jumbo”的小象，沿着城市的主街道出发了。",
+      "start_ms": 26544,
+      "end_ms": 40600,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Dressed up as Father Christmas and accompanied by a 'guard of honour' of six pretty girls,",
+          "translation": null,
+          "start_ms": 26544,
+          "end_ms": 33640,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "he set off down the main street of the city riding a baby elephant called Jumbo.",
+          "translation": null,
+          "start_ms": 33680,
+          "end_ms": 40600,
+          "slot_start": 72,
+          "slot_end": 136,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "He should have known that the police would never allow this sort of thing.",
+      "translation": "他本应该知道，警察绝不会允许这种事情发生的。",
+      "start_ms": 41328,
+      "end_ms": 47160,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "He should have known that the police would never allow this sort of thing.",
+          "translation": null,
+          "start_ms": 41328,
+          "end_ms": 47160,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "A policeman approached Jimmy and told him he ought to have gone along a side street as Jumbo was holding up the traffic.",
+      "translation": "一名警察走到吉米跟前，告诉他本应该走侧街，因为“Jumbo”正在阻碍交通。",
+      "start_ms": 47536,
+      "end_ms": 57008,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "A policeman approached Jimmy and told him he ought to have gone along a side street as Jumbo was holding up the traffic.",
+          "translation": null,
+          "start_ms": 47536,
+          "end_ms": 57008,
+          "slot_start": 0,
+          "slot_end": 97,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Though Jimmy agreed to go at once, Jumbo refused to move.",
+      "translation": "虽然吉米立刻同意出发了，但“Jumbo”却拒绝移动。",
+      "start_ms": 57488,
+      "end_ms": 63700,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Though Jimmy agreed to go at once, Jumbo refused to move.",
+          "translation": null,
+          "start_ms": 57488,
+          "end_ms": 63700,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Fifteen policemen had to push very hard to get him off the main street.",
+      "translation": "十五名警察不得不使劲推，才把它从主街上弄走。",
+      "start_ms": 64624,
+      "end_ms": 70608,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Fifteen policemen had to push very hard to get him off the main street.",
+          "translation": null,
+          "start_ms": 64624,
+          "end_ms": 70608,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "The police had a difficult time, but they were most amused.",
+      "translation": "警察们费了好大劲，不过他们觉得这件事非常有趣。",
+      "start_ms": 70736,
+      "end_ms": 75840,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "The police had a difficult time, but they were most amused.",
+          "translation": null,
+          "start_ms": 70736,
+          "end_ms": 75840,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "'Jumbo must weigh a few tons,' said a policeman afterwards, 'so it was fortunate that we didn't have to carry him.",
+      "translation": "“Jumbo肯定有好几吨重，”一名警察事后说，“幸好我们不必抬着它。”",
+      "start_ms": 76368,
+      "end_ms": 87000,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "'Jumbo must weigh a few tons,' said a policeman afterwards,",
+          "translation": null,
+          "start_ms": 76368,
+          "end_ms": 82360,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "'so it was fortunate that we didn't have to carry him.",
+          "translation": null,
+          "start_ms": 82480,
+          "end_ms": 87000,
+          "slot_start": 46,
+          "slot_end": 87,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Of course, we should arrest him, but as he has a good record, we shall let him off this time.'",
+      "translation": "当然，我们应该逮捕他，但因为他一向表现良好，这次就放过他吧。",
+      "start_ms": 87440,
+      "end_ms": 96080,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Of course, we should arrest him, but as he has a good record,",
+          "translation": null,
+          "start_ms": 87440,
+          "end_ms": 93280,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "we shall let him off this time.'",
+          "translation": null,
+          "start_ms": 93280,
+          "end_ms": 96080,
+          "slot_start": 46,
+          "slot_end": 70,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    }
+  ]
+}

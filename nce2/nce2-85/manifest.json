@@ -1,0 +1,217 @@
+{
+  "slug": "nce2-85",
+  "book": "nce2",
+  "lesson": 85,
+  "title": "Never Too Old To Learn",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 78584,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "I have just received a letter from my old school, informing me that my former headmaster, Mr. Stuart Page, will be retiring next week.",
+      "translation": "我刚刚收到我母校寄来的一封信，信中告诉我，我的前任校长斯图尔特·佩奇先生将于下周退休。",
+      "start_ms": 14640,
+      "end_ms": 27248,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "I have just received a letter from my old school,",
+          "translation": null,
+          "start_ms": 14640,
+          "end_ms": 19000,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "informing me that my former headmaster, Mr. Stuart Page, will be retiring next week.",
+          "translation": null,
+          "start_ms": 19100,
+          "end_ms": 27248,
+          "slot_start": 39,
+          "slot_end": 106,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Pupils of the school old and new, will be sending him a present to mark the occasion.",
+      "translation": "无论是学校的新老学生，都会送他一份礼物来纪念这个日子。",
+      "start_ms": 27664,
+      "end_ms": 34620,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Pupils of the school old and new,",
+          "translation": null,
+          "start_ms": 27664,
+          "end_ms": 31002,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "will be sending him a present to mark the occasion.",
+          "translation": null,
+          "start_ms": 31002,
+          "end_ms": 34620,
+          "slot_start": 26,
+          "slot_end": 67,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "All those who have contributed towards the gift will sign their names in a large album which will be sent to the headmaster's home.",
+      "translation": "所有为这份礼物捐过款的人都会在一本大纪念册上签名，这本纪念册会被送到校长家中。",
+      "start_ms": 35216,
+      "end_ms": 45220,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "All those who have contributed towards the gift will sign their names in a large album which will be sent to the headmaster's home.",
+          "translation": null,
+          "start_ms": 35216,
+          "end_ms": 45220,
+          "slot_start": 0,
+          "slot_end": 106,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "We shall all remember Mr. Page for his patience and understanding and for the kindly encouragement he gave us when we went so unwillingly to school.",
+      "translation": "我们都会铭记佩奇先生，因为他的耐心和理解，也因为我们在极不情愿上学时他给予我们的亲切鼓励。",
+      "start_ms": 45232,
+      "end_ms": 58240,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "We shall all remember Mr. Page for his patience and understanding and for the kindly encouragement he gave us when we went so unwillingly to school.",
+          "translation": null,
+          "start_ms": 45232,
+          "end_ms": 58240,
+          "slot_start": 0,
+          "slot_end": 121,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "A great many former pupils will be attending a farewell dinner in his honour next Thursday.",
+      "translation": "许多他以前的学生将参加下周四为他举行的告别晚宴。",
+      "start_ms": 59152,
+      "end_ms": 66080,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "A great many former pupils will be attending a farewell dinner in his honour next Thursday.",
+          "translation": null,
+          "start_ms": 59152,
+          "end_ms": 66080,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "It is a curious coincidence that the day before his retirement, Mr. Page will have been teaching for a total of forty years.",
+      "translation": "一个奇妙的巧合是：在佩奇先生退休的前一天，他的教学生涯将满整整四十年。",
+      "start_ms": 67056,
+      "end_ms": 77660,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "It is a curious coincidence that the day before his retirement,",
+          "translation": null,
+          "start_ms": 67056,
+          "end_ms": 72140,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "Mr. Page will have been teaching for a total of forty years.",
+          "translation": null,
+          "start_ms": 72688,
+          "end_ms": 77660,
+          "slot_start": 52,
+          "slot_end": 99,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "After he has retired he will devote himself to gardening.",
+      "translation": "退休后，他将全身心投入到园艺活动中去。",
+      "start_ms": 78320,
+      "end_ms": 83380,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "After he has retired he will devote himself to gardening.",
+          "translation": null,
+          "start_ms": 78320,
+          "end_ms": 83380,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "For him, this will be an entirely new hobby.",
+      "translation": "对他来说，这将是一个全新的爱好。",
+      "start_ms": 83952,
+      "end_ms": 88360,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "For him, this will be an entirely new hobby.",
+          "translation": null,
+          "start_ms": 83952,
+          "end_ms": 88360,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "But this does not matter, for, as he has often remarked, one is never too old to learn.",
+      "translation": "但这并不重要，因为正如他经常说的那样：人永远不会因为年纪太大而无法学习。",
+      "start_ms": 88752,
+      "end_ms": 97760,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "But this does not matter, for, as he has often remarked,",
+          "translation": null,
+          "start_ms": 88752,
+          "end_ms": 94740,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "one is never too old to learn.",
+          "translation": null,
+          "start_ms": 94840,
+          "end_ms": 97760,
+          "slot_start": 43,
+          "slot_end": 66,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    }
+  ]
+}

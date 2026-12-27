@@ -1,0 +1,199 @@
+{
+  "slug": "nce2-21",
+  "book": "nce2",
+  "lesson": 21,
+  "title": "Mad or Not",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 52204,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Aeroplanes are slowly driving me mad.",
+      "translation": "飞机正慢慢把我逼疯。",
+      "start_ms": 15504,
+      "end_ms": 19680,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Aeroplanes are slowly driving me mad.",
+          "translation": null,
+          "start_ms": 15504,
+          "end_ms": 19680,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I live near an airport and passing planes can be heard night and day.",
+      "translation": "我住在机场附近，无论白天还是黑夜，都能听到飞机的轰鸣声。",
+      "start_ms": 20272,
+      "end_ms": 26600,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I live near an airport and passing planes can be heard night and day.",
+          "translation": null,
+          "start_ms": 20272,
+          "end_ms": 26600,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The airport was built years ago, but for some reason it could not be used then.",
+      "translation": "这个机场几年前就建好了，但不知为何当时无法投入使用。",
+      "start_ms": 26896,
+      "end_ms": 34260,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The airport was built years ago,",
+          "translation": null,
+          "start_ms": 26896,
+          "end_ms": 30080,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "but for some reason it could not be used then.",
+          "translation": null,
+          "start_ms": 30096,
+          "end_ms": 34260,
+          "slot_start": 26,
+          "slot_end": 62,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Last year, however, it came into use.",
+      "translation": "然而去年，它终于开始运营了。",
+      "start_ms": 34576,
+      "end_ms": 38880,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Last year, however, it came into use.",
+          "translation": null,
+          "start_ms": 34576,
+          "end_ms": 38880,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Over a hundred people must have been driven away from their homes by the noise.",
+      "translation": "由于噪音的影响，一百多人一定被迫离开了他们的家园。",
+      "start_ms": 39344,
+      "end_ms": 45780,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Over a hundred people must have been driven away from their homes by the noise.",
+          "translation": null,
+          "start_ms": 39344,
+          "end_ms": 45780,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "I am one of the few people left.",
+      "translation": "我是少数还留在这里的人之一。",
+      "start_ms": 46128,
+      "end_ms": 49580,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "I am one of the few people left.",
+          "translation": null,
+          "start_ms": 46128,
+          "end_ms": 49580,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Sometimes I think this house will be knocked down by a passing plane.",
+      "translation": "有时候我觉得，这栋房子会被飞过的飞机撞倒。",
+      "start_ms": 50128,
+      "end_ms": 56240,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Sometimes I think this house will be knocked down by a passing plane.",
+          "translation": null,
+          "start_ms": 50128,
+          "end_ms": 56240,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "I have been offered a large sum of money to go away, but I am determined to stay here.",
+      "translation": "有人出高价让我搬走，但我坚决要留在这里。",
+      "start_ms": 56944,
+      "end_ms": 65296,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "I have been offered a large sum of money to go away,",
+          "translation": null,
+          "start_ms": 56944,
+          "end_ms": 61900,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "but I am determined to stay here.",
+          "translation": null,
+          "start_ms": 61936,
+          "end_ms": 65296,
+          "slot_start": 40,
+          "slot_end": 66,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Everybody says I must be mad and they are probably right.",
+      "translation": "大家都说我一定是疯了，也许他们是对的。",
+      "start_ms": 65520,
+      "end_ms": 71200,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Everybody says I must be mad and they are probably right.",
+          "translation": null,
+          "start_ms": 65520,
+          "end_ms": 71200,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    }
+  ]
+}

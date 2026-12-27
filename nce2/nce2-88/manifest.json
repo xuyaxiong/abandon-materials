@@ -1,0 +1,283 @@
+{
+  "slug": "nce2-88",
+  "book": "nce2",
+  "lesson": 88,
+  "title": "Trapped in a Mine",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 81408,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Six men have been trapped in a mine for seventeen hours.",
+      "translation": "六名男子已在矿井中被困了十七个小时。",
+      "start_ms": 14864,
+      "end_ms": 20160,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Six men have been trapped in a mine for seventeen hours.",
+          "translation": null,
+          "start_ms": 14864,
+          "end_ms": 20160,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "If they are not brought to the surface soon they may lose their lives.",
+      "translation": "如果他们不能尽快被救上来，他们可能会丧命。",
+      "start_ms": 20816,
+      "end_ms": 25860,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "If they are not brought to the surface soon they may lose their lives.",
+          "translation": null,
+          "start_ms": 20816,
+          "end_ms": 25860,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "However, rescue operations are proving difficult.",
+      "translation": "然而，救援工作却非常困难。",
+      "start_ms": 26480,
+      "end_ms": 31260,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "However, rescue operations are proving difficult.",
+          "translation": null,
+          "start_ms": 26480,
+          "end_ms": 31260,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "If explosives are used, vibrations will cause the roof of the mine to collapse.",
+      "translation": "如果使用炸药，震动会导致矿井顶部坍塌。",
+      "start_ms": 31380,
+      "end_ms": 38020,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "If explosives are used, vibrations will cause the roof of the mine to collapse.",
+          "translation": null,
+          "start_ms": 31380,
+          "end_ms": 38020,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Rescue workers are therefore drilling a hole on the north side of the mine.",
+      "translation": "因此，救援人员正在矿井的北侧钻孔。",
+      "start_ms": 38780,
+      "end_ms": 44400,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Rescue workers are therefore drilling a hole on the north side of the mine.",
+          "translation": null,
+          "start_ms": 38780,
+          "end_ms": 44400,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "They intend to bring the men up in a special capsule.",
+      "translation": "他们打算用一个特制的吊舱把这些人救上来。",
+      "start_ms": 44848,
+      "end_ms": 49160,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "They intend to bring the men up in a special capsule.",
+          "translation": null,
+          "start_ms": 44848,
+          "end_ms": 49160,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "If there had not been a hard layer of rock beneath the soil, they would have completed the job in a few hours.",
+      "translation": "如果土壤下面没有坚硬的岩层，他们本可以在几个小时内完成这项工作。",
+      "start_ms": 49776,
+      "end_ms": 58780,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "If there had not been a hard layer of rock beneath the soil,",
+          "translation": null,
+          "start_ms": 49776,
+          "end_ms": 54820,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "they would have completed the job in a few hours.",
+          "translation": null,
+          "start_ms": 54864,
+          "end_ms": 58780,
+          "slot_start": 47,
+          "slot_end": 86,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "As it is, they have been drilling for 16 hours and they still have a long way to go.",
+      "translation": "事实上，他们已经钻探了16个小时，而且还有很长的路要走。",
+      "start_ms": 59312,
+      "end_ms": 67780,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "As it is,",
+          "translation": null,
+          "start_ms": 59312,
+          "end_ms": 60832,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "they have been drilling for 16 hours and they still have a long way to go.",
+          "translation": null,
+          "start_ms": 60832,
+          "end_ms": 67780,
+          "slot_start": 6,
+          "slot_end": 64,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Meanwhile, a microphone, which was lowered into the mine two hours ago, has enabled the men to keep in touch with their closest relatives.",
+      "translation": "与此同时，两小时前被放入矿井的麦克风使这些人能够与他们最亲近的亲人保持联系。",
+      "start_ms": 68272,
+      "end_ms": 79700,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Meanwhile, a microphone, which was lowered into the mine two hours ago,",
+          "translation": null,
+          "start_ms": 68272,
+          "end_ms": 74780,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "has enabled the men to keep in touch with their closest relatives.",
+          "translation": null,
+          "start_ms": 74864,
+          "end_ms": 79700,
+          "slot_start": 57,
+          "slot_end": 111,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Though they are running out of food and drink, the men are cheerful and confident that they will get out soon.",
+      "translation": "尽管他们的食物和饮料即将耗尽，这些人仍然乐观，并相信自己很快就能出去。",
+      "start_ms": 80432,
+      "end_ms": 89100,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Though they are running out of food and drink,",
+          "translation": null,
+          "start_ms": 80432,
+          "end_ms": 83948,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "the men are cheerful and confident that they will get out soon.",
+          "translation": null,
+          "start_ms": 83948,
+          "end_ms": 89100,
+          "slot_start": 37,
+          "slot_end": 88,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "They have been told that rescue operations are progressing smoothly.",
+      "translation": "他们被告知救援行动正在顺利推进。",
+      "start_ms": 89584,
+      "end_ms": 94540,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "They have been told that rescue operations are progressing smoothly.",
+          "translation": null,
+          "start_ms": 89584,
+          "end_ms": 94540,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "If they knew how difficult it was to drill through the hard rock, they would lose heart.",
+      "translation": "如果他们知道在坚硬的岩石中钻孔有多么困难，他们就会失去信心。",
+      "start_ms": 95088,
+      "end_ms": 102280,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "If they knew how difficult it was to drill through the hard rock,",
+          "translation": null,
+          "start_ms": 95088,
+          "end_ms": 100384,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "they would lose heart.",
+          "translation": null,
+          "start_ms": 100384,
+          "end_ms": 102280,
+          "slot_start": 52,
+          "slot_end": 70,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    }
+  ]
+}

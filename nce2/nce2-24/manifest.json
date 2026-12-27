@@ -1,0 +1,200 @@
+{
+  "slug": "nce2-24",
+  "book": "nce2",
+  "lesson": 24,
+  "title": "It Could be Worse",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 53976,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "I entered the hotel manager's office and sat down.",
+      "translation": "我走进酒店经理的办公室，坐了下来。",
+      "start_ms": 15024,
+      "end_ms": 19740,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "I entered the hotel manager's office and sat down.",
+          "translation": null,
+          "start_ms": 15024,
+          "end_ms": 19740,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I had just lost £50 and I felt very upset.",
+      "translation": "我刚刚损失了50英镑，感到非常沮丧。",
+      "start_ms": 19824,
+      "end_ms": 25648,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I had just lost £50 and I felt very upset.",
+          "translation": null,
+          "start_ms": 19824,
+          "end_ms": 25648,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "'I left the money in my room,' I said, 'and it's not there now.'",
+      "translation": "“我把钱放在房间里了，但现在钱不见了。”我说。",
+      "start_ms": 26064,
+      "end_ms": 32840,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "'I left the money in my room,' I said, 'and it's not there now.'",
+          "translation": null,
+          "start_ms": 26064,
+          "end_ms": 32840,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The manager was sympathetic, but he could do nothing.",
+      "translation": "经理很同情我，但他无能为力。",
+      "start_ms": 33008,
+      "end_ms": 38100,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The manager was sympathetic, but he could do nothing.",
+          "translation": null,
+          "start_ms": 33008,
+          "end_ms": 38100,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "'Everyone's losing money these days,' he said.",
+      "translation": "“这些天大家都在亏钱。”他说。",
+      "start_ms": 38720,
+      "end_ms": 43400,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "'Everyone's losing money these days,' he said.",
+          "translation": null,
+          "start_ms": 38720,
+          "end_ms": 43400,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "He started to complain about this wicked world but was interrupted by a knock at the door.",
+      "translation": "他开始抱怨这个糟糕的世界，但这时门被敲响了。",
+      "start_ms": 43760,
+      "end_ms": 51760,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "He started to complain about this wicked world but was interrupted by a knock at the door.",
+          "translation": null,
+          "start_ms": 43760,
+          "end_ms": 51760,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "A girl came in and put an envelope on his desk.",
+      "translation": "一个女孩走了进来，把一个信封放在他的桌子上。",
+      "start_ms": 52208,
+      "end_ms": 56768,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "A girl came in and put an envelope on his desk.",
+          "translation": null,
+          "start_ms": 52208,
+          "end_ms": 56768,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "It contained £50.",
+      "translation": "信封里装着50英镑。",
+      "start_ms": 56768,
+      "end_ms": 58740,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "It contained £50.",
+          "translation": null,
+          "start_ms": 56768,
+          "end_ms": 58740,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "'I found this outside this gentleman's room,' she said.",
+      "translation": "“我在这位先生的房间外面发现了这个。”她说。",
+      "start_ms": 59664,
+      "end_ms": 64560,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "'I found this outside this gentleman's room,' she said.",
+          "translation": null,
+          "start_ms": 59664,
+          "end_ms": 64560,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "'Well,' I said to the manager, 'there is still some honesty in this world!'",
+      "translation": "“嗯，”我对经理说，“这个世界上还是有一些诚实的人的！”",
+      "start_ms": 64820,
+      "end_ms": 72280,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "'Well,' I said to the manager, 'there is still some honesty in this world!'",
+          "translation": null,
+          "start_ms": 64820,
+          "end_ms": 72280,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    }
+  ]
+}

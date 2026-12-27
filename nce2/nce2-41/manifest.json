@@ -1,0 +1,247 @@
+{
+  "slug": "nce2-41",
+  "book": "nce2",
+  "lesson": 41,
+  "title": "Do You Call That a Hat",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 64904,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "'Do you call that a hat?' I said to my wife.",
+      "translation": "“你那叫帽子吗？”我对妻子说。",
+      "start_ms": 17456,
+      "end_ms": 22320,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "'Do you call that a hat?' I said to my wife.",
+          "translation": null,
+          "start_ms": 17456,
+          "end_ms": 22320,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "'You needn't be so rude about it,' my wife answered as she looked at herself in the mirror.",
+      "translation": "“你没必要这么无礼，”妻子一边看着镜子中的自己，一边回答道。",
+      "start_ms": 22640,
+      "end_ms": 30520,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "'You needn't be so rude about it,",
+          "translation": null,
+          "start_ms": 22640,
+          "end_ms": 26074,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "my wife answered as she looked at herself in the mirror.",
+          "translation": null,
+          "start_ms": 26074,
+          "end_ms": 30520,
+          "slot_start": 24,
+          "slot_end": 69,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "I sat down on one of those modern chairs with holes in it and waited.",
+      "translation": "我坐在一把那种带孔的现代椅子上等着。",
+      "start_ms": 31344,
+      "end_ms": 37260,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "I sat down on one of those modern chairs with holes in it and waited.",
+          "translation": null,
+          "start_ms": 31344,
+          "end_ms": 37260,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "We had been in the hat shop for half an hour and my wife was still in front of the mirror.",
+      "translation": "我们在帽子店已经待了半个小时，而妻子仍然站在镜子前。",
+      "start_ms": 37648,
+      "end_ms": 44720,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "We had been in the hat shop for half an hour and my wife was still in front of the mirror.",
+          "translation": null,
+          "start_ms": 37648,
+          "end_ms": 44720,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "'We mustn't buy things we don't need,' I remarked suddenly.",
+      "translation": "“我们不应该买不需要的东西，”我突然说道。",
+      "start_ms": 45200,
+      "end_ms": 50620,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "'We mustn't buy things we don't need,' I remarked suddenly.",
+          "translation": null,
+          "start_ms": 45200,
+          "end_ms": 50620,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "I regretted saying it almost at once.",
+      "translation": "我几乎立刻就后悔说了那话。",
+      "start_ms": 51024,
+      "end_ms": 54580,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "I regretted saying it almost at once.",
+          "translation": null,
+          "start_ms": 51024,
+          "end_ms": 54580,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "'You needn't have said that,' my wife answered.",
+      "translation": "“你其实没必要那么说，”妻子回答道。",
+      "start_ms": 55152,
+      "end_ms": 59100,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "'You needn't have said that,' my wife answered.",
+          "translation": null,
+          "start_ms": 55152,
+          "end_ms": 59100,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "'I needn't remind you of that terrible tie you bought yesterday.'",
+      "translation": "“我不用提醒你昨天买的那条糟糕的领带吧。”",
+      "start_ms": 59376,
+      "end_ms": 64620,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "'I needn't remind you of that terrible tie you bought yesterday.'",
+          "translation": null,
+          "start_ms": 59376,
+          "end_ms": 64620,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "'I find it beautiful,' I said. 'A man can never have too many ties.'",
+      "translation": "“我觉得它很漂亮，”我说，“男人的领带再多也不嫌多。”",
+      "start_ms": 65520,
+      "end_ms": 72420,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "'I find it beautiful,' I said. 'A man can never have too many ties.'",
+          "translation": null,
+          "start_ms": 65520,
+          "end_ms": 72420,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "'And a woman can't have too many hats,' she answered.",
+      "translation": "“而且，女人的帽子再多也不嫌多，”她回答道。",
+      "start_ms": 73104,
+      "end_ms": 78120,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "'And a woman can't have too many hats,' she answered.",
+          "translation": null,
+          "start_ms": 73104,
+          "end_ms": 78120,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Ten minutes later we walked out of the shop together.",
+      "translation": "十分钟后，我们一起走出了商店。",
+      "start_ms": 78736,
+      "end_ms": 83300,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Ten minutes later we walked out of the shop together.",
+          "translation": null,
+          "start_ms": 78736,
+          "end_ms": 83300,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "My wife was wearing a hat that looked like a lighthouse!",
+      "translation": "我妻子戴着一顶看起来像灯塔的帽子！",
+      "start_ms": 83536,
+      "end_ms": 88060,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "My wife was wearing a hat that looked like a lighthouse!",
+          "translation": null,
+          "start_ms": 83536,
+          "end_ms": 88060,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    }
+  ]
+}

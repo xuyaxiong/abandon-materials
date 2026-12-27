@@ -1,0 +1,245 @@
+{
+  "slug": "nce2-28",
+  "book": "nce2",
+  "lesson": 28,
+  "title": "No Parking",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 68880,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Jasper White is one of those rare people who believes in ancient myths.",
+      "translation": "贾斯珀·怀特是少数相信古代神话的人之一。",
+      "start_ms": 13904,
+      "end_ms": 20060,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Jasper White is one of those rare people who believes in ancient myths.",
+          "translation": null,
+          "start_ms": 13904,
+          "end_ms": 20060,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "He has just bought a new house in the city, but ever since he moved in, he has had trouble with cars and their owners.",
+      "translation": "他刚在城里买了一套新房子，但自从搬进去以后，他就一直受到汽车和车主们的困扰。",
+      "start_ms": 20816,
+      "end_ms": 31140,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "He has just bought a new house in the city,",
+          "translation": null,
+          "start_ms": 20816,
+          "end_ms": 24620,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "but ever since he moved in, he has had trouble with cars and their owners.",
+          "translation": null,
+          "start_ms": 24620,
+          "end_ms": 31140,
+          "slot_start": 33,
+          "slot_end": 91,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "When he returns home at night, he always finds that someone has parked a car outside his gate.",
+      "translation": "每当晚上回到家时，他总会发现有人把车停在他家大门外。",
+      "start_ms": 31664,
+      "end_ms": 40016,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "When he returns home at night,",
+          "translation": null,
+          "start_ms": 31664,
+          "end_ms": 34226,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "he always finds that someone has parked a car outside his gate.",
+          "translation": null,
+          "start_ms": 34226,
+          "end_ms": 40016,
+          "slot_start": 24,
+          "slot_end": 75,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Because of this, he has not been able to get his own car into his garage even once.",
+      "translation": "正因为如此，他一次也没能把自己的汽车开进车库。",
+      "start_ms": 40240,
+      "end_ms": 48400,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Because of this,",
+          "translation": null,
+          "start_ms": 40240,
+          "end_ms": 41978,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "he has not been able to get his own car into his garage even once.",
+          "translation": null,
+          "start_ms": 41978,
+          "end_ms": 48400,
+          "slot_start": 13,
+          "slot_end": 64,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Jasper has put up 'No Parking' signs outside his gate, but these have not had any effect.",
+      "translation": "贾斯珀在大门外竖起了“禁止停车”的标志，但这些标志没有起到任何作用。",
+      "start_ms": 48688,
+      "end_ms": 58096,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Jasper has put up 'No Parking' signs outside his gate,",
+          "translation": null,
+          "start_ms": 48688,
+          "end_ms": 54320,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "but these have not had any effect.",
+          "translation": null,
+          "start_ms": 54320,
+          "end_ms": 58096,
+          "slot_start": 42,
+          "slot_end": 69,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Now he has put an ugly stone head over the gate.",
+      "translation": "现在，他在大门上方安装了一个丑陋的石头头像。",
+      "start_ms": 58608,
+      "end_ms": 63600,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Now he has put an ugly stone head over the gate.",
+          "translation": null,
+          "start_ms": 58608,
+          "end_ms": 63600,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "It is one of the ugliest faces I have ever seen.",
+      "translation": "这是我见过的最丑陋的面孔之一。",
+      "start_ms": 63856,
+      "end_ms": 68940,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "It is one of the ugliest faces I have ever seen.",
+          "translation": null,
+          "start_ms": 63856,
+          "end_ms": 68940,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "I asked him what it was and he told me that it was Medusa, the Gorgon.",
+      "translation": "我问他那是什么，他告诉我那是戈耳工美杜莎。",
+      "start_ms": 69168,
+      "end_ms": 75920,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "I asked him what it was and he told me that it was Medusa,",
+          "translation": null,
+          "start_ms": 69168,
+          "end_ms": 74430,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "the Gorgon.",
+          "translation": null,
+          "start_ms": 74430,
+          "end_ms": 75920,
+          "slot_start": 44,
+          "slot_end": 53,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Jasper hopes that she will turn cars and their owners to stone.",
+      "translation": "贾斯珀希望她能把汽车和车主都变成石头。",
+      "start_ms": 76432,
+      "end_ms": 82040,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Jasper hopes that she will turn cars and their owners to stone.",
+          "translation": null,
+          "start_ms": 76432,
+          "end_ms": 82040,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "But none of them has been turned to stone yet!",
+      "translation": "但是，这些汽车和车主中还没有一个变成石头呢！",
+      "start_ms": 82256,
+      "end_ms": 86300,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "But none of them has been turned to stone yet!",
+          "translation": null,
+          "start_ms": 82256,
+          "end_ms": 86300,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    }
+  ]
+}

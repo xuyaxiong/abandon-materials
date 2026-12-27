@@ -1,0 +1,302 @@
+{
+  "slug": "nce2-83",
+  "book": "nce2",
+  "lesson": 83,
+  "title": "After the Elections",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 95868,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "The former Prime Minister, Mr. Wentworth Lane, was defeated in the recent elections.",
+      "translation": "前首相温特沃斯·莱恩先生在最近的选举中落败了。",
+      "start_ms": 16592,
+      "end_ms": 23940,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "The former Prime Minister, Mr. Wentworth Lane, was defeated in the recent elections.",
+          "translation": null,
+          "start_ms": 16592,
+          "end_ms": 23940,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "He is now retiring from political life and has gone abroad.",
+      "translation": "他现在退出了政坛，已经出国了。",
+      "start_ms": 24304,
+      "end_ms": 29580,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "He is now retiring from political life and has gone abroad.",
+          "translation": null,
+          "start_ms": 24304,
+          "end_ms": 29580,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "My friend, Patrick, has always been a fanatical opponent of Mr. Lane's Radical Progressive Party.",
+      "translation": "我的朋友帕特里克一直是莱恩先生领导的激进进步党的狂热反对者。",
+      "start_ms": 30160,
+      "end_ms": 39040,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "My friend, Patrick, has always been a fanatical opponent of Mr. Lane's Radical Progressive Party.",
+          "translation": null,
+          "start_ms": 30160,
+          "end_ms": 39040,
+          "slot_start": 0,
+          "slot_end": 78,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "After the elections, Patrick went to the former Prime Minister's house.",
+      "translation": "选举结束后，帕特里克去了前首相的住所。",
+      "start_ms": 39536,
+      "end_ms": 45480,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "After the elections, Patrick went to the former Prime Minister's house.",
+          "translation": null,
+          "start_ms": 39536,
+          "end_ms": 45480,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "When he asked if Mr. Lane lived there, the policeman on duty told him that since his defeat, the ex-Prime Minister had gone abroad.",
+      "translation": "当他询问莱恩先生是否住在那儿时，值班警察告诉他，自从落败后，前首相已经出国了。",
+      "start_ms": 46064,
+      "end_ms": 57900,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "When he asked if Mr. Lane lived there,",
+          "translation": null,
+          "start_ms": 46064,
+          "end_ms": 49540,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "the policeman on duty told him that since his defeat,",
+          "translation": null,
+          "start_ms": 49584,
+          "end_ms": 54300,
+          "slot_start": 29,
+          "slot_end": 72,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "the ex-Prime Minister had gone abroad.",
+          "translation": null,
+          "start_ms": 54448,
+          "end_ms": 57900,
+          "slot_start": 72,
+          "slot_end": 103,
+          "clip": "clips/sentence-05-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "On the following day Patrick went to the house again.",
+      "translation": "第二天，帕特里克又去了那栋房子。",
+      "start_ms": 58192,
+      "end_ms": 63040,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "On the following day Patrick went to the house again.",
+          "translation": null,
+          "start_ms": 58192,
+          "end_ms": 63040,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "The same policeman was just walking slowly past the entrance, when Patrick asked the same question.",
+      "translation": "还是那位警察，他正缓缓地从门口走过，帕特里克又问了同样的问题。",
+      "start_ms": 63440,
+      "end_ms": 71780,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "The same policeman was just walking slowly past the entrance,",
+          "translation": null,
+          "start_ms": 63440,
+          "end_ms": 68382,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "when Patrick asked the same question.",
+          "translation": null,
+          "start_ms": 68382,
+          "end_ms": 71780,
+          "slot_start": 51,
+          "slot_end": 82,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Though a little suspicious this time the policeman gave him the same answer.",
+      "translation": "虽然这次警察有些怀疑，但他还是给出了同样的回答。",
+      "start_ms": 72528,
+      "end_ms": 79220,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Though a little suspicious this time the policeman gave him the same answer.",
+          "translation": null,
+          "start_ms": 72528,
+          "end_ms": 79220,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The day after, Patrick went to the house once more and asked exactly the same question.",
+      "translation": "第三天，帕特里克再次来到那栋房子，问了完全相同的问题。",
+      "start_ms": 79792,
+      "end_ms": 88840,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The day after,",
+          "translation": null,
+          "start_ms": 79792,
+          "end_ms": 81580,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "Patrick went to the house once more and asked exactly the same question.",
+          "translation": null,
+          "start_ms": 81700,
+          "end_ms": 88840,
+          "slot_start": 11,
+          "slot_end": 70,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "This time, the policeman lost his temper.",
+      "translation": "这一次，警察发火了。",
+      "start_ms": 89296,
+      "end_ms": 93560,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "This time, the policeman lost his temper.",
+          "translation": null,
+          "start_ms": 89296,
+          "end_ms": 93560,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "'I told you yesterday and the day before yesterday,' he shouted, 'Mr. Lane was defeated in the elections.",
+      "translation": "“我昨天和前天都告诉过你，”他大声说道，“莱恩先生在选举中落败了。”",
+      "start_ms": 93808,
+      "end_ms": 105200,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "'I told you yesterday and the day before yesterday,' he shouted,",
+          "translation": null,
+          "start_ms": 93808,
+          "end_ms": 101040,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "'Mr. Lane was defeated in the elections.",
+          "translation": null,
+          "start_ms": 101264,
+          "end_ms": 105200,
+          "slot_start": 50,
+          "slot_end": 81,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "He has retired from political life and gone to live abroad!'",
+      "translation": "他已经退出政坛，去国外生活了！",
+      "start_ms": 105328,
+      "end_ms": 110800,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "He has retired from political life and gone to live abroad!'",
+          "translation": null,
+          "start_ms": 105328,
+          "end_ms": 110800,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "'I know,' answered Patrick, 'but I love to hear you say it!'",
+      "translation": "“我知道，”帕特里克回答道，“但我就是喜欢听你这么说！”",
+      "start_ms": 111664,
+      "end_ms": 118192,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "'I know,' answered Patrick, 'but I love to hear you say it!'",
+          "translation": null,
+          "start_ms": 111664,
+          "end_ms": 118192,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    }
+  ]
+}

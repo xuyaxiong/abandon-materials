@@ -1,0 +1,189 @@
+{
+  "slug": "nce2-44",
+  "book": "nce2",
+  "lesson": 44,
+  "title": "Through the Forest",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 63340,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Mrs. Anne Sterling did not think of the risk she was taking when she ran through a forest after two men.",
+      "translation": "安妮·斯特林夫人穿过森林追赶两个男人时，并没有想到自己冒的风险。",
+      "start_ms": 14896,
+      "end_ms": 23440,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Mrs. Anne Sterling did not think of the risk she was taking when she ran through a forest after two men.",
+          "translation": null,
+          "start_ms": 14896,
+          "end_ms": 23440,
+          "slot_start": 0,
+          "slot_end": 82,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "They had rushed up to her while she was having a picnic at the edge of a forest with her children and tried to steal her handbag.",
+      "translation": "她正带着孩子们在森林边缘野餐时，他们冲到她跟前，试图偷走她的手提包。",
+      "start_ms": 24528,
+      "end_ms": 34400,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "They had rushed up to her while she was having a picnic at the edge of a forest with her children and tried to steal her handbag.",
+          "translation": null,
+          "start_ms": 24528,
+          "end_ms": 34400,
+          "slot_start": 0,
+          "slot_end": 102,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "In the struggle, the strap broke and, with the bag in their possession, both men started running through the trees.",
+      "translation": "在争夺中，包带断了，两个男人拿着包，开始在树林中奔跑。",
+      "start_ms": 34672,
+      "end_ms": 44620,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "In the struggle, the strap broke and, with the bag in their possession,",
+          "translation": null,
+          "start_ms": 34672,
+          "end_ms": 40820,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "both men started running through the trees.",
+          "translation": null,
+          "start_ms": 40880,
+          "end_ms": 44620,
+          "slot_start": 56,
+          "slot_end": 92,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Mrs. Sterling got so angry that she ran after them.",
+      "translation": "斯特林夫人气得冲上去追赶他们。",
+      "start_ms": 45140,
+      "end_ms": 50460,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Mrs. Sterling got so angry that she ran after them.",
+          "translation": null,
+          "start_ms": 45140,
+          "end_ms": 50460,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "She was soon out of breath, but she continued to run.",
+      "translation": "她很快就气喘吁吁了，但还是继续奔跑。",
+      "start_ms": 50704,
+      "end_ms": 55580,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "She was soon out of breath, but she continued to run.",
+          "translation": null,
+          "start_ms": 50704,
+          "end_ms": 55580,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "When she caught up with them, she saw that they had sat down and were going through the contents of the bag, so she ran straight at them.",
+      "translation": "当她追上他们时，她看到他们已经坐下来，正在翻看包里的东西，于是她直接朝他们冲了过去。",
+      "start_ms": 55920,
+      "end_ms": 67100,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "When she caught up with them,",
+          "translation": null,
+          "start_ms": 55920,
+          "end_ms": 58094,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "she saw that they had sat down and were going through the contents of the bag,",
+          "translation": null,
+          "start_ms": 58094,
+          "end_ms": 64192,
+          "slot_start": 23,
+          "slot_end": 85,
+          "clip": "clips/sentence-06-2.flac"
+        },
+        {
+          "text": "so she ran straight at them.",
+          "translation": null,
+          "start_ms": 64192,
+          "end_ms": 67100,
+          "slot_start": 85,
+          "slot_end": 107,
+          "clip": "clips/sentence-06-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "The men got such a fright that they dropped the bag and ran away.",
+      "translation": "那两个男人吓得魂不附体，扔下包就逃跑了。",
+      "start_ms": 67472,
+      "end_ms": 73640,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "The men got such a fright that they dropped the bag and ran away.",
+          "translation": null,
+          "start_ms": 67472,
+          "end_ms": 73640,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "'The strap needs mending,' said Mrs. Sterling later, 'but they did not steal anything.'",
+      "translation": "“这条带子需要修补了，”斯特林夫人后来说道，“但他们什么也没偷。”",
+      "start_ms": 74448,
+      "end_ms": 81880,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "'The strap needs mending,' said Mrs. Sterling later, 'but they did not steal anything.'",
+          "translation": null,
+          "start_ms": 74448,
+          "end_ms": 81880,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    }
+  ]
+}

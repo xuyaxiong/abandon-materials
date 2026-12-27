@@ -1,0 +1,235 @@
+{
+  "slug": "nce2-58",
+  "book": "nce2",
+  "lesson": 58,
+  "title": "A Blessing in Disguise",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 73332,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "The tiny village of Frinley is said to possess a 'cursed tree'.",
+      "translation": "据说，弗林利这个小村庄里有一棵“被诅咒的树”。",
+      "start_ms": 16624,
+      "end_ms": 22400,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "The tiny village of Frinley is said to possess a 'cursed tree'.",
+          "translation": null,
+          "start_ms": 16624,
+          "end_ms": 22400,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Because the tree was mentioned in a newspaper, the number of visitors to Frinley has now increased.",
+      "translation": "因为这棵树被报纸报道过，弗林利的访客数量现在已经增加了。",
+      "start_ms": 22544,
+      "end_ms": 30620,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Because the tree was mentioned in a newspaper,",
+          "translation": null,
+          "start_ms": 22544,
+          "end_ms": 25980,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "the number of visitors to Frinley has now increased.",
+          "translation": null,
+          "start_ms": 26160,
+          "end_ms": 30620,
+          "slot_start": 38,
+          "slot_end": 81,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The tree was planted near the church fifty years ago, but it is only in recent years that it has gained an evil reputation.",
+      "translation": "这棵树是在五十年前种在教堂附近的，但直到最近几年，它才获得了邪恶的名声。",
+      "start_ms": 31376,
+      "end_ms": 41840,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The tree was planted near the church fifty years ago,",
+          "translation": null,
+          "start_ms": 31376,
+          "end_ms": 35800,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "but it is only in recent years that it has gained an evil reputation.",
+          "translation": null,
+          "start_ms": 35824,
+          "end_ms": 41840,
+          "slot_start": 43,
+          "slot_end": 98,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "It is said that if anyone touches the tree, he will have bad luck; if he picks a leaf, he will die.",
+      "translation": "据说，如果有人触碰这棵树，就会遭遇厄运；如果他摘下一片叶子，就会死亡。",
+      "start_ms": 42736,
+      "end_ms": 51800,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "It is said that if anyone touches the tree, he will have bad luck;",
+          "translation": null,
+          "start_ms": 42736,
+          "end_ms": 48528,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "if he picks a leaf, he will die.",
+          "translation": null,
+          "start_ms": 48528,
+          "end_ms": 51800,
+          "slot_start": 51,
+          "slot_end": 74,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Many villagers believe that the tree has already claimed a number of victims.",
+      "translation": "许多村民认为，这棵树已经夺去了不少人的生命。",
+      "start_ms": 52528,
+      "end_ms": 58800,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Many villagers believe that the tree has already claimed a number of victims.",
+          "translation": null,
+          "start_ms": 52528,
+          "end_ms": 58800,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The vicar has been asked to have the tree cut down, but so far he has refused.",
+      "translation": "牧师被要求把那棵树砍掉，但他至今仍然拒绝这样做。",
+      "start_ms": 59632,
+      "end_ms": 67080,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The vicar has been asked to have the tree cut down,",
+          "translation": null,
+          "start_ms": 59632,
+          "end_ms": 63888,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "but so far he has refused.",
+          "translation": null,
+          "start_ms": 63888,
+          "end_ms": 67080,
+          "slot_start": 40,
+          "slot_end": 60,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "He has pointed out that the tree is a useful source of income, as tourists have been coming from all parts of the country to see it.",
+      "translation": "他指出，这棵树是一个有用的收入来源，因为游客们从全国各地纷纷前来参观它。",
+      "start_ms": 68176,
+      "end_ms": 79400,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "He has pointed out that the tree is a useful source of income,",
+          "translation": null,
+          "start_ms": 68176,
+          "end_ms": 73800,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "as tourists have been coming from all parts of the country to see it.",
+          "translation": null,
+          "start_ms": 73808,
+          "end_ms": 79400,
+          "slot_start": 49,
+          "slot_end": 104,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "In spite of all that has been said, the tourists have been picking leaves and cutting their names on the tree-trunk.",
+      "translation": "尽管已经说了这么多，游客们还是一直在摘树叶，并在树干上刻下自己的名字。",
+      "start_ms": 79728,
+      "end_ms": 88480,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "In spite of all that has been said,",
+          "translation": null,
+          "start_ms": 79728,
+          "end_ms": 82990,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "the tourists have been picking leaves and cutting their names on the tree-trunk.",
+          "translation": null,
+          "start_ms": 82990,
+          "end_ms": 88480,
+          "slot_start": 27,
+          "slot_end": 93,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "So far, not one of them has been struck down by sudden death!",
+      "translation": "到目前为止，他们当中还没有一个人突然死亡！",
+      "start_ms": 88784,
+      "end_ms": 95040,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "So far, not one of them has been struck down by sudden death!",
+          "translation": null,
+          "start_ms": 88784,
+          "end_ms": 95040,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    }
+  ]
+}

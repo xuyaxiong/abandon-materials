@@ -1,0 +1,151 @@
+{
+  "slug": "nce2-05",
+  "book": "nce2",
+  "lesson": 5,
+  "title": "No Wrong Numbers",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 49888,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Mr. James Scott has a garage in Silbury and now he has just bought another garage in Pinhurst.",
+      "translation": "詹姆斯·斯科特先生在塞尔伯里（Silbury）有一间车库，现在他又在平赫斯特（Pinhurst）买了一个车库。",
+      "start_ms": 15504,
+      "end_ms": 24160,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Mr. James Scott has a garage in Silbury and now he has just bought another garage in Pinhurst.",
+          "translation": null,
+          "start_ms": 15504,
+          "end_ms": 24160,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Pinhurst is only five miles from Silbury, but Mr. Scott cannot get a telephone for his new garage, so he has just bought twelve pigeons.",
+      "translation": "平赫斯特（Pinhurst）距离塞尔伯里（Silbury）只有五英里，但是斯科特先生无法为他的新车库配备一部电话，所以他刚刚买了十二只鸽子。",
+      "start_ms": 24160,
+      "end_ms": 37920,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Pinhurst is only five miles from Silbury,",
+          "translation": null,
+          "start_ms": 24160,
+          "end_ms": 29280,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "but Mr. Scott cannot get a telephone for his new garage,",
+          "translation": null,
+          "start_ms": 29392,
+          "end_ms": 34200,
+          "slot_start": 34,
+          "slot_end": 78,
+          "clip": "clips/sentence-02-2.flac"
+        },
+        {
+          "text": "so he has just bought twelve pigeons.",
+          "translation": null,
+          "start_ms": 34256,
+          "end_ms": 37920,
+          "slot_start": 78,
+          "slot_end": 108,
+          "clip": "clips/sentence-02-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Yesterday, a pigeon carried the first message from Pinhurst to Silbury.",
+      "translation": "昨天，一只鸽子把第一封消息从平赫斯特（Pinhurst）送到了塞尔伯里（Silbury）。",
+      "start_ms": 38700,
+      "end_ms": 44980,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Yesterday, a pigeon carried the first message from Pinhurst to Silbury.",
+          "translation": null,
+          "start_ms": 38700,
+          "end_ms": 44980,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The bird covered the distance in three minutes.",
+      "translation": "这只鸟用三分钟飞完了这段距离。",
+      "start_ms": 45296,
+      "end_ms": 48680,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The bird covered the distance in three minutes.",
+          "translation": null,
+          "start_ms": 45296,
+          "end_ms": 48680,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Up to now, Mr. Scott has sent a great many requests for spare parts and other urgent messages from one garage to the other.",
+      "translation": "到目前为止，斯科特先生已经从一个车库向另一个车库发送了大量索取零件的请求和其他紧急消息。",
+      "start_ms": 49008,
+      "end_ms": 60300,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Up to now,",
+          "translation": null,
+          "start_ms": 49008,
+          "end_ms": 50690,
+          "slot_start": 0,
+          "slot_end": 7,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "Mr. Scott has sent a great many requests for spare parts and other urgent messages from one garage to the other.",
+          "translation": null,
+          "start_ms": 50690,
+          "end_ms": 60300,
+          "slot_start": 7,
+          "slot_end": 97,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "In this way, he has begun his own private 'telephone' service.",
+      "translation": "通过这种方式，他开始了自己的私人“电话”服务。",
+      "start_ms": 60624,
+      "end_ms": 67140,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "In this way, he has begun his own private 'telephone' service.",
+          "translation": null,
+          "start_ms": 60624,
+          "end_ms": 67140,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    }
+  ]
+}

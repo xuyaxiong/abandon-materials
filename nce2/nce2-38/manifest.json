@@ -1,0 +1,227 @@
+{
+  "slug": "nce2-38",
+  "book": "nce2",
+  "lesson": 38,
+  "title": "Everything Except the Weather",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 66884,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "My old friend, Harrison, had lived in the Mediterranean for many years before he returned to England.",
+      "translation": "我的老朋友哈里森在回到英格兰之前，曾在地中海地区生活了很多年。",
+      "start_ms": 16144,
+      "end_ms": 25260,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "My old friend, Harrison,",
+          "translation": null,
+          "start_ms": 16144,
+          "end_ms": 18794,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "had lived in the Mediterranean for many years before he returned to England.",
+          "translation": null,
+          "start_ms": 18794,
+          "end_ms": 25260,
+          "slot_start": 19,
+          "slot_end": 82,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "He had often dreamed of retiring in England and had planned to settle down in the country.",
+      "translation": "他常常梦想着在英格兰退休，并计划在乡下安顿下来。",
+      "start_ms": 25648,
+      "end_ms": 32760,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "He had often dreamed of retiring in England and had planned to settle down in the country.",
+          "translation": null,
+          "start_ms": 25648,
+          "end_ms": 32760,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "He had no sooner returned than he bought a house and went to live there.",
+      "translation": "他刚回来就买了一栋房子，并搬去那里住了。",
+      "start_ms": 33296,
+      "end_ms": 39440,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "He had no sooner returned than he bought a house and went to live there.",
+          "translation": null,
+          "start_ms": 33296,
+          "end_ms": 39440,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Almost immediately he began to complain about the weather, for even though it was still summer, it rained continually and it was often bitterly cold.",
+      "translation": "几乎立刻，他就开始抱怨天气，因为尽管那时仍是夏天，雨却下个不停，而且常常非常寒冷。",
+      "start_ms": 39728,
+      "end_ms": 53880,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Almost immediately he began to complain about the weather,",
+          "translation": null,
+          "start_ms": 39728,
+          "end_ms": 45020,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "for even though it was still summer,",
+          "translation": null,
+          "start_ms": 45328,
+          "end_ms": 48520,
+          "slot_start": 49,
+          "slot_end": 78,
+          "clip": "clips/sentence-04-2.flac"
+        },
+        {
+          "text": "it rained continually and it was often bitterly cold.",
+          "translation": null,
+          "start_ms": 48880,
+          "end_ms": 53880,
+          "slot_start": 78,
+          "slot_end": 122,
+          "clip": "clips/sentence-04-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "After so many years of sunshine, Harrison got a shock.",
+      "translation": "在经历了这么多年的阳光之后，哈里森大吃一惊。",
+      "start_ms": 54512,
+      "end_ms": 60016,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "After so many years of sunshine, Harrison got a shock.",
+          "translation": null,
+          "start_ms": 54512,
+          "end_ms": 60016,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "He acted as if he had never lived in England before.",
+      "translation": "他表现得就好像自己以前从未在英国生活过一样。",
+      "start_ms": 60144,
+      "end_ms": 64820,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "He acted as if he had never lived in England before.",
+          "translation": null,
+          "start_ms": 60144,
+          "end_ms": 64820,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "In the end, it was more than he could bear.",
+      "translation": "最终，这超出了他的承受能力。",
+      "start_ms": 65264,
+      "end_ms": 69120,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "In the end, it was more than he could bear.",
+          "translation": null,
+          "start_ms": 65264,
+          "end_ms": 69120,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "He had hardly had time to settle down when he sold the house and left the country.",
+      "translation": "他几乎还没来得及安顿下来，就卖掉了房子，离开了这个国家。",
+      "start_ms": 69456,
+      "end_ms": 76420,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "He had hardly had time to settle down when he sold the house and left the country.",
+          "translation": null,
+          "start_ms": 69456,
+          "end_ms": 76420,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The dream he had had for so many years ended there.",
+      "translation": "他多年来一直怀有的梦想就此结束了。",
+      "start_ms": 76944,
+      "end_ms": 82120,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The dream he had had for so many years ended there.",
+          "translation": null,
+          "start_ms": 76944,
+          "end_ms": 82120,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Harrison had thought of everything except the weather.",
+      "translation": "哈里森考虑到了所有可能的因素，唯独没有考虑到天气。",
+      "start_ms": 82416,
+      "end_ms": 86600,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Harrison had thought of everything except the weather.",
+          "translation": null,
+          "start_ms": 82416,
+          "end_ms": 86600,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    }
+  ]
+}

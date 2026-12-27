@@ -1,0 +1,237 @@
+{
+  "slug": "nce2-60",
+  "book": "nce2",
+  "lesson": 60,
+  "title": "The Future",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 72204,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "At a village fair, I decided to visit a fortune-teller called Madam Bellinsky.",
+      "translation": "在一个乡村集市上，我决定去拜访一位名叫贝林斯基夫人的算命师。",
+      "start_ms": 14320,
+      "end_ms": 21100,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "At a village fair, I decided to visit a fortune-teller called Madam Bellinsky.",
+          "translation": null,
+          "start_ms": 14320,
+          "end_ms": 21100,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I went into her tent and she told me to sit down.",
+      "translation": "我走进她的帐篷，她让我坐下。",
+      "start_ms": 22032,
+      "end_ms": 26520,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I went into her tent and she told me to sit down.",
+          "translation": null,
+          "start_ms": 22032,
+          "end_ms": 26520,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "After I had given her some money, she looked into a crystal ball and said: 'A relation of yours is coming to see you.",
+      "translation": "在我给了她一些钱之后，她看了看那个水晶球，然后说道：“你的一个亲戚要来看你。",
+      "start_ms": 26928,
+      "end_ms": 37680,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "After I had given her some money, she looked into a crystal ball and said:",
+          "translation": null,
+          "start_ms": 26928,
+          "end_ms": 33380,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "'A relation of yours is coming to see you.",
+          "translation": null,
+          "start_ms": 33808,
+          "end_ms": 37680,
+          "slot_start": 58,
+          "slot_end": 90,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "She will be arriving this evening and intends to stay for a few days.",
+      "translation": "她将于今晚到达，并打算在这里待上几天。",
+      "start_ms": 38000,
+      "end_ms": 43700,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "She will be arriving this evening and intends to stay for a few days.",
+          "translation": null,
+          "start_ms": 38000,
+          "end_ms": 43700,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The moment you leave this tent, you will get a big surprise.",
+      "translation": "你一离开这个帐篷，就会遇到一个巨大的惊喜。",
+      "start_ms": 44080,
+      "end_ms": 49240,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The moment you leave this tent, you will get a big surprise.",
+          "translation": null,
+          "start_ms": 44080,
+          "end_ms": 49240,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "A woman you know well will rush towards you.",
+      "translation": "一个你非常熟悉的女人会冲向你。",
+      "start_ms": 49488,
+      "end_ms": 53856,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "A woman you know well will rush towards you.",
+          "translation": null,
+          "start_ms": 49488,
+          "end_ms": 53856,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "She will speak to you and then she will lead you away from this place. That is all.'",
+      "translation": "她会和你说话，然后带你离开这个地方。就这些。”",
+      "start_ms": 53856,
+      "end_ms": 61160,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "She will speak to you and then she will lead you away from this place. That is all.'",
+          "translation": null,
+          "start_ms": 53856,
+          "end_ms": 61160,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "As soon as I went outside, I forgot all about Madam Bellinsky because my wife hurried towards me.",
+      "translation": "我一走到外面，就把贝林斯基夫人忘得一干二净了，因为我的妻子急忙朝我走了过来。",
+      "start_ms": 62064,
+      "end_ms": 70992,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "As soon as I went outside,",
+          "translation": null,
+          "start_ms": 62064,
+          "end_ms": 64590,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "I forgot all about Madam Bellinsky because my wife hurried towards me.",
+          "translation": null,
+          "start_ms": 64590,
+          "end_ms": 70992,
+          "slot_start": 20,
+          "slot_end": 78,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "'Where have you been hiding?' she asked impatiently.",
+      "translation": "“你一直躲在哪里？”她不耐烦地问道。",
+      "start_ms": 71216,
+      "end_ms": 76340,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "'Where have you been hiding?' she asked impatiently.",
+          "translation": null,
+          "start_ms": 71216,
+          "end_ms": 76340,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "'Your sister will be here in less than an hour and we must be at the station to meet her. We are late already.'",
+      "translation": "“你妹妹将在一小时内到达，我们必须赶到车站去接她。我们已经迟到了。”",
+      "start_ms": 76496,
+      "end_ms": 85620,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "'Your sister will be here in less than an hour and we must be at the station to meet her. We are late already.'",
+          "translation": null,
+          "start_ms": 76496,
+          "end_ms": 85620,
+          "slot_start": 0,
+          "slot_end": 84,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "As she walked away, I followed her out of the fair.",
+      "translation": "当她走开时，我跟在她后面离开了集市。",
+      "start_ms": 86224,
+      "end_ms": 90700,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "As she walked away, I followed her out of the fair.",
+          "translation": null,
+          "start_ms": 86224,
+          "end_ms": 90700,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "slug": "nce2-07",
+  "book": "nce2",
+  "lesson": 7,
+  "title": "Too Late",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 48736,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "The plane was late and detectives were waiting at the airport all morning.",
+      "translation": "飞机晚点了，侦探们一整个上午都在机场等待。",
+      "start_ms": 13712,
+      "end_ms": 19560,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "The plane was late and detectives were waiting at the airport all morning.",
+          "translation": null,
+          "start_ms": 13712,
+          "end_ms": 19560,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "They were expecting a valuable parcel of diamonds from South Africa.",
+      "translation": "他们正期待着一包来自南非的贵重钻石。",
+      "start_ms": 20048,
+      "end_ms": 25180,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "They were expecting a valuable parcel of diamonds from South Africa.",
+          "translation": null,
+          "start_ms": 20048,
+          "end_ms": 25180,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "A few hours earlier, someone had told the police that thieves would try to steal the diamonds.",
+      "translation": "几个小时前，有人告诉警方，小偷会试图偷走那些钻石。",
+      "start_ms": 25744,
+      "end_ms": 33380,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "A few hours earlier,",
+          "translation": null,
+          "start_ms": 25744,
+          "end_ms": 28050,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "someone had told the police that thieves would try to steal the diamonds.",
+          "translation": null,
+          "start_ms": 28050,
+          "end_ms": 33380,
+          "slot_start": 16,
+          "slot_end": 76,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "When the plane arrived, some of the detectives were waiting inside the main building while others were waiting on the airfield.",
+      "translation": "当飞机到达时，一些侦探在主楼内等候，而另一些人则在停机坪上等候。",
+      "start_ms": 33968,
+      "end_ms": 44100,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "When the plane arrived,",
+          "translation": null,
+          "start_ms": 33968,
+          "end_ms": 35920,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "some of the detectives were waiting inside the main building while others were waiting on the airfield.",
+          "translation": null,
+          "start_ms": 36440,
+          "end_ms": 44100,
+          "slot_start": 19,
+          "slot_end": 105,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Two men took the parcel off the plane and carried it into the Customs House.",
+      "translation": "两名男子从飞机上取下包裹，并把它搬进了海关大楼。",
+      "start_ms": 44592,
+      "end_ms": 50840,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Two men took the parcel off the plane and carried it into the Customs House.",
+          "translation": null,
+          "start_ms": 44592,
+          "end_ms": 50840,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "While two detectives were keeping guard at the door, two others opened the parcel.",
+      "translation": "当两名侦探在门口站岗时，另外两人打开了包裹。",
+      "start_ms": 51472,
+      "end_ms": 58380,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "While two detectives were keeping guard at the door, two others opened the parcel.",
+          "translation": null,
+          "start_ms": 51472,
+          "end_ms": 58380,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "To their surprise, the precious parcel was full of stones and sand!",
+      "translation": "令他们惊讶的是，那个贵重的包裹里装满了石头和沙子！",
+      "start_ms": 58608,
+      "end_ms": 65440,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "To their surprise, the precious parcel was full of stones and sand!",
+          "translation": null,
+          "start_ms": 58608,
+          "end_ms": 65440,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    }
+  ]
+}

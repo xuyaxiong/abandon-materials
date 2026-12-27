@@ -1,0 +1,292 @@
+{
+  "slug": "nce2-86",
+  "book": "nce2",
+  "lesson": 86,
+  "title": "Out of Control",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 91500,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "As the man tried to swing the speedboat round, the steering wheel came away in his hands.",
+      "translation": "当那个男人试图转动快艇的方向时，方向盘突然从他手中脱落了。",
+      "start_ms": 14128,
+      "end_ms": 22120,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "As the man tried to swing the speedboat round,",
+          "translation": null,
+          "start_ms": 14128,
+          "end_ms": 18300,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "the steering wheel came away in his hands.",
+          "translation": null,
+          "start_ms": 18320,
+          "end_ms": 22120,
+          "slot_start": 37,
+          "slot_end": 71,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "He waved desperately to his companion, who had been water skiing for the last fifteen minutes.",
+      "translation": "他拼命地向同伴挥手，而他的同伴在过去的十五分钟里一直在滑水。",
+      "start_ms": 22224,
+      "end_ms": 30280,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "He waved desperately to his companion,",
+          "translation": null,
+          "start_ms": 22224,
+          "end_ms": 25770,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "who had been water skiing for the last fifteen minutes.",
+          "translation": null,
+          "start_ms": 25770,
+          "end_ms": 30280,
+          "slot_start": 32,
+          "slot_end": 77,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Both men had hardly had time to realize what was happening when they were thrown violently into the sea.",
+      "translation": "两人几乎还没来得及反应发生了什么，就被猛地抛进了海里。",
+      "start_ms": 30480,
+      "end_ms": 40040,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Both men had hardly had time to realize what was happening when they were thrown violently into the sea.",
+          "translation": null,
+          "start_ms": 30480,
+          "end_ms": 40040,
+          "slot_start": 0,
+          "slot_end": 85,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The speedboat had struck a buoy, but it continued to move very quickly across the water.",
+      "translation": "快艇撞上了一个浮标，但仍以极快的速度继续在水面上行驶。",
+      "start_ms": 40560,
+      "end_ms": 48400,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The speedboat had struck a buoy,",
+          "translation": null,
+          "start_ms": 40560,
+          "end_ms": 43500,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "but it continued to move very quickly across the water.",
+          "translation": null,
+          "start_ms": 43664,
+          "end_ms": 48400,
+          "slot_start": 26,
+          "slot_end": 71,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Both men had just begun to swim towards the shore, when they noticed with dismay that the speedboat was moving in a circle.",
+      "translation": "两人刚刚开始朝岸边游去，就惊恐地发现快艇正在绕圈行驶。",
+      "start_ms": 48752,
+      "end_ms": 59460,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Both men had just begun to swim towards the shore,",
+          "translation": null,
+          "start_ms": 48752,
+          "end_ms": 53420,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "when they noticed with dismay that the speedboat was moving in a circle.",
+          "translation": null,
+          "start_ms": 53584,
+          "end_ms": 59460,
+          "slot_start": 40,
+          "slot_end": 99,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "It now came straight towards them at tremendous speed.",
+      "translation": "现在，快艇正以惊人的速度朝他们直冲过来。",
+      "start_ms": 59760,
+      "end_ms": 64620,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "It now came straight towards them at tremendous speed.",
+          "translation": null,
+          "start_ms": 59760,
+          "end_ms": 64620,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "In less than a minute, it roared past them only a few feet away.",
+      "translation": "不到一分钟，它就从他们身边呼啸而过，距离他们只有几英尺远。",
+      "start_ms": 65616,
+      "end_ms": 72280,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "In less than a minute, it roared past them only a few feet away.",
+          "translation": null,
+          "start_ms": 65616,
+          "end_ms": 72280,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "After it had passed, they swam on as quickly as they could because they knew that the boat would soon return.",
+      "translation": "快艇驶过后，他们拼命地继续往前游，因为他们知道快艇很快就会再回来。",
+      "start_ms": 72848,
+      "end_ms": 82580,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "After it had passed,",
+          "translation": null,
+          "start_ms": 72848,
+          "end_ms": 75014,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "they swam on as quickly as they could because they knew that the boat would soon return.",
+          "translation": null,
+          "start_ms": 75014,
+          "end_ms": 82580,
+          "slot_start": 16,
+          "slot_end": 87,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "They had just had enough time to swim out of danger when the boat again completed a circle.",
+      "translation": "他们刚好来得及游到安全的地方，这时快艇又绕完了一圈。",
+      "start_ms": 83184,
+      "end_ms": 91320,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "They had just had enough time to swim out of danger when the boat again completed a circle.",
+          "translation": null,
+          "start_ms": 83184,
+          "end_ms": 91320,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "On this occasion, however, it had slowed down considerably.",
+      "translation": "然而这一次，它的速度明显慢了许多。",
+      "start_ms": 91792,
+      "end_ms": 97580,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "On this occasion, however, it had slowed down considerably.",
+          "translation": null,
+          "start_ms": 91792,
+          "end_ms": 97580,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "The petrol had nearly all been used up.",
+      "translation": "汽油几乎已经用完了。",
+      "start_ms": 98096,
+      "end_ms": 101968,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "The petrol had nearly all been used up.",
+          "translation": null,
+          "start_ms": 98096,
+          "end_ms": 101968,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Before long, the noise dropped completely and the boat began to drift gently across the water.",
+      "translation": "不久之后，噪音完全消失了，快艇开始在水面上缓缓漂动。",
+      "start_ms": 102288,
+      "end_ms": 110580,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Before long,",
+          "translation": null,
+          "start_ms": 102288,
+          "end_ms": 103924,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "the noise dropped completely and the boat began to drift gently across the water.",
+          "translation": null,
+          "start_ms": 103924,
+          "end_ms": 110580,
+          "slot_start": 10,
+          "slot_end": 77,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    }
+  ]
+}

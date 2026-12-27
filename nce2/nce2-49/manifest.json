@@ -1,0 +1,245 @@
+{
+  "slug": "nce2-49",
+  "book": "nce2",
+  "lesson": 49,
+  "title": "The End of a Dream",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 76172,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Tired of sleeping on the floor, a young man in Teheran saved up for years to buy a real bed.",
+      "translation": "受够了睡在地板上，德黑兰的一个年轻人攒了多年的钱，买了一张真正的床。",
+      "start_ms": 14940,
+      "end_ms": 24000,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Tired of sleeping on the floor,",
+          "translation": null,
+          "start_ms": 14940,
+          "end_ms": 17746,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "a young man in Teheran saved up for years to buy a real bed.",
+          "translation": null,
+          "start_ms": 17746,
+          "end_ms": 24000,
+          "slot_start": 25,
+          "slot_end": 71,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "For the first time in his life, he became the proud owner of a bed which had springs and a mattress.",
+      "translation": "他生平第一次成为了一张配有弹簧和床垫的床的骄傲主人。",
+      "start_ms": 24656,
+      "end_ms": 34080,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "For the first time in his life,",
+          "translation": null,
+          "start_ms": 24656,
+          "end_ms": 27830,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "he became the proud owner of a bed which had springs and a mattress.",
+          "translation": null,
+          "start_ms": 27830,
+          "end_ms": 34080,
+          "slot_start": 24,
+          "slot_end": 78,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Because the weather was very hot, he carried the bed on to the roof of his house.",
+      "translation": "因为天气非常炎热，他把那张床搬到了自己房子的屋顶上。",
+      "start_ms": 34896,
+      "end_ms": 42500,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Because the weather was very hot,",
+          "translation": null,
+          "start_ms": 34896,
+          "end_ms": 38314,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "he carried the bed on to the roof of his house.",
+          "translation": null,
+          "start_ms": 38314,
+          "end_ms": 42500,
+          "slot_start": 27,
+          "slot_end": 63,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "He slept very well for the first two nights, but on the third night, a storm blew up.",
+      "translation": "他在头两个晚上睡得非常好，但是到了第三天晚上，一场暴风雨突然降临了。",
+      "start_ms": 43024,
+      "end_ms": 51920,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "He slept very well for the first two nights, but on the third night,",
+          "translation": null,
+          "start_ms": 43024,
+          "end_ms": 50042,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "a storm blew up.",
+          "translation": null,
+          "start_ms": 50042,
+          "end_ms": 51920,
+          "slot_start": 53,
+          "slot_end": 65,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "A gust of wind swept the bed off the roof and sent it crashing into the courtyard below.",
+      "translation": "一阵风吹走了屋顶上的床，将其猛烈地抛落到下面的院子里。",
+      "start_ms": 52784,
+      "end_ms": 61220,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "A gust of wind swept the bed off the roof and sent it crashing into the courtyard below.",
+          "translation": null,
+          "start_ms": 52784,
+          "end_ms": 61220,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The young man did not wake up until the bed had struck the ground.",
+      "translation": "直到床砸到地上，那个年轻人才醒来。",
+      "start_ms": 61680,
+      "end_ms": 67140,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The young man did not wake up until the bed had struck the ground.",
+          "translation": null,
+          "start_ms": 61680,
+          "end_ms": 67140,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Although the bed was smashed to pieces, the man was miraculously unhurt.",
+      "translation": "尽管床被砸得粉碎，那个人却奇迹般地毫发无伤。",
+      "start_ms": 68144,
+      "end_ms": 75240,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Although the bed was smashed to pieces, the man was miraculously unhurt.",
+          "translation": null,
+          "start_ms": 68144,
+          "end_ms": 75240,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "When he woke up, he was still on the mattress.",
+      "translation": "当他醒来时，发现自己仍然躺在床垫上。",
+      "start_ms": 75920,
+      "end_ms": 80160,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "When he woke up, he was still on the mattress.",
+          "translation": null,
+          "start_ms": 75920,
+          "end_ms": 80160,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Glancing at the bits of wood and metal that lay around him, the man sadly picked up the mattress and carried it into his house.",
+      "translation": "看着周围散落的碎木块和金属碎片，他伤心地捡起床垫，把它搬回了家里。",
+      "start_ms": 80700,
+      "end_ms": 91000,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Glancing at the bits of wood and metal that lay around him,",
+          "translation": null,
+          "start_ms": 80700,
+          "end_ms": 85360,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "the man sadly picked up the mattress and carried it into his house.",
+          "translation": null,
+          "start_ms": 85424,
+          "end_ms": 91000,
+          "slot_start": 47,
+          "slot_end": 101,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "After he had put it on the floor, he promptly went to sleep again.",
+      "translation": "把床垫放在地板上后，他立刻又睡着了。",
+      "start_ms": 91504,
+      "end_ms": 97160,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "After he had put it on the floor, he promptly went to sleep again.",
+          "translation": null,
+          "start_ms": 91504,
+          "end_ms": 97160,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    }
+  ]
+}

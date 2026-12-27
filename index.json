@@ -6,6 +6,11 @@
       "lesson_count": 72
     },
     {
+      "id": "nce2",
+      "title": "新概念英语第二册",
+      "lesson_count": 96
+    },
+    {
       "id": "nce3",
       "title": "新概念英语第三册",
       "lesson_count": 60
@@ -592,6 +597,774 @@
       "title": "A Walk Through the Woods",
       "sentence_count": 10,
       "duration_ms": 81552
+    },
+    {
+      "slug": "nce2-01",
+      "book": "nce2",
+      "lesson": 1,
+      "title": "A Private Conversation",
+      "sentence_count": 16,
+      "duration_ms": 52716
+    },
+    {
+      "slug": "nce2-02",
+      "book": "nce2",
+      "lesson": 2,
+      "title": "Breakfast or Lunch",
+      "sentence_count": 18,
+      "duration_ms": 53956
+    },
+    {
+      "slug": "nce2-03",
+      "book": "nce2",
+      "lesson": 3,
+      "title": "Please Send Me a Card",
+      "sentence_count": 11,
+      "duration_ms": 50084
+    },
+    {
+      "slug": "nce2-04",
+      "book": "nce2",
+      "lesson": 4,
+      "title": "An Exciting Trip",
+      "sentence_count": 9,
+      "duration_ms": 41692
+    },
+    {
+      "slug": "nce2-05",
+      "book": "nce2",
+      "lesson": 5,
+      "title": "No Wrong Numbers",
+      "sentence_count": 6,
+      "duration_ms": 49888
+    },
+    {
+      "slug": "nce2-06",
+      "book": "nce2",
+      "lesson": 6,
+      "title": "Percy Buttons",
+      "sentence_count": 11,
+      "duration_ms": 43492
+    },
+    {
+      "slug": "nce2-07",
+      "book": "nce2",
+      "lesson": 7,
+      "title": "Too Late",
+      "sentence_count": 7,
+      "duration_ms": 48736
+    },
+    {
+      "slug": "nce2-08",
+      "book": "nce2",
+      "lesson": 8,
+      "title": "The Best and the Worst",
+      "sentence_count": 7,
+      "duration_ms": 49884
+    },
+    {
+      "slug": "nce2-09",
+      "book": "nce2",
+      "lesson": 9,
+      "title": "A Cold Welcome",
+      "sentence_count": 13,
+      "duration_ms": 48712
+    },
+    {
+      "slug": "nce2-10",
+      "book": "nce2",
+      "lesson": 10,
+      "title": "Not for Jazz",
+      "sentence_count": 12,
+      "duration_ms": 42660
+    },
+    {
+      "slug": "nce2-11",
+      "book": "nce2",
+      "lesson": 11,
+      "title": "One Good Turn Deserves Another",
+      "sentence_count": 8,
+      "duration_ms": 43884
+    },
+    {
+      "slug": "nce2-12",
+      "book": "nce2",
+      "lesson": 12,
+      "title": "Goodbye and Good Luck",
+      "sentence_count": 10,
+      "duration_ms": 41660
+    },
+    {
+      "slug": "nce2-13",
+      "book": "nce2",
+      "lesson": 13,
+      "title": "The Greenwood Boys",
+      "sentence_count": 10,
+      "duration_ms": 42804
+    },
+    {
+      "slug": "nce2-14",
+      "book": "nce2",
+      "lesson": 14,
+      "title": "Do You Speak English",
+      "sentence_count": 9,
+      "duration_ms": 50080
+    },
+    {
+      "slug": "nce2-15",
+      "book": "nce2",
+      "lesson": 15,
+      "title": "Good News",
+      "sentence_count": 10,
+      "duration_ms": 45136
+    },
+    {
+      "slug": "nce2-16",
+      "book": "nce2",
+      "lesson": 16,
+      "title": "A Polite Request",
+      "sentence_count": 7,
+      "duration_ms": 51020
+    },
+    {
+      "slug": "nce2-17",
+      "book": "nce2",
+      "lesson": 17,
+      "title": "Always Young",
+      "sentence_count": 8,
+      "duration_ms": 48184
+    },
+    {
+      "slug": "nce2-18",
+      "book": "nce2",
+      "lesson": 18,
+      "title": "He Often does This",
+      "sentence_count": 9,
+      "duration_ms": 47556
+    },
+    {
+      "slug": "nce2-19",
+      "book": "nce2",
+      "lesson": 19,
+      "title": "Sold Out",
+      "sentence_count": 14,
+      "duration_ms": 60128
+    },
+    {
+      "slug": "nce2-20",
+      "book": "nce2",
+      "lesson": 20,
+      "title": "One Man in a Boat",
+      "sentence_count": 12,
+      "duration_ms": 56744
+    },
+    {
+      "slug": "nce2-21",
+      "book": "nce2",
+      "lesson": 21,
+      "title": "Mad or Not",
+      "sentence_count": 9,
+      "duration_ms": 52204
+    },
+    {
+      "slug": "nce2-22",
+      "book": "nce2",
+      "lesson": 22,
+      "title": "A Glass Envelope",
+      "sentence_count": 7,
+      "duration_ms": 45912
+    },
+    {
+      "slug": "nce2-23",
+      "book": "nce2",
+      "lesson": 23,
+      "title": "A New House",
+      "sentence_count": 11,
+      "duration_ms": 48856
+    },
+    {
+      "slug": "nce2-24",
+      "book": "nce2",
+      "lesson": 24,
+      "title": "It Could be Worse",
+      "sentence_count": 10,
+      "duration_ms": 53976
+    },
+    {
+      "slug": "nce2-25",
+      "book": "nce2",
+      "lesson": 25,
+      "title": "Do the English Speak English",
+      "sentence_count": 16,
+      "duration_ms": 74136
+    },
+    {
+      "slug": "nce2-26",
+      "book": "nce2",
+      "lesson": 26,
+      "title": "The Best Art Critics",
+      "sentence_count": 16,
+      "duration_ms": 72188
+    },
+    {
+      "slug": "nce2-27",
+      "book": "nce2",
+      "lesson": 27,
+      "title": "A Wet Night",
+      "sentence_count": 12,
+      "duration_ms": 67584
+    },
+    {
+      "slug": "nce2-28",
+      "book": "nce2",
+      "lesson": 28,
+      "title": "No Parking",
+      "sentence_count": 10,
+      "duration_ms": 68880
+    },
+    {
+      "slug": "nce2-29",
+      "book": "nce2",
+      "lesson": 29,
+      "title": "Taxi",
+      "sentence_count": 9,
+      "duration_ms": 74036
+    },
+    {
+      "slug": "nce2-30",
+      "book": "nce2",
+      "lesson": 30,
+      "title": "Football or Polo",
+      "sentence_count": 10,
+      "duration_ms": 62924
+    },
+    {
+      "slug": "nce2-31",
+      "book": "nce2",
+      "lesson": 31,
+      "title": "Success Story",
+      "sentence_count": 10,
+      "duration_ms": 69280
+    },
+    {
+      "slug": "nce2-32",
+      "book": "nce2",
+      "lesson": 32,
+      "title": "Shopping Made Easy",
+      "sentence_count": 9,
+      "duration_ms": 69560
+    },
+    {
+      "slug": "nce2-33",
+      "book": "nce2",
+      "lesson": 33,
+      "title": "Out of the Darkness",
+      "sentence_count": 10,
+      "duration_ms": 60872
+    },
+    {
+      "slug": "nce2-34",
+      "book": "nce2",
+      "lesson": 34,
+      "title": "Quick Work",
+      "sentence_count": 10,
+      "duration_ms": 64520
+    },
+    {
+      "slug": "nce2-35",
+      "book": "nce2",
+      "lesson": 35,
+      "title": "Stop Thief",
+      "sentence_count": 11,
+      "duration_ms": 70568
+    },
+    {
+      "slug": "nce2-36",
+      "book": "nce2",
+      "lesson": 36,
+      "title": "Across the Channel",
+      "sentence_count": 11,
+      "duration_ms": 60912
+    },
+    {
+      "slug": "nce2-37",
+      "book": "nce2",
+      "lesson": 37,
+      "title": "The Olympic Games",
+      "sentence_count": 9,
+      "duration_ms": 63640
+    },
+    {
+      "slug": "nce2-38",
+      "book": "nce2",
+      "lesson": 38,
+      "title": "Everything Except the Weather",
+      "sentence_count": 10,
+      "duration_ms": 66884
+    },
+    {
+      "slug": "nce2-39",
+      "book": "nce2",
+      "lesson": 39,
+      "title": "Am I All Right",
+      "sentence_count": 8,
+      "duration_ms": 69812
+    },
+    {
+      "slug": "nce2-40",
+      "book": "nce2",
+      "lesson": 40,
+      "title": "Food and Talk",
+      "sentence_count": 13,
+      "duration_ms": 68248
+    },
+    {
+      "slug": "nce2-41",
+      "book": "nce2",
+      "lesson": 41,
+      "title": "Do You Call That a Hat",
+      "sentence_count": 12,
+      "duration_ms": 64904
+    },
+    {
+      "slug": "nce2-42",
+      "book": "nce2",
+      "lesson": 42,
+      "title": "Not Very Musical",
+      "sentence_count": 8,
+      "duration_ms": 61340
+    },
+    {
+      "slug": "nce2-43",
+      "book": "nce2",
+      "lesson": 43,
+      "title": "Over the South Pole",
+      "sentence_count": 8,
+      "duration_ms": 70680
+    },
+    {
+      "slug": "nce2-44",
+      "book": "nce2",
+      "lesson": 44,
+      "title": "Through the Forest",
+      "sentence_count": 8,
+      "duration_ms": 63340
+    },
+    {
+      "slug": "nce2-45",
+      "book": "nce2",
+      "lesson": 45,
+      "title": "A Clear Conscience",
+      "sentence_count": 8,
+      "duration_ms": 70944
+    },
+    {
+      "slug": "nce2-46",
+      "book": "nce2",
+      "lesson": 46,
+      "title": "Expensive and Uncomfortable",
+      "sentence_count": 10,
+      "duration_ms": 72504
+    },
+    {
+      "slug": "nce2-47",
+      "book": "nce2",
+      "lesson": 47,
+      "title": "A Thirsty Ghost",
+      "sentence_count": 8,
+      "duration_ms": 63608
+    },
+    {
+      "slug": "nce2-48",
+      "book": "nce2",
+      "lesson": 48,
+      "title": "Did You Want to Tell Me Something",
+      "sentence_count": 9,
+      "duration_ms": 60856
+    },
+    {
+      "slug": "nce2-49",
+      "book": "nce2",
+      "lesson": 49,
+      "title": "The End of a Dream",
+      "sentence_count": 10,
+      "duration_ms": 76172
+    },
+    {
+      "slug": "nce2-50",
+      "book": "nce2",
+      "lesson": 50,
+      "title": "Taken for a Ride",
+      "sentence_count": 14,
+      "duration_ms": 77472
+    },
+    {
+      "slug": "nce2-51",
+      "book": "nce2",
+      "lesson": 51,
+      "title": "Reward for Virtue",
+      "sentence_count": 12,
+      "duration_ms": 76004
+    },
+    {
+      "slug": "nce2-52",
+      "book": "nce2",
+      "lesson": 52,
+      "title": "A Pretty Carpet",
+      "sentence_count": 10,
+      "duration_ms": 72100
+    },
+    {
+      "slug": "nce2-53",
+      "book": "nce2",
+      "lesson": 53,
+      "title": "Hot Snake",
+      "sentence_count": 12,
+      "duration_ms": 79508
+    },
+    {
+      "slug": "nce2-54",
+      "book": "nce2",
+      "lesson": 54,
+      "title": "Sticky Fingers",
+      "sentence_count": 12,
+      "duration_ms": 79572
+    },
+    {
+      "slug": "nce2-55",
+      "book": "nce2",
+      "lesson": 55,
+      "title": "Not a Gold Mine",
+      "sentence_count": 10,
+      "duration_ms": 82200
+    },
+    {
+      "slug": "nce2-56",
+      "book": "nce2",
+      "lesson": 56,
+      "title": "Faster Than Sound",
+      "sentence_count": 12,
+      "duration_ms": 75376
+    },
+    {
+      "slug": "nce2-57",
+      "book": "nce2",
+      "lesson": 57,
+      "title": "Can I Help You, Madam",
+      "sentence_count": 11,
+      "duration_ms": 77140
+    },
+    {
+      "slug": "nce2-58",
+      "book": "nce2",
+      "lesson": 58,
+      "title": "A Blessing in Disguise",
+      "sentence_count": 9,
+      "duration_ms": 73332
+    },
+    {
+      "slug": "nce2-59",
+      "book": "nce2",
+      "lesson": 59,
+      "title": "In or Out",
+      "sentence_count": 11,
+      "duration_ms": 76404
+    },
+    {
+      "slug": "nce2-60",
+      "book": "nce2",
+      "lesson": 60,
+      "title": "The Future",
+      "sentence_count": 11,
+      "duration_ms": 72204
+    },
+    {
+      "slug": "nce2-61",
+      "book": "nce2",
+      "lesson": 61,
+      "title": "Trouble with the Hubble",
+      "sentence_count": 9,
+      "duration_ms": 76016
+    },
+    {
+      "slug": "nce2-62",
+      "book": "nce2",
+      "lesson": 62,
+      "title": "After the Fire",
+      "sentence_count": 9,
+      "duration_ms": 77332
+    },
+    {
+      "slug": "nce2-63",
+      "book": "nce2",
+      "lesson": 63,
+      "title": "She Was Not Amused",
+      "sentence_count": 11,
+      "duration_ms": 70596
+    },
+    {
+      "slug": "nce2-64",
+      "book": "nce2",
+      "lesson": 64,
+      "title": "The Channel Tunnel",
+      "sentence_count": 11,
+      "duration_ms": 79780
+    },
+    {
+      "slug": "nce2-65",
+      "book": "nce2",
+      "lesson": 65,
+      "title": "Jumbo Versus the Police",
+      "sentence_count": 9,
+      "duration_ms": 74716
+    },
+    {
+      "slug": "nce2-66",
+      "book": "nce2",
+      "lesson": 66,
+      "title": "Sweet as Honey",
+      "sentence_count": 9,
+      "duration_ms": 82964
+    },
+    {
+      "slug": "nce2-67",
+      "book": "nce2",
+      "lesson": 67,
+      "title": "Volcanoes",
+      "sentence_count": 10,
+      "duration_ms": 80628
+    },
+    {
+      "slug": "nce2-68",
+      "book": "nce2",
+      "lesson": 68,
+      "title": "Persistent",
+      "sentence_count": 14,
+      "duration_ms": 78736
+    },
+    {
+      "slug": "nce2-69",
+      "book": "nce2",
+      "lesson": 69,
+      "title": "But not Murder",
+      "sentence_count": 12,
+      "duration_ms": 75364
+    },
+    {
+      "slug": "nce2-70",
+      "book": "nce2",
+      "lesson": 70,
+      "title": "Red for Danger",
+      "sentence_count": 10,
+      "duration_ms": 74564
+    },
+    {
+      "slug": "nce2-71",
+      "book": "nce2",
+      "lesson": 71,
+      "title": "A Famous Clock",
+      "sentence_count": 9,
+      "duration_ms": 75124
+    },
+    {
+      "slug": "nce2-72",
+      "book": "nce2",
+      "lesson": 72,
+      "title": "A Car Called Bluebird",
+      "sentence_count": 11,
+      "duration_ms": 91392
+    },
+    {
+      "slug": "nce2-73",
+      "book": "nce2",
+      "lesson": 73,
+      "title": "The Record-Holder",
+      "sentence_count": 11,
+      "duration_ms": 86420
+    },
+    {
+      "slug": "nce2-74",
+      "book": "nce2",
+      "lesson": 74,
+      "title": "Out of the Limelight",
+      "sentence_count": 14,
+      "duration_ms": 108128
+    },
+    {
+      "slug": "nce2-75",
+      "book": "nce2",
+      "lesson": 75,
+      "title": "SOS",
+      "sentence_count": 12,
+      "duration_ms": 88724
+    },
+    {
+      "slug": "nce2-76",
+      "book": "nce2",
+      "lesson": 76,
+      "title": "April Fools' Day",
+      "sentence_count": 12,
+      "duration_ms": 100144
+    },
+    {
+      "slug": "nce2-77",
+      "book": "nce2",
+      "lesson": 77,
+      "title": "A Successful Operation",
+      "sentence_count": 11,
+      "duration_ms": 79808
+    },
+    {
+      "slug": "nce2-78",
+      "book": "nce2",
+      "lesson": 78,
+      "title": "The Last One",
+      "sentence_count": 13,
+      "duration_ms": 91144
+    },
+    {
+      "slug": "nce2-79",
+      "book": "nce2",
+      "lesson": 79,
+      "title": "By Air",
+      "sentence_count": 11,
+      "duration_ms": 78420
+    },
+    {
+      "slug": "nce2-80",
+      "book": "nce2",
+      "lesson": 80,
+      "title": "The Crystal Palace",
+      "sentence_count": 11,
+      "duration_ms": 89232
+    },
+    {
+      "slug": "nce2-81",
+      "book": "nce2",
+      "lesson": 81,
+      "title": "Escape",
+      "sentence_count": 13,
+      "duration_ms": 85704
+    },
+    {
+      "slug": "nce2-82",
+      "book": "nce2",
+      "lesson": 82,
+      "title": "Monster or Fish",
+      "sentence_count": 10,
+      "duration_ms": 87604
+    },
+    {
+      "slug": "nce2-83",
+      "book": "nce2",
+      "lesson": 83,
+      "title": "After the Elections",
+      "sentence_count": 13,
+      "duration_ms": 95868
+    },
+    {
+      "slug": "nce2-84",
+      "book": "nce2",
+      "lesson": 84,
+      "title": "On Strike",
+      "sentence_count": 13,
+      "duration_ms": 79484
+    },
+    {
+      "slug": "nce2-85",
+      "book": "nce2",
+      "lesson": 85,
+      "title": "Never Too Old To Learn",
+      "sentence_count": 9,
+      "duration_ms": 78584
+    },
+    {
+      "slug": "nce2-86",
+      "book": "nce2",
+      "lesson": 86,
+      "title": "Out of Control",
+      "sentence_count": 12,
+      "duration_ms": 91500
+    },
+    {
+      "slug": "nce2-87",
+      "book": "nce2",
+      "lesson": 87,
+      "title": "A Perfect Alibi",
+      "sentence_count": 15,
+      "duration_ms": 85684
+    },
+    {
+      "slug": "nce2-88",
+      "book": "nce2",
+      "lesson": 88,
+      "title": "Trapped in a Mine",
+      "sentence_count": 12,
+      "duration_ms": 81408
+    },
+    {
+      "slug": "nce2-89",
+      "book": "nce2",
+      "lesson": 89,
+      "title": "A Slip of the Tongue",
+      "sentence_count": 9,
+      "duration_ms": 82284
+    },
+    {
+      "slug": "nce2-90",
+      "book": "nce2",
+      "lesson": 90,
+      "title": "What's for Supper",
+      "sentence_count": 8,
+      "duration_ms": 92760
+    },
+    {
+      "slug": "nce2-91",
+      "book": "nce2",
+      "lesson": 91,
+      "title": "Three Men in a Basket",
+      "sentence_count": 10,
+      "duration_ms": 80490
+    },
+    {
+      "slug": "nce2-92",
+      "book": "nce2",
+      "lesson": 92,
+      "title": "Asking for Trouble",
+      "sentence_count": 14,
+      "duration_ms": 87328
+    },
+    {
+      "slug": "nce2-93",
+      "book": "nce2",
+      "lesson": 93,
+      "title": "A Noble Gift",
+      "sentence_count": 9,
+      "duration_ms": 87216
+    },
+    {
+      "slug": "nce2-94",
+      "book": "nce2",
+      "lesson": 94,
+      "title": "Future Champions",
+      "sentence_count": 11,
+      "duration_ms": 82188
+    },
+    {
+      "slug": "nce2-95",
+      "book": "nce2",
+      "lesson": 95,
+      "title": "A Fantasy",
+      "sentence_count": 20,
+      "duration_ms": 93308
+    },
+    {
+      "slug": "nce2-96",
+      "book": "nce2",
+      "lesson": 96,
+      "title": "The Dead Return",
+      "sentence_count": 9,
+      "duration_ms": 81120
     },
     {
       "slug": "nce3-01",

@@ -1,0 +1,208 @@
+{
+  "slug": "nce2-62",
+  "book": "nce2",
+  "lesson": 62,
+  "title": "After the Fire",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 77332,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Firemen had been fighting the forest fire for nearly three weeks before they could get it under control.",
+      "translation": "消防员们与这场森林火灾抗争了近三周，才终于将其控制住。",
+      "start_ms": 16112,
+      "end_ms": 23940,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Firemen had been fighting the forest fire for nearly three weeks before they could get it under control.",
+          "translation": null,
+          "start_ms": 16112,
+          "end_ms": 23940,
+          "slot_start": 0,
+          "slot_end": 86,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "A short time before, great trees had covered the countryside for miles around.",
+      "translation": "就在不久之前，这片乡村的周围几英里范围内，都长满了高大的树木。",
+      "start_ms": 24368,
+      "end_ms": 31460,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "A short time before, great trees had covered the countryside for miles around.",
+          "translation": null,
+          "start_ms": 24368,
+          "end_ms": 31460,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Now, smoke still rose up from the warm ground over the desolate hills.",
+      "translation": "此刻，烟雾仍从那片荒凉山丘上温暖的地面中升起。",
+      "start_ms": 32496,
+      "end_ms": 39480,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Now, smoke still rose up from the warm ground over the desolate hills.",
+          "translation": null,
+          "start_ms": 32496,
+          "end_ms": 39480,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Winter was coming on and the hills threatened the surrounding villages with destruction, for heavy rain would not only wash away the soil but would cause serious floods as well.",
+      "translation": "冬天即将来临，那些山丘似乎随时都有可能摧毁周围的村庄，因为大雨不仅会冲走土壤，还会引发严重的洪水。",
+      "start_ms": 40400,
+      "end_ms": 56060,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Winter was coming on and the hills threatened the surrounding villages with destruction,",
+          "translation": null,
+          "start_ms": 40400,
+          "end_ms": 47100,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "for heavy rain would not only wash away the soil but would cause serious floods as well.",
+          "translation": null,
+          "start_ms": 48400,
+          "end_ms": 56060,
+          "slot_start": 75,
+          "slot_end": 146,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "When the fire had at last been put out, the forest authorities ordered several tons of a special type of grass-seed which would grow quickly.",
+      "translation": "当大火终于被扑灭后，森林管理部门订购了几吨一种特殊的草籽，这种草籽生长速度非常快。",
+      "start_ms": 56688,
+      "end_ms": 68020,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "When the fire had at last been put out,",
+          "translation": null,
+          "start_ms": 56688,
+          "end_ms": 60334,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "the forest authorities ordered several tons of a special type of grass-seed which would grow quickly.",
+          "translation": null,
+          "start_ms": 60334,
+          "end_ms": 68020,
+          "slot_start": 30,
+          "slot_end": 114,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The seed was sprayed over the ground in huge quantities by aeroplanes.",
+      "translation": "这些种子被飞机大量喷洒到地面上。",
+      "start_ms": 68528,
+      "end_ms": 74640,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The seed was sprayed over the ground in huge quantities by aeroplanes.",
+          "translation": null,
+          "start_ms": 68528,
+          "end_ms": 74640,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "The planes had been planting seed for nearly a month when it began to rain.",
+      "translation": "这些飞机已经播种了近一个月，就在这时，雨开始下了。",
+      "start_ms": 75536,
+      "end_ms": 81240,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "The planes had been planting seed for nearly a month when it began to rain.",
+          "translation": null,
+          "start_ms": 75536,
+          "end_ms": 81240,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "By then, however, in many places the grass had already taken root.",
+      "translation": "然而，到那时为止，草已经在许多地方生根发芽了。",
+      "start_ms": 81488,
+      "end_ms": 87888,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "By then, however, in many places the grass had already taken root.",
+          "translation": null,
+          "start_ms": 81488,
+          "end_ms": 87888,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "In place of the great trees which had been growing there for centuries, patches of green had begun to appear in the blackened soil.",
+      "translation": "在那些已在那里生长了几个世纪的参天大树的位置上，烧焦的土壤中开始出现一片片绿色。",
+      "start_ms": 88080,
+      "end_ms": 98300,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "In place of the great trees which had been growing there for centuries,",
+          "translation": null,
+          "start_ms": 88080,
+          "end_ms": 93280,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "patches of green had begun to appear in the blackened soil.",
+          "translation": null,
+          "start_ms": 93328,
+          "end_ms": 98300,
+          "slot_start": 58,
+          "slot_end": 106,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    }
+  ]
+}

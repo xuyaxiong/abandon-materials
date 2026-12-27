@@ -1,0 +1,237 @@
+{
+  "slug": "nce2-94",
+  "book": "nce2",
+  "lesson": 94,
+  "title": "Future Champions",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 82188,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Experiments have proved that children can be instructed in swimming at a very early age.",
+      "translation": "实验已经证明，儿童可以在非常年幼的时候就开始接受游泳训练。",
+      "start_ms": 16304,
+      "end_ms": 23960,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Experiments have proved that children can be instructed in swimming at a very early age.",
+          "translation": null,
+          "start_ms": 16304,
+          "end_ms": 23960,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "At a special swimming pool in Los Angeles, children become expert at holding their breath under water even before they can walk.",
+      "translation": "在洛杉矶的一个特殊游泳池里，孩子们甚至在还不会走路的时候，就已经能够熟练地在水下屏住呼吸了。",
+      "start_ms": 24752,
+      "end_ms": 35580,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "At a special swimming pool in Los Angeles,",
+          "translation": null,
+          "start_ms": 24752,
+          "end_ms": 28440,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "children become expert at holding their breath under water even before they can walk.",
+          "translation": null,
+          "start_ms": 28580,
+          "end_ms": 35580,
+          "slot_start": 34,
+          "slot_end": 105,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Babies of two months old do not appear to be reluctant to enter the water.",
+      "translation": "两个月大的婴儿似乎并不抗拒进入水中。",
+      "start_ms": 36260,
+      "end_ms": 42540,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Babies of two months old do not appear to be reluctant to enter the water.",
+          "translation": null,
+          "start_ms": 36260,
+          "end_ms": 42540,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "It is not long before they are so accustomed to swimming that they can pick up weights from the floor of the pool.",
+      "translation": "没过多久，他们就非常习惯游泳，甚至能够从泳池底部捡起重物了。",
+      "start_ms": 42640,
+      "end_ms": 50660,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "It is not long before they are so accustomed to swimming that they can pick up weights from the floor of the pool.",
+          "translation": null,
+          "start_ms": 42640,
+          "end_ms": 50660,
+          "slot_start": 0,
+          "slot_end": 91,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "A game that is very popular with these young swimmers is the underwater tricycle race.",
+      "translation": "在这些小游泳者中非常受欢迎的一项游戏是水下三轮车比赛。",
+      "start_ms": 51376,
+      "end_ms": 59710,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "A game that is very popular with these young swimmers is the underwater tricycle race.",
+          "translation": null,
+          "start_ms": 51376,
+          "end_ms": 59710,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Tricycles are lined up on the floor of the pool seven feet under water.",
+      "translation": "三轮车被整齐地排列在水下七英尺深的游泳池底部。",
+      "start_ms": 59710,
+      "end_ms": 65320,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Tricycles are lined up on the floor of the pool seven feet under water.",
+          "translation": null,
+          "start_ms": 59710,
+          "end_ms": 65320,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "The children compete against each other to reach the other end of the pool.",
+      "translation": "孩子们互相竞争，看谁先到达泳池的另一端。",
+      "start_ms": 65968,
+      "end_ms": 71520,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "The children compete against each other to reach the other end of the pool.",
+          "translation": null,
+          "start_ms": 65968,
+          "end_ms": 71520,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Many pedal their tricycles but most of them prefer to push or drag them.",
+      "translation": "许多人蹬着三轮车前进，但大多数人更喜欢推着或拖着它们走。",
+      "start_ms": 71920,
+      "end_ms": 79000,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Many pedal their tricycles but most of them prefer to push or drag them.",
+          "translation": null,
+          "start_ms": 71920,
+          "end_ms": 79000,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Some children can cover the whole length of the pool without coming up for breath even once.",
+      "translation": "有些孩子可以游完整个泳池的长度，一次也不用浮出水面换气。",
+      "start_ms": 79344,
+      "end_ms": 87140,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Some children can cover the whole length of the pool without coming up for breath even once.",
+          "translation": null,
+          "start_ms": 79344,
+          "end_ms": 87140,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Whether they will ever become future Olympic champions, only time will tell.",
+      "translation": "他们是否能够成为未来的奥运冠军，只有时间才能告诉我们。",
+      "start_ms": 87860,
+      "end_ms": 94032,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Whether they will ever become future Olympic champions, only time will tell.",
+          "translation": null,
+          "start_ms": 87860,
+          "end_ms": 94032,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Meanwhile, they should encourage those among us who cannot swim five yards before they are gasping for air.",
+      "translation": "与此同时，他们应该鼓励我们当中那些连五码都游不了、一游就喘不过气来的人。",
+      "start_ms": 94220,
+      "end_ms": 103080,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Meanwhile,",
+          "translation": null,
+          "start_ms": 94220,
+          "end_ms": 95420,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "they should encourage those among us who cannot swim five yards before they are gasping for air.",
+          "translation": null,
+          "start_ms": 95568,
+          "end_ms": 103080,
+          "slot_start": 9,
+          "slot_end": 88,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    }
+  ]
+}

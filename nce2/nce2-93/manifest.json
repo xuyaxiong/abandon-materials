@@ -1,0 +1,226 @@
+{
+  "slug": "nce2-93",
+  "book": "nce2",
+  "lesson": 93,
+  "title": "A Noble Gift",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 87216,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "One of the most famous monuments in the world, the Statue of Liberty, was presented to the USA in the nineteenth century by the people of France.",
+      "translation": "世界上最著名的纪念碑之一——自由女神像，是在十九世纪由法国人民赠送给美国的。",
+      "start_ms": 15312,
+      "end_ms": 28440,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "One of the most famous monuments in the world, the Statue of Liberty,",
+          "translation": null,
+          "start_ms": 15312,
+          "end_ms": 21140,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "was presented to the USA in the nineteenth century by the people of France.",
+          "translation": null,
+          "start_ms": 21296,
+          "end_ms": 28440,
+          "slot_start": 55,
+          "slot_end": 116,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "The great statue, which was designed by the sculptor Auguste Bartholdi, took ten years to complete.",
+      "translation": "这座宏伟的雕像由雕塑家奥古斯特·巴托尔迪设计，耗时十年才完成。",
+      "start_ms": 29008,
+      "end_ms": 38200,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "The great statue, which was designed by the sculptor Auguste Bartholdi,",
+          "translation": null,
+          "start_ms": 29008,
+          "end_ms": 35584,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "took ten years to complete.",
+          "translation": null,
+          "start_ms": 35584,
+          "end_ms": 38200,
+          "slot_start": 59,
+          "slot_end": 81,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The actual figure was made of copper supported by a metal framework which had been especially constructed by Eiffel.",
+      "translation": "雕像本体由铜制成，并由一个金属框架支撑，这个框架是埃菲尔专门建造的。",
+      "start_ms": 38768,
+      "end_ms": 48200,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The actual figure was made of copper supported by a metal framework which had been especially constructed by Eiffel.",
+          "translation": null,
+          "start_ms": 38768,
+          "end_ms": 48200,
+          "slot_start": 0,
+          "slot_end": 97,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Before it could be transported to the United States, a site had to be found for it and a pedestal had to be built.",
+      "translation": "在它被运往美国之前，必须为它找一块场地，并且还要建造一个基座。",
+      "start_ms": 48784,
+      "end_ms": 57968,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Before it could be transported to the United States,",
+          "translation": null,
+          "start_ms": 48784,
+          "end_ms": 52910,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "a site had to be found for it and a pedestal had to be built.",
+          "translation": null,
+          "start_ms": 52910,
+          "end_ms": 57968,
+          "slot_start": 43,
+          "slot_end": 89,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The site chosen was an island at the entrance of New York Harbour.",
+      "translation": "所选的位置是一座位于纽约港入口处的岛屿。",
+      "start_ms": 58512,
+      "end_ms": 63800,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The site chosen was an island at the entrance of New York Harbour.",
+          "translation": null,
+          "start_ms": 58512,
+          "end_ms": 63800,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "By 1884, a statue which was 151 feet tall had been erected in Paris.",
+      "translation": "到1884年，一座高151英尺的雕像已经在巴黎竖立起来了。",
+      "start_ms": 64060,
+      "end_ms": 72680,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "By 1884, a statue which was 151 feet tall had been erected in Paris.",
+          "translation": null,
+          "start_ms": 64060,
+          "end_ms": 72680,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "The following year, it was taken to pieces and sent to America.",
+      "translation": "第二年，它被拆解成零件，然后被运往了美国。",
+      "start_ms": 73136,
+      "end_ms": 78500,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "The following year, it was taken to pieces and sent to America.",
+          "translation": null,
+          "start_ms": 73136,
+          "end_ms": 78500,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "By the end of October 1886, the statue had been put together again and it was officially presented to the American people by Bartholdi.",
+      "translation": "到1886年10月底，这座雕像已经被重新组装起来，并由巴托尔迪正式赠送给美国人民。",
+      "start_ms": 79120,
+      "end_ms": 92976,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "By the end of October 1886,",
+          "translation": null,
+          "start_ms": 79120,
+          "end_ms": 82780,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "the statue had been put together again and it was officially presented to the American people by Bartholdi.",
+          "translation": null,
+          "start_ms": 83620,
+          "end_ms": 92976,
+          "slot_start": 21,
+          "slot_end": 110,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Ever since then, the great monument has been a symbol of liberty for the millions of people who have passed through New York Harbour to make their homes in America.",
+      "translation": "从那时起，这座宏伟的纪念碑对于数百万穿过纽约港、在美国安家落户的人来说，一直是自由的象征。",
+      "start_ms": 93488,
+      "end_ms": 106640,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Ever since then,",
+          "translation": null,
+          "start_ms": 93488,
+          "end_ms": 95428,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "the great monument has been a symbol of liberty for the millions of people who have passed through New York Harbour to make their homes in America.",
+          "translation": null,
+          "start_ms": 95428,
+          "end_ms": 106640,
+          "slot_start": 13,
+          "slot_end": 133,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    }
+  ]
+}

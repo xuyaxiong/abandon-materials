@@ -1,0 +1,200 @@
+{
+  "slug": "nce2-13",
+  "book": "nce2",
+  "lesson": 13,
+  "title": "The Greenwood Boys",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 42804,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "The Greenwood Boys are a group of pop singers.",
+      "translation": "格林伍德男孩是一支流行歌手组合。",
+      "start_ms": 14992,
+      "end_ms": 18920,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "The Greenwood Boys are a group of pop singers.",
+          "translation": null,
+          "start_ms": 14992,
+          "end_ms": 18920,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "At present, they are visiting all parts of the country.",
+      "translation": "目前，他们正在访问该国的各个地区。",
+      "start_ms": 19056,
+      "end_ms": 23780,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "At present, they are visiting all parts of the country.",
+          "translation": null,
+          "start_ms": 19056,
+          "end_ms": 23780,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "They will be arriving here tomorrow.",
+      "translation": "他们明天会到达这里。",
+      "start_ms": 24176,
+      "end_ms": 26960,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "They will be arriving here tomorrow.",
+          "translation": null,
+          "start_ms": 24176,
+          "end_ms": 26960,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "They will be coming by train and most of the young people in the town will be meeting them at the station.",
+      "translation": "他们将乘火车前来，镇上的大多数年轻人都会在火车站迎接他们。",
+      "start_ms": 27440,
+      "end_ms": 35040,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "They will be coming by train and most of the young people in the town will be meeting them at the station.",
+          "translation": null,
+          "start_ms": 27440,
+          "end_ms": 35040,
+          "slot_start": 0,
+          "slot_end": 84,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Tomorrow evening they will be singing at the Workers' Club.",
+      "translation": "明天晚上，他们将在工人俱乐部唱歌。",
+      "start_ms": 35504,
+      "end_ms": 40120,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Tomorrow evening they will be singing at the Workers' Club.",
+          "translation": null,
+          "start_ms": 35504,
+          "end_ms": 40120,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The Greenwood Boys will be staying for five days.",
+      "translation": "格林伍德男孩们将在这里停留五天。",
+      "start_ms": 40528,
+      "end_ms": 44620,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The Greenwood Boys will be staying for five days.",
+          "translation": null,
+          "start_ms": 40528,
+          "end_ms": 44620,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "During this time, they will give five performances.",
+      "translation": "在这段时间里，他们将进行五场演出。",
+      "start_ms": 45000,
+      "end_ms": 49480,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "During this time, they will give five performances.",
+          "translation": null,
+          "start_ms": 45000,
+          "end_ms": 49480,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "As usual, the police will have a difficult time.",
+      "translation": "像往常一样，警方会遇到很大的困难。",
+      "start_ms": 49872,
+      "end_ms": 54320,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "As usual, the police will have a difficult time.",
+          "translation": null,
+          "start_ms": 49872,
+          "end_ms": 54320,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "They will be trying to keep order.",
+      "translation": "他们会努力维持秩序。",
+      "start_ms": 54384,
+      "end_ms": 57120,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "They will be trying to keep order.",
+          "translation": null,
+          "start_ms": 54384,
+          "end_ms": 57120,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "It is always the same on these occasions.",
+      "translation": "每逢这种场合，情况总是如此。",
+      "start_ms": 57264,
+      "end_ms": 60660,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "It is always the same on these occasions.",
+          "translation": null,
+          "start_ms": 57264,
+          "end_ms": 60660,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    }
+  ]
+}

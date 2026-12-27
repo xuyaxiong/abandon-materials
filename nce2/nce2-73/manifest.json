@@ -1,0 +1,264 @@
+{
+  "slug": "nce2-73",
+  "book": "nce2",
+  "lesson": 73,
+  "title": "The Record-Holder",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 86420,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Children who play truant from school are unimaginative.",
+      "translation": "逃学的孩子缺乏想象力。",
+      "start_ms": 15088,
+      "end_ms": 20180,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Children who play truant from school are unimaginative.",
+          "translation": null,
+          "start_ms": 15088,
+          "end_ms": 20180,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "A quiet day's fishing, or eight hours in a cinema seeing the same film over and over again, is usually as far as they get.",
+      "translation": "安静地钓上一天鱼，或者在电影院里待上八个小时、一遍又一遍地看同一部电影，通常就是他们能做到的极限了。",
+      "start_ms": 20496,
+      "end_ms": 32176,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "A quiet day's fishing,",
+          "translation": null,
+          "start_ms": 20496,
+          "end_ms": 22692,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "or eight hours in a cinema seeing the same film over and over again,",
+          "translation": null,
+          "start_ms": 22692,
+          "end_ms": 28822,
+          "slot_start": 17,
+          "slot_end": 71,
+          "clip": "clips/sentence-02-2.flac"
+        },
+        {
+          "text": "is usually as far as they get.",
+          "translation": null,
+          "start_ms": 28822,
+          "end_ms": 32176,
+          "slot_start": 71,
+          "slot_end": 94,
+          "clip": "clips/sentence-02-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "They have all been put to shame by a boy who, while playing truant travelled 1,600 miles.",
+      "translation": "他们都被一个男孩比得无地自容；这个男孩在逃学期间走了1,600英里。",
+      "start_ms": 32368,
+      "end_ms": 41800,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "They have all been put to shame by a boy who,",
+          "translation": null,
+          "start_ms": 32368,
+          "end_ms": 36520,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "while playing truant travelled 1,600 miles.",
+          "translation": null,
+          "start_ms": 36520,
+          "end_ms": 41800,
+          "slot_start": 34,
+          "slot_end": 70,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "He hitchhiked to Dover and towards evening went into a boat to find somewhere to sleep.",
+      "translation": "他搭便车到了多佛，傍晚时分上了一条船，想找个地方睡觉。",
+      "start_ms": 42576,
+      "end_ms": 50736,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "He hitchhiked to Dover and towards evening went into a boat to find somewhere to sleep.",
+          "translation": null,
+          "start_ms": 42576,
+          "end_ms": 50736,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "When he woke up next morning, he discovered that the boat had, in the meantime, travelled to Calais.",
+      "translation": "第二天早上他醒来时，发现船在这段时间里已经驶到了加来。",
+      "start_ms": 51024,
+      "end_ms": 60080,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "When he woke up next morning, he discovered that the boat had, in the meantime,",
+          "translation": null,
+          "start_ms": 51024,
+          "end_ms": 58096,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "travelled to Calais.",
+          "translation": null,
+          "start_ms": 58096,
+          "end_ms": 60080,
+          "slot_start": 62,
+          "slot_end": 79,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "No one noticed the boy as he crept off.",
+      "translation": "没有人注意到那个男孩悄悄地溜走了。",
+      "start_ms": 60528,
+      "end_ms": 64320,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "No one noticed the boy as he crept off.",
+          "translation": null,
+          "start_ms": 60528,
+          "end_ms": 64320,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "From there, he hitchhiked to Paris in a lorry.",
+      "translation": "从那里，他搭上一辆卡车，搭便车到了巴黎。",
+      "start_ms": 64624,
+      "end_ms": 69204,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "From there, he hitchhiked to Paris in a lorry.",
+          "translation": null,
+          "start_ms": 64624,
+          "end_ms": 69204,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "The driver gave him a few biscuits and a cup of coffee and left him just outside the city.",
+      "translation": "司机给了他几块饼干和一杯咖啡，然后把他留在城外。",
+      "start_ms": 69204,
+      "end_ms": 77040,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "The driver gave him a few biscuits and a cup of coffee and left him just outside the city.",
+          "translation": null,
+          "start_ms": 69204,
+          "end_ms": 77040,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The next car the boy stopped did not take him into the centre of Paris as he hoped it would, but to Perpignan on the French-Spanish border.",
+      "translation": "男孩接着拦下的那辆车并没有像他希望的那样把他带进巴黎市中心，而是把他带到了法西边境的佩皮尼昂。",
+      "start_ms": 77744,
+      "end_ms": 90600,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The next car the boy stopped did not take him into the centre of Paris as he hoped it would,",
+          "translation": null,
+          "start_ms": 77744,
+          "end_ms": 86102,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "but to Perpignan on the French-Spanish border.",
+          "translation": null,
+          "start_ms": 86102,
+          "end_ms": 90600,
+          "slot_start": 72,
+          "slot_end": 110,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "There he was picked up by a policeman and sent back to England by the local authorities.",
+      "translation": "他在那里被一名警察拦住，随后被当地政府送回了英格兰。",
+      "start_ms": 91216,
+      "end_ms": 98320,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "There he was picked up by a policeman and sent back to England by the local authorities.",
+          "translation": null,
+          "start_ms": 91216,
+          "end_ms": 98320,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "He has surely set up a record for the thousands of children who dream of evading school.",
+      "translation": "对于那些梦想逃学的成千上万的孩子来说，他无疑创下了一项纪录。",
+      "start_ms": 98768,
+      "end_ms": 105600,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "He has surely set up a record for the thousands of children who dream of evading school.",
+          "translation": null,
+          "start_ms": 98768,
+          "end_ms": 105600,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    }
+  ]
+}

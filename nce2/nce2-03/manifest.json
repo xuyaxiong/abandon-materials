@@ -1,0 +1,228 @@
+{
+  "slug": "nce2-03",
+  "book": "nce2",
+  "lesson": 3,
+  "title": "Please Send Me a Card",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 50084,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Postcards always spoil my holidays.",
+      "translation": "明信片总是破坏我的假期。",
+      "start_ms": 15920,
+      "end_ms": 20000,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Postcards always spoil my holidays.",
+          "translation": null,
+          "start_ms": 15920,
+          "end_ms": 20000,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Last summer, I went to Italy.",
+      "translation": "去年夏天，我去了意大利。",
+      "start_ms": 20760,
+      "end_ms": 23800,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Last summer, I went to Italy.",
+          "translation": null,
+          "start_ms": 20760,
+          "end_ms": 23800,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "I visited museums and sat in public gardens.",
+      "translation": "我参观了博物馆，还在公共花园里坐了坐。",
+      "start_ms": 23952,
+      "end_ms": 28420,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "I visited museums and sat in public gardens.",
+          "translation": null,
+          "start_ms": 23952,
+          "end_ms": 28420,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "A friendly waiter taught me a few words of Italian.",
+      "translation": "一位友好的服务员教了我几句意大利语。",
+      "start_ms": 28624,
+      "end_ms": 32860,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "A friendly waiter taught me a few words of Italian.",
+          "translation": null,
+          "start_ms": 28624,
+          "end_ms": 32860,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Then he lent me a book.",
+      "translation": "然后他借给我一本书。",
+      "start_ms": 33104,
+      "end_ms": 35568,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Then he lent me a book.",
+          "translation": null,
+          "start_ms": 33104,
+          "end_ms": 35568,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "I read a few lines, but I did not understand a word.",
+      "translation": "我读了几行，但一个字也看不懂。",
+      "start_ms": 35824,
+      "end_ms": 40880,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "I read a few lines, but I did not understand a word.",
+          "translation": null,
+          "start_ms": 35824,
+          "end_ms": 40880,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Everyday I thought about postcards.",
+      "translation": "每天我都在想明信片的事。",
+      "start_ms": 41488,
+      "end_ms": 45420,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Everyday I thought about postcards.",
+          "translation": null,
+          "start_ms": 41488,
+          "end_ms": 45420,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "My holidays passed quickly, but I did not send cards to my friends.",
+      "translation": "假期很快就过去了，但我没有给朋友们寄卡片。",
+      "start_ms": 45776,
+      "end_ms": 52080,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "My holidays passed quickly, but I did not send cards to my friends.",
+          "translation": null,
+          "start_ms": 45776,
+          "end_ms": 52080,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "On the last day I made a big decision.",
+      "translation": "最后一天，我做出了一个重大决定。",
+      "start_ms": 52688,
+      "end_ms": 56900,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "On the last day I made a big decision.",
+          "translation": null,
+          "start_ms": 52688,
+          "end_ms": 56900,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "I got up early and bought thirty-seven cards.",
+      "translation": "我早早起床，买了三十七张明信片。",
+      "start_ms": 57168,
+      "end_ms": 62240,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "I got up early and bought thirty-seven cards.",
+          "translation": null,
+          "start_ms": 57168,
+          "end_ms": 62240,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "I spent the whole day in my room, but I did not write a single card!",
+      "translation": "我一整天都待在房间里，却一张卡片都没写！",
+      "start_ms": 62800,
+      "end_ms": 70020,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "I spent the whole day in my room,",
+          "translation": null,
+          "start_ms": 62800,
+          "end_ms": 66180,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "but I did not write a single card!",
+          "translation": null,
+          "start_ms": 66320,
+          "end_ms": 70020,
+          "slot_start": 25,
+          "slot_end": 51,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    }
+  ]
+}

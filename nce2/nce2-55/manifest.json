@@ -1,0 +1,218 @@
+{
+  "slug": "nce2-55",
+  "book": "nce2",
+  "lesson": 55,
+  "title": "Not a Gold Mine",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 82200,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Dreams of finding lost treasure almost came true recently.",
+      "translation": "最近，找到失落宝藏的梦想几乎成真了。",
+      "start_ms": 13904,
+      "end_ms": 19360,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Dreams of finding lost treasure almost came true recently.",
+          "translation": null,
+          "start_ms": 13904,
+          "end_ms": 19360,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "A new machine called 'The Revealer' has been invented and it has been used to detect gold which has been buried in the ground.",
+      "translation": "一种名为“揭示者”的新机器已经被发明出来，它已被用于探测埋在地下的黄金。",
+      "start_ms": 20016,
+      "end_ms": 31080,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "A new machine called 'The Revealer' has been invented and it has been used to detect gold which has been buried in the ground.",
+          "translation": null,
+          "start_ms": 20016,
+          "end_ms": 31080,
+          "slot_start": 0,
+          "slot_end": 100,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The machine was used in a cave near the seashore where--it is said--pirates used to hide gold.",
+      "translation": "这台机器曾被用于海边附近的一个洞穴中；据说，海盗们过去常在那里藏匿黄金。",
+      "start_ms": 31728,
+      "end_ms": 41040,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The machine was used in a cave near the seashore where--it is said--pirates used to hide gold.",
+          "translation": null,
+          "start_ms": 31728,
+          "end_ms": 41040,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The pirates would often bury gold in the cave and then fail to collect it.",
+      "translation": "海盗们经常把黄金埋在洞穴里，后来却没能把它取出来。",
+      "start_ms": 41648,
+      "end_ms": 48016,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The pirates would often bury gold in the cave and then fail to collect it.",
+          "translation": null,
+          "start_ms": 41648,
+          "end_ms": 48016,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Armed with the new machine, a search party went into the cave hoping to find buried treasure.",
+      "translation": "带着这台新机器，一支搜寻队进入了洞穴，希望能找到埋藏的宝藏。",
+      "start_ms": 48720,
+      "end_ms": 56440,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Armed with the new machine,",
+          "translation": null,
+          "start_ms": 48720,
+          "end_ms": 51088,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "a search party went into the cave hoping to find buried treasure.",
+          "translation": null,
+          "start_ms": 51088,
+          "end_ms": 56440,
+          "slot_start": 22,
+          "slot_end": 75,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The leader of the party was examining the soil near the entrance to the cave when the machine showed that there was gold under the ground.",
+      "translation": "搜寻队队长正在检查洞穴入口附近的土壤，这时机器显示地下有黄金。",
+      "start_ms": 56976,
+      "end_ms": 67480,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The leader of the party was examining the soil near the entrance to the cave when the machine showed that there was gold under the ground.",
+          "translation": null,
+          "start_ms": 56976,
+          "end_ms": 67480,
+          "slot_start": 0,
+          "slot_end": 112,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Very excited, the party dug a hole two feet deep.",
+      "translation": "搜寻队非常兴奋，挖了一个两英尺深的坑。",
+      "start_ms": 68144,
+      "end_ms": 73776,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Very excited, the party dug a hole two feet deep.",
+          "translation": null,
+          "start_ms": 68144,
+          "end_ms": 73776,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "They finally found a small gold coin which was almost worthless.",
+      "translation": "他们终于找到了一枚小金币，但这枚金币几乎毫无价值。",
+      "start_ms": 73840,
+      "end_ms": 79660,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "They finally found a small gold coin which was almost worthless.",
+          "translation": null,
+          "start_ms": 73840,
+          "end_ms": 79660,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The party then searched the whole cave thoroughly but did not find anything except an empty tin trunk.",
+      "translation": "随后，他们彻底搜查了整个洞穴，但除了一个空铁皮箱外什么也没找到。",
+      "start_ms": 80304,
+      "end_ms": 90040,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The party then searched the whole cave thoroughly but did not find anything except an empty tin trunk.",
+          "translation": null,
+          "start_ms": 80304,
+          "end_ms": 90040,
+          "slot_start": 0,
+          "slot_end": 84,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "In spite of this, many people are confident that 'The Revealer' may reveal something of value fairly soon.",
+      "translation": "尽管如此，许多人仍然相信，“揭示者”可能很快就会揭示出一些有价值的东西。",
+      "start_ms": 90832,
+      "end_ms": 101420,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "In spite of this,",
+          "translation": null,
+          "start_ms": 90832,
+          "end_ms": 92818,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "many people are confident that 'The Revealer' may reveal something of value fairly soon.",
+          "translation": null,
+          "start_ms": 92818,
+          "end_ms": 101420,
+          "slot_start": 13,
+          "slot_end": 85,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    }
+  ]
+}

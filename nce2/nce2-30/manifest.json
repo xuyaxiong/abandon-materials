@@ -1,0 +1,236 @@
+{
+  "slug": "nce2-30",
+  "book": "nce2",
+  "lesson": 30,
+  "title": "Football or Polo",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 62924,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "The Wayle is a small river that cuts across the park near my home.",
+      "translation": "韦尔河是一条小河，流经我家附近的公园。",
+      "start_ms": 13520,
+      "end_ms": 19320,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "The Wayle is a small river that cuts across the park near my home.",
+          "translation": null,
+          "start_ms": 13520,
+          "end_ms": 19320,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I like sitting by the Wayle on fine afternoons.",
+      "translation": "我喜欢在天气好的下午坐在韦尔河畔。",
+      "start_ms": 19728,
+      "end_ms": 24100,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I like sitting by the Wayle on fine afternoons.",
+          "translation": null,
+          "start_ms": 19728,
+          "end_ms": 24100,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "It was warm last Sunday, so I went and sat on the river bank as usual.",
+      "translation": "上周日天气很暖和，所以我像往常一样去了河边坐。",
+      "start_ms": 24400,
+      "end_ms": 31500,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "It was warm last Sunday,",
+          "translation": null,
+          "start_ms": 24400,
+          "end_ms": 27040,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "so I went and sat on the river bank as usual.",
+          "translation": null,
+          "start_ms": 27088,
+          "end_ms": 31500,
+          "slot_start": 19,
+          "slot_end": 53,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Some children were playing games on the bank and there were some people rowing on the river.",
+      "translation": "有些孩子在河岸上玩游戏，还有一些人在河上划船。",
+      "start_ms": 31900,
+      "end_ms": 38920,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Some children were playing games on the bank and there were some people rowing on the river.",
+          "translation": null,
+          "start_ms": 31900,
+          "end_ms": 38920,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Suddenly, one of the children kicked a ball very hard and it went towards a passing boat.",
+      "translation": "突然，其中一个孩子用力踢了一个球，球飞向了一艘正在经过的船。",
+      "start_ms": 39280,
+      "end_ms": 47440,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Suddenly,",
+          "translation": null,
+          "start_ms": 39280,
+          "end_ms": 40700,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "one of the children kicked a ball very hard and it went towards a passing boat.",
+          "translation": null,
+          "start_ms": 40752,
+          "end_ms": 47440,
+          "slot_start": 8,
+          "slot_end": 71,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Some people on the bank called out to the man in the boat, but he did not hear them.",
+      "translation": "河岸上的一些人向船上的男人喊话，但他没有听到。",
+      "start_ms": 47760,
+      "end_ms": 55120,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Some people on the bank called out to the man in the boat,",
+          "translation": null,
+          "start_ms": 47760,
+          "end_ms": 52634,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "but he did not hear them.",
+          "translation": null,
+          "start_ms": 52634,
+          "end_ms": 55120,
+          "slot_start": 45,
+          "slot_end": 64,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "The ball struck him so hard that he nearly fell into the water.",
+      "translation": "球重重地击中了他，他差点掉进水里。",
+      "start_ms": 55280,
+      "end_ms": 61460,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "The ball struck him so hard that he nearly fell into the water.",
+          "translation": null,
+          "start_ms": 55280,
+          "end_ms": 61460,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "I turned to look at the children, but there weren't any in sight: they had all run away!",
+      "translation": "我转身去看那些孩子，但一个也看不见了——他们都跑掉了！",
+      "start_ms": 62224,
+      "end_ms": 69740,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "I turned to look at the children, but there weren't any in sight:",
+          "translation": null,
+          "start_ms": 62224,
+          "end_ms": 67230,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "they had all run away!",
+          "translation": null,
+          "start_ms": 67230,
+          "end_ms": 69740,
+          "slot_start": 50,
+          "slot_end": 67,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The man laughed when he realized what had happened.",
+      "translation": "那个男人明白发生了什么事之后笑了起来。",
+      "start_ms": 69872,
+      "end_ms": 74260,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The man laughed when he realized what had happened.",
+          "translation": null,
+          "start_ms": 69872,
+          "end_ms": 74260,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "He called out to the children and threw the ball back to the bank.",
+      "translation": "他向孩子们喊了一声，然后把球扔回了河岸上。",
+      "start_ms": 74512,
+      "end_ms": 79540,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "He called out to the children and threw the ball back to the bank.",
+          "translation": null,
+          "start_ms": 74512,
+          "end_ms": 79540,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    }
+  ]
+}

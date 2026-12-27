@@ -1,0 +1,190 @@
+{
+  "slug": "nce2-48",
+  "book": "nce2",
+  "lesson": 48,
+  "title": "Did You Want to Tell Me Something",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 60856,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Dentists always ask questions when it is impossible for you to answer.",
+      "translation": "牙医总是在你无法回答问题的时候提问。",
+      "start_ms": 17240,
+      "end_ms": 23740,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Dentists always ask questions when it is impossible for you to answer.",
+          "translation": null,
+          "start_ms": 17240,
+          "end_ms": 23740,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "My dentist had just pulled out one of my teeth and had told me to rest for a while.",
+      "translation": "我的牙医刚刚拔掉了我的一颗牙齿，然后让我休息一会儿。",
+      "start_ms": 24656,
+      "end_ms": 31720,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "My dentist had just pulled out one of my teeth and had told me to rest for a while.",
+          "translation": null,
+          "start_ms": 24656,
+          "end_ms": 31720,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "I tried to say something, but my mouth was full of cotton wool.",
+      "translation": "我试图说些什么，但我的嘴里塞满了棉花。",
+      "start_ms": 31984,
+      "end_ms": 37420,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "I tried to say something, but my mouth was full of cotton wool.",
+          "translation": null,
+          "start_ms": 31984,
+          "end_ms": 37420,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "He knew I collected match boxes and asked me whether my collection was growing.",
+      "translation": "他知道我收集火柴盒，便问我这个收藏是否还在继续增加。",
+      "start_ms": 38064,
+      "end_ms": 44060,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "He knew I collected match boxes and asked me whether my collection was growing.",
+          "translation": null,
+          "start_ms": 38064,
+          "end_ms": 44060,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "He then asked me how my brother was and whether I liked my new job in London.",
+      "translation": "接着他又问我弟弟的情况，以及我是否喜欢在伦敦的新工作。",
+      "start_ms": 44592,
+      "end_ms": 51700,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "He then asked me how my brother was and whether I liked my new job in London.",
+          "translation": null,
+          "start_ms": 44592,
+          "end_ms": 51700,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "In answer to these questions I either nodded or made strange noises.",
+      "translation": "对于这些问题，我只能点头或者发出一些奇怪的声音作为回答。",
+      "start_ms": 52656,
+      "end_ms": 59160,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "In answer to these questions I either nodded or made strange noises.",
+          "translation": null,
+          "start_ms": 52656,
+          "end_ms": 59160,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Meanwhile, my tongue was busy searching out the hole where the tooth had been.",
+      "translation": "与此同时，我的舌头一直在寻找那颗牙齿曾经所在的位置。",
+      "start_ms": 59700,
+      "end_ms": 66140,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Meanwhile, my tongue was busy searching out the hole where the tooth had been.",
+          "translation": null,
+          "start_ms": 59700,
+          "end_ms": 66140,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "I suddenly felt very worried, but could not say anything.",
+      "translation": "我突然感到非常担心，但却什么也说不出来。",
+      "start_ms": 66640,
+      "end_ms": 72200,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "I suddenly felt very worried, but could not say anything.",
+          "translation": null,
+          "start_ms": 66640,
+          "end_ms": 72200,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "When the dentist at last removed the cotton wool from my mouth, I was able to tell him that he had pulled out the wrong tooth.",
+      "translation": "当牙医终于从我嘴里取出棉花时，我才能够告诉他，他拔错了牙齿。",
+      "start_ms": 73232,
+      "end_ms": 83480,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "When the dentist at last removed the cotton wool from my mouth,",
+          "translation": null,
+          "start_ms": 73232,
+          "end_ms": 78418,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "I was able to tell him that he had pulled out the wrong tooth.",
+          "translation": null,
+          "start_ms": 78418,
+          "end_ms": 83480,
+          "slot_start": 51,
+          "slot_end": 99,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    }
+  ]
+}

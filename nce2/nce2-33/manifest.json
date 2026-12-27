@@ -1,0 +1,209 @@
+{
+  "slug": "nce2-33",
+  "book": "nce2",
+  "lesson": 33,
+  "title": "Out of the Darkness",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 60872,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Nearly a week passed before the girl was able to explain what had happened to her.",
+      "translation": "差不多过了一个星期，那个女孩才能解释清楚自己遭遇了什么。",
+      "start_ms": 14320,
+      "end_ms": 21648,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Nearly a week passed before the girl was able to explain what had happened to her.",
+          "translation": null,
+          "start_ms": 14320,
+          "end_ms": 21648,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "One afternoon she set out from the coast in a small boat and was caught in a storm.",
+      "translation": "一个下午，她从海岸出发，乘坐一艘小船，结果遭遇了一场暴风雨。",
+      "start_ms": 22864,
+      "end_ms": 30540,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "One afternoon she set out from the coast in a small boat and was caught in a storm.",
+          "translation": null,
+          "start_ms": 22864,
+          "end_ms": 30540,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Towards evening, the boat struck a rock and the girl jumped into the sea.",
+      "translation": "到了傍晚时分，船撞上了一块岩石，那个女孩跳进了海里。",
+      "start_ms": 31184,
+      "end_ms": 37520,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Towards evening, the boat struck a rock and the girl jumped into the sea.",
+          "translation": null,
+          "start_ms": 31184,
+          "end_ms": 37520,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Then she swam to the shore after spending the whole night in the water.",
+      "translation": "然后，她在水中度过了一整夜，之后游到了岸边。",
+      "start_ms": 37968,
+      "end_ms": 43840,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Then she swam to the shore after spending the whole night in the water.",
+          "translation": null,
+          "start_ms": 37968,
+          "end_ms": 43840,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "During that time she covered a distance of eight miles.",
+      "translation": "在那段时间里，她游了八英里的距离。",
+      "start_ms": 44420,
+      "end_ms": 49780,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "During that time she covered a distance of eight miles.",
+          "translation": null,
+          "start_ms": 44420,
+          "end_ms": 49780,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Early next morning, she saw a light ahead.",
+      "translation": "第二天清晨，她看到前方有一道光。",
+      "start_ms": 50512,
+      "end_ms": 55160,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Early next morning, she saw a light ahead.",
+          "translation": null,
+          "start_ms": 50512,
+          "end_ms": 55160,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "She knew she was near the shore because the light was high up on the cliffs.",
+      "translation": "她知道自己已经接近海岸了，因为那道光位于悬崖的高处。",
+      "start_ms": 55504,
+      "end_ms": 62580,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "She knew she was near the shore because the light was high up on the cliffs.",
+          "translation": null,
+          "start_ms": 55504,
+          "end_ms": 62580,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "On arriving at the shore, the girl struggled up the cliff towards the light she had seen.",
+      "translation": "到达岸边时，那个女孩朝着她先前看到的那道光，奋力爬上了悬崖。",
+      "start_ms": 63216,
+      "end_ms": 71500,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "On arriving at the shore,",
+          "translation": null,
+          "start_ms": 63216,
+          "end_ms": 65870,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "the girl struggled up the cliff towards the light she had seen.",
+          "translation": null,
+          "start_ms": 65870,
+          "end_ms": 71500,
+          "slot_start": 20,
+          "slot_end": 71,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "That was all she remembered.",
+      "translation": "那就是她所记得的全部内容。",
+      "start_ms": 71824,
+      "end_ms": 74400,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "That was all she remembered.",
+          "translation": null,
+          "start_ms": 71824,
+          "end_ms": 74400,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "When she woke up a day later, she found herself in hospital.",
+      "translation": "一天后，当她醒来时，她发现自己躺在医院里。",
+      "start_ms": 74864,
+      "end_ms": 80580,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "When she woke up a day later, she found herself in hospital.",
+          "translation": null,
+          "start_ms": 74864,
+          "end_ms": 80580,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    }
+  ]
+}

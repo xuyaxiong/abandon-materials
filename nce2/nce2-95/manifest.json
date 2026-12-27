@@ -1,0 +1,408 @@
+{
+  "slug": "nce2-95",
+  "book": "nce2",
+  "lesson": 95,
+  "title": "A Fantasy",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 93308,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "When the Ambassador of Escalopia returned home for lunch, his wife got a shock.",
+      "translation": "当埃斯卡洛皮亚大使回家吃午饭时，他的妻子感到非常震惊。",
+      "start_ms": 14640,
+      "end_ms": 22320,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "When the Ambassador of Escalopia returned home for lunch, his wife got a shock.",
+          "translation": null,
+          "start_ms": 14640,
+          "end_ms": 22320,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "He looked pale and his clothes were in a frightful state.",
+      "translation": "他看起来脸色苍白，衣服也破烂不堪。",
+      "start_ms": 22896,
+      "end_ms": 28048,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "He looked pale and his clothes were in a frightful state.",
+          "translation": null,
+          "start_ms": 22896,
+          "end_ms": 28048,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "'What has happened?' she asked.",
+      "translation": "“发生了什么事？”她问道。",
+      "start_ms": 28272,
+      "end_ms": 32180,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "'What has happened?' she asked.",
+          "translation": null,
+          "start_ms": 28272,
+          "end_ms": 32180,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "'How did your clothes get into such a mess?'",
+      "translation": "“你的衣服怎么会弄得这么乱糟糟的？”",
+      "start_ms": 32432,
+      "end_ms": 36400,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "'How did your clothes get into such a mess?'",
+          "translation": null,
+          "start_ms": 32432,
+          "end_ms": 36400,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "'A fire extinguisher, my dear,' answered the Ambassador drily.",
+      "translation": "“是一具灭火器，亲爱的，”大使冷淡地回答道。",
+      "start_ms": 37456,
+      "end_ms": 43260,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "'A fire extinguisher, my dear,' answered the Ambassador drily.",
+          "translation": null,
+          "start_ms": 37456,
+          "end_ms": 43260,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "'University students set the Embassy on fire this morning.'",
+      "translation": "“今天早上，一些大学生放火烧了大使馆。”",
+      "start_ms": 43480,
+      "end_ms": 47800,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "'University students set the Embassy on fire this morning.'",
+          "translation": null,
+          "start_ms": 43480,
+          "end_ms": 47800,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "'Good heavens!' exclaimed his wife.",
+      "translation": "“我的天啊！”他的妻子惊呼道。",
+      "start_ms": 48304,
+      "end_ms": 52240,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "'Good heavens!' exclaimed his wife.",
+          "translation": null,
+          "start_ms": 48304,
+          "end_ms": 52240,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "'And where were you at the time?'",
+      "translation": "“那你当时在哪里？”",
+      "start_ms": 52580,
+      "end_ms": 55600,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "'And where were you at the time?'",
+          "translation": null,
+          "start_ms": 52580,
+          "end_ms": 55600,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "'I was in my office as usual,' answered the Ambassador.",
+      "translation": "“我像往常一样在办公室里，”大使回答道。",
+      "start_ms": 56272,
+      "end_ms": 60980,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "'I was in my office as usual,' answered the Ambassador.",
+          "translation": null,
+          "start_ms": 56272,
+          "end_ms": 60980,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "'The fire broke out in the basement.",
+      "translation": "“火灾发生在地下室。",
+      "start_ms": 61168,
+      "end_ms": 63840,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "'The fire broke out in the basement.",
+          "translation": null,
+          "start_ms": 61168,
+          "end_ms": 63840,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "I went down immediately, of course, and that fool, Horst, aimed a fire extinguisher at me.",
+      "translation": "我当然立刻就下去了，而那个傻瓜霍斯特把灭火器对准我喷了过来。",
+      "start_ms": 64080,
+      "end_ms": 72492,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "I went down immediately, of course, and that fool, Horst,",
+          "translation": null,
+          "start_ms": 64080,
+          "end_ms": 69702,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "aimed a fire extinguisher at me.",
+          "translation": null,
+          "start_ms": 69702,
+          "end_ms": 72492,
+          "slot_start": 44,
+          "slot_end": 70,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "He thought I was on fire.",
+      "translation": "他以为我着火了。",
+      "start_ms": 72492,
+      "end_ms": 74980,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "He thought I was on fire.",
+          "translation": null,
+          "start_ms": 72492,
+          "end_ms": 74980,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "I must definitely get that fellow posted.'",
+      "translation": "我一定得把那个家伙调到别处去。",
+      "start_ms": 75312,
+      "end_ms": 79160,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "I must definitely get that fellow posted.'",
+          "translation": null,
+          "start_ms": 75312,
+          "end_ms": 79160,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "The Ambassador's wife went on asking questions, when she suddenly noticed a big hole in her husband's hat.",
+      "translation": "大使的妻子继续问这问那，这时她突然发现丈夫的帽子上有一个大洞。",
+      "start_ms": 79984,
+      "end_ms": 89456,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "The Ambassador's wife went on asking questions,",
+          "translation": null,
+          "start_ms": 79984,
+          "end_ms": 84064,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "when she suddenly noticed a big hole in her husband's hat.",
+          "translation": null,
+          "start_ms": 84064,
+          "end_ms": 89456,
+          "slot_start": 39,
+          "slot_end": 85,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "'And how can you explain that?' she asked.",
+      "translation": "“那你又该如何解释这件事呢？”她问道。",
+      "start_ms": 89968,
+      "end_ms": 94480,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "'And how can you explain that?' she asked.",
+          "translation": null,
+          "start_ms": 89968,
+          "end_ms": 94480,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "'Oh, that,' said the Ambassador.",
+      "translation": "“哦，那个……”大使说道。",
+      "start_ms": 94512,
+      "end_ms": 97920,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "'Oh, that,' said the Ambassador.",
+          "translation": null,
+          "start_ms": 94512,
+          "end_ms": 97920,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "'Someone fired a shot through my office window.",
+      "translation": "“有人一枪打穿了我办公室的窗户。",
+      "start_ms": 98240,
+      "end_ms": 101960,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "'Someone fired a shot through my office window.",
+          "translation": null,
+          "start_ms": 98240,
+          "end_ms": 101960,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Accurate, don't you think?",
+      "translation": "非常准确，不是吗？",
+      "start_ms": 102380,
+      "end_ms": 104360,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Accurate, don't you think?",
+          "translation": null,
+          "start_ms": 102380,
+          "end_ms": 104360,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "Fortunately, I wasn't wearing it at the time.",
+      "translation": "幸运的是，当时我并没有戴着它。",
+      "start_ms": 104500,
+      "end_ms": 109020,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "Fortunately, I wasn't wearing it at the time.",
+          "translation": null,
+          "start_ms": 104500,
+          "end_ms": 109020,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "If I had been, I would not have been able to get home for lunch.'",
+      "translation": "如果我当时戴着它，就不可能回家吃午饭了。”",
+      "start_ms": 109040,
+      "end_ms": 114820,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "If I had been, I would not have been able to get home for lunch.'",
+          "translation": null,
+          "start_ms": 109040,
+          "end_ms": 114820,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    }
+  ]
+}

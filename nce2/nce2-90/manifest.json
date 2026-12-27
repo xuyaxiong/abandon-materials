@@ -1,0 +1,243 @@
+{
+  "slug": "nce2-90",
+  "book": "nce2",
+  "lesson": 90,
+  "title": "What's for Supper",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 92760,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Fish and chips has always been a favourite dish in Britain, but as the oceans have been overfished, fish has become more and more expensive.",
+      "translation": "炸鱼薯条一直是英国人喜爱的美食，但由于海洋遭到过度捕捞，鱼的价格变得越来越贵。",
+      "start_ms": 14288,
+      "end_ms": 26460,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Fish and chips has always been a favourite dish in Britain,",
+          "translation": null,
+          "start_ms": 14288,
+          "end_ms": 19180,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "but as the oceans have been overfished, fish has become more and more expensive.",
+          "translation": null,
+          "start_ms": 19536,
+          "end_ms": 26460,
+          "slot_start": 48,
+          "slot_end": 113,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "So it comes as a surprise to learn that giant fish are terrifying the divers on North Sea oil rigs.",
+      "translation": "因此，当人们得知巨大的鱼类正在让北海石油钻井平台上的潜水员感到恐惧时，确实感到十分惊讶。",
+      "start_ms": 26960,
+      "end_ms": 36140,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "So it comes as a surprise to learn that giant fish are terrifying the divers on North Sea oil rigs.",
+          "translation": null,
+          "start_ms": 26960,
+          "end_ms": 36140,
+          "slot_start": 0,
+          "slot_end": 79,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Oil rigs have to be repaired frequently and divers, who often have to work in darkness a hundred feet under water, have been frightened out of their wits by giant fish bumping into them as they work.",
+      "translation": "石油钻井平台需要频繁维修，而潜水员常常不得不在百英尺深的水下黑暗中作业；巨大的鱼类在他们工作时撞上他们，把他们吓得魂飞魄散。",
+      "start_ms": 36976,
+      "end_ms": 54160,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Oil rigs have to be repaired frequently and divers,",
+          "translation": null,
+          "start_ms": 36976,
+          "end_ms": 41556,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "who often have to work in darkness a hundred feet under water,",
+          "translation": null,
+          "start_ms": 41556,
+          "end_ms": 46680,
+          "slot_start": 42,
+          "slot_end": 92,
+          "clip": "clips/sentence-03-2.flac"
+        },
+        {
+          "text": "have been frightened out of their wits by giant fish bumping into them as they work.",
+          "translation": null,
+          "start_ms": 46928,
+          "end_ms": 54160,
+          "slot_start": 92,
+          "slot_end": 160,
+          "clip": "clips/sentence-03-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Now they have had special cages made to protect them from these monsters.",
+      "translation": "现在，潜水员已经请人制作了特制的笼子，以保护自己免受这些庞然大物的伤害。",
+      "start_ms": 54512,
+      "end_ms": 60260,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Now they have had special cages made to protect them from these monsters.",
+          "translation": null,
+          "start_ms": 54512,
+          "end_ms": 60260,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The fish are not sharks or killer whales, but favourite eating varieties like cod and skate which grow to unnatural sizes, sometimes as much as twelve feet in length.",
+      "translation": "这些鱼既不是鲨鱼，也不是虎鲸，而是人们常吃的鳕鱼和鳐鱼等鱼类，它们长得异常巨大，有时甚至长达十二英尺。",
+      "start_ms": 60752,
+      "end_ms": 76848,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The fish are not sharks or killer whales,",
+          "translation": null,
+          "start_ms": 60752,
+          "end_ms": 64440,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "but favourite eating varieties like cod and skate which grow to unnatural sizes,",
+          "translation": null,
+          "start_ms": 64816,
+          "end_ms": 72580,
+          "slot_start": 33,
+          "slot_end": 100,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "sometimes as much as twelve feet in length.",
+          "translation": null,
+          "start_ms": 72720,
+          "end_ms": 76848,
+          "slot_start": 100,
+          "slot_end": 135,
+          "clip": "clips/sentence-05-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Three factors have caused these fish to grow so large: the warm water round the hot oil pipes under the sea; the plentiful supply of food thrown overboard by the crews on the rigs; the total absence of fishing boats around the oil rigs.",
+      "translation": "导致这些鱼长得如此巨大的原因有三个：海底热油管道周围的温暖海水；钻井平台上工作人员扔到海里的大量食物；钻井平台周围完全没有渔船。",
+      "start_ms": 77488,
+      "end_ms": 98860,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Three factors have caused these fish to grow so large:",
+          "translation": null,
+          "start_ms": 77488,
+          "end_ms": 82400,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "the warm water round the hot oil pipes under the sea;",
+          "translation": null,
+          "start_ms": 82672,
+          "end_ms": 87420,
+          "slot_start": 44,
+          "slot_end": 86,
+          "clip": "clips/sentence-06-2.flac"
+        },
+        {
+          "text": "the plentiful supply of food thrown overboard by the crews on the rigs;",
+          "translation": null,
+          "start_ms": 87824,
+          "end_ms": 93920,
+          "slot_start": 86,
+          "slot_end": 144,
+          "clip": "clips/sentence-06-3.flac"
+        },
+        {
+          "text": "the total absence of fishing boats around the oil rigs.",
+          "translation": null,
+          "start_ms": 94288,
+          "end_ms": 98860,
+          "slot_start": 144,
+          "slot_end": 189,
+          "clip": "clips/sentence-06-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "As a result, the fish just eat and eat and grow and grow in the lovely warm water.",
+      "translation": "因此，鱼儿在温暖宜人的海水中吃了又吃，长了又长。",
+      "start_ms": 99632,
+      "end_ms": 108460,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "As a result,",
+          "translation": null,
+          "start_ms": 99632,
+          "end_ms": 101200,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "the fish just eat and eat and grow and grow in the lovely warm water.",
+          "translation": null,
+          "start_ms": 101260,
+          "end_ms": 108460,
+          "slot_start": 9,
+          "slot_end": 63,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Who eats who?",
+      "translation": "谁吃谁？",
+      "start_ms": 108880,
+      "end_ms": 111060,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Who eats who?",
+          "translation": null,
+          "start_ms": 108880,
+          "end_ms": 111060,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    }
+  ]
+}

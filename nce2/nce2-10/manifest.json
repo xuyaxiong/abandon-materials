@@ -1,0 +1,238 @@
+{
+  "slug": "nce2-10",
+  "book": "nce2",
+  "lesson": 10,
+  "title": "Not for Jazz",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 42660,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "We have an old musical instrument.",
+      "translation": "我们有一件古老的乐器。",
+      "start_ms": 12272,
+      "end_ms": 15600,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "We have an old musical instrument.",
+          "translation": null,
+          "start_ms": 12272,
+          "end_ms": 15600,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "It is called a clavichord.",
+      "translation": "它被称为“击弦琴”。",
+      "start_ms": 15760,
+      "end_ms": 18420,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "It is called a clavichord.",
+          "translation": null,
+          "start_ms": 15760,
+          "end_ms": 18420,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "It was made in Germany in 1681.",
+      "translation": "它于1681年在德国制造。",
+      "start_ms": 18576,
+      "end_ms": 22720,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "It was made in Germany in 1681.",
+          "translation": null,
+          "start_ms": 18576,
+          "end_ms": 22720,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Our clavichord is kept in the living room.",
+      "translation": "我们的古钢琴被放在客厅里。",
+      "start_ms": 23440,
+      "end_ms": 26460,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Our clavichord is kept in the living room.",
+          "translation": null,
+          "start_ms": 23440,
+          "end_ms": 26460,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "It has belonged to our family for a long time.",
+      "translation": "它已经属于我们家族很长时间了。",
+      "start_ms": 27024,
+      "end_ms": 31060,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "It has belonged to our family for a long time.",
+          "translation": null,
+          "start_ms": 27024,
+          "end_ms": 31060,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The instrument was bought by my grandfather many years ago.",
+      "translation": "这件乐器是我祖父多年前购买的。",
+      "start_ms": 31280,
+      "end_ms": 35920,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The instrument was bought by my grandfather many years ago.",
+          "translation": null,
+          "start_ms": 31280,
+          "end_ms": 35920,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Recently it was damaged by a visitor.",
+      "translation": "最近，它被一位访客损坏了。",
+      "start_ms": 36200,
+      "end_ms": 39440,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Recently it was damaged by a visitor.",
+          "translation": null,
+          "start_ms": 36200,
+          "end_ms": 39440,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "She tried to play jazz on it!",
+      "translation": "她试图用这台乐器演奏爵士乐！",
+      "start_ms": 39568,
+      "end_ms": 42602,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "She tried to play jazz on it!",
+          "translation": null,
+          "start_ms": 39568,
+          "end_ms": 42602,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "She struck the keys too hard and two of the strings were broken.",
+      "translation": "她用力过猛地敲击琴键，结果有两根琴弦断裂了。",
+      "start_ms": 42602,
+      "end_ms": 47720,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "She struck the keys too hard and two of the strings were broken.",
+          "translation": null,
+          "start_ms": 42602,
+          "end_ms": 47720,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "My father was shocked.",
+      "translation": "我父亲非常震惊。",
+      "start_ms": 48112,
+      "end_ms": 50800,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "My father was shocked.",
+          "translation": null,
+          "start_ms": 48112,
+          "end_ms": 50800,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Now we are not allowed to touch it.",
+      "translation": "现在我们不被允许碰它了。",
+      "start_ms": 50992,
+      "end_ms": 54076,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Now we are not allowed to touch it.",
+          "translation": null,
+          "start_ms": 50992,
+          "end_ms": 54076,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "It is being repaired by a friend of my father's.",
+      "translation": "它正在被我父亲的一个朋友修理。",
+      "start_ms": 54076,
+      "end_ms": 57744,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "It is being repaired by a friend of my father's.",
+          "translation": null,
+          "start_ms": 54076,
+          "end_ms": 57744,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    }
+  ]
+}

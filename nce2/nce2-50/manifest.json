@@ -1,0 +1,312 @@
+{
+  "slug": "nce2-50",
+  "book": "nce2",
+  "lesson": 50,
+  "title": "Taken for a Ride",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 77472,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "I love travelling in the country, but I don't like losing my way.",
+      "translation": "我喜欢在乡村旅行，但我不喜欢迷路。",
+      "start_ms": 15792,
+      "end_ms": 21808,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "I love travelling in the country, but I don't like losing my way.",
+          "translation": null,
+          "start_ms": 15792,
+          "end_ms": 21808,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I went on an excursion recently, but my trip took me longer than I expected.",
+      "translation": "我最近去参加了一次短途旅行，但是我的旅行花费的时间比我预期的要长。",
+      "start_ms": 22320,
+      "end_ms": 29020,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I went on an excursion recently, but my trip took me longer than I expected.",
+          "translation": null,
+          "start_ms": 22320,
+          "end_ms": 29020,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "'I'm going to Woodford Green,' I said to the conductor as I got on the bus, 'but I don't know where it is.'",
+      "translation": "“我要去伍德福德格林，”我上车时对售票员说，“但我不知道它在哪里。”",
+      "start_ms": 29872,
+      "end_ms": 39792,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "'I'm going to Woodford Green,",
+          "translation": null,
+          "start_ms": 29872,
+          "end_ms": 32280,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "I said to the conductor as I got on the bus,",
+          "translation": null,
+          "start_ms": 32336,
+          "end_ms": 36360,
+          "slot_start": 22,
+          "slot_end": 55,
+          "clip": "clips/sentence-03-2.flac"
+        },
+        {
+          "text": "'but I don't know where it is.'",
+          "translation": null,
+          "start_ms": 36496,
+          "end_ms": 39792,
+          "slot_start": 55,
+          "slot_end": 76,
+          "clip": "clips/sentence-03-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "'I'll tell you where to get off.' answered the conductor.",
+      "translation": "“我会告诉你该在哪里下车。”售票员回答道。",
+      "start_ms": 40208,
+      "end_ms": 45020,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "'I'll tell you where to get off.' answered the conductor.",
+          "translation": null,
+          "start_ms": 40208,
+          "end_ms": 45020,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "I sat in the front of the bus to get a good view of the countryside.",
+      "translation": "我坐在公交车的前排，以便能更好地欣赏乡村的景色。",
+      "start_ms": 45680,
+      "end_ms": 51120,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "I sat in the front of the bus to get a good view of the countryside.",
+          "translation": null,
+          "start_ms": 45680,
+          "end_ms": 51120,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "After some time, the bus stopped.",
+      "translation": "过了一段时间，公交车停了下来。",
+      "start_ms": 51856,
+      "end_ms": 55220,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "After some time, the bus stopped.",
+          "translation": null,
+          "start_ms": 51856,
+          "end_ms": 55220,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Looking round, I realized with a shock that I was the only passenger left on the bus.",
+      "translation": "环顾四周后，我震惊地发现自己是公交车上唯一剩下的乘客。",
+      "start_ms": 55600,
+      "end_ms": 63480,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Looking round,",
+          "translation": null,
+          "start_ms": 55600,
+          "end_ms": 57142,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "I realized with a shock that I was the only passenger left on the bus.",
+          "translation": null,
+          "start_ms": 57142,
+          "end_ms": 63480,
+          "slot_start": 12,
+          "slot_end": 67,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "'You'll have to get off here,' the conductor said. 'This is as far as we go.'",
+      "translation": "“你得在这里下车，”售票员说，“我们只开到这儿。”",
+      "start_ms": 63856,
+      "end_ms": 71664,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "'You'll have to get off here,",
+          "translation": null,
+          "start_ms": 63856,
+          "end_ms": 66640,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "the conductor said. 'This is as far as we go.'",
+          "translation": null,
+          "start_ms": 66736,
+          "end_ms": 71664,
+          "slot_start": 21,
+          "slot_end": 54,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "'Is this Woodford Green?' I asked.",
+      "translation": "“这是伍德福德格林吗？”我问道。",
+      "start_ms": 72048,
+      "end_ms": 75120,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "'Is this Woodford Green?' I asked.",
+          "translation": null,
+          "start_ms": 72048,
+          "end_ms": 75120,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "'Oh dear,' said the conductor suddenly.",
+      "translation": "“哦，天哪，”售票员突然说道。",
+      "start_ms": 75120,
+      "end_ms": 79560,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "'Oh dear,' said the conductor suddenly.",
+          "translation": null,
+          "start_ms": 75120,
+          "end_ms": 79560,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "'I forgot to put you off.'",
+      "translation": "“我忘了让你下车。”",
+      "start_ms": 79920,
+      "end_ms": 82672,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "'I forgot to put you off.'",
+          "translation": null,
+          "start_ms": 79920,
+          "end_ms": 82672,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "'It doesn't matter,' I said. 'I'll get off here.'",
+      "translation": "“没关系，”我说，“我就在这里下车。”",
+      "start_ms": 82992,
+      "end_ms": 87920,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "'It doesn't matter,' I said. 'I'll get off here.'",
+          "translation": null,
+          "start_ms": 82992,
+          "end_ms": 87920,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "'We're going back now,' said the conductor.",
+      "translation": "“我们现在要回去了，”售票员说道。",
+      "start_ms": 88144,
+      "end_ms": 92140,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "'We're going back now,' said the conductor.",
+          "translation": null,
+          "start_ms": 88144,
+          "end_ms": 92140,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "'Well, in that case, I prefer to stay on the bus,' I answered.",
+      "translation": "“那么，那样的话，我更愿意待在公交车上，”我回答道。",
+      "start_ms": 92336,
+      "end_ms": 98680,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "'Well, in that case, I prefer to stay on the bus,' I answered.",
+          "translation": null,
+          "start_ms": 92336,
+          "end_ms": 98680,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    }
+  ]
+}

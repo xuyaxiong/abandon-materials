@@ -1,0 +1,227 @@
+{
+  "slug": "nce2-52",
+  "book": "nce2",
+  "lesson": 52,
+  "title": "A Pretty Carpet",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 72100,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "We have just moved into a new house and I have been working hard all morning.",
+      "translation": "我们刚搬进了一栋新房子，我一整个早上都在努力工作。",
+      "start_ms": 14128,
+      "end_ms": 21340,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "We have just moved into a new house and I have been working hard all morning.",
+          "translation": null,
+          "start_ms": 14128,
+          "end_ms": 21340,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I have been trying to get my new room in order.",
+      "translation": "我一直在努力把我的新房间整理得井井有条。",
+      "start_ms": 21936,
+      "end_ms": 26380,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I have been trying to get my new room in order.",
+          "translation": null,
+          "start_ms": 21936,
+          "end_ms": 26380,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "This has not been easy because I own over a thousand books.",
+      "translation": "这并不容易，因为我有超过一千本书。",
+      "start_ms": 26864,
+      "end_ms": 33200,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "This has not been easy because I own over a thousand books.",
+          "translation": null,
+          "start_ms": 26864,
+          "end_ms": 33200,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "To make matters worse, the room is rather small, so I have temporarily put my books on the floor.",
+      "translation": "更糟糕的是，这个房间相当小，所以我暂时把我的书放在了地板上。",
+      "start_ms": 33680,
+      "end_ms": 42940,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "To make matters worse, the room is rather small,",
+          "translation": null,
+          "start_ms": 33680,
+          "end_ms": 38260,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "so I have temporarily put my books on the floor.",
+          "translation": null,
+          "start_ms": 38448,
+          "end_ms": 42940,
+          "slot_start": 38,
+          "slot_end": 76,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "At the moment, they cover every inch of floor space and I actually have to walk on them to get in or out of the room.",
+      "translation": "目前，它们已经覆盖了每一寸的地面空间，实际上，我必须踩在这些东西上才能进入或离开房间。",
+      "start_ms": 43984,
+      "end_ms": 54500,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "At the moment,",
+          "translation": null,
+          "start_ms": 43984,
+          "end_ms": 45368,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "they cover every inch of floor space and I actually have to walk on them to get in or out of the room.",
+          "translation": null,
+          "start_ms": 45368,
+          "end_ms": 54500,
+          "slot_start": 11,
+          "slot_end": 90,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "A short while ago, my sister helped me to carry one of my old bookcases up the stairs.",
+      "translation": "不久前，我的姐姐帮我把其中一个旧书柜搬上了楼梯。",
+      "start_ms": 55472,
+      "end_ms": 63560,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "A short while ago,",
+          "translation": null,
+          "start_ms": 55472,
+          "end_ms": 57632,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "my sister helped me to carry one of my old bookcases up the stairs.",
+          "translation": null,
+          "start_ms": 57632,
+          "end_ms": 63560,
+          "slot_start": 14,
+          "slot_end": 67,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "She went into my room and got a big surprise when she saw all those books on the floor.",
+      "translation": "她走进我的房间，看到地板上堆满了书，顿时感到非常惊讶。",
+      "start_ms": 64176,
+      "end_ms": 72180,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "She went into my room and got a big surprise when she saw all those books on the floor.",
+          "translation": null,
+          "start_ms": 64176,
+          "end_ms": 72180,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "'This is the prettiest carpet I have ever seen,' she said.",
+      "translation": "“这是我见过最漂亮的地毯了，”她说。",
+      "start_ms": 73008,
+      "end_ms": 79140,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "'This is the prettiest carpet I have ever seen,' she said.",
+          "translation": null,
+          "start_ms": 73008,
+          "end_ms": 79140,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "She gazed at it for some time then added, 'You don't need bookcases at all.",
+      "translation": "她凝视了它一会儿，然后补充道：“你根本不需要书架。",
+      "start_ms": 79472,
+      "end_ms": 86898,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "She gazed at it for some time then added, 'You don't need bookcases at all.",
+          "translation": null,
+          "start_ms": 79472,
+          "end_ms": 86898,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "You can sit here in your spare time and read the carpet!'",
+      "translation": "你可以在空闲时间坐在这里，读这块地毯！”",
+      "start_ms": 86898,
+      "end_ms": 91580,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "You can sit here in your spare time and read the carpet!'",
+          "translation": null,
+          "start_ms": 86898,
+          "end_ms": 91580,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    }
+  ]
+}

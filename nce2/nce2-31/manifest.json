@@ -1,0 +1,209 @@
+{
+  "slug": "nce2-31",
+  "book": "nce2",
+  "lesson": 31,
+  "title": "Success Story",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 69280,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Yesterday afternoon Frank Hawkins was telling me about his experiences as a young man.",
+      "translation": "昨天下午，弗兰克·霍金斯跟我讲起了他年轻时的经历。",
+      "start_ms": 14700,
+      "end_ms": 22160,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Yesterday afternoon Frank Hawkins was telling me about his experiences as a young man.",
+          "translation": null,
+          "start_ms": 14700,
+          "end_ms": 22160,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Before he retired, Frank was the head of a very large business company, but as a boy he used to work in a small shop.",
+      "translation": "在他退休之前，弗兰克是一家规模非常大的企业的负责人，但小时候他曾在一家小商店里工作过。",
+      "start_ms": 22704,
+      "end_ms": 34144,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Before he retired, Frank was the head of a very large business company,",
+          "translation": null,
+          "start_ms": 22704,
+          "end_ms": 29574,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "but as a boy he used to work in a small shop.",
+          "translation": null,
+          "start_ms": 29574,
+          "end_ms": 34144,
+          "slot_start": 57,
+          "slot_end": 90,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "It was his job to repair bicycles and at that time he used to work fourteen hours a day.",
+      "translation": "他的工作就是修理自行车，那时，他每天要工作十四个小时。",
+      "start_ms": 34144,
+      "end_ms": 42220,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "It was his job to repair bicycles and at that time he used to work fourteen hours a day.",
+          "translation": null,
+          "start_ms": 34144,
+          "end_ms": 42220,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "He saved money for years and in 1958 he bought a small workshop of his own.",
+      "translation": "他多年来一直存钱，1958年，他买下了属于自己的一个小作坊。",
+      "start_ms": 42672,
+      "end_ms": 50100,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "He saved money for years and in 1958 he bought a small workshop of his own.",
+          "translation": null,
+          "start_ms": 42672,
+          "end_ms": 50100,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "In his twenties Frank used to make spare parts for aeroplanes.",
+      "translation": "二十多岁的时候，弗兰克经常为飞机制造零部件。",
+      "start_ms": 50448,
+      "end_ms": 55840,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "In his twenties Frank used to make spare parts for aeroplanes.",
+          "translation": null,
+          "start_ms": 50448,
+          "end_ms": 55840,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "At that time he had two helpers.",
+      "translation": "当时他有两个助手。",
+      "start_ms": 56336,
+      "end_ms": 59440,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "At that time he had two helpers.",
+          "translation": null,
+          "start_ms": 56336,
+          "end_ms": 59440,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "In a few years the small workshop had become a large factory which employed seven hundred and twenty-eight people.",
+      "translation": "几年后，那个小作坊已经发展成了一家大工厂，这家工厂雇用了七百二十八名员工。",
+      "start_ms": 59856,
+      "end_ms": 69780,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "In a few years the small workshop had become a large factory which employed seven hundred and twenty-eight people.",
+          "translation": null,
+          "start_ms": 59856,
+          "end_ms": 69780,
+          "slot_start": 0,
+          "slot_end": 94,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Frank smiled when he remembered his hard early years and the long road to success.",
+      "translation": "弗兰克想起自己早年艰难的岁月以及通往成功的漫长道路时，露出了微笑。",
+      "start_ms": 70416,
+      "end_ms": 77440,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Frank smiled when he remembered his hard early years and the long road to success.",
+          "translation": null,
+          "start_ms": 70416,
+          "end_ms": 77440,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "He was still smiling when the door opened and his wife came in.",
+      "translation": "门打开时，他仍在微笑，他的妻子走了进来。",
+      "start_ms": 77904,
+      "end_ms": 83056,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "He was still smiling when the door opened and his wife came in.",
+          "translation": null,
+          "start_ms": 77904,
+          "end_ms": 83056,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "She wanted him to repair their grandson's bicycle!",
+      "translation": "她希望他能修理他们孙子的自行车！",
+      "start_ms": 83280,
+      "end_ms": 87560,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "She wanted him to repair their grandson's bicycle!",
+          "translation": null,
+          "start_ms": 83280,
+          "end_ms": 87560,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    }
+  ]
+}

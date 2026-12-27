@@ -1,0 +1,236 @@
+{
+  "slug": "nce2-70",
+  "book": "nce2",
+  "lesson": 70,
+  "title": "Red for Danger",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 74564,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "During a bullfight, a drunk suddenly wandered into the middle of the ring.",
+      "translation": "在一场斗牛比赛中，一个醉汉突然走进了斗牛场的中央。",
+      "start_ms": 15152,
+      "end_ms": 21540,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "During a bullfight, a drunk suddenly wandered into the middle of the ring.",
+          "translation": null,
+          "start_ms": 15152,
+          "end_ms": 21540,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "The crowd began to shout, but the drunk was unaware of the danger.",
+      "translation": "人群开始大声呼喊，但醉汉并没有意识到危险。",
+      "start_ms": 21808,
+      "end_ms": 28120,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "The crowd began to shout, but the drunk was unaware of the danger.",
+          "translation": null,
+          "start_ms": 21808,
+          "end_ms": 28120,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The bull was busy with the matador at the time, but it suddenly caught sight of the drunk who was shouting rude remarks and waving a red cap.",
+      "translation": "当时公牛正忙着对付斗牛士，但它突然看到了那个醉汉——他正大声说着粗话，还挥舞着一顶红帽子。",
+      "start_ms": 28336,
+      "end_ms": 40336,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The bull was busy with the matador at the time,",
+          "translation": null,
+          "start_ms": 28336,
+          "end_ms": 32704,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "but it suddenly caught sight of the drunk who was shouting rude remarks and waving a red cap.",
+          "translation": null,
+          "start_ms": 32704,
+          "end_ms": 40336,
+          "slot_start": 37,
+          "slot_end": 112,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Apparently sensitive to criticism, the bull forgot all about the matador and charged at the drunk.",
+      "translation": "显然，公牛对批评很敏感，把斗牛士忘得一干二净，朝醉汉冲了过去。",
+      "start_ms": 40816,
+      "end_ms": 49960,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Apparently sensitive to criticism,",
+          "translation": null,
+          "start_ms": 40816,
+          "end_ms": 44160,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "the bull forgot all about the matador and charged at the drunk.",
+          "translation": null,
+          "start_ms": 44368,
+          "end_ms": 49960,
+          "slot_start": 30,
+          "slot_end": 81,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The crowd suddenly grew quiet.",
+      "translation": "人群顿时安静了下来。",
+      "start_ms": 50352,
+      "end_ms": 53872,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The crowd suddenly grew quiet.",
+          "translation": null,
+          "start_ms": 50352,
+          "end_ms": 53872,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The drunk, however, seemed quite sure of himself.",
+      "translation": "然而，醉汉似乎对自己很有信心。",
+      "start_ms": 54128,
+      "end_ms": 58260,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The drunk, however, seemed quite sure of himself.",
+          "translation": null,
+          "start_ms": 54128,
+          "end_ms": 58260,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "When the bull got close to him, he clumsily stepped aside to let it pass.",
+      "translation": "当公牛靠近他时，他笨拙地躲到一边，让公牛从身边经过。",
+      "start_ms": 59088,
+      "end_ms": 65760,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "When the bull got close to him, he clumsily stepped aside to let it pass.",
+          "translation": null,
+          "start_ms": 59088,
+          "end_ms": 65760,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "The crowd broke into cheers and the drunk bowed.",
+      "translation": "人群爆发出欢呼声，醉汉也鞠了一躬。",
+      "start_ms": 66160,
+      "end_ms": 70640,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "The crowd broke into cheers and the drunk bowed.",
+          "translation": null,
+          "start_ms": 66160,
+          "end_ms": 70640,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "By this time, however three men had come into the ring and they quickly dragged the drunk to safety.",
+      "translation": "然而，这时已有三个人走进了斗牛场，他们迅速把醉汉拖到了安全的地方。",
+      "start_ms": 71024,
+      "end_ms": 79320,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "By this time,",
+          "translation": null,
+          "start_ms": 71024,
+          "end_ms": 72400,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "however three men had come into the ring and they quickly dragged the drunk to safety.",
+          "translation": null,
+          "start_ms": 72400,
+          "end_ms": 79320,
+          "slot_start": 10,
+          "slot_end": 80,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Even the bull seemed to feel sorry for him, for it looked on sympathetically until the drunk was out of the way before once more turning its attention to the matador.",
+      "translation": "就连那头公牛似乎也同情他，因为它一直同情地注视着，直到醉汉离开后，才再次把注意力转向斗牛士。",
+      "start_ms": 79760,
+      "end_ms": 93380,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Even the bull seemed to feel sorry for him,",
+          "translation": null,
+          "start_ms": 79760,
+          "end_ms": 83512,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "for it looked on sympathetically until the drunk was out of the way before once more turning its attention to the matador.",
+          "translation": null,
+          "start_ms": 83512,
+          "end_ms": 93380,
+          "slot_start": 34,
+          "slot_end": 134,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    }
+  ]
+}

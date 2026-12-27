@@ -1,0 +1,198 @@
+{
+  "slug": "nce2-43",
+  "book": "nce2",
+  "lesson": 43,
+  "title": "Over the South Pole",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 70680,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "In 1929, three years after his flight over the North Pole, the American explorer, R.E. Byrd, successfully flew over the South Pole for the first time.",
+      "translation": "1929年，即在他飞越北极三年后，美国探险家R.E.比尔德首次成功飞越了南极。",
+      "start_ms": 15536,
+      "end_ms": 31708,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "In 1929, three years after his flight over the North Pole, the American explorer,",
+          "translation": null,
+          "start_ms": 15536,
+          "end_ms": 24770,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "R.E. Byrd, successfully flew over the South Pole for the first time.",
+          "translation": null,
+          "start_ms": 24770,
+          "end_ms": 31708,
+          "slot_start": 65,
+          "slot_end": 118,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Though, at first, Byrd and his men were able to take a great many photographs of the mountains that lay below, they soon ran into serious trouble.",
+      "translation": "尽管起初伯德和他的手下能够拍摄大量下方山脉的照片，但他们很快就遇到了严重的麻烦。",
+      "start_ms": 31708,
+      "end_ms": 45380,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Though, at first,",
+          "translation": null,
+          "start_ms": 31708,
+          "end_ms": 33820,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "Byrd and his men were able to take a great many photographs of the mountains that lay below,",
+          "translation": null,
+          "start_ms": 33820,
+          "end_ms": 41520,
+          "slot_start": 13,
+          "slot_end": 87,
+          "clip": "clips/sentence-02-2.flac"
+        },
+        {
+          "text": "they soon ran into serious trouble.",
+          "translation": null,
+          "start_ms": 41744,
+          "end_ms": 45380,
+          "slot_start": 87,
+          "slot_end": 116,
+          "clip": "clips/sentence-02-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "At one point, it seemed certain that their plane would crash.",
+      "translation": "有那么一刻，他们的飞机似乎肯定会坠毁。",
+      "start_ms": 45680,
+      "end_ms": 50840,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "At one point, it seemed certain that their plane would crash.",
+          "translation": null,
+          "start_ms": 45680,
+          "end_ms": 50840,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "It could only get over the mountains if it rose to 10,000 feet.",
+      "translation": "只有当飞机上升到1万英尺的高度时，才能飞越那些山脉。",
+      "start_ms": 51088,
+      "end_ms": 56976,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "It could only get over the mountains if it rose to 10,000 feet.",
+          "translation": null,
+          "start_ms": 51088,
+          "end_ms": 56976,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Byrd at once ordered his men to throw out two heavy food sacks.",
+      "translation": "伯德立刻命令手下扔出两个沉重的食物袋。",
+      "start_ms": 57800,
+      "end_ms": 63320,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Byrd at once ordered his men to throw out two heavy food sacks.",
+          "translation": null,
+          "start_ms": 57800,
+          "end_ms": 63320,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The plane was then able to rise and it cleared the mountains by 400 feet.",
+      "translation": "随后飞机得以升高，并高出那些山脉400英尺飞越过去。",
+      "start_ms": 63792,
+      "end_ms": 70288,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The plane was then able to rise and it cleared the mountains by 400 feet.",
+          "translation": null,
+          "start_ms": 63792,
+          "end_ms": 70288,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Byrd now knew that he would be able to reach the South Pole which was 300 miles away, for there were no more mountains in sight.",
+      "translation": "伯德现在知道，他能够到达300英里外的南极了，因为视线中已经没有山脉。",
+      "start_ms": 70640,
+      "end_ms": 81904,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Byrd now knew that he would be able to reach the South Pole which was 300 miles away,",
+          "translation": null,
+          "start_ms": 70640,
+          "end_ms": 78220,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "for there were no more mountains in sight.",
+          "translation": null,
+          "start_ms": 78480,
+          "end_ms": 81904,
+          "slot_start": 67,
+          "slot_end": 101,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "The aircraft was able to fly over the endless white plains without difficulty.",
+      "translation": "这架飞机能够毫不费力地飞越一望无际的白色平原。",
+      "start_ms": 82192,
+      "end_ms": 88700,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "The aircraft was able to fly over the endless white plains without difficulty.",
+          "translation": null,
+          "start_ms": 82192,
+          "end_ms": 88700,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    }
+  ]
+}

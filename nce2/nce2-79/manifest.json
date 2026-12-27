@@ -1,0 +1,237 @@
+{
+  "slug": "nce2-79",
+  "book": "nce2",
+  "lesson": 79,
+  "title": "By Air",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 78420,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "I used to travel by air a great deal when I was a boy.",
+      "translation": "我小时候经常坐飞机旅行。",
+      "start_ms": 14448,
+      "end_ms": 19460,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "I used to travel by air a great deal when I was a boy.",
+          "translation": null,
+          "start_ms": 14448,
+          "end_ms": 19460,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "My parents used to live in South America and I used to fly there from Europe in the holidays.",
+      "translation": "我的父母以前住在南美洲，每逢假期我都会从欧洲飞往那里去看他们。",
+      "start_ms": 19740,
+      "end_ms": 27760,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "My parents used to live in South America and I used to fly there from Europe in the holidays.",
+          "translation": null,
+          "start_ms": 19740,
+          "end_ms": 27760,
+          "slot_start": 0,
+          "slot_end": 74,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "A flight attendant would take charge of me and I never had an unpleasant experience.",
+      "translation": "每次都有空乘人员来照顾我，而我从未有过任何不愉快的经历。",
+      "start_ms": 28624,
+      "end_ms": 35400,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "A flight attendant would take charge of me and I never had an unpleasant experience.",
+          "translation": null,
+          "start_ms": 28624,
+          "end_ms": 35400,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "I am used to travelling by air and only on one occasion have I ever felt frightened.",
+      "translation": "我习惯乘坐飞机出行，只有一次感到过害怕。",
+      "start_ms": 35920,
+      "end_ms": 43200,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "I am used to travelling by air and only on one occasion have I ever felt frightened.",
+          "translation": null,
+          "start_ms": 35920,
+          "end_ms": 43200,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "After taking off, we were flying low over the city and slowly gaining height, when the plane suddenly turned round and flew back to the airport.",
+      "translation": "起飞后，我们低空飞过城市，并逐渐爬升，这时飞机突然掉头飞回了机场。",
+      "start_ms": 43856,
+      "end_ms": 56300,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "After taking off, we were flying low over the city and slowly gaining height,",
+          "translation": null,
+          "start_ms": 43856,
+          "end_ms": 50680,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "when the plane suddenly turned round and flew back to the airport.",
+          "translation": null,
+          "start_ms": 50896,
+          "end_ms": 56300,
+          "slot_start": 62,
+          "slot_end": 116,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "While we were waiting to land, a flight attendant told us to keep calm and to get off the plane quietly as soon as it had touched down.",
+      "translation": "在我们等待降落的期间，一位空乘人员让我们保持冷静，并且要在飞机一落地就立刻悄悄地下飞机。",
+      "start_ms": 57552,
+      "end_ms": 68336,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "While we were waiting to land,",
+          "translation": null,
+          "start_ms": 57552,
+          "end_ms": 60056,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "a flight attendant told us to keep calm and to get off the plane quietly as soon as it had touched down.",
+          "translation": null,
+          "start_ms": 60056,
+          "end_ms": 68336,
+          "slot_start": 24,
+          "slot_end": 106,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Everybody on board was worried and we were curious to find out what had happened.",
+      "translation": "飞机上的每个人都很担心，我们都很好奇到底发生了什么事。",
+      "start_ms": 69360,
+      "end_ms": 75760,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Everybody on board was worried and we were curious to find out what had happened.",
+          "translation": null,
+          "start_ms": 69360,
+          "end_ms": 75760,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Later we learnt that there was a very important person on board.",
+      "translation": "后来我们得知，飞机上有一位非常重要的人物。",
+      "start_ms": 75920,
+      "end_ms": 80740,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Later we learnt that there was a very important person on board.",
+          "translation": null,
+          "start_ms": 75920,
+          "end_ms": 80740,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The police had been told that a bomb had been planted on the plane.",
+      "translation": "警方接到消息称，飞机上被安置了一枚炸弹。",
+      "start_ms": 80848,
+      "end_ms": 85980,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The police had been told that a bomb had been planted on the plane.",
+          "translation": null,
+          "start_ms": 80848,
+          "end_ms": 85980,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "After we had landed, the plane was searched thoroughly.",
+      "translation": "我们降落之后，飞机被彻底搜查了一遍。",
+      "start_ms": 86448,
+      "end_ms": 91320,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "After we had landed, the plane was searched thoroughly.",
+          "translation": null,
+          "start_ms": 86448,
+          "end_ms": 91320,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Fortunately, nothing was found and five hours later we were able to take off again.",
+      "translation": "幸运的是，什么也没有发现，五小时后我们得以再次起飞。",
+      "start_ms": 92300,
+      "end_ms": 99180,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Fortunately, nothing was found and five hours later we were able to take off again.",
+          "translation": null,
+          "start_ms": 92300,
+          "end_ms": 99180,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    }
+  ]
+}

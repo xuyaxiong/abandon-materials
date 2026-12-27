@@ -1,0 +1,198 @@
+{
+  "slug": "nce2-42",
+  "book": "nce2",
+  "lesson": 42,
+  "title": "Not Very Musical",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 61340,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "As we had had a long walk through one of the markets of old Delhi, we stopped at a square to have a rest.",
+      "translation": "在我们沿着旧德里的一个市场走了很长一段路之后，我们在一个广场上停下来休息。",
+      "start_ms": 15888,
+      "end_ms": 25100,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "As we had had a long walk through one of the markets of old Delhi,",
+          "translation": null,
+          "start_ms": 15888,
+          "end_ms": 21520,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "we stopped at a square to have a rest.",
+          "translation": null,
+          "start_ms": 21680,
+          "end_ms": 25100,
+          "slot_start": 51,
+          "slot_end": 80,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "After a time, we noticed a snake charmer with two large baskets at the other side of the square, so we went to have a look at him.",
+      "translation": "过了一会儿，我们注意到广场另一边有一个耍蛇的人，带着两个大篮子，于是我们走过去看了看他。",
+      "start_ms": 25712,
+      "end_ms": 36740,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "After a time,",
+          "translation": null,
+          "start_ms": 25712,
+          "end_ms": 27438,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "we noticed a snake charmer with two large baskets at the other side of the square,",
+          "translation": null,
+          "start_ms": 27438,
+          "end_ms": 33700,
+          "slot_start": 10,
+          "slot_end": 76,
+          "clip": "clips/sentence-02-2.flac"
+        },
+        {
+          "text": "so we went to have a look at him.",
+          "translation": null,
+          "start_ms": 33712,
+          "end_ms": 36740,
+          "slot_start": 76,
+          "slot_end": 100,
+          "clip": "clips/sentence-02-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "As soon as he saw us, he picked up a long pipe which was covered with coins and opened one of the baskets.",
+      "translation": "他一看到我们，就拿起一根上面镶着硬币的长管子，打开了其中一个篮子。",
+      "start_ms": 37264,
+      "end_ms": 46160,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "As soon as he saw us,",
+          "translation": null,
+          "start_ms": 37264,
+          "end_ms": 39688,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "he picked up a long pipe which was covered with coins and opened one of the baskets.",
+          "translation": null,
+          "start_ms": 39688,
+          "end_ms": 46160,
+          "slot_start": 15,
+          "slot_end": 82,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "When he began to play a tune, we had our first glimpse of the snake.",
+      "translation": "当他开始演奏一支曲子时，我们第一次看到了那条蛇。",
+      "start_ms": 46800,
+      "end_ms": 53456,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "When he began to play a tune, we had our first glimpse of the snake.",
+          "translation": null,
+          "start_ms": 46800,
+          "end_ms": 53456,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "It rose out of the basket and began to follow the movements of the pipe.",
+      "translation": "它从篮子里探出身来，开始随着管子的摆动而移动。",
+      "start_ms": 53552,
+      "end_ms": 59600,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "It rose out of the basket and began to follow the movements of the pipe.",
+          "translation": null,
+          "start_ms": 53552,
+          "end_ms": 59600,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "We were very much surprised when the snake charmer suddenly began to play jazz and modern pop songs.",
+      "translation": "当耍蛇人突然开始演奏爵士乐和现代流行歌曲时，我们感到非常惊讶。",
+      "start_ms": 59888,
+      "end_ms": 68360,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "We were very much surprised when the snake charmer suddenly began to play jazz and modern pop songs.",
+          "translation": null,
+          "start_ms": 59888,
+          "end_ms": 68360,
+          "slot_start": 0,
+          "slot_end": 82,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "The snake, however, continued to 'dance' slowly.",
+      "translation": "然而，那条蛇仍然继续缓慢地“跳舞”。",
+      "start_ms": 69040,
+      "end_ms": 73940,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "The snake, however, continued to 'dance' slowly.",
+          "translation": null,
+          "start_ms": 69040,
+          "end_ms": 73940,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "It obviously could not tell the difference between Indian music and jazz!",
+      "translation": "显然，它根本分不清印度音乐和爵士乐的区别！",
+      "start_ms": 74192,
+      "end_ms": 80320,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "It obviously could not tell the difference between Indian music and jazz!",
+          "translation": null,
+          "start_ms": 74192,
+          "end_ms": 80320,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    }
+  ]
+}

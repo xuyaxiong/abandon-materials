@@ -1,0 +1,161 @@
+{
+  "slug": "nce2-08",
+  "book": "nce2",
+  "lesson": 8,
+  "title": "The Best and the Worst",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 49884,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Joe Sanders has the most beautiful garden in our town.",
+      "translation": "乔·桑德斯拥有我们镇上最美丽的花园。",
+      "start_ms": 16592,
+      "end_ms": 21900,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Joe Sanders has the most beautiful garden in our town.",
+          "translation": null,
+          "start_ms": 16592,
+          "end_ms": 21900,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Nearly everybody enters for 'The Nicest Garden Competition' each year, but Joe wins every time.",
+      "translation": "几乎每个人每年都参加“最美丽花园竞赛”，但乔每次都能赢。",
+      "start_ms": 22300,
+      "end_ms": 32040,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Nearly everybody enters for 'The Nicest Garden Competition' each year, but Joe wins every time.",
+          "translation": null,
+          "start_ms": 22300,
+          "end_ms": 32040,
+          "slot_start": 0,
+          "slot_end": 77,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Bill Frith's garden is larger than Joe's.",
+      "translation": "比尔·弗里斯的花园比乔的花园更大。",
+      "start_ms": 32600,
+      "end_ms": 36336,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Bill Frith's garden is larger than Joe's.",
+          "translation": null,
+          "start_ms": 32600,
+          "end_ms": 36336,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Bill works harder than Joe and grows more flowers and vegetables, but Joe's garden is more interesting.",
+      "translation": "比尔比乔工作更努力，种了更多的花和蔬菜，但乔的花园更有趣。",
+      "start_ms": 36400,
+      "end_ms": 45260,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Bill works harder than Joe and grows more flowers and vegetables,",
+          "translation": null,
+          "start_ms": 36400,
+          "end_ms": 41780,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "but Joe's garden is more interesting.",
+          "translation": null,
+          "start_ms": 41808,
+          "end_ms": 45260,
+          "slot_start": 54,
+          "slot_end": 84,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "He has made neat paths and has built a wooden bridge over a pool.",
+      "translation": "他开辟出一条条整齐的小路，并在池塘上建了一座木桥。",
+      "start_ms": 45456,
+      "end_ms": 51300,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "He has made neat paths and has built a wooden bridge over a pool.",
+          "translation": null,
+          "start_ms": 45456,
+          "end_ms": 51300,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "I like gardens too, but I do not like hard work.",
+      "translation": "我也喜欢花园，但我不喜欢辛苦的工作。",
+      "start_ms": 51952,
+      "end_ms": 57296,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "I like gardens too, but I do not like hard work.",
+          "translation": null,
+          "start_ms": 51952,
+          "end_ms": 57296,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Every year I enter for the garden competition too, and I always win a little prize for the worst garden in the town!",
+      "translation": "每年我也参加花园竞赛，而且总能因镇上最差的花园赢得一个小奖！",
+      "start_ms": 57488,
+      "end_ms": 68540,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Every year I enter for the garden competition too,",
+          "translation": null,
+          "start_ms": 57488,
+          "end_ms": 62360,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "and I always win a little prize for the worst garden in the town!",
+          "translation": null,
+          "start_ms": 62448,
+          "end_ms": 68540,
+          "slot_start": 41,
+          "slot_end": 92,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    }
+  ]
+}

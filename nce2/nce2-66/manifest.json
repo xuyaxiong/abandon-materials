@@ -1,0 +1,208 @@
+{
+  "slug": "nce2-66",
+  "book": "nce2",
+  "lesson": 66,
+  "title": "Sweet as Honey",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 82964,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "In 1963 a Lancaster bomber crashed on Wallis Island, a remote place in the South Pacific, a long way west of Samoa.",
+      "translation": "1963年，一架兰开斯特轰炸机在沃利斯岛上坠毁，那是南太平洋一个偏远的地方，位于萨摩亚以西很远。",
+      "start_ms": 15728,
+      "end_ms": 27720,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "In 1963 a Lancaster bomber crashed on Wallis Island,",
+          "translation": null,
+          "start_ms": 15728,
+          "end_ms": 22098,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "a remote place in the South Pacific, a long way west of Samoa.",
+          "translation": null,
+          "start_ms": 22098,
+          "end_ms": 27720,
+          "slot_start": 43,
+          "slot_end": 91,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "The plane wasn't too badly damaged, but over the years the crash was forgotten and the wreck remained undisturbed.",
+      "translation": "飞机损坏并不严重，但多年来，这起坠机事件被人们遗忘了，残骸也一直保持原样，未受触动。",
+      "start_ms": 28240,
+      "end_ms": 37820,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "The plane wasn't too badly damaged,",
+          "translation": null,
+          "start_ms": 28240,
+          "end_ms": 31320,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "but over the years the crash was forgotten and the wreck remained undisturbed.",
+          "translation": null,
+          "start_ms": 31320,
+          "end_ms": 37820,
+          "slot_start": 28,
+          "slot_end": 93,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Then in 1989, twenty-six years after the crash, the plane was accidentally rediscovered in an aerial survey of the island.",
+      "translation": "然后在1989年，也就是坠机26年后，这架飞机在一次对该岛的航空勘测中被意外重新发现。",
+      "start_ms": 38256,
+      "end_ms": 50680,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Then in 1989, twenty-six years after the crash,",
+          "translation": null,
+          "start_ms": 38256,
+          "end_ms": 44400,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "the plane was accidentally rediscovered in an aerial survey of the island.",
+          "translation": null,
+          "start_ms": 44496,
+          "end_ms": 50680,
+          "slot_start": 37,
+          "slot_end": 99,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "By this time, a Lancaster bomber in reasonable condition was rare and worth rescuing.",
+      "translation": "到了这个时候，状况还算良好的兰开斯特轰炸机已经非常罕见，值得抢救。",
+      "start_ms": 51024,
+      "end_ms": 59060,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "By this time, a Lancaster bomber in reasonable condition was rare and worth rescuing.",
+          "translation": null,
+          "start_ms": 51024,
+          "end_ms": 59060,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The French authorities had the plane packaged and moved in parts back to France.",
+      "translation": "法国当局让人把飞机包装起来，分部件运回了法国。",
+      "start_ms": 59568,
+      "end_ms": 65600,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The French authorities had the plane packaged and moved in parts back to France.",
+          "translation": null,
+          "start_ms": 59568,
+          "end_ms": 65600,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Now a group of enthusiasts are going to have the plane restored.",
+      "translation": "现在，一群爱好者打算请人修复这架飞机。",
+      "start_ms": 65936,
+      "end_ms": 70880,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Now a group of enthusiasts are going to have the plane restored.",
+          "translation": null,
+          "start_ms": 65936,
+          "end_ms": 70880,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "It has four Rolls-Royce Merlin engines but the group will need to have only three of them rebuilt.",
+      "translation": "它配有四台罗尔斯-罗伊斯“梅林”发动机，不过这群爱好者只需要请人翻修其中三台。",
+      "start_ms": 71312,
+      "end_ms": 79792,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "It has four Rolls-Royce Merlin engines but the group will need to have only three of them rebuilt.",
+          "translation": null,
+          "start_ms": 71312,
+          "end_ms": 79792,
+          "slot_start": 0,
+          "slot_end": 79,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Imagine their surprise and delight when they broke open the packing cases and found that the fourth engine was sweet as honey--still in perfect condition.",
+      "translation": "想象一下，当他们撬开包装箱，发现第四台发动机像蜂蜜一样甜——依然完好无损时，他们有多么惊讶和欣喜！",
+      "start_ms": 80112,
+      "end_ms": 93520,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Imagine their surprise and delight when they broke open the packing cases and found that the fourth engine was sweet as honey--still in perfect condition.",
+          "translation": null,
+          "start_ms": 80112,
+          "end_ms": 93520,
+          "slot_start": 0,
+          "slot_end": 127,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "A colony of bees had turned the engine into a hive and it was totally preserved in beeswax!",
+      "translation": "一群蜜蜂已经把那台发动机变成了蜂巢，整个发动机都被蜂蜡完好地保存着！",
+      "start_ms": 93872,
+      "end_ms": 101940,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "A colony of bees had turned the engine into a hive and it was totally preserved in beeswax!",
+          "translation": null,
+          "start_ms": 93872,
+          "end_ms": 101940,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "slug": "nce2-63",
+  "book": "nce2",
+  "lesson": 63,
+  "title": "She Was Not Amused",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 70596,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Jeremy Hampden has a large circle of friends and is very popular at parties.",
+      "translation": "杰里米·汉普登拥有很多朋友，在聚会上非常受欢迎。",
+      "start_ms": 16464,
+      "end_ms": 23420,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Jeremy Hampden has a large circle of friends and is very popular at parties.",
+          "translation": null,
+          "start_ms": 16464,
+          "end_ms": 23420,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Everybody admires him for his great sense of humour--everybody, that is, except his six-year-old daughter, Jenny.",
+      "translation": "大家都钦佩他极强的幽默感——人人如此，也就是说，除了他六岁的女儿珍妮之外。",
+      "start_ms": 23888,
+      "end_ms": 33800,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Everybody admires him for his great sense of humour--everybody, that is,",
+          "translation": null,
+          "start_ms": 23888,
+          "end_ms": 30380,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "except his six-year-old daughter, Jenny.",
+          "translation": null,
+          "start_ms": 30380,
+          "end_ms": 33800,
+          "slot_start": 58,
+          "slot_end": 90,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Recently, one of Jeremy's closest friends asked him to make a speech at a wedding reception.",
+      "translation": "最近，杰里米的一位密友请求他在一场婚礼招待会上发表演讲。",
+      "start_ms": 34480,
+      "end_ms": 42380,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Recently,",
+          "translation": null,
+          "start_ms": 34480,
+          "end_ms": 35740,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "one of Jeremy's closest friends asked him to make a speech at a wedding reception.",
+          "translation": null,
+          "start_ms": 36016,
+          "end_ms": 42380,
+          "slot_start": 8,
+          "slot_end": 74,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "This is the sort of thing that Jeremy loves.",
+      "translation": "这正是杰里米喜欢的那类事情。",
+      "start_ms": 42768,
+      "end_ms": 46480,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "This is the sort of thing that Jeremy loves.",
+          "translation": null,
+          "start_ms": 42768,
+          "end_ms": 46480,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "He prepared the speech carefully and went to the wedding with Jenny.",
+      "translation": "他仔细准备了演讲稿，然后和珍妮一起参加了婚礼。",
+      "start_ms": 47024,
+      "end_ms": 51760,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "He prepared the speech carefully and went to the wedding with Jenny.",
+          "translation": null,
+          "start_ms": 47024,
+          "end_ms": 51760,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "He had included a large number of funny stories in the speech and, of course, it was a great success.",
+      "translation": "他在演讲中穿插了许多有趣的故事，当然，这次演讲非常成功。",
+      "start_ms": 52528,
+      "end_ms": 60500,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "He had included a large number of funny stories in the speech and, of course,",
+          "translation": null,
+          "start_ms": 52528,
+          "end_ms": 58578,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "it was a great success.",
+          "translation": null,
+          "start_ms": 58578,
+          "end_ms": 60500,
+          "slot_start": 61,
+          "slot_end": 79,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "As soon as he had finished Jenny told him she wanted to go home.",
+      "translation": "他刚说完，珍妮就告诉他她想回家了。",
+      "start_ms": 61232,
+      "end_ms": 66920,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "As soon as he had finished Jenny told him she wanted to go home.",
+          "translation": null,
+          "start_ms": 61232,
+          "end_ms": 66920,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Jeremy was a little disappointed by this but he did as his daughter asked.",
+      "translation": "杰里米对此感到有些失望，但他还是按照女儿的要求做了。",
+      "start_ms": 68016,
+      "end_ms": 74340,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Jeremy was a little disappointed by this but he did as his daughter asked.",
+          "translation": null,
+          "start_ms": 68016,
+          "end_ms": 74340,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "On the way home, he asked Jenny if she had enjoyed the speech.",
+      "translation": "在回家的路上，他问珍妮是否喜欢那场演讲。",
+      "start_ms": 74704,
+      "end_ms": 80180,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "On the way home, he asked Jenny if she had enjoyed the speech.",
+          "translation": null,
+          "start_ms": 74704,
+          "end_ms": 80180,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "To his surprise she said she hadn't.",
+      "translation": "令他惊讶的是，她说她并不喜欢。",
+      "start_ms": 80720,
+      "end_ms": 84240,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "To his surprise she said she hadn't.",
+          "translation": null,
+          "start_ms": 80720,
+          "end_ms": 84240,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Jeremy asked her why this was so and she told him that she did not like to see so many people laughing at him!",
+      "translation": "杰里米问她为什么会这样，她告诉他，她不喜欢看到那么多人嘲笑他！",
+      "start_ms": 84920,
+      "end_ms": 93320,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Jeremy asked her why this was so and she told him that she did not like to see so many people laughing at him!",
+          "translation": null,
+          "start_ms": 84920,
+          "end_ms": 93320,
+          "slot_start": 0,
+          "slot_end": 86,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    }
+  ]
+}

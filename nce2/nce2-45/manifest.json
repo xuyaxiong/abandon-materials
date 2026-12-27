@@ -1,0 +1,207 @@
+{
+  "slug": "nce2-45",
+  "book": "nce2",
+  "lesson": 45,
+  "title": "A Clear Conscience",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第2册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC",
+  "duration_ms": 70944,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "The whole village soon learnt that a large sum of money had been lost.",
+      "translation": "整个村庄很快都知道有一大笔钱丢失了。",
+      "start_ms": 14448,
+      "end_ms": 20464,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "The whole village soon learnt that a large sum of money had been lost.",
+          "translation": null,
+          "start_ms": 14448,
+          "end_ms": 20464,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Sam Benton, the local butcher, had lost his wallet while taking his savings to the post office.",
+      "translation": "山姆·本顿，当地的肉铺老板，在去邮局存钱的时候丢失了钱包。",
+      "start_ms": 20820,
+      "end_ms": 29480,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Sam Benton, the local butcher,",
+          "translation": null,
+          "start_ms": 20820,
+          "end_ms": 23940,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "had lost his wallet while taking his savings to the post office.",
+          "translation": null,
+          "start_ms": 24040,
+          "end_ms": 29480,
+          "slot_start": 24,
+          "slot_end": 76,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Sam was sure that the wallet must have been found by one of the villagers, but it was not returned to him.",
+      "translation": "山姆确信那个钱包一定是被某个村民找到的，但钱包并没有被归还给他。",
+      "start_ms": 29936,
+      "end_ms": 39440,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Sam was sure that the wallet must have been found by one of the villagers,",
+          "translation": null,
+          "start_ms": 29936,
+          "end_ms": 36100,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "but it was not returned to him.",
+          "translation": null,
+          "start_ms": 36432,
+          "end_ms": 39440,
+          "slot_start": 59,
+          "slot_end": 83,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Three months passed, and then one morning, Sam found his wallet outside his front door.",
+      "translation": "三个月过去了，一天早晨，山姆发现他的钱包放在自家前门外面。",
+      "start_ms": 40112,
+      "end_ms": 48600,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Three months passed, and then one morning, Sam found his wallet outside his front door.",
+          "translation": null,
+          "start_ms": 40112,
+          "end_ms": 48600,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "It had been wrapped up in newspaper and it contained half the money he had lost, together with a note which said: 'A thief, yes, but only 50 per cent a thief!'",
+      "translation": "它被用报纸包了起来，里面装着他丢失的钱的一半，还附着一张纸条，上面写着：“是小偷，没错，但只算50%的小偷！”",
+      "start_ms": 48752,
+      "end_ms": 64000,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "It had been wrapped up in newspaper and it contained half the money he had lost,",
+          "translation": null,
+          "start_ms": 48752,
+          "end_ms": 55580,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "together with a note which said: 'A thief, yes,",
+          "translation": null,
+          "start_ms": 55760,
+          "end_ms": 60700,
+          "slot_start": 64,
+          "slot_end": 99,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "but only 50 per cent a thief!'",
+          "translation": null,
+          "start_ms": 60700,
+          "end_ms": 64000,
+          "slot_start": 99,
+          "slot_end": 121,
+          "clip": "clips/sentence-05-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Two months later, some more money was sent to Sam with another note: 'Only 25 per cent a thief now!'",
+      "translation": "两个月后，又有人给山姆寄来一些钱，并附上另一张纸条：“现在只算25%的小偷了！”",
+      "start_ms": 64816,
+      "end_ms": 75660,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Two months later, some more money was sent to Sam with another note:",
+          "translation": null,
+          "start_ms": 64816,
+          "end_ms": 71312,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "'Only 25 per cent a thief now!'",
+          "translation": null,
+          "start_ms": 71632,
+          "end_ms": 75660,
+          "slot_start": 54,
+          "slot_end": 76,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "In time, all Sam's money was paid back in this way.",
+      "translation": "最终，山姆的钱全部通过这种方式还了回来。",
+      "start_ms": 75984,
+      "end_ms": 81680,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "In time, all Sam's money was paid back in this way.",
+          "translation": null,
+          "start_ms": 75984,
+          "end_ms": 81680,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "The last note said: 'I am 100 per cent honest now!'",
+      "translation": "最后一张纸条上写着：“现在我100%是诚实的了！”",
+      "start_ms": 82032,
+      "end_ms": 88520,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "The last note said: 'I am 100 per cent honest now!'",
+          "translation": null,
+          "start_ms": 82032,
+          "end_ms": 88520,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    }
+  ]
+}
