@@ -5,7 +5,7 @@
 ## 目录
 
 - `index.json`：书目与已收录课文清单
-- `nce3-01/`、`nce4-01/`……：每课一个目录，目录名就是 Abandon 里的 slug
+- `nce1/`、`nce3/`、`nce4/`：每册一个目录，下面是每课一个目录（如 `nce3/nce3-01/`），课目录名就是 Abandon 里的 slug
   - `manifest.json`：课文标题、来源、每句和每个子段的文字、译文、起止时间、片段文件
   - `transcript.txt`：精调后的整篇课文英文原文，一行一句
   - `clips/`：句子与子段的 FLAC 片段（16kHz；句子两端各留约 0.4 秒，相邻片段重叠取中点）
@@ -25,7 +25,7 @@ uv run python -m app.refine --slug nce3-01 --repo ~/workspace/abandon-materials
 
 ```bash
 cd ~/workspace/abandon
-uv run python -m app.materials import --lesson ~/workspace/abandon-materials/nce3-01
+uv run python -m app.materials import --lesson ~/workspace/abandon-materials/nce3/nce3-01
 ```
 
 导入会校验 `transcript.txt` 与 `manifest.json` 的句子一致。
