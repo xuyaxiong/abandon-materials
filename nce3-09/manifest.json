@@ -1,0 +1,434 @@
+{
+  "slug": "nce3-09",
+  "book": "nce3",
+  "lesson": 9,
+  "title": "Flying Cats",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：xushengfeng/rmbw-book 新概念英语课文文本",
+  "duration_ms": 117148,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Cats never fail to fascinate human beings.",
+      "translation": "猫总是能让人类着迷。",
+      "start_ms": 17040,
+      "end_ms": 21060,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Cats never fail to fascinate human beings.",
+          "translation": null,
+          "start_ms": 17040,
+          "end_ms": 21060,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "They can be friendly and affectionate towards humans, but they lead mysterious lives of their own as well.",
+      "translation": "它们对人类可能表现出友好和亲昵的态度，但同时也过着属于自己的神秘生活。",
+      "start_ms": 21520,
+      "end_ms": 28780,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "They can be friendly and affectionate towards humans,",
+          "translation": null,
+          "start_ms": 21520,
+          "end_ms": 24732,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "but they lead mysterious lives of their own as well.",
+          "translation": null,
+          "start_ms": 24732,
+          "end_ms": 28780,
+          "slot_start": 45,
+          "slot_end": 87,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "They never become submissive like dogs and horses.",
+      "translation": "与狗或马不同，猫永远不会变得温顺听话。",
+      "start_ms": 29136,
+      "end_ms": 33060,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "They never become submissive like dogs and horses.",
+          "translation": null,
+          "start_ms": 29136,
+          "end_ms": 33060,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "As a result, humans have learned to respect feline independence.",
+      "translation": "因此，人类逐渐学会了尊重猫的独立性。",
+      "start_ms": 33296,
+      "end_ms": 38460,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "As a result, humans have learned to respect feline independence.",
+          "translation": null,
+          "start_ms": 33296,
+          "end_ms": 38460,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Most cats remain suspicious of humans all their lives.",
+      "translation": "大多数猫一生都对人类保持警惕。",
+      "start_ms": 39020,
+      "end_ms": 43440,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Most cats remain suspicious of humans all their lives.",
+          "translation": null,
+          "start_ms": 39020,
+          "end_ms": 43440,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "One of the things that fascinates us most about cats is the popular belief that they have nine lives.",
+      "translation": "关于猫最让我们感到好奇的一点，就是人们普遍认为它们有九条命。",
+      "start_ms": 43664,
+      "end_ms": 51460,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "One of the things that fascinates us most about cats",
+          "translation": null,
+          "start_ms": 43664,
+          "end_ms": 47686,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "is the popular belief that they have nine lives.",
+          "translation": null,
+          "start_ms": 47686,
+          "end_ms": 51460,
+          "slot_start": 43,
+          "slot_end": 82,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Apparently, there is a good deal of truth in this idea.",
+      "translation": "看来，这个说法确实很有道理。",
+      "start_ms": 51504,
+      "end_ms": 56460,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Apparently, there is a good deal of truth in this idea.",
+          "translation": null,
+          "start_ms": 51504,
+          "end_ms": 56460,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "A cat's ability to survive falls is based on fact.",
+      "translation": "猫之所以能够在坠落中存活下来，是有事实依据的。",
+      "start_ms": 57360,
+      "end_ms": 62200,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "A cat's ability to survive falls is based on fact.",
+          "translation": null,
+          "start_ms": 57360,
+          "end_ms": 62200,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Recently the New York Animal Medical Center made a study of 132 cats over a period of five months.",
+      "translation": "最近，纽约动物医疗中心对132只猫进行了为期五个月的研究。",
+      "start_ms": 63300,
+      "end_ms": 72540,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Recently the New York Animal Medical Center made a study of 132 cats",
+          "translation": null,
+          "start_ms": 63300,
+          "end_ms": 70132,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "over a period of five months.",
+          "translation": null,
+          "start_ms": 70132,
+          "end_ms": 72540,
+          "slot_start": 56,
+          "slot_end": 79,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "All these cats had one experience in common: they had fallen off high buildings, yet only eight of them died from shock or injuries.",
+      "translation": "所有这些猫都有一个共同的经历：它们都从高楼上掉了下来。然而，其中只有八只因休克或受伤而死亡。",
+      "start_ms": 72656,
+      "end_ms": 83320,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "All these cats had one experience in common:",
+          "translation": null,
+          "start_ms": 72656,
+          "end_ms": 76540,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "they had fallen off high buildings, yet only eight of them died from shock or injuries.",
+          "translation": null,
+          "start_ms": 76656,
+          "end_ms": 83320,
+          "slot_start": 36,
+          "slot_end": 106,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Of course, New York is the ideal place for such an interesting study, because there is no shortage of tall buildings.",
+      "translation": "当然，纽约是进行这项研究的理想地点——因为那里的高楼大厦实在太多了。",
+      "start_ms": 83760,
+      "end_ms": 93200,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Of course, New York is the ideal place for such an interesting study,",
+          "translation": null,
+          "start_ms": 83760,
+          "end_ms": 89808,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "because there is no shortage of tall buildings.",
+          "translation": null,
+          "start_ms": 89808,
+          "end_ms": 93200,
+          "slot_start": 55,
+          "slot_end": 94,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "There are plenty of high-rise windowsills to fall from!",
+      "translation": "有很多高楼的窗台，从那里掉下去可就危险了！",
+      "start_ms": 93488,
+      "end_ms": 97820,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "There are plenty of high-rise windowsills to fall from!",
+          "translation": null,
+          "start_ms": 93488,
+          "end_ms": 97820,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "One cat, Sabrina, fell 32 storeys, yet only suffered from a broken tooth.",
+      "translation": "有一只名叫萨布丽娜的猫从32层楼的高度坠落，却只摔断了一颗牙齿。",
+      "start_ms": 98192,
+      "end_ms": 105980,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "One cat, Sabrina, fell 32 storeys,",
+          "translation": null,
+          "start_ms": 98192,
+          "end_ms": 103066,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "yet only suffered from a broken tooth.",
+          "translation": null,
+          "start_ms": 103066,
+          "end_ms": 105980,
+          "slot_start": 26,
+          "slot_end": 57,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "'Cats behave like well-trained paratroopers,' a doctor said.",
+      "translation": "“猫的行为就像训练有素的伞兵一样，”一位医生说道。",
+      "start_ms": 106580,
+      "end_ms": 111740,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "'Cats behave like well-trained paratroopers,' a doctor said.",
+          "translation": null,
+          "start_ms": 106580,
+          "end_ms": 111740,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "It seems that the further cats fall, the less they are likely to injure themselves.",
+      "translation": "看起来，猫掉得越远，它们受伤的可能性就越小。",
+      "start_ms": 111824,
+      "end_ms": 118680,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "It seems that the further cats fall,",
+          "translation": null,
+          "start_ms": 111824,
+          "end_ms": 115134,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "the less they are likely to injure themselves.",
+          "translation": null,
+          "start_ms": 115134,
+          "end_ms": 118680,
+          "slot_start": 29,
+          "slot_end": 67,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "In a long drop, they reach speeds of 60 miles an hour and more.",
+      "translation": "在自由落体的过程中，它们的速度可以达到每小时60英里甚至更高。",
+      "start_ms": 118864,
+      "end_ms": 124580,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "In a long drop, they reach speeds of 60 miles an hour and more.",
+          "translation": null,
+          "start_ms": 118864,
+          "end_ms": 124580,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "At high speeds, falling cats have time to relax.",
+      "translation": "在高速度下落时，猫其实有时间“放松”（即它们的身体会进入一种相对稳定的状态）。",
+      "start_ms": 124688,
+      "end_ms": 128996,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "At high speeds, falling cats have time to relax.",
+          "translation": null,
+          "start_ms": 124688,
+          "end_ms": 128996,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "They stretch out their legs like flying squirrels.",
+      "translation": "它们像飞鼠一样伸开双腿。",
+      "start_ms": 128996,
+      "end_ms": 133180,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "They stretch out their legs like flying squirrels.",
+          "translation": null,
+          "start_ms": 128996,
+          "end_ms": 133180,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "This increases their air-resistance and reduces the shock of impact when they hit the ground.",
+      "translation": "这会增加它们的空气阻力，但同时也能减少它们落地时所受的冲击力。",
+      "start_ms": 133360,
+      "end_ms": 140440,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "This increases their air-resistance and reduces the shock of impact when they hit the ground.",
+          "translation": null,
+          "start_ms": 133360,
+          "end_ms": 140440,
+          "slot_start": 0,
+          "slot_end": 77,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    }
+  ]
+}

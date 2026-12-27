@@ -146,13 +146,22 @@
       "clip": "clips/sentence-06.flac",
       "segments": [
         {
-          "text": "The search proved difficult, for the puma was often observed at one place in the morning and at another place twenty miles away in the evening.",
+          "text": "The search proved difficult,",
           "translation": null,
           "start_ms": 62640,
-          "end_ms": 71960,
+          "end_ms": 64880,
           "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "for the puma was often observed at one place in the morning and at another place twenty miles away in the evening.",
+          "translation": null,
+          "start_ms": 64880,
+          "end_ms": 71960,
+          "slot_start": 24,
           "slot_end": 116,
-          "clip": "clips/sentence-06.flac"
+          "clip": "clips/sentence-06-2.flac"
         }
       ]
     },

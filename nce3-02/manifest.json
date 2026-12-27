@@ -128,13 +128,22 @@
       "clip": "clips/sentence-06.flac",
       "segments": [
         {
-          "text": "In the torchlight, he caught sight of a figure whom he immediately recognized as Bill Wilkins, our local grocer.",
+          "text": "In the torchlight, he caught sight of a figure whom he immediately recognized as Bill Wilkins,",
           "translation": null,
           "start_ms": 57690,
-          "end_ms": 65720,
+          "end_ms": 64040,
           "slot_start": 0,
+          "slot_end": 77,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "our local grocer.",
+          "translation": null,
+          "start_ms": 64040,
+          "end_ms": 65720,
+          "slot_start": 77,
           "slot_end": 91,
-          "clip": "clips/sentence-06.flac"
+          "clip": "clips/sentence-06-2.flac"
         }
       ]
     },
@@ -289,22 +298,13 @@
           "clip": "clips/sentence-14-1.flac"
         },
         {
-          "text": "but I'm afraid that at one o'clock it will strike thirteen times",
+          "text": "but I'm afraid that at one o'clock it will strike thirteen times and there's nothing I can do about it.'",
           "translation": null,
           "start_ms": 97712,
-          "end_ms": 101880,
-          "slot_start": 50,
-          "slot_end": 101,
-          "clip": "clips/sentence-14-2.flac"
-        },
-        {
-          "text": "and there's nothing I can do about it.'",
-          "translation": null,
-          "start_ms": 101880,
           "end_ms": 104480,
-          "slot_start": 101,
+          "slot_start": 50,
           "slot_end": 130,
-          "clip": "clips/sentence-14-3.flac"
+          "clip": "clips/sentence-14-2.flac"
         }
       ]
     },

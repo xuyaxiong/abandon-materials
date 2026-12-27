@@ -1,0 +1,375 @@
+{
+  "slug": "nce3-10",
+  "book": "nce3",
+  "lesson": 10,
+  "title": "The Loss of the Titanic",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：xushengfeng/rmbw-book 新概念英语课文文本",
+  "duration_ms": 120900,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "The great ship, Titanic, sailed for New York from Southampton on April 10th, 1912.",
+      "translation": "这艘名为泰坦尼克号的巨轮于1912年4月10日从南安普顿启航，前往纽约。",
+      "start_ms": 18928,
+      "end_ms": 26640,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "The great ship, Titanic, sailed for New York from Southampton",
+          "translation": null,
+          "start_ms": 18928,
+          "end_ms": 23880,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "on April 10th, 1912.",
+          "translation": null,
+          "start_ms": 23880,
+          "end_ms": 26640,
+          "slot_start": 50,
+          "slot_end": 65,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "She was carrying 1,316 passengers and a crew of 891.",
+      "translation": "她当时载有1,316名乘客和891名船员。",
+      "start_ms": 26864,
+      "end_ms": 34560,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "She was carrying 1,316 passengers and a crew of 891.",
+          "translation": null,
+          "start_ms": 26864,
+          "end_ms": 34560,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Even by modern standards, the 46,000 ton Titanic was a colossal ship.",
+      "translation": "即便以现代的标准来看，这艘重达46,000吨的巨轮也堪称庞然大物。",
+      "start_ms": 34960,
+      "end_ms": 42300,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Even by modern standards,",
+          "translation": null,
+          "start_ms": 34960,
+          "end_ms": 37330,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "the 46,000 ton Titanic was a colossal ship.",
+          "translation": null,
+          "start_ms": 37330,
+          "end_ms": 42300,
+          "slot_start": 21,
+          "slot_end": 55,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "At that time, however, she was not only the largest ship that had ever been built, but was regarded as unsinkable, for she had sixteen watertight compartments.",
+      "translation": "然而在当时，它不仅是人类建造过的最大船只，还被认为“永不沉没”——因为它配备了16个防水舱。",
+      "start_ms": 42384,
+      "end_ms": 55140,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "At that time, however, she was not only the largest ship that had ever been built,",
+          "translation": null,
+          "start_ms": 42384,
+          "end_ms": 48250,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "but was regarded as unsinkable, for she had sixteen watertight compartments.",
+          "translation": null,
+          "start_ms": 48250,
+          "end_ms": 55140,
+          "slot_start": 64,
+          "slot_end": 128,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Even if two of these were flooded, she would still be able to float.",
+      "translation": "即使其中两个防水舱被水淹没，船只仍能继续漂浮。",
+      "start_ms": 55344,
+      "end_ms": 60220,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Even if two of these were flooded, she would still be able to float.",
+          "translation": null,
+          "start_ms": 55344,
+          "end_ms": 60220,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The tragic sinking of this great liner will always be remembered, for she went down on her first voyage with heavy loss of life.",
+      "translation": "这艘宏伟客轮的悲剧性沉没将永远被人们铭记，因为它在首航途中就导致了大量人员伤亡。",
+      "start_ms": 60528,
+      "end_ms": 70780,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The tragic sinking of this great liner will always be remembered,",
+          "translation": null,
+          "start_ms": 60528,
+          "end_ms": 65690,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "for she went down on her first voyage with heavy loss of life.",
+          "translation": null,
+          "start_ms": 65690,
+          "end_ms": 70780,
+          "slot_start": 54,
+          "slot_end": 103,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Four days after setting out, while the Titanic was sailing across the icy waters of the North Atlantic, a huge iceberg was suddenly spotted by a lookout.",
+      "translation": "出发四天后，当泰坦尼克号穿越北大西洋的冰冷海域时，一名瞭望员突然发现了一座巨大的冰山。",
+      "start_ms": 71504,
+      "end_ms": 83260,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Four days after setting out, while the Titanic was sailing across the icy waters of the North Atlantic,",
+          "translation": null,
+          "start_ms": 71504,
+          "end_ms": 78948,
+          "slot_start": 0,
+          "slot_end": 84,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "a huge iceberg was suddenly spotted by a lookout.",
+          "translation": null,
+          "start_ms": 78948,
+          "end_ms": 83260,
+          "slot_start": 84,
+          "slot_end": 124,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "After the alarm had been given, the great ship turned sharply to avoid a direct collision.",
+      "translation": "警报响起后，船只立即紧急转向，以避免与冰山直接碰撞。",
+      "start_ms": 83536,
+      "end_ms": 90420,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "After the alarm had been given,",
+          "translation": null,
+          "start_ms": 83536,
+          "end_ms": 85920,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "the great ship turned sharply to avoid a direct collision.",
+          "translation": null,
+          "start_ms": 85920,
+          "end_ms": 90420,
+          "slot_start": 25,
+          "slot_end": 73,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The Titanic turned just in time, narrowly missing the immense wall of ice which rose over 100 feet out of the water beside her.",
+      "translation": "泰坦尼克号及时改变了航向，勉强避开了那堵高达100多英尺的巨大冰墙——那冰墙就耸立在它的旁边、从水面伸出。",
+      "start_ms": 90864,
+      "end_ms": 101980,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The Titanic turned just in time,",
+          "translation": null,
+          "start_ms": 90864,
+          "end_ms": 94010,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "narrowly missing the immense wall of ice which rose over 100 feet out of the water beside her.",
+          "translation": null,
+          "start_ms": 94010,
+          "end_ms": 101980,
+          "slot_start": 26,
+          "slot_end": 102,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Suddenly, there was a slight trembling sound from below, and the captain went down to see what had happened.",
+      "translation": "突然，从下方传来了一丝轻微的震动声。船长下去查看发生了什么。",
+      "start_ms": 102400,
+      "end_ms": 111060,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Suddenly, there was a slight trembling sound from below,",
+          "translation": null,
+          "start_ms": 102400,
+          "end_ms": 107238,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "and the captain went down to see what had happened.",
+          "translation": null,
+          "start_ms": 107238,
+          "end_ms": 111060,
+          "slot_start": 46,
+          "slot_end": 87,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "The noise had been so faint that no one thought that the ship had been damaged.",
+      "translation": "噪音非常微弱，以至于没有人认为那艘船受到了损坏。",
+      "start_ms": 111408,
+      "end_ms": 117000,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "The noise had been so faint that no one thought that the ship had been damaged.",
+          "translation": null,
+          "start_ms": 111408,
+          "end_ms": 117000,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Below, the captain realized to his horror that the Titanic was sinking rapidly, for five of her sixteen watertight compartments had already been flooded!",
+      "translation": "下面，船长惊恐地发现泰坦尼克号正在迅速下沉。在她那总共十六个防水舱中，已经有五个被水淹没了！",
+      "start_ms": 117440,
+      "end_ms": 129520,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Below, the captain realized to his horror that the Titanic was sinking rapidly,",
+          "translation": null,
+          "start_ms": 117440,
+          "end_ms": 123726,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "for five of her sixteen watertight compartments had already been flooded!",
+          "translation": null,
+          "start_ms": 123726,
+          "end_ms": 129520,
+          "slot_start": 65,
+          "slot_end": 127,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "The order to abandon ship was given and hundreds of people plunged into the icy water.",
+      "translation": "弃船的命令被下达后，数百人纷纷跳入了冰冷的海水中。",
+      "start_ms": 129648,
+      "end_ms": 136620,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "The order to abandon ship was given",
+          "translation": null,
+          "start_ms": 129648,
+          "end_ms": 132644,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "and hundreds of people plunged into the icy water.",
+          "translation": null,
+          "start_ms": 132644,
+          "end_ms": 136620,
+          "slot_start": 29,
+          "slot_end": 70,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "As there were not enough lifeboats for everybody, 1,500 lives were lost.",
+      "translation": "由于救生艇的数量不足以容纳所有人，因此有 1,500 人失去了生命。",
+      "start_ms": 136912,
+      "end_ms": 144120,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "As there were not enough lifeboats for everybody,",
+          "translation": null,
+          "start_ms": 136912,
+          "end_ms": 140420,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "1,500 lives were lost.",
+          "translation": null,
+          "start_ms": 140480,
+          "end_ms": 144120,
+          "slot_start": 41,
+          "slot_end": 58,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    }
+  ]
+}

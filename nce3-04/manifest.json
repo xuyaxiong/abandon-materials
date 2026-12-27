@@ -4,7 +4,7 @@
   "lesson": 4,
   "title": "The Double Life of Alfred Bloggs",
   "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：xushengfeng/rmbw-book 新概念英语课文文本",
-  "duration_ms": 105924,
+  "duration_ms": 105764,
   "sentences": [
     {
       "idx": 0,
@@ -37,7 +37,7 @@
           "text": "People who work in offices are frequently referred to as",
           "translation": null,
           "start_ms": 24432,
-          "end_ms": 28980,
+          "end_ms": 28910,
           "slot_start": 0,
           "slot_end": 47,
           "clip": "clips/sentence-02-1.flac"
@@ -45,7 +45,7 @@
         {
           "text": "'white-collar workers' for the simple reason that they usually wear a collar and tie to go to work.",
           "translation": null,
-          "start_ms": 28980,
+          "start_ms": 28910,
           "end_ms": 36272,
           "slot_start": 47,
           "slot_end": 125,
@@ -208,14 +208,14 @@
       "idx": 9,
       "text": "Alf did this for over two years and his fellow dustmen kept his secret.",
       "translation": "阿尔夫从事这份工作已经两年多了，他的同事们一直保守着他的秘密。",
-      "start_ms": 88720,
+      "start_ms": 88880,
       "end_ms": 95260,
       "clip": "clips/sentence-10.flac",
       "segments": [
         {
           "text": "Alf did this for over two years and his fellow dustmen kept his secret.",
           "translation": null,
-          "start_ms": 88720,
+          "start_ms": 88880,
           "end_ms": 95260,
           "slot_start": 0,
           "slot_end": 57,
@@ -232,20 +232,20 @@
       "clip": "clips/sentence-11.flac",
       "segments": [
         {
-          "text": "Alf's wife has never discovered that she married a dustman",
+          "text": "Alf's wife has never discovered that she married a dustman and she never will,",
           "translation": null,
           "start_ms": 95440,
-          "end_ms": 99240,
+          "end_ms": 101160,
           "slot_start": 0,
-          "slot_end": 48,
+          "slot_end": 63,
           "clip": "clips/sentence-11-1.flac"
         },
         {
-          "text": "and she never will, for Alf has just found another job.",
+          "text": "for Alf has just found another job.",
           "translation": null,
-          "start_ms": 99408,
+          "start_ms": 101160,
           "end_ms": 104166,
-          "slot_start": 48,
+          "slot_start": 63,
           "slot_end": 91,
           "clip": "clips/sentence-11-2.flac"
         }
@@ -307,20 +307,20 @@
       "clip": "clips/sentence-14.flac",
       "segments": [
         {
-          "text": "From now on, he will wear a suit all day",
+          "text": "From now on,",
           "translation": null,
           "start_ms": 116680,
-          "end_ms": 120742,
+          "end_ms": 118180,
           "slot_start": 0,
-          "slot_end": 30,
+          "slot_end": 9,
           "clip": "clips/sentence-14-1.flac"
         },
         {
-          "text": "and others will call him 'Mr. Bloggs', not 'Alf'.",
+          "text": "he will wear a suit all day and others will call him 'Mr. Bloggs', not 'Alf'.",
           "translation": null,
-          "start_ms": 120742,
+          "start_ms": 118180,
           "end_ms": 125660,
-          "slot_start": 30,
+          "slot_start": 9,
           "slot_end": 64,
           "clip": "clips/sentence-14-2.flac"
         }

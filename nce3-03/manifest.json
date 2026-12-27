@@ -4,7 +4,7 @@
   "lesson": 3,
   "title": "An Unknown Goddess",
   "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：xushengfeng/rmbw-book 新概念英语课文文本",
-  "duration_ms": 108012,
+  "duration_ms": 106900,
   "sentences": [
     {
       "idx": 0,
@@ -15,13 +15,22 @@
       "clip": "clips/sentence-01.flac",
       "segments": [
         {
-          "text": "Some time ago, an interesting discovery was made by archaeologists on the Aegean island of Kea.",
+          "text": "Some time ago,",
           "translation": null,
           "start_ms": 15920,
-          "end_ms": 23620,
+          "end_ms": 17422,
           "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "an interesting discovery was made by archaeologists on the Aegean island of Kea.",
+          "translation": null,
+          "start_ms": 17422,
+          "end_ms": 23620,
+          "slot_start": 11,
           "slot_end": 78,
-          "clip": "clips/sentence-01.flac"
+          "clip": "clips/sentence-01-2.flac"
         }
       ]
     },
@@ -67,14 +76,14 @@
       "idx": 3,
       "text": "Houses—often three storeys high—were built of stone.",
       "translation": "房屋通常有三层楼高，全部由石头建造而成。",
-      "start_ms": 38640,
+      "start_ms": 38960,
       "end_ms": 43660,
       "clip": "clips/sentence-04.flac",
       "segments": [
         {
           "text": "Houses—often three storeys high—were built of stone.",
           "translation": null,
-          "start_ms": 38640,
+          "start_ms": 38960,
           "end_ms": 43660,
           "slot_start": 0,
           "slot_end": 43,
@@ -200,14 +209,14 @@
       "text": "The body of one statue was found among remains dating from the fifteenth century B.C.",
       "translation": "一尊雕像的躯干是在可追溯至公元前15世纪的遗迹中被发现的。",
       "start_ms": 79856,
-      "end_ms": 86674,
+      "end_ms": 85880,
       "clip": "clips/sentence-10.flac",
       "segments": [
         {
           "text": "The body of one statue was found among remains dating from the fifteenth century B.C.",
           "translation": null,
           "start_ms": 79856,
-          "end_ms": 86674,
+          "end_ms": 85880,
           "slot_start": 0,
           "slot_end": 69,
           "clip": "clips/sentence-10.flac"
@@ -218,14 +227,14 @@
       "idx": 10,
       "text": "Its missing head happened to be among remains of the fifth century B.C.",
       "translation": "它缺失的头部恰好也在公元前5世纪的遗迹中。",
-      "start_ms": 86674,
+      "start_ms": 86672,
       "end_ms": 91680,
       "clip": "clips/sentence-11.flac",
       "segments": [
         {
           "text": "Its missing head happened to be among remains of the fifth century B.C.",
           "translation": null,
-          "start_ms": 86674,
+          "start_ms": 86672,
           "end_ms": 91680,
           "slot_start": 0,
           "slot_end": 57,

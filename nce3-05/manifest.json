@@ -4,7 +4,7 @@
   "lesson": 5,
   "title": "The Facts",
   "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：xushengfeng/rmbw-book 新概念英语课文文本",
-  "duration_ms": 103408,
+  "duration_ms": 103044,
   "sentences": [
     {
       "idx": 0,
@@ -53,13 +53,22 @@
       "clip": "clips/sentence-03.flac",
       "segments": [
         {
-          "text": "When the article arrived, the editor read the first sentence and then refused to publish it.",
+          "text": "When the article arrived,",
           "translation": null,
           "start_ms": 34780,
-          "end_ms": 41680,
+          "end_ms": 36740,
           "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "the editor read the first sentence and then refused to publish it.",
+          "translation": null,
+          "start_ms": 36740,
+          "end_ms": 41680,
+          "slot_start": 21,
           "slot_end": 75,
-          "clip": "clips/sentence-03.flac"
+          "clip": "clips/sentence-03-2.flac"
         }
       ]
     },
@@ -72,13 +81,22 @@
       "clip": "clips/sentence-04.flac",
       "segments": [
         {
-          "text": "The article began: 'Hundreds of steps lead to the high wall which surrounds the president's palace'.",
+          "text": "The article began:",
           "translation": null,
           "start_ms": 42128,
-          "end_ms": 49460,
+          "end_ms": 43840,
           "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "'Hundreds of steps lead to the high wall which surrounds the president's palace'.",
+          "translation": null,
+          "start_ms": 44280,
+          "end_ms": 49460,
+          "slot_start": 15,
           "slot_end": 80,
-          "clip": "clips/sentence-04.flac"
+          "clip": "clips/sentence-04-2.flac"
         }
       ]
     },
@@ -91,13 +109,22 @@
       "clip": "clips/sentence-05.flac",
       "segments": [
         {
-          "text": "The editor at once sent the journalist a fax instructing him to find out the exact number of steps and the height of the wall.",
+          "text": "The editor at once",
           "translation": null,
           "start_ms": 49904,
-          "end_ms": 59680,
+          "end_ms": 51904,
           "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "sent the journalist a fax instructing him to find out the exact number of steps and the height of the wall.",
+          "translation": null,
+          "start_ms": 51904,
+          "end_ms": 59680,
+          "slot_start": 15,
           "slot_end": 101,
-          "clip": "clips/sentence-05.flac"
+          "clip": "clips/sentence-05-2.flac"
         }
       ]
     },
@@ -133,14 +160,14 @@
       "idx": 6,
       "text": "Meanwhile, the editor was getting impatient, for the magazine would soon go to press.",
       "translation": "与此同时，编辑越来越不耐烦了，因为杂志的印刷工作即将开始。",
-      "start_ms": 68336,
+      "start_ms": 68700,
       "end_ms": 73620,
       "clip": "clips/sentence-07.flac",
       "segments": [
         {
           "text": "Meanwhile, the editor was getting impatient, for the magazine would soon go to press.",
           "translation": null,
-          "start_ms": 68336,
+          "start_ms": 68700,
           "end_ms": 73620,
           "slot_start": 0,
           "slot_end": 69,

@@ -34,7 +34,7 @@
       "lesson": 3,
       "title": "An Unknown Goddess",
       "sentence_count": 17,
-      "duration_ms": 108012
+      "duration_ms": 106900
     },
     {
       "slug": "nce3-04",
@@ -42,7 +42,7 @@
       "lesson": 4,
       "title": "The Double Life of Alfred Bloggs",
       "sentence_count": 14,
-      "duration_ms": 105924
+      "duration_ms": 105764
     },
     {
       "slug": "nce3-05",
@@ -50,7 +50,47 @@
       "lesson": 5,
       "title": "The Facts",
       "sentence_count": 13,
-      "duration_ms": 103408
+      "duration_ms": 103044
+    },
+    {
+      "slug": "nce3-06",
+      "book": "nce3",
+      "lesson": 6,
+      "title": "Smash-and-Grab",
+      "sentence_count": 16,
+      "duration_ms": 107488
+    },
+    {
+      "slug": "nce3-07",
+      "book": "nce3",
+      "lesson": 7,
+      "title": "Mutilated Ladies",
+      "sentence_count": 15,
+      "duration_ms": 105092
+    },
+    {
+      "slug": "nce3-08",
+      "book": "nce3",
+      "lesson": 8,
+      "title": "A Famous Monastery",
+      "sentence_count": 15,
+      "duration_ms": 112576
+    },
+    {
+      "slug": "nce3-09",
+      "book": "nce3",
+      "lesson": 9,
+      "title": "Flying Cats",
+      "sentence_count": 19,
+      "duration_ms": 117148
+    },
+    {
+      "slug": "nce3-10",
+      "book": "nce3",
+      "lesson": 10,
+      "title": "The Loss of the Titanic",
+      "sentence_count": 14,
+      "duration_ms": 120900
     }
   ]
 }
