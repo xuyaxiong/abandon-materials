@@ -1,0 +1,333 @@
+{
+  "slug": "nce1-43",
+  "book": "nce1",
+  "lesson": 43,
+  "title": "Hurry Up",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 49200,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Can you make the tea, Sam?",
+      "translation": "你能泡茶吗，山姆？",
+      "start_ms": 17904,
+      "end_ms": 21020,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Can you make the tea, Sam?",
+          "translation": null,
+          "start_ms": 17904,
+          "end_ms": 21020,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Yes, of course I can, Penny.",
+      "translation": "当然可以，佩妮。",
+      "start_ms": 21808,
+      "end_ms": 25620,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Yes, of course I can, Penny.",
+          "translation": null,
+          "start_ms": 21808,
+          "end_ms": 25620,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Is there any water in this kettle?",
+      "translation": "这个水壶里有水吗？",
+      "start_ms": 26960,
+      "end_ms": 30140,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Is there any water in this kettle?",
+          "translation": null,
+          "start_ms": 26960,
+          "end_ms": 30140,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Yes, there is.",
+      "translation": "有。",
+      "start_ms": 30672,
+      "end_ms": 32880,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Yes, there is.",
+          "translation": null,
+          "start_ms": 30672,
+          "end_ms": 32880,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Where's the tea?",
+      "translation": "茶在哪里？",
+      "start_ms": 33264,
+      "end_ms": 35078,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Where's the tea?",
+          "translation": null,
+          "start_ms": 33264,
+          "end_ms": 35078,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "It's over there, behind the teapot.",
+      "translation": "在那边，茶壶后面。",
+      "start_ms": 35078,
+      "end_ms": 39504,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "It's over there, behind the teapot.",
+          "translation": null,
+          "start_ms": 35078,
+          "end_ms": 39504,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Can you see it?",
+      "translation": "你能看到它吗？",
+      "start_ms": 40656,
+      "end_ms": 42640,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Can you see it?",
+          "translation": null,
+          "start_ms": 40656,
+          "end_ms": 42640,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "I can see the teapot, but I can't see the tea.",
+      "translation": "我能看到茶壶，但看不到茶。",
+      "start_ms": 43216,
+      "end_ms": 49380,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "I can see the teapot, but I can't see the tea.",
+          "translation": null,
+          "start_ms": 43216,
+          "end_ms": 49380,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "There it is!",
+      "translation": "找到了！",
+      "start_ms": 49392,
+      "end_ms": 51172,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "There it is!",
+          "translation": null,
+          "start_ms": 49392,
+          "end_ms": 51172,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "It's in front of you!",
+      "translation": "它就在你面前！",
+      "start_ms": 51172,
+      "end_ms": 53276,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "It's in front of you!",
+          "translation": null,
+          "start_ms": 51172,
+          "end_ms": 53276,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Ah yes, I can see it now.",
+      "translation": "啊，对，我现在看到了。",
+      "start_ms": 53276,
+      "end_ms": 57740,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Ah yes, I can see it now.",
+          "translation": null,
+          "start_ms": 53276,
+          "end_ms": 57740,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Where are the cups?",
+      "translation": "杯子在哪里？",
+      "start_ms": 58416,
+      "end_ms": 60816,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Where are the cups?",
+          "translation": null,
+          "start_ms": 58416,
+          "end_ms": 60816,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "There are some in the cupboard.",
+      "translation": "有些在橱柜里。",
+      "start_ms": 60880,
+      "end_ms": 63760,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "There are some in the cupboard.",
+          "translation": null,
+          "start_ms": 60880,
+          "end_ms": 63760,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Can you find them?",
+      "translation": "你能找到它们吗？",
+      "start_ms": 63792,
+      "end_ms": 65912,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Can you find them?",
+          "translation": null,
+          "start_ms": 63792,
+          "end_ms": 65912,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Yes. Here they are.",
+      "translation": "可以。它们在这里。",
+      "start_ms": 65912,
+      "end_ms": 68740,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Yes. Here they are.",
+          "translation": null,
+          "start_ms": 65912,
+          "end_ms": 68740,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Hurry up, Sam!",
+      "translation": "快点，山姆！",
+      "start_ms": 68920,
+      "end_ms": 70720,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Hurry up, Sam!",
+          "translation": null,
+          "start_ms": 68920,
+          "end_ms": 70720,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "The kettle's boiling!",
+      "translation": "水壶里的水开了！",
+      "start_ms": 70720,
+      "end_ms": 72840,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "The kettle's boiling!",
+          "translation": null,
+          "start_ms": 70720,
+          "end_ms": 72840,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    }
+  ]
+}

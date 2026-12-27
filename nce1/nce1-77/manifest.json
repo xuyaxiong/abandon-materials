@@ -1,0 +1,371 @@
+{
+  "slug": "nce1-77",
+  "book": "nce1",
+  "lesson": 77,
+  "title": "Terrible Toothache",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 65612,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Good morning, Mr. Croft.",
+      "translation": "早上好，克罗夫特先生。",
+      "start_ms": 20816,
+      "end_ms": 24464,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Good morning, Mr. Croft.",
+          "translation": null,
+          "start_ms": 20816,
+          "end_ms": 24464,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Good morning, nurse.",
+      "translation": "早上好，护士。",
+      "start_ms": 24656,
+      "end_ms": 26680,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Good morning, nurse.",
+          "translation": null,
+          "start_ms": 24656,
+          "end_ms": 26680,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "I want to see the dentist, please.",
+      "translation": "我想看牙医，麻烦您。",
+      "start_ms": 27152,
+      "end_ms": 30840,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "I want to see the dentist, please.",
+          "translation": null,
+          "start_ms": 27152,
+          "end_ms": 30840,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Do you have an appointment?",
+      "translation": "您有预约吗？",
+      "start_ms": 30900,
+      "end_ms": 34352,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Do you have an appointment?",
+          "translation": null,
+          "start_ms": 30900,
+          "end_ms": 34352,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "No, I don't.",
+      "translation": "不，我没有。",
+      "start_ms": 34352,
+      "end_ms": 36436,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "No, I don't.",
+          "translation": null,
+          "start_ms": 34352,
+          "end_ms": 36436,
+          "slot_start": 0,
+          "slot_end": 7,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Is it urgent?",
+      "translation": "这很紧急吗？",
+      "start_ms": 36436,
+      "end_ms": 38496,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Is it urgent?",
+          "translation": null,
+          "start_ms": 36436,
+          "end_ms": 38496,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Yes, it is.",
+      "translation": "是的，很紧急。",
+      "start_ms": 38496,
+      "end_ms": 40900,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Yes, it is.",
+          "translation": null,
+          "start_ms": 38496,
+          "end_ms": 40900,
+          "slot_start": 0,
+          "slot_end": 7,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "It's very urgent.",
+      "translation": "非常紧急。",
+      "start_ms": 40944,
+      "end_ms": 43600,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "It's very urgent.",
+          "translation": null,
+          "start_ms": 40944,
+          "end_ms": 43600,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "I feel awful.",
+      "translation": "我感觉糟透了。",
+      "start_ms": 44112,
+      "end_ms": 46380,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "I feel awful.",
+          "translation": null,
+          "start_ms": 44112,
+          "end_ms": 46380,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "I have a terrible toothache.",
+      "translation": "我牙疼得非常厉害。",
+      "start_ms": 46544,
+      "end_ms": 50224,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "I have a terrible toothache.",
+          "translation": null,
+          "start_ms": 46544,
+          "end_ms": 50224,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Can you come at 10 a.m. on Monday, April 24th?",
+      "translation": "您能在4月24日星期一上午10点来吗？",
+      "start_ms": 50640,
+      "end_ms": 56600,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Can you come at 10 a.m. on Monday, April 24th?",
+          "translation": null,
+          "start_ms": 50640,
+          "end_ms": 56600,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "I must see the dentist now, nurse.",
+      "translation": "我现在必须看牙医，护士。",
+      "start_ms": 57200,
+      "end_ms": 61920,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "I must see the dentist now, nurse.",
+          "translation": null,
+          "start_ms": 57200,
+          "end_ms": 61920,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "The dentist is very busy at the moment.",
+      "translation": "牙医现在非常忙。",
+      "start_ms": 62576,
+      "end_ms": 67152,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "The dentist is very busy at the moment.",
+          "translation": null,
+          "start_ms": 62576,
+          "end_ms": 67152,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Can you come at 2 p.m.?",
+      "translation": "您能在下午2点来吗？",
+      "start_ms": 67152,
+      "end_ms": 70512,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Can you come at 2 p.m.?",
+          "translation": null,
+          "start_ms": 67152,
+          "end_ms": 70512,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "That's very late.",
+      "translation": "那太晚了。",
+      "start_ms": 70896,
+      "end_ms": 73840,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "That's very late.",
+          "translation": null,
+          "start_ms": 70896,
+          "end_ms": 73840,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Can the dentist see me now?",
+      "translation": "牙医现在能给我看吗？",
+      "start_ms": 74000,
+      "end_ms": 77040,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Can the dentist see me now?",
+          "translation": null,
+          "start_ms": 74000,
+          "end_ms": 77040,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "I'm afraid that he can't, Mr. Croft.",
+      "translation": "恐怕他不能，克罗夫特先生。",
+      "start_ms": 77104,
+      "end_ms": 81840,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "I'm afraid that he can't, Mr. Croft.",
+          "translation": null,
+          "start_ms": 77104,
+          "end_ms": 81840,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Can't you wait till this afternoon?",
+      "translation": "您就不能等到今天下午吗？",
+      "start_ms": 81840,
+      "end_ms": 85320,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Can't you wait till this afternoon?",
+          "translation": null,
+          "start_ms": 81840,
+          "end_ms": 85320,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "I can wait, but my toothache can't!",
+      "translation": "我可以等，但我的牙痛等不了！",
+      "start_ms": 85904,
+      "end_ms": 90736,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "I can wait, but my toothache can't!",
+          "translation": null,
+          "start_ms": 85904,
+          "end_ms": 90736,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    }
+  ]
+}

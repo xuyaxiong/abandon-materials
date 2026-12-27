@@ -1,0 +1,428 @@
+{
+  "slug": "nce1-95",
+  "book": "nce1",
+  "lesson": 95,
+  "title": "Tickets, Please.",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 62512,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Two return tickets to London, please.",
+      "translation": "请给我两张去伦敦的往返火车票。",
+      "start_ms": 19290,
+      "end_ms": 22680,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Two return tickets to London, please.",
+          "translation": null,
+          "start_ms": 19290,
+          "end_ms": 22680,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "What time will the next train leave?",
+      "translation": "下一班火车什么时候出发？",
+      "start_ms": 23160,
+      "end_ms": 26660,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "What time will the next train leave?",
+          "translation": null,
+          "start_ms": 23160,
+          "end_ms": 26660,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "At nineteen minutes past eight.",
+      "translation": "八点十九分。",
+      "start_ms": 26896,
+      "end_ms": 30120,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "At nineteen minutes past eight.",
+          "translation": null,
+          "start_ms": 26896,
+          "end_ms": 30120,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Which platform?",
+      "translation": "哪个站台？",
+      "start_ms": 31184,
+      "end_ms": 32680,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Which platform?",
+          "translation": null,
+          "start_ms": 31184,
+          "end_ms": 32680,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Platform Two.",
+      "translation": "二号站台。",
+      "start_ms": 33620,
+      "end_ms": 34886,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Platform Two.",
+          "translation": null,
+          "start_ms": 33620,
+          "end_ms": 34886,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Over the bridge.",
+      "translation": "过了桥就是。",
+      "start_ms": 34886,
+      "end_ms": 36620,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Over the bridge.",
+          "translation": null,
+          "start_ms": 34886,
+          "end_ms": 36620,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "What time will the next train leave?",
+      "translation": "下一班火车什么时候出发？",
+      "start_ms": 37904,
+      "end_ms": 41340,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "What time will the next train leave?",
+          "translation": null,
+          "start_ms": 37904,
+          "end_ms": 41340,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "At eight nineteen.",
+      "translation": "八点十九分。",
+      "start_ms": 41808,
+      "end_ms": 44560,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "At eight nineteen.",
+          "translation": null,
+          "start_ms": 41808,
+          "end_ms": 44560,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "We've got plenty of time.",
+      "translation": "我们时间很充裕。",
+      "start_ms": 44624,
+      "end_ms": 47540,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "We've got plenty of time.",
+          "translation": null,
+          "start_ms": 44624,
+          "end_ms": 47540,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "It's only three minutes to eight.",
+      "translation": "距离八点还只有三分钟。",
+      "start_ms": 48240,
+      "end_ms": 51920,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "It's only three minutes to eight.",
+          "translation": null,
+          "start_ms": 48240,
+          "end_ms": 51920,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Let's go and have a drink.",
+      "translation": "我们一起去喝一杯吧。",
+      "start_ms": 52208,
+      "end_ms": 55060,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Let's go and have a drink.",
+          "translation": null,
+          "start_ms": 52208,
+          "end_ms": 55060,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "There's a bar next door to the station.",
+      "translation": "车站旁边有一家酒吧。",
+      "start_ms": 55184,
+      "end_ms": 59440,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "There's a bar next door to the station.",
+          "translation": null,
+          "start_ms": 55184,
+          "end_ms": 59440,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "We had better go back to the station now, Ken.",
+      "translation": "我们最好现在就回车站去，肯。",
+      "start_ms": 60336,
+      "end_ms": 64800,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "We had better go back to the station now, Ken.",
+          "translation": null,
+          "start_ms": 60336,
+          "end_ms": 64800,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Tickets, please.",
+      "translation": "请出示车票。",
+      "start_ms": 65900,
+      "end_ms": 67220,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Tickets, please.",
+          "translation": null,
+          "start_ms": 65900,
+          "end_ms": 67220,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "We want to catch the eight nineteen to London.",
+      "translation": "我们要赶八点十九分去伦敦的那班火车。",
+      "start_ms": 67888,
+      "end_ms": 72320,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "We want to catch the eight nineteen to London.",
+          "translation": null,
+          "start_ms": 67888,
+          "end_ms": 72320,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "You've just missed it!",
+      "translation": "你们刚好错过了！",
+      "start_ms": 72496,
+      "end_ms": 75200,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "You've just missed it!",
+          "translation": null,
+          "start_ms": 72496,
+          "end_ms": 75200,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "What!",
+      "translation": "什么！",
+      "start_ms": 75200,
+      "end_ms": 76500,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "What!",
+          "translation": null,
+          "start_ms": 75200,
+          "end_ms": 76500,
+          "slot_start": 0,
+          "slot_end": 4,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "It's only eight fifteen.",
+      "translation": "现在才八点十五分。",
+      "start_ms": 76688,
+      "end_ms": 79936,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "It's only eight fifteen.",
+          "translation": null,
+          "start_ms": 76688,
+          "end_ms": 79936,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "I'm sorry, sir.",
+      "translation": "对不起，先生。",
+      "start_ms": 79936,
+      "end_ms": 82000,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "I'm sorry, sir.",
+          "translation": null,
+          "start_ms": 79936,
+          "end_ms": 82000,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "That clock's ten minutes slow.",
+      "translation": "那个钟慢了十分钟。",
+      "start_ms": 82000,
+      "end_ms": 85270,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "That clock's ten minutes slow.",
+          "translation": null,
+          "start_ms": 82000,
+          "end_ms": 85270,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "When's the next train?",
+      "translation": "下一班火车什么时候开？",
+      "start_ms": 85840,
+      "end_ms": 88270,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "When's the next train?",
+          "translation": null,
+          "start_ms": 85840,
+          "end_ms": 88270,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "In five hours' time!",
+      "translation": "五小时以后！",
+      "start_ms": 88432,
+      "end_ms": 91210,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "In five hours' time!",
+          "translation": null,
+          "start_ms": 88432,
+          "end_ms": 91210,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    }
+  ]
+}

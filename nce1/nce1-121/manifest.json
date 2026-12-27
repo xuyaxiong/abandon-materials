@@ -1,0 +1,323 @@
+{
+  "slug": "nce1-121",
+  "book": "nce1",
+  "lesson": 121,
+  "title": "The Man in a Hat",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 56164,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "I bought two expensive dictionaries here half an hour ago, but I forgot to take them with me.",
+      "translation": "半小时前我在这里买了两本昂贵的词典，但忘记带走了。",
+      "start_ms": 20176,
+      "end_ms": 30140,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "I bought two expensive dictionaries here half an hour ago,",
+          "translation": null,
+          "start_ms": 20176,
+          "end_ms": 26160,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "but I forgot to take them with me.",
+          "translation": null,
+          "start_ms": 26256,
+          "end_ms": 30140,
+          "slot_start": 48,
+          "slot_end": 74,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Who served you, sir?",
+      "translation": "先生，是谁为您服务的？",
+      "start_ms": 30520,
+      "end_ms": 32660,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Who served you, sir?",
+          "translation": null,
+          "start_ms": 30520,
+          "end_ms": 32660,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The lady who is standing behind the counter.",
+      "translation": "是站在柜台后面的那位女士。",
+      "start_ms": 33168,
+      "end_ms": 37120,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The lady who is standing behind the counter.",
+          "translation": null,
+          "start_ms": 33168,
+          "end_ms": 37120,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Which books did you buy?",
+      "translation": "您买了哪些书？",
+      "start_ms": 37488,
+      "end_ms": 40060,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Which books did you buy?",
+          "translation": null,
+          "start_ms": 37488,
+          "end_ms": 40060,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The books which are on the counter.",
+      "translation": "就是放在柜台上的那些书。",
+      "start_ms": 40816,
+      "end_ms": 44040,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The books which are on the counter.",
+          "translation": null,
+          "start_ms": 40816,
+          "end_ms": 44040,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Did you serve this gentleman half an hour ago, Caroline?",
+      "translation": "卡罗琳，半小时前您为这位先生服务过吗？",
+      "start_ms": 44624,
+      "end_ms": 49560,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Did you serve this gentleman half an hour ago, Caroline?",
+          "translation": null,
+          "start_ms": 44624,
+          "end_ms": 49560,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "He says he's the man who bought these books.",
+      "translation": "他说他就是买这些书的人。",
+      "start_ms": 49872,
+      "end_ms": 54020,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "He says he's the man who bought these books.",
+          "translation": null,
+          "start_ms": 49872,
+          "end_ms": 54020,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "I can't remember.",
+      "translation": "我记不起来了。",
+      "start_ms": 54416,
+      "end_ms": 56960,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "I can't remember.",
+          "translation": null,
+          "start_ms": 54416,
+          "end_ms": 56960,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The man who I served was wearing a hat.",
+      "translation": "我接待的那位先生当时戴着一顶帽子。",
+      "start_ms": 57100,
+      "end_ms": 62160,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The man who I served was wearing a hat.",
+          "translation": null,
+          "start_ms": 57100,
+          "end_ms": 62160,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Have you got a hat, sir?",
+      "translation": "先生，您有帽子吗？",
+      "start_ms": 62224,
+      "end_ms": 65120,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Have you got a hat, sir?",
+          "translation": null,
+          "start_ms": 62224,
+          "end_ms": 65120,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Yes, I have.",
+      "translation": "是的，我有。",
+      "start_ms": 65552,
+      "end_ms": 67792,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Yes, I have.",
+          "translation": null,
+          "start_ms": 65552,
+          "end_ms": 67792,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Would you put it on, please?",
+      "translation": "请您戴上它好吗？",
+      "start_ms": 67824,
+      "end_ms": 70520,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Would you put it on, please?",
+          "translation": null,
+          "start_ms": 67824,
+          "end_ms": 70520,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "All right.",
+      "translation": "好的。",
+      "start_ms": 70576,
+      "end_ms": 72336,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "All right.",
+          "translation": null,
+          "start_ms": 70576,
+          "end_ms": 72336,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Is this the man that you served, Caroline?",
+      "translation": "卡罗琳，这就是您接待过的那个人吗？",
+      "start_ms": 72368,
+      "end_ms": 76160,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Is this the man that you served, Caroline?",
+          "translation": null,
+          "start_ms": 72368,
+          "end_ms": 76160,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Yes.",
+      "translation": "是的。",
+      "start_ms": 76720,
+      "end_ms": 78336,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Yes.",
+          "translation": null,
+          "start_ms": 76720,
+          "end_ms": 78336,
+          "slot_start": 0,
+          "slot_end": 3,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "I recognize him now.",
+      "translation": "我现在认出他来了。",
+      "start_ms": 78336,
+      "end_ms": 80960,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "I recognize him now.",
+          "translation": null,
+          "start_ms": 78336,
+          "end_ms": 80960,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    }
+  ]
+}

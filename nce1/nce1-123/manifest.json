@@ -1,0 +1,418 @@
+{
+  "slug": "nce1-123",
+  "book": "nce1",
+  "lesson": 123,
+  "title": "A Trip to Australia",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 56676,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Look, Scott.",
+      "translation": "看，斯科特。",
+      "start_ms": 17520,
+      "end_ms": 19160,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Look, Scott.",
+          "translation": null,
+          "start_ms": 17520,
+          "end_ms": 19160,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "This is a photograph I took during my trip to Australia.",
+      "translation": "这是我在澳大利亚旅行时拍的照片。",
+      "start_ms": 19664,
+      "end_ms": 25900,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "This is a photograph I took during my trip to Australia.",
+          "translation": null,
+          "start_ms": 19664,
+          "end_ms": 25900,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Let me see it, Mike.",
+      "translation": "让我看看，迈克。",
+      "start_ms": 26320,
+      "end_ms": 28680,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Let me see it, Mike.",
+          "translation": null,
+          "start_ms": 26320,
+          "end_ms": 28680,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "This is a good photograph.",
+      "translation": "这张照片真不错！",
+      "start_ms": 28880,
+      "end_ms": 31580,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "This is a good photograph.",
+          "translation": null,
+          "start_ms": 28880,
+          "end_ms": 31580,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Who are these people?",
+      "translation": "这些人是谁？",
+      "start_ms": 31680,
+      "end_ms": 33940,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Who are these people?",
+          "translation": null,
+          "start_ms": 31680,
+          "end_ms": 33940,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "They're people I met during the trip.",
+      "translation": "他们是我在旅行中遇到的人。",
+      "start_ms": 34704,
+      "end_ms": 38400,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "They're people I met during the trip.",
+          "translation": null,
+          "start_ms": 34704,
+          "end_ms": 38400,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "That's the ship we travelled on.",
+      "translation": "那就是我们乘坐的船。",
+      "start_ms": 39152,
+      "end_ms": 42020,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "That's the ship we travelled on.",
+          "translation": null,
+          "start_ms": 39152,
+          "end_ms": 42020,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "What a beautiful ship!",
+      "translation": "多漂亮的船啊！",
+      "start_ms": 42064,
+      "end_ms": 44736,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "What a beautiful ship!",
+          "translation": null,
+          "start_ms": 42064,
+          "end_ms": 44736,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Who's this?",
+      "translation": "这是谁？",
+      "start_ms": 44736,
+      "end_ms": 46280,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Who's this?",
+          "translation": null,
+          "start_ms": 44736,
+          "end_ms": 46280,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "That's the man I told you about.",
+      "translation": "就是我跟你提过的那个人。",
+      "start_ms": 46800,
+      "end_ms": 50096,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "That's the man I told you about.",
+          "translation": null,
+          "start_ms": 46800,
+          "end_ms": 50096,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Remember?",
+      "translation": "记得吗？",
+      "start_ms": 50096,
+      "end_ms": 51040,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Remember?",
+          "translation": null,
+          "start_ms": 50096,
+          "end_ms": 51040,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Ah yes.",
+      "translation": "啊，对。",
+      "start_ms": 51248,
+      "end_ms": 52846,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Ah yes.",
+          "translation": null,
+          "start_ms": 51248,
+          "end_ms": 52846,
+          "slot_start": 0,
+          "slot_end": 5,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "The one who offered you a job in Australia.",
+      "translation": "就是那个在澳大利亚给你提供工作机会的人。",
+      "start_ms": 52846,
+      "end_ms": 56800,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "The one who offered you a job in Australia.",
+          "translation": null,
+          "start_ms": 52846,
+          "end_ms": 56800,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "That's right.",
+      "translation": "没错。",
+      "start_ms": 57104,
+      "end_ms": 58520,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "That's right.",
+          "translation": null,
+          "start_ms": 57104,
+          "end_ms": 58520,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Who's this?",
+      "translation": "这是谁？",
+      "start_ms": 58608,
+      "end_ms": 60140,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Who's this?",
+          "translation": null,
+          "start_ms": 58608,
+          "end_ms": 60140,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Guess!",
+      "translation": "猜猜看！",
+      "start_ms": 60304,
+      "end_ms": 61400,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Guess!",
+          "translation": null,
+          "start_ms": 60304,
+          "end_ms": 61400,
+          "slot_start": 0,
+          "slot_end": 5,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "It's not you, is it?",
+      "translation": "这不是你吧？",
+      "start_ms": 61424,
+      "end_ms": 63992,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "It's not you, is it?",
+          "translation": null,
+          "start_ms": 61424,
+          "end_ms": 63992,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "That's right.",
+      "translation": "没错。",
+      "start_ms": 63992,
+      "end_ms": 65840,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "That's right.",
+          "translation": null,
+          "start_ms": 63992,
+          "end_ms": 65840,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "I grew a beard during the trip, but I shaved it off when I came home.",
+      "translation": "我在旅途中留了胡子，但回家后就把它刮掉了。",
+      "start_ms": 66352,
+      "end_ms": 73270,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "I grew a beard during the trip,",
+          "translation": null,
+          "start_ms": 66352,
+          "end_ms": 69380,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "but I shaved it off when I came home.",
+          "translation": null,
+          "start_ms": 69456,
+          "end_ms": 73270,
+          "slot_start": 24,
+          "slot_end": 52,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "Why did you shave it off?",
+      "translation": "你为什么要刮掉胡子呢？",
+      "start_ms": 73270,
+      "end_ms": 75952,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "Why did you shave it off?",
+          "translation": null,
+          "start_ms": 73270,
+          "end_ms": 75952,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "My wife didn't like it!",
+      "translation": "我妻子不喜欢！",
+      "start_ms": 75952,
+      "end_ms": 78800,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "My wife didn't like it!",
+          "translation": null,
+          "start_ms": 75952,
+          "end_ms": 78800,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    }
+  ]
+}

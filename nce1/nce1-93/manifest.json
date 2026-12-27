@@ -1,0 +1,247 @@
+{
+  "slug": "nce1-93",
+  "book": "nce1",
+  "lesson": 93,
+  "title": "Our New Neighbour",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 48912,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Nigel is our new next-door neighbour.",
+      "translation": "奈杰尔是我们的新邻居，住在我们隔壁。",
+      "start_ms": 16848,
+      "end_ms": 20980,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Nigel is our new next-door neighbour.",
+          "translation": null,
+          "start_ms": 16848,
+          "end_ms": 20980,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "He's a pilot.",
+      "translation": "他是一名飞行员。",
+      "start_ms": 21296,
+      "end_ms": 23240,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "He's a pilot.",
+          "translation": null,
+          "start_ms": 21296,
+          "end_ms": 23240,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "He was in the R.A.F.",
+      "translation": "他曾在英国皇家空军（R.A.F.）服役。",
+      "start_ms": 23824,
+      "end_ms": 27024,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "He was in the R.A.F.",
+          "translation": null,
+          "start_ms": 23824,
+          "end_ms": 27024,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "He will fly to New York next month.",
+      "translation": "他下个月将飞往纽约。",
+      "start_ms": 27984,
+      "end_ms": 31664,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "He will fly to New York next month.",
+          "translation": null,
+          "start_ms": 27984,
+          "end_ms": 31664,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The month after next he'll fly to Tokyo.",
+      "translation": "下下个月，他将飞往东京。",
+      "start_ms": 32848,
+      "end_ms": 37340,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The month after next he'll fly to Tokyo.",
+          "translation": null,
+          "start_ms": 32848,
+          "end_ms": 37340,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "At the moment, he's in Madrid.",
+      "translation": "目前，他在马德里。",
+      "start_ms": 38288,
+      "end_ms": 41640,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "At the moment, he's in Madrid.",
+          "translation": null,
+          "start_ms": 38288,
+          "end_ms": 41640,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "He flew to Spain a week ago.",
+      "translation": "他一周前飞去了西班牙。",
+      "start_ms": 42000,
+      "end_ms": 45400,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "He flew to Spain a week ago.",
+          "translation": null,
+          "start_ms": 42000,
+          "end_ms": 45400,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "He'll return to London the week after next.",
+      "translation": "他将在下下周回到伦敦。",
+      "start_ms": 46288,
+      "end_ms": 50920,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "He'll return to London the week after next.",
+          "translation": null,
+          "start_ms": 46288,
+          "end_ms": 50920,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "He's only forty-one years old, and he has already been to nearly every country in the world.",
+      "translation": "他才四十一岁，已经去过世界上几乎所有的国家了。",
+      "start_ms": 51824,
+      "end_ms": 62280,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "He's only forty-one years old,",
+          "translation": null,
+          "start_ms": 51824,
+          "end_ms": 55584,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "and he has already been to nearly every country in the world.",
+          "translation": null,
+          "start_ms": 55584,
+          "end_ms": 62280,
+          "slot_start": 23,
+          "slot_end": 72,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Nigel is a very lucky man.",
+      "translation": "奈杰尔是个非常幸运的人。",
+      "start_ms": 63440,
+      "end_ms": 66540,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Nigel is a very lucky man.",
+          "translation": null,
+          "start_ms": 63440,
+          "end_ms": 66540,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "But his wife isn't very lucky.",
+      "translation": "不过他的妻子运气不太好。",
+      "start_ms": 66864,
+      "end_ms": 70140,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "But his wife isn't very lucky.",
+          "translation": null,
+          "start_ms": 66864,
+          "end_ms": 70140,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "She usually stays at home!",
+      "translation": "她通常待在家里！",
+      "start_ms": 70192,
+      "end_ms": 73440,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "She usually stays at home!",
+          "translation": null,
+          "start_ms": 70192,
+          "end_ms": 73440,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    }
+  ]
+}

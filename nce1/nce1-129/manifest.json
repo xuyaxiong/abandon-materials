@@ -1,0 +1,428 @@
+{
+  "slug": "nce1-129",
+  "book": "nce1",
+  "lesson": 129,
+  "title": "Seventy Miles an Hour",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 71296,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Look, Gary!",
+      "translation": "看，加里！",
+      "start_ms": 18928,
+      "end_ms": 20680,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Look, Gary!",
+          "translation": null,
+          "start_ms": 18928,
+          "end_ms": 20680,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "That policeman's waving to you.",
+      "translation": "那个警察正在向你挥手。",
+      "start_ms": 20752,
+      "end_ms": 24242,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "That policeman's waving to you.",
+          "translation": null,
+          "start_ms": 20752,
+          "end_ms": 24242,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "He wants you to stop.",
+      "translation": "他希望你停下来。",
+      "start_ms": 24242,
+      "end_ms": 26640,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "He wants you to stop.",
+          "translation": null,
+          "start_ms": 24242,
+          "end_ms": 26640,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Where do you think you are?",
+      "translation": "你以为自己在哪里啊？",
+      "start_ms": 27568,
+      "end_ms": 30960,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Where do you think you are?",
+          "translation": null,
+          "start_ms": 27568,
+          "end_ms": 30960,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "On a race track?",
+      "translation": "在赛道上？",
+      "start_ms": 30992,
+      "end_ms": 33040,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "On a race track?",
+          "translation": null,
+          "start_ms": 30992,
+          "end_ms": 33040,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "You must have been driving at seventy miles an hour.",
+      "translation": "你当时肯定是以每小时七十英里的速度在开车。",
+      "start_ms": 33300,
+      "end_ms": 38440,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "You must have been driving at seventy miles an hour.",
+          "translation": null,
+          "start_ms": 33300,
+          "end_ms": 38440,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "I can't have been.",
+      "translation": "我不可能开那么快。",
+      "start_ms": 38512,
+      "end_ms": 40900,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "I can't have been.",
+          "translation": null,
+          "start_ms": 38512,
+          "end_ms": 40900,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "I was doing eighty when I overtook you.",
+      "translation": "我超过你的时候，车速是每小时八十英里。",
+      "start_ms": 41520,
+      "end_ms": 45700,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "I was doing eighty when I overtook you.",
+          "translation": null,
+          "start_ms": 41520,
+          "end_ms": 45700,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Didn't you see the speed limit?",
+      "translation": "你没看到限速标志吗？",
+      "start_ms": 46140,
+      "end_ms": 49424,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Didn't you see the speed limit?",
+          "translation": null,
+          "start_ms": 46140,
+          "end_ms": 49424,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "I'm afraid I didn't, officer.",
+      "translation": "恐怕我没有，警官。",
+      "start_ms": 49424,
+      "end_ms": 52400,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "I'm afraid I didn't, officer.",
+          "translation": null,
+          "start_ms": 49424,
+          "end_ms": 52400,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "I must have been dreaming.",
+      "translation": "我肯定是在做梦。",
+      "start_ms": 52432,
+      "end_ms": 54920,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "I must have been dreaming.",
+          "translation": null,
+          "start_ms": 52432,
+          "end_ms": 54920,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "He wasn't dreaming, officer.",
+      "translation": "他并没有在做梦，警官。",
+      "start_ms": 55696,
+      "end_ms": 58560,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "He wasn't dreaming, officer.",
+          "translation": null,
+          "start_ms": 55696,
+          "end_ms": 58560,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "I was telling him to drive slowly.",
+      "translation": "我当时在告诉他要开慢一点。",
+      "start_ms": 58576,
+      "end_ms": 62900,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "I was telling him to drive slowly.",
+          "translation": null,
+          "start_ms": 58576,
+          "end_ms": 62900,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "That's why I didn't see the sign.",
+      "translation": "所以我才没看到那个标志。",
+      "start_ms": 63152,
+      "end_ms": 66460,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "That's why I didn't see the sign.",
+          "translation": null,
+          "start_ms": 63152,
+          "end_ms": 66460,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Let me see your driving licence.",
+      "translation": "请让我看一下你的驾驶执照。",
+      "start_ms": 67472,
+      "end_ms": 70460,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Let me see your driving licence.",
+          "translation": null,
+          "start_ms": 67472,
+          "end_ms": 70460,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "I won't charge you this time.",
+      "translation": "这次我就不罚你了。",
+      "start_ms": 71408,
+      "end_ms": 74438,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "I won't charge you this time.",
+          "translation": null,
+          "start_ms": 71408,
+          "end_ms": 74438,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "But you'd better not do it again!",
+      "translation": "但你最好别再这么做了！",
+      "start_ms": 74438,
+      "end_ms": 77820,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "But you'd better not do it again!",
+          "translation": null,
+          "start_ms": 74438,
+          "end_ms": 77820,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Thank you.",
+      "translation": "谢谢。",
+      "start_ms": 78128,
+      "end_ms": 79524,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Thank you.",
+          "translation": null,
+          "start_ms": 78128,
+          "end_ms": 79524,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "I'll certainly be more careful.",
+      "translation": "我一定会更加小心的。",
+      "start_ms": 79524,
+      "end_ms": 82580,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "I'll certainly be more careful.",
+          "translation": null,
+          "start_ms": 79524,
+          "end_ms": 82580,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "I told you to drive slowly, Gary.",
+      "translation": "我早就告诉过你要开慢一点，加里。",
+      "start_ms": 83088,
+      "end_ms": 87000,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "I told you to drive slowly, Gary.",
+          "translation": null,
+          "start_ms": 83088,
+          "end_ms": 87000,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "You always tell me to drive slowly, darling.",
+      "translation": "你总是让我开慢车，亲爱的。",
+      "start_ms": 87320,
+      "end_ms": 91460,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "You always tell me to drive slowly, darling.",
+          "translation": null,
+          "start_ms": 87320,
+          "end_ms": 91460,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "Well, next time you'd better take my advice!",
+      "translation": "嗯，下次你最好还是听我的建议吧！",
+      "start_ms": 91520,
+      "end_ms": 96880,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "Well, next time you'd better take my advice!",
+          "translation": null,
+          "start_ms": 91520,
+          "end_ms": 96880,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    }
+  ]
+}

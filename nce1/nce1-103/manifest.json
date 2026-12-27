@@ -1,0 +1,409 @@
+{
+  "slug": "nce1-103",
+  "book": "nce1",
+  "lesson": 103,
+  "title": "The French Test",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 68408,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "How was the exam, Richard?",
+      "translation": "理查德，考试考得怎么样？",
+      "start_ms": 17552,
+      "end_ms": 20380,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "How was the exam, Richard?",
+          "translation": null,
+          "start_ms": 17552,
+          "end_ms": 20380,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Not too bad.",
+      "translation": "还不错。",
+      "start_ms": 20464,
+      "end_ms": 22278,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Not too bad.",
+          "translation": null,
+          "start_ms": 20464,
+          "end_ms": 22278,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "I think I passed in English and Mathematics.",
+      "translation": "我想我英语和数学都考及格了。",
+      "start_ms": 22278,
+      "end_ms": 26800,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "I think I passed in English and Mathematics.",
+          "translation": null,
+          "start_ms": 22278,
+          "end_ms": 26800,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The questions were very easy.",
+      "translation": "这些问题非常简单。",
+      "start_ms": 26960,
+      "end_ms": 29920,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The questions were very easy.",
+          "translation": null,
+          "start_ms": 26960,
+          "end_ms": 29920,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "How about you, Gary?",
+      "translation": "那你呢，加里？",
+      "start_ms": 30000,
+      "end_ms": 32300,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "How about you, Gary?",
+          "translation": null,
+          "start_ms": 30000,
+          "end_ms": 32300,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The English and Maths papers weren't easy enough for me.",
+      "translation": "英语和数学的试卷对我来说不够容易。",
+      "start_ms": 33648,
+      "end_ms": 39560,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The English and Maths papers weren't easy enough for me.",
+          "translation": null,
+          "start_ms": 33648,
+          "end_ms": 39560,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "I hope I haven't failed.",
+      "translation": "我希望我没有不及格。",
+      "start_ms": 39664,
+      "end_ms": 42240,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "I hope I haven't failed.",
+          "translation": null,
+          "start_ms": 39664,
+          "end_ms": 42240,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "I think I failed the French paper.",
+      "translation": "我觉得我法语考试没及格。",
+      "start_ms": 42480,
+      "end_ms": 46040,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "I think I failed the French paper.",
+          "translation": null,
+          "start_ms": 42480,
+          "end_ms": 46040,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "I could answer sixteen of the questions.",
+      "translation": "我能回答其中的十六道题。",
+      "start_ms": 46288,
+      "end_ms": 50232,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "I could answer sixteen of the questions.",
+          "translation": null,
+          "start_ms": 46288,
+          "end_ms": 50232,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "They were very easy.",
+      "translation": "它们非常简单。",
+      "start_ms": 50232,
+      "end_ms": 52640,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "They were very easy.",
+          "translation": null,
+          "start_ms": 50232,
+          "end_ms": 52640,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "But I couldn't answer the rest.",
+      "translation": "但我无法回答其余的问题。",
+      "start_ms": 52720,
+      "end_ms": 55780,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "But I couldn't answer the rest.",
+          "translation": null,
+          "start_ms": 52720,
+          "end_ms": 55780,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "They were too difficult for me.",
+      "translation": "这些对我来说太难了。",
+      "start_ms": 55888,
+      "end_ms": 59080,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "They were too difficult for me.",
+          "translation": null,
+          "start_ms": 55888,
+          "end_ms": 59080,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "French tests are awful, aren't they?",
+      "translation": "法语考试糟透了，不是吗？",
+      "start_ms": 60020,
+      "end_ms": 63598,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "French tests are awful, aren't they?",
+          "translation": null,
+          "start_ms": 60020,
+          "end_ms": 63598,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "I hate them.",
+      "translation": "我讨厌它们。",
+      "start_ms": 63598,
+      "end_ms": 65466,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "I hate them.",
+          "translation": null,
+          "start_ms": 63598,
+          "end_ms": 65466,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "I'm sure I've got a low mark.",
+      "translation": "我肯定我的分数很低。",
+      "start_ms": 65466,
+      "end_ms": 68800,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "I'm sure I've got a low mark.",
+          "translation": null,
+          "start_ms": 65466,
+          "end_ms": 68800,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Oh, cheer up!",
+      "translation": "哦，振作起来吧！",
+      "start_ms": 69808,
+      "end_ms": 72080,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Oh, cheer up!",
+          "translation": null,
+          "start_ms": 69808,
+          "end_ms": 72080,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Perhaps we didn't do too badly.",
+      "translation": "也许我们考得还不算太差。",
+      "start_ms": 72496,
+      "end_ms": 76160,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Perhaps we didn't do too badly.",
+          "translation": null,
+          "start_ms": 72496,
+          "end_ms": 76160,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "The guy next to me wrote his name at the top of the paper.",
+      "translation": "坐在我旁边的那个人在试卷的最上方写下了自己的名字。",
+      "start_ms": 76656,
+      "end_ms": 82226,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "The guy next to me wrote his name at the top of the paper.",
+          "translation": null,
+          "start_ms": 76656,
+          "end_ms": 82226,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "Yes?",
+      "translation": "是吗？",
+      "start_ms": 82226,
+      "end_ms": 83420,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "Yes?",
+          "translation": null,
+          "start_ms": 82226,
+          "end_ms": 83420,
+          "slot_start": 0,
+          "slot_end": 3,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "Then he sat there and looked at it for three hours!",
+      "translation": "然后他就坐在那里，盯着试卷看了三个小时！",
+      "start_ms": 83792,
+      "end_ms": 88960,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "Then he sat there and looked at it for three hours!",
+          "translation": null,
+          "start_ms": 83792,
+          "end_ms": 88960,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "He didn't write a word!",
+      "translation": "他一个字都没写！",
+      "start_ms": 88976,
+      "end_ms": 91660,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "He didn't write a word!",
+          "translation": null,
+          "start_ms": 88976,
+          "end_ms": 91660,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    }
+  ]
+}

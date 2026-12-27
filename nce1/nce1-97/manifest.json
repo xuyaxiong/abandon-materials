@@ -1,0 +1,390 @@
+{
+  "slug": "nce1-97",
+  "book": "nce1",
+  "lesson": 97,
+  "title": "A Small Blue Case",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 62784,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "I left a suitcase on the train to London the other day.",
+      "translation": "前几天，我把一个行李箱忘在了开往伦敦的火车上。",
+      "start_ms": 18096,
+      "end_ms": 23720,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "I left a suitcase on the train to London the other day.",
+          "translation": null,
+          "start_ms": 18096,
+          "end_ms": 23720,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Can you describe it, sir?",
+      "translation": "先生，您能描述一下它吗？",
+      "start_ms": 24080,
+      "end_ms": 26820,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Can you describe it, sir?",
+          "translation": null,
+          "start_ms": 24080,
+          "end_ms": 26820,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "It's a small blue case and it's got a zip.",
+      "translation": "这是一个蓝色的小箱子，上面有一条拉链。",
+      "start_ms": 27472,
+      "end_ms": 33072,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "It's a small blue case and it's got a zip.",
+          "translation": null,
+          "start_ms": 27472,
+          "end_ms": 33072,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "There's a label on the handle with my name and address on it.",
+      "translation": "把手上有一个标签，上面写着我的名字和地址。",
+      "start_ms": 33936,
+      "end_ms": 40080,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "There's a label on the handle with my name and address on it.",
+          "translation": null,
+          "start_ms": 33936,
+          "end_ms": 40080,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Is this case yours?",
+      "translation": "这是你的箱子吗？",
+      "start_ms": 40080,
+      "end_ms": 42580,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Is this case yours?",
+          "translation": null,
+          "start_ms": 40080,
+          "end_ms": 42580,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "No, that's not mine.",
+      "translation": "不，那不是我的。",
+      "start_ms": 42800,
+      "end_ms": 45360,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "No, that's not mine.",
+          "translation": null,
+          "start_ms": 42800,
+          "end_ms": 45360,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "What about this one?",
+      "translation": "这个怎么样？",
+      "start_ms": 45488,
+      "end_ms": 48014,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "What about this one?",
+          "translation": null,
+          "start_ms": 45488,
+          "end_ms": 48014,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "This one's got a label.",
+      "translation": "这个上面有一个标签。",
+      "start_ms": 48014,
+      "end_ms": 50620,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "This one's got a label.",
+          "translation": null,
+          "start_ms": 48014,
+          "end_ms": 50620,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Let me see it.",
+      "translation": "让我看看。",
+      "start_ms": 51184,
+      "end_ms": 53456,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Let me see it.",
+          "translation": null,
+          "start_ms": 51184,
+          "end_ms": 53456,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "What's your name and address?",
+      "translation": "你叫什么名字，住在哪里？",
+      "start_ms": 53648,
+      "end_ms": 56580,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "What's your name and address?",
+          "translation": null,
+          "start_ms": 53648,
+          "end_ms": 56580,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "David Hall, 83, Bridge Street.",
+      "translation": "大卫·霍尔，桥街83号。",
+      "start_ms": 57180,
+      "end_ms": 62384,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "David Hall, 83, Bridge Street.",
+          "translation": null,
+          "start_ms": 57180,
+          "end_ms": 62384,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "That's right.",
+      "translation": "没错。",
+      "start_ms": 62480,
+      "end_ms": 63740,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "That's right.",
+          "translation": null,
+          "start_ms": 62480,
+          "end_ms": 63740,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "D. N. Hall, 83, Bridge Street.",
+      "translation": "D·N·霍尔，桥街83号。",
+      "start_ms": 64080,
+      "end_ms": 68800,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "D. N. Hall, 83, Bridge Street.",
+          "translation": null,
+          "start_ms": 64080,
+          "end_ms": 68800,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Three pounds fifty pence, please.",
+      "translation": "请付三英镑五十便士。",
+      "start_ms": 69680,
+      "end_ms": 73020,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Three pounds fifty pence, please.",
+          "translation": null,
+          "start_ms": 69680,
+          "end_ms": 73020,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Here you are.",
+      "translation": "给你。",
+      "start_ms": 73460,
+      "end_ms": 75226,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Here you are.",
+          "translation": null,
+          "start_ms": 73460,
+          "end_ms": 75226,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Thank you.",
+      "translation": "谢谢。",
+      "start_ms": 75226,
+      "end_ms": 76544,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Thank you.",
+          "translation": null,
+          "start_ms": 75226,
+          "end_ms": 76544,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Hey!",
+      "translation": "嘿！",
+      "start_ms": 76544,
+      "end_ms": 77680,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Hey!",
+          "translation": null,
+          "start_ms": 76544,
+          "end_ms": 77680,
+          "slot_start": 0,
+          "slot_end": 3,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "What's the matter?",
+      "translation": "怎么了？",
+      "start_ms": 77776,
+      "end_ms": 79480,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "What's the matter?",
+          "translation": null,
+          "start_ms": 77776,
+          "end_ms": 79480,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "This case doesn't belong to me!",
+      "translation": "这个箱子不是我的！",
+      "start_ms": 79760,
+      "end_ms": 83472,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "This case doesn't belong to me!",
+          "translation": null,
+          "start_ms": 79760,
+          "end_ms": 83472,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "You've given me the wrong case!",
+      "translation": "你给我拿错箱子了！",
+      "start_ms": 84240,
+      "end_ms": 87360,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "You've given me the wrong case!",
+          "translation": null,
+          "start_ms": 84240,
+          "end_ms": 87360,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "slug": "nce1-01",
+  "book": "nce1",
+  "lesson": 1,
+  "title": "Excuse Me",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 15060,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Excuse me!",
+      "translation": "打扰一下！",
+      "start_ms": 14800,
+      "end_ms": 16412,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Excuse me!",
+          "translation": null,
+          "start_ms": 14800,
+          "end_ms": 16412,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Yes?",
+      "translation": "什么事？",
+      "start_ms": 16412,
+      "end_ms": 17580,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Yes?",
+          "translation": null,
+          "start_ms": 16412,
+          "end_ms": 17580,
+          "slot_start": 0,
+          "slot_end": 3,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Is this your handbag?",
+      "translation": "这是你的手提包吗？",
+      "start_ms": 17940,
+      "end_ms": 20740,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Is this your handbag?",
+          "translation": null,
+          "start_ms": 17940,
+          "end_ms": 20740,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Pardon?",
+      "translation": "什么？请再说一遍。",
+      "start_ms": 21104,
+      "end_ms": 22440,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Pardon?",
+          "translation": null,
+          "start_ms": 21104,
+          "end_ms": 22440,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Is this your handbag?",
+      "translation": "这是你的手提包吗？",
+      "start_ms": 22860,
+      "end_ms": 26320,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Is this your handbag?",
+          "translation": null,
+          "start_ms": 22860,
+          "end_ms": 26320,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Yes, it is.",
+      "translation": "是的，是我的。",
+      "start_ms": 26416,
+      "end_ms": 28660,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Yes, it is.",
+          "translation": null,
+          "start_ms": 26416,
+          "end_ms": 28660,
+          "slot_start": 0,
+          "slot_end": 7,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Thank you very much.",
+      "translation": "非常感谢您。",
+      "start_ms": 29200,
+      "end_ms": 31640,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Thank you very much.",
+          "translation": null,
+          "start_ms": 29200,
+          "end_ms": 31640,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    }
+  ]
+}

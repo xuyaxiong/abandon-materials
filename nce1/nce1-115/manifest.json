@@ -1,0 +1,466 @@
+{
+  "slug": "nce1-115",
+  "book": "nce1",
+  "lesson": 115,
+  "title": "Knock, Knock",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 64820,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Isn't there anyone at home?",
+      "translation": "家里没人吗？",
+      "start_ms": 17712,
+      "end_ms": 20720,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Isn't there anyone at home?",
+          "translation": null,
+          "start_ms": 17712,
+          "end_ms": 20720,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I'll knock again, Helen.",
+      "translation": "我再敲一次门，海伦。",
+      "start_ms": 21264,
+      "end_ms": 23840,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I'll knock again, Helen.",
+          "translation": null,
+          "start_ms": 21264,
+          "end_ms": 23840,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Everything's very quiet.",
+      "translation": "家里一片寂静……",
+      "start_ms": 24272,
+      "end_ms": 27440,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Everything's very quiet.",
+          "translation": null,
+          "start_ms": 24272,
+          "end_ms": 27440,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "I'm sure there's no one at home.",
+      "translation": "我确定家里没人……",
+      "start_ms": 27440,
+      "end_ms": 30680,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "I'm sure there's no one at home.",
+          "translation": null,
+          "start_ms": 27440,
+          "end_ms": 30680,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "But that's impossible.",
+      "translation": "但那不可能啊……",
+      "start_ms": 30680,
+      "end_ms": 33694,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "But that's impossible.",
+          "translation": null,
+          "start_ms": 30680,
+          "end_ms": 33694,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Carol and Tom invited us to lunch.",
+      "translation": "卡罗尔和汤姆邀请我们吃午饭了……",
+      "start_ms": 33694,
+      "end_ms": 37340,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Carol and Tom invited us to lunch.",
+          "translation": null,
+          "start_ms": 33694,
+          "end_ms": 37340,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Look through the window.",
+      "translation": "透过窗户看看吧……",
+      "start_ms": 37460,
+      "end_ms": 39580,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Look through the window.",
+          "translation": null,
+          "start_ms": 37460,
+          "end_ms": 39580,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Can you see anything?",
+      "translation": "你能看到什么吗？",
+      "start_ms": 40368,
+      "end_ms": 42620,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Can you see anything?",
+          "translation": null,
+          "start_ms": 40368,
+          "end_ms": 42620,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Nothing at all.",
+      "translation": "什么也没有。",
+      "start_ms": 43376,
+      "end_ms": 45360,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Nothing at all.",
+          "translation": null,
+          "start_ms": 43376,
+          "end_ms": 45360,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Let's try the back door.",
+      "translation": "我们试试后门吧。",
+      "start_ms": 45456,
+      "end_ms": 48340,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Let's try the back door.",
+          "translation": null,
+          "start_ms": 45456,
+          "end_ms": 48340,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Look! Everyone's in the garden.",
+      "translation": "看！大家都在花园里。",
+      "start_ms": 48912,
+      "end_ms": 52740,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Look! Everyone's in the garden.",
+          "translation": null,
+          "start_ms": 48912,
+          "end_ms": 52740,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Hello, Helen. Hello, Jim.",
+      "translation": "你好，海伦。你好，吉姆。",
+      "start_ms": 52944,
+      "end_ms": 56660,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Hello, Helen. Hello, Jim.",
+          "translation": null,
+          "start_ms": 52944,
+          "end_ms": 56660,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Everybody wants to have lunch in the garden.",
+      "translation": "大家都想在花园里吃午饭。",
+      "start_ms": 57008,
+      "end_ms": 60960,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Everybody wants to have lunch in the garden.",
+          "translation": null,
+          "start_ms": 57008,
+          "end_ms": 60960,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "It's nice and warm out here.",
+      "translation": "外面天气很暖和，很舒服。",
+      "start_ms": 61008,
+      "end_ms": 64220,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "It's nice and warm out here.",
+          "translation": null,
+          "start_ms": 61008,
+          "end_ms": 64220,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Come and have something to drink.",
+      "translation": "过来喝点东西吧。",
+      "start_ms": 64592,
+      "end_ms": 67984,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Come and have something to drink.",
+          "translation": null,
+          "start_ms": 64592,
+          "end_ms": 67984,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Thanks, Carol.",
+      "translation": "谢谢，卡罗尔。",
+      "start_ms": 68432,
+      "end_ms": 70060,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Thanks, Carol.",
+          "translation": null,
+          "start_ms": 68432,
+          "end_ms": 70060,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "May I have a glass of beer, please?",
+      "translation": "可以给我一杯啤酒吗？",
+      "start_ms": 70480,
+      "end_ms": 74040,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "May I have a glass of beer, please?",
+          "translation": null,
+          "start_ms": 70480,
+          "end_ms": 74040,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Beer?",
+      "translation": "啤酒？",
+      "start_ms": 74260,
+      "end_ms": 75408,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Beer?",
+          "translation": null,
+          "start_ms": 74260,
+          "end_ms": 75408,
+          "slot_start": 0,
+          "slot_end": 4,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "There's none left.",
+      "translation": "没有了。",
+      "start_ms": 75408,
+      "end_ms": 77696,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "There's none left.",
+          "translation": null,
+          "start_ms": 75408,
+          "end_ms": 77696,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "You can have some lemonade.",
+      "translation": "你可以喝点柠檬水。",
+      "start_ms": 77696,
+      "end_ms": 80700,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "You can have some lemonade.",
+          "translation": null,
+          "start_ms": 77696,
+          "end_ms": 80700,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "Lemonade!",
+      "translation": "柠檬水！",
+      "start_ms": 80820,
+      "end_ms": 82370,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "Lemonade!",
+          "translation": null,
+          "start_ms": 80820,
+          "end_ms": 82370,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "Don't believe her, Jim.",
+      "translation": "别相信她，吉姆。",
+      "start_ms": 82370,
+      "end_ms": 84580,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "Don't believe her, Jim.",
+          "translation": null,
+          "start_ms": 82370,
+          "end_ms": 84580,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "She's only joking.",
+      "translation": "她只是在开玩笑而已。",
+      "start_ms": 84580,
+      "end_ms": 86330,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "She's only joking.",
+          "translation": null,
+          "start_ms": 84580,
+          "end_ms": 86330,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "Have some beer!",
+      "translation": "来喝点啤酒吧！",
+      "start_ms": 86330,
+      "end_ms": 88020,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "Have some beer!",
+          "translation": null,
+          "start_ms": 86330,
+          "end_ms": 88020,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-24.flac"
+        }
+      ]
+    }
+  ]
+}

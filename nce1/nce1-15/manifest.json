@@ -1,0 +1,352 @@
+{
+  "slug": "nce1-15",
+  "book": "nce1",
+  "lesson": 15,
+  "title": "Your Passports, Please.",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 42796,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Are you Swedish?",
+      "translation": "你是瑞典人吗？",
+      "start_ms": 18480,
+      "end_ms": 20440,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Are you Swedish?",
+          "translation": null,
+          "start_ms": 18480,
+          "end_ms": 20440,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "No, we are not.",
+      "translation": "不，我们不是。",
+      "start_ms": 21008,
+      "end_ms": 23824,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "No, we are not.",
+          "translation": null,
+          "start_ms": 21008,
+          "end_ms": 23824,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "We are Danish.",
+      "translation": "我们是丹麦人。",
+      "start_ms": 23824,
+      "end_ms": 25300,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "We are Danish.",
+          "translation": null,
+          "start_ms": 23824,
+          "end_ms": 25300,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Are your friends Danish, too?",
+      "translation": "你的朋友们也是丹麦人吗？",
+      "start_ms": 26288,
+      "end_ms": 29500,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Are your friends Danish, too?",
+          "translation": null,
+          "start_ms": 26288,
+          "end_ms": 29500,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "No, they aren't.",
+      "translation": "不，他们不是。",
+      "start_ms": 29840,
+      "end_ms": 32880,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "No, they aren't.",
+          "translation": null,
+          "start_ms": 29840,
+          "end_ms": 32880,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "They are Norwegian.",
+      "translation": "他们是挪威人。",
+      "start_ms": 33424,
+      "end_ms": 35600,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "They are Norwegian.",
+          "translation": null,
+          "start_ms": 33424,
+          "end_ms": 35600,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Your passports, please.",
+      "translation": "请出示你们的护照。",
+      "start_ms": 37104,
+      "end_ms": 39600,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Your passports, please.",
+          "translation": null,
+          "start_ms": 37104,
+          "end_ms": 39600,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Here they are.",
+      "translation": "给您。",
+      "start_ms": 40208,
+      "end_ms": 42140,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Here they are.",
+          "translation": null,
+          "start_ms": 40208,
+          "end_ms": 42140,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Are these your cases?",
+      "translation": "这些是你们的箱子吗？",
+      "start_ms": 42768,
+      "end_ms": 45120,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Are these your cases?",
+          "translation": null,
+          "start_ms": 42768,
+          "end_ms": 45120,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "No, they aren't.",
+      "translation": "不，它们不是。",
+      "start_ms": 45680,
+      "end_ms": 47880,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "No, they aren't.",
+          "translation": null,
+          "start_ms": 45680,
+          "end_ms": 47880,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Our cases are brown.",
+      "translation": "我们的箱子是棕色的。",
+      "start_ms": 48560,
+      "end_ms": 51320,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Our cases are brown.",
+          "translation": null,
+          "start_ms": 48560,
+          "end_ms": 51320,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Here they are.",
+      "translation": "这些就是我们的箱子。",
+      "start_ms": 52656,
+      "end_ms": 54520,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Here they are.",
+          "translation": null,
+          "start_ms": 52656,
+          "end_ms": 54520,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Are you tourists?",
+      "translation": "你们是游客吗？",
+      "start_ms": 55760,
+      "end_ms": 58192,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Are you tourists?",
+          "translation": null,
+          "start_ms": 55760,
+          "end_ms": 58192,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Yes, we are.",
+      "translation": "是的，我们是游客。",
+      "start_ms": 58480,
+      "end_ms": 60960,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Yes, we are.",
+          "translation": null,
+          "start_ms": 58480,
+          "end_ms": 60960,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Are your friends tourists too?",
+      "translation": "你们的朋友也是游客吗？",
+      "start_ms": 61520,
+      "end_ms": 64820,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Are your friends tourists too?",
+          "translation": null,
+          "start_ms": 61520,
+          "end_ms": 64820,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Yes, they are.",
+      "translation": "是的，他们也是游客。",
+      "start_ms": 65040,
+      "end_ms": 67340,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Yes, they are.",
+          "translation": null,
+          "start_ms": 65040,
+          "end_ms": 67340,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "That's fine.",
+      "translation": "那很好。",
+      "start_ms": 68336,
+      "end_ms": 69980,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "That's fine.",
+          "translation": null,
+          "start_ms": 68336,
+          "end_ms": 69980,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Thank you very much.",
+      "translation": "非常感谢你们。",
+      "start_ms": 70384,
+      "end_ms": 72740,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Thank you very much.",
+          "translation": null,
+          "start_ms": 70384,
+          "end_ms": 72740,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    }
+  ]
+}

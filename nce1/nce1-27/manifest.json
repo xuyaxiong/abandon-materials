@@ -1,0 +1,257 @@
+{
+  "slug": "nce1-27",
+  "book": "nce1",
+  "lesson": 27,
+  "title": "Mrs. Smith's Living Room",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 49504,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Mrs. Smith's living room is large.",
+      "translation": "史密斯太太的客厅非常大。",
+      "start_ms": 16432,
+      "end_ms": 20420,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Mrs. Smith's living room is large.",
+          "translation": null,
+          "start_ms": 16432,
+          "end_ms": 20420,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "There is a television in the room.",
+      "translation": "房间里有一台电视机。",
+      "start_ms": 21300,
+      "end_ms": 25120,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "There is a television in the room.",
+          "translation": null,
+          "start_ms": 21300,
+          "end_ms": 25120,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The television is near the window.",
+      "translation": "电视机放在窗户旁边。",
+      "start_ms": 26032,
+      "end_ms": 30020,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The television is near the window.",
+          "translation": null,
+          "start_ms": 26032,
+          "end_ms": 30020,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "There are some magazines on the television.",
+      "translation": "电视机上放着一些杂志。",
+      "start_ms": 30960,
+      "end_ms": 35660,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "There are some magazines on the television.",
+          "translation": null,
+          "start_ms": 30960,
+          "end_ms": 35660,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "There is a table in the room.",
+      "translation": "房间里有一张桌子。",
+      "start_ms": 36112,
+      "end_ms": 39720,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "There is a table in the room.",
+          "translation": null,
+          "start_ms": 36112,
+          "end_ms": 39720,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "There are some newspapers on the table.",
+      "translation": "桌子上有一些报纸。",
+      "start_ms": 40112,
+      "end_ms": 44180,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "There are some newspapers on the table.",
+          "translation": null,
+          "start_ms": 40112,
+          "end_ms": 44180,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "There are some armchairs in the room.",
+      "translation": "房间里有一些扶手椅。",
+      "start_ms": 44752,
+      "end_ms": 48540,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "There are some armchairs in the room.",
+          "translation": null,
+          "start_ms": 44752,
+          "end_ms": 48540,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "The armchairs are near the table.",
+      "translation": "那些扶手椅都放在桌子旁边。",
+      "start_ms": 48912,
+      "end_ms": 52600,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "The armchairs are near the table.",
+          "translation": null,
+          "start_ms": 48912,
+          "end_ms": 52600,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "There is a stereo in the room.",
+      "translation": "房间里有一台立体声音响。",
+      "start_ms": 52944,
+      "end_ms": 56700,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "There is a stereo in the room.",
+          "translation": null,
+          "start_ms": 52944,
+          "end_ms": 56700,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "The stereo is near the door.",
+      "translation": "音响设备放在靠近门的地方。",
+      "start_ms": 57104,
+      "end_ms": 60840,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "The stereo is near the door.",
+          "translation": null,
+          "start_ms": 57104,
+          "end_ms": 60840,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "There are some books on the stereo.",
+      "translation": "有一些书放在音响设备上。",
+      "start_ms": 61232,
+      "end_ms": 64780,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "There are some books on the stereo.",
+          "translation": null,
+          "start_ms": 61232,
+          "end_ms": 64780,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "There are some pictures in the room.",
+      "translation": "房间里有一些照片。",
+      "start_ms": 65360,
+      "end_ms": 68960,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "There are some pictures in the room.",
+          "translation": null,
+          "start_ms": 65360,
+          "end_ms": 68960,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "The pictures are on the wall.",
+      "translation": "那些照片被挂在墙上了。",
+      "start_ms": 69264,
+      "end_ms": 72480,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "The pictures are on the wall.",
+          "translation": null,
+          "start_ms": 69264,
+          "end_ms": 72480,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    }
+  ]
+}

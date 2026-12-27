@@ -1,0 +1,276 @@
+{
+  "slug": "nce1-09",
+  "book": "nce1",
+  "lesson": 9,
+  "title": "How Are You Today",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 28956,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Hello Helen.",
+      "translation": "你好，海伦。",
+      "start_ms": 14864,
+      "end_ms": 16680,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Hello Helen.",
+          "translation": null,
+          "start_ms": 14864,
+          "end_ms": 16680,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Hi Steven.",
+      "translation": "嗨，史蒂文。",
+      "start_ms": 16912,
+      "end_ms": 18440,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Hi Steven.",
+          "translation": null,
+          "start_ms": 16912,
+          "end_ms": 18440,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "How are you today?",
+      "translation": "你今天过得怎么样？",
+      "start_ms": 18736,
+      "end_ms": 21160,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "How are you today?",
+          "translation": null,
+          "start_ms": 18736,
+          "end_ms": 21160,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "I'm very well thank you.",
+      "translation": "我很好，谢谢。",
+      "start_ms": 21328,
+      "end_ms": 24096,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "I'm very well thank you.",
+          "translation": null,
+          "start_ms": 21328,
+          "end_ms": 24096,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "And you?",
+      "translation": "你呢？",
+      "start_ms": 24096,
+      "end_ms": 25300,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "And you?",
+          "translation": null,
+          "start_ms": 24096,
+          "end_ms": 25300,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "I'm fine thanks.",
+      "translation": "我也很好，谢谢。",
+      "start_ms": 25424,
+      "end_ms": 27740,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "I'm fine thanks.",
+          "translation": null,
+          "start_ms": 25424,
+          "end_ms": 27740,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "How is Tony?",
+      "translation": "托尼最近怎么样？",
+      "start_ms": 28464,
+      "end_ms": 30320,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "How is Tony?",
+          "translation": null,
+          "start_ms": 28464,
+          "end_ms": 30320,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "He's fine thanks.",
+      "translation": "他也很好，谢谢。",
+      "start_ms": 30480,
+      "end_ms": 33194,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "He's fine thanks.",
+          "translation": null,
+          "start_ms": 30480,
+          "end_ms": 33194,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "How's Emma?",
+      "translation": "艾玛最近怎么样？",
+      "start_ms": 33194,
+      "end_ms": 34520,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "How's Emma?",
+          "translation": null,
+          "start_ms": 33194,
+          "end_ms": 34520,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "She's very well too Helen.",
+      "translation": "她也很好，海伦。",
+      "start_ms": 34608,
+      "end_ms": 37860,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "She's very well too Helen.",
+          "translation": null,
+          "start_ms": 34608,
+          "end_ms": 37860,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Goodbye Helen.",
+      "translation": "再见，海伦。",
+      "start_ms": 38864,
+      "end_ms": 40444,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Goodbye Helen.",
+          "translation": null,
+          "start_ms": 38864,
+          "end_ms": 40444,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Nice to see you.",
+      "translation": "很高兴见到你。",
+      "start_ms": 40444,
+      "end_ms": 42340,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Nice to see you.",
+          "translation": null,
+          "start_ms": 40444,
+          "end_ms": 42340,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Nice to see you too Steven.",
+      "translation": "也很高兴见到你，史蒂文。",
+      "start_ms": 42384,
+      "end_ms": 45860,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Nice to see you too Steven.",
+          "translation": null,
+          "start_ms": 42384,
+          "end_ms": 45860,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Goodbye.",
+      "translation": "再见。",
+      "start_ms": 46340,
+      "end_ms": 47140,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Goodbye.",
+          "translation": null,
+          "start_ms": 46340,
+          "end_ms": 47140,
+          "slot_start": 0,
+          "slot_end": 7,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    }
+  ]
+}

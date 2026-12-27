@@ -1,0 +1,352 @@
+{
+  "slug": "nce1-133",
+  "book": "nce1",
+  "lesson": 133,
+  "title": "Sensational News",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 77432,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Have you just made a new film, Miss Marsh?",
+      "translation": "马什小姐，您刚刚完成了一部新电影的制作吗？",
+      "start_ms": 20560,
+      "end_ms": 24740,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Have you just made a new film, Miss Marsh?",
+          "translation": null,
+          "start_ms": 20560,
+          "end_ms": 24740,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Yes, I have.",
+      "translation": "是的，刚拍完。",
+      "start_ms": 24944,
+      "end_ms": 27500,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Yes, I have.",
+          "translation": null,
+          "start_ms": 24944,
+          "end_ms": 27500,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Are you going to make another?",
+      "translation": "您还要再拍一部吗？",
+      "start_ms": 27760,
+      "end_ms": 30474,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Are you going to make another?",
+          "translation": null,
+          "start_ms": 27760,
+          "end_ms": 30474,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "No, I'm not.",
+      "translation": "不，不打算再拍了。",
+      "start_ms": 30474,
+      "end_ms": 32980,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "No, I'm not.",
+          "translation": null,
+          "start_ms": 30474,
+          "end_ms": 32980,
+          "slot_start": 0,
+          "slot_end": 7,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "I'm going to retire.",
+      "translation": "我打算退休了。",
+      "start_ms": 32980,
+      "end_ms": 35580,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "I'm going to retire.",
+          "translation": null,
+          "start_ms": 32980,
+          "end_ms": 35580,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "I feel very tired.",
+      "translation": "我感到非常疲倦。",
+      "start_ms": 35820,
+      "end_ms": 38740,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "I feel very tired.",
+          "translation": null,
+          "start_ms": 35820,
+          "end_ms": 38740,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "I don't want to make another film for a long time.",
+      "translation": "我很长时间都不想再拍电影了。",
+      "start_ms": 38740,
+      "end_ms": 45080,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "I don't want to make another film for a long time.",
+          "translation": null,
+          "start_ms": 38740,
+          "end_ms": 45080,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Let's buy a newspaper, Liz.",
+      "translation": "我们买份报纸吧，莉兹。",
+      "start_ms": 46128,
+      "end_ms": 49380,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Let's buy a newspaper, Liz.",
+          "translation": null,
+          "start_ms": 46128,
+          "end_ms": 49380,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Listen to this!",
+      "translation": "听这个！",
+      "start_ms": 49936,
+      "end_ms": 52200,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Listen to this!",
+          "translation": null,
+          "start_ms": 49936,
+          "end_ms": 52200,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "'Karen Marsh: Sensational News!",
+      "translation": "凯伦·马什：轰动性新闻！",
+      "start_ms": 52820,
+      "end_ms": 57138,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "'Karen Marsh: Sensational News!",
+          "translation": null,
+          "start_ms": 52820,
+          "end_ms": 57138,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "By our reporter, Alan Jones.",
+      "translation": "由我们的记者艾伦·琼斯报道。",
+      "start_ms": 57138,
+      "end_ms": 60620,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "By our reporter, Alan Jones.",
+          "translation": null,
+          "start_ms": 57138,
+          "end_ms": 60620,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Karen Marsh arrived at London Airport today.",
+      "translation": "凯伦·马什今天抵达了伦敦机场。",
+      "start_ms": 60620,
+      "end_ms": 67120,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Karen Marsh arrived at London Airport today.",
+          "translation": null,
+          "start_ms": 60620,
+          "end_ms": 67120,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "She was wearing a blue dress and a mink coat.",
+      "translation": "她穿着一条蓝色的连衣裙和一件貂皮大衣。",
+      "start_ms": 67460,
+      "end_ms": 73520,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "She was wearing a blue dress and a mink coat.",
+          "translation": null,
+          "start_ms": 67460,
+          "end_ms": 73520,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "She told me she had just made a new film.",
+      "translation": "她告诉我她刚刚完成了一部新电影的制作。",
+      "start_ms": 73520,
+      "end_ms": 78900,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "She told me she had just made a new film.",
+          "translation": null,
+          "start_ms": 73520,
+          "end_ms": 78900,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "She said she was not going to make another.",
+      "translation": "她说她不打算再拍一部了。",
+      "start_ms": 79376,
+      "end_ms": 84500,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "She said she was not going to make another.",
+          "translation": null,
+          "start_ms": 79376,
+          "end_ms": 84500,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "She said she was going to retire.",
+      "translation": "她说她打算退休了。",
+      "start_ms": 85552,
+      "end_ms": 89680,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "She said she was going to retire.",
+          "translation": null,
+          "start_ms": 85552,
+          "end_ms": 89680,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "She told reporters she felt very tired and didn't want to make another film for a long time.'",
+      "translation": "她告诉记者，她感到非常疲惫，而且很长一段时间内都不想再拍电影了。",
+      "start_ms": 90128,
+      "end_ms": 101020,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "She told reporters she felt very tired and didn't want to make another film for a long time.'",
+          "translation": null,
+          "start_ms": 90128,
+          "end_ms": 101020,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "I wonder why!",
+      "translation": "我想知道为什么！",
+      "start_ms": 101744,
+      "end_ms": 103960,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "I wonder why!",
+          "translation": null,
+          "start_ms": 101744,
+          "end_ms": 103960,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    }
+  ]
+}

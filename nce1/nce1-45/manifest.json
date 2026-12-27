@@ -1,0 +1,352 @@
+{
+  "slug": "nce1-45",
+  "book": "nce1",
+  "lesson": 45,
+  "title": "The Boss's Letter",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 43156,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Can you come here a minute, please, Bob?",
+      "translation": "鲍勃，你能过来一下吗？",
+      "start_ms": 17328,
+      "end_ms": 21220,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Can you come here a minute, please, Bob?",
+          "translation": null,
+          "start_ms": 17328,
+          "end_ms": 21220,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Yes, sir?",
+      "translation": "什么事，先生？",
+      "start_ms": 21456,
+      "end_ms": 22960,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Yes, sir?",
+          "translation": null,
+          "start_ms": 21456,
+          "end_ms": 22960,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Where's Pamela?",
+      "translation": "帕梅拉在哪里？",
+      "start_ms": 23640,
+      "end_ms": 25400,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Where's Pamela?",
+          "translation": null,
+          "start_ms": 23640,
+          "end_ms": 25400,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "She's next door.",
+      "translation": "她在隔壁。",
+      "start_ms": 25872,
+      "end_ms": 27960,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "She's next door.",
+          "translation": null,
+          "start_ms": 25872,
+          "end_ms": 27960,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "She's in her office, sir.",
+      "translation": "她现在在她的办公室里，先生。",
+      "start_ms": 28080,
+      "end_ms": 30560,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "She's in her office, sir.",
+          "translation": null,
+          "start_ms": 28080,
+          "end_ms": 30560,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Can she type this letter for me?",
+      "translation": "她能帮我打这封信吗？",
+      "start_ms": 31180,
+      "end_ms": 34740,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Can she type this letter for me?",
+          "translation": null,
+          "start_ms": 31180,
+          "end_ms": 34740,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Ask her, please.",
+      "translation": "请你去问问她。",
+      "start_ms": 34880,
+      "end_ms": 36630,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Ask her, please.",
+          "translation": null,
+          "start_ms": 34880,
+          "end_ms": 36630,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Yes, sir.",
+      "translation": "是的，先生。",
+      "start_ms": 36630,
+      "end_ms": 38120,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Yes, sir.",
+          "translation": null,
+          "start_ms": 36630,
+          "end_ms": 38120,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Can you type this letter for the boss, please, Pamela?",
+      "translation": "帕梅拉，你能帮老板把这封信打出来吗？",
+      "start_ms": 39024,
+      "end_ms": 43720,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Can you type this letter for the boss, please, Pamela?",
+          "translation": null,
+          "start_ms": 39024,
+          "end_ms": 43720,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Yes, of course I can.",
+      "translation": "当然可以。",
+      "start_ms": 43728,
+      "end_ms": 47020,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Yes, of course I can.",
+          "translation": null,
+          "start_ms": 43728,
+          "end_ms": 47020,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Here you are.",
+      "translation": "给你。",
+      "start_ms": 47408,
+      "end_ms": 49008,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Here you are.",
+          "translation": null,
+          "start_ms": 47408,
+          "end_ms": 49008,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Thank you, Bob.",
+      "translation": "谢谢你，鲍勃。",
+      "start_ms": 49008,
+      "end_ms": 50900,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Thank you, Bob.",
+          "translation": null,
+          "start_ms": 49008,
+          "end_ms": 50900,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Bob!",
+      "translation": "鲍勃！",
+      "start_ms": 51504,
+      "end_ms": 52780,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Bob!",
+          "translation": null,
+          "start_ms": 51504,
+          "end_ms": 52780,
+          "slot_start": 0,
+          "slot_end": 3,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Yes?",
+      "translation": "什么事？",
+      "start_ms": 52784,
+      "end_ms": 53990,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Yes?",
+          "translation": null,
+          "start_ms": 52784,
+          "end_ms": 53990,
+          "slot_start": 0,
+          "slot_end": 3,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "What's the matter?",
+      "translation": "怎么了？",
+      "start_ms": 53990,
+      "end_ms": 55380,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "What's the matter?",
+          "translation": null,
+          "start_ms": 53990,
+          "end_ms": 55380,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "I can't type this letter.",
+      "translation": "我打不了这封信。",
+      "start_ms": 55760,
+      "end_ms": 58700,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "I can't type this letter.",
+          "translation": null,
+          "start_ms": 55760,
+          "end_ms": 58700,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "I can't read it!",
+      "translation": "我看不清这上面的字！",
+      "start_ms": 58960,
+      "end_ms": 61276,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "I can't read it!",
+          "translation": null,
+          "start_ms": 58960,
+          "end_ms": 61276,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "The boss's handwriting is terrible!",
+      "translation": "老板的笔迹太糟糕了！",
+      "start_ms": 61276,
+      "end_ms": 65300,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "The boss's handwriting is terrible!",
+          "translation": null,
+          "start_ms": 61276,
+          "end_ms": 65300,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    }
+  ]
+}

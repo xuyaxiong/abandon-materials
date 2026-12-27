@@ -1,0 +1,447 @@
+{
+  "slug": "nce1-81",
+  "book": "nce1",
+  "lesson": 81,
+  "title": "Roast Beef and Potatoes",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 54996,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Hi, Carol! Where's Tom?",
+      "translation": "嗨，卡罗尔！汤姆在哪儿？",
+      "start_ms": 16656,
+      "end_ms": 19980,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Hi, Carol! Where's Tom?",
+          "translation": null,
+          "start_ms": 16656,
+          "end_ms": 19980,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "He's upstairs.",
+      "translation": "他在楼上。",
+      "start_ms": 20016,
+      "end_ms": 22000,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "He's upstairs.",
+          "translation": null,
+          "start_ms": 20016,
+          "end_ms": 22000,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "He's having a bath.",
+      "translation": "他在洗澡。",
+      "start_ms": 22128,
+      "end_ms": 24848,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "He's having a bath.",
+          "translation": null,
+          "start_ms": 22128,
+          "end_ms": 24848,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Tom!",
+      "translation": "汤姆！",
+      "start_ms": 24944,
+      "end_ms": 26200,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Tom!",
+          "translation": null,
+          "start_ms": 24944,
+          "end_ms": 26200,
+          "slot_start": 0,
+          "slot_end": 3,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Yes?",
+      "translation": "什么事？",
+      "start_ms": 26448,
+      "end_ms": 27700,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Yes?",
+          "translation": null,
+          "start_ms": 26448,
+          "end_ms": 27700,
+          "slot_start": 0,
+          "slot_end": 3,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Sam's here.",
+      "translation": "山姆来了。",
+      "start_ms": 28040,
+      "end_ms": 29400,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Sam's here.",
+          "translation": null,
+          "start_ms": 28040,
+          "end_ms": 29400,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "I'm nearly ready.",
+      "translation": "我差不多准备好了。",
+      "start_ms": 29808,
+      "end_ms": 31920,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "I'm nearly ready.",
+          "translation": null,
+          "start_ms": 29808,
+          "end_ms": 31920,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Hello, Sam.",
+      "translation": "你好，山姆。",
+      "start_ms": 32560,
+      "end_ms": 34160,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Hello, Sam.",
+          "translation": null,
+          "start_ms": 32560,
+          "end_ms": 34160,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Have a cigarette.",
+      "translation": "来一支烟吧。",
+      "start_ms": 34384,
+      "end_ms": 36400,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Have a cigarette.",
+          "translation": null,
+          "start_ms": 34384,
+          "end_ms": 36400,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "No, thanks, Tom.",
+      "translation": "不，谢谢，汤姆。",
+      "start_ms": 36400,
+      "end_ms": 38500,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "No, thanks, Tom.",
+          "translation": null,
+          "start_ms": 36400,
+          "end_ms": 38500,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Have a glass of whisky then.",
+      "translation": "那就喝一杯威士忌吧。",
+      "start_ms": 38800,
+      "end_ms": 41460,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Have a glass of whisky then.",
+          "translation": null,
+          "start_ms": 38800,
+          "end_ms": 41460,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "OK.",
+      "translation": "好的。",
+      "start_ms": 41460,
+      "end_ms": 42480,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "OK.",
+          "translation": null,
+          "start_ms": 41460,
+          "end_ms": 42480,
+          "slot_start": 0,
+          "slot_end": 2,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Thanks.",
+      "translation": "谢谢。",
+      "start_ms": 42480,
+      "end_ms": 43440,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Thanks.",
+          "translation": null,
+          "start_ms": 42480,
+          "end_ms": 43440,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Is dinner ready, Carol?",
+      "translation": "卡罗尔，晚餐准备好了吗？",
+      "start_ms": 43840,
+      "end_ms": 46140,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Is dinner ready, Carol?",
+          "translation": null,
+          "start_ms": 43840,
+          "end_ms": 46140,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "It's nearly ready.",
+      "translation": "快准备好了。",
+      "start_ms": 47504,
+      "end_ms": 49720,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "It's nearly ready.",
+          "translation": null,
+          "start_ms": 47504,
+          "end_ms": 49720,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "We can have dinner at seven o'clock.",
+      "translation": "我们可以在七点钟吃晚饭。",
+      "start_ms": 49744,
+      "end_ms": 53872,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "We can have dinner at seven o'clock.",
+          "translation": null,
+          "start_ms": 49744,
+          "end_ms": 53872,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Sam and I had lunch together today.",
+      "translation": "今天我和山姆一起吃了午饭。",
+      "start_ms": 54480,
+      "end_ms": 58140,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Sam and I had lunch together today.",
+          "translation": null,
+          "start_ms": 54480,
+          "end_ms": 58140,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "We went to a restaurant.",
+      "translation": "我们去了餐厅。",
+      "start_ms": 58320,
+      "end_ms": 60700,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "We went to a restaurant.",
+          "translation": null,
+          "start_ms": 58320,
+          "end_ms": 60700,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "What did you have?",
+      "translation": "你吃了什么？",
+      "start_ms": 60848,
+      "end_ms": 62900,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "What did you have?",
+          "translation": null,
+          "start_ms": 60848,
+          "end_ms": 62900,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "We had roast beef and potatoes.",
+      "translation": "我们吃了烤牛肉和土豆。",
+      "start_ms": 63100,
+      "end_ms": 66620,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "We had roast beef and potatoes.",
+          "translation": null,
+          "start_ms": 63100,
+          "end_ms": 66620,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "Oh!",
+      "translation": "哦！",
+      "start_ms": 66736,
+      "end_ms": 67960,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "Oh!",
+          "translation": null,
+          "start_ms": 66736,
+          "end_ms": 67960,
+          "slot_start": 0,
+          "slot_end": 2,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "What's the matter, Carol?",
+      "translation": "怎么了，卡罗尔？",
+      "start_ms": 68368,
+      "end_ms": 70540,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "What's the matter, Carol?",
+          "translation": null,
+          "start_ms": 68368,
+          "end_ms": 70540,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "Well, you're going to have roast beef and potatoes again tonight!",
+      "translation": "嗯，今晚你们又要吃烤牛肉和土豆了！",
+      "start_ms": 70720,
+      "end_ms": 77700,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "Well, you're going to have roast beef and potatoes again tonight!",
+          "translation": null,
+          "start_ms": 70720,
+          "end_ms": 77700,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    }
+  ]
+}

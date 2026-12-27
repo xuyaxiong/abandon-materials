@@ -1,0 +1,238 @@
+{
+  "slug": "nce1-25",
+  "book": "nce1",
+  "lesson": 25,
+  "title": "Mrs. Smith's Kitchen",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 41620,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Mrs. Smith's kitchen is small.",
+      "translation": "史密斯太太的厨房很小。",
+      "start_ms": 18000,
+      "end_ms": 21940,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Mrs. Smith's kitchen is small.",
+          "translation": null,
+          "start_ms": 18000,
+          "end_ms": 21940,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "There is a refrigerator in the kitchen.",
+      "translation": "厨房里有一台冰箱。",
+      "start_ms": 22768,
+      "end_ms": 27080,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "There is a refrigerator in the kitchen.",
+          "translation": null,
+          "start_ms": 22768,
+          "end_ms": 27080,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The refrigerator is white.",
+      "translation": "冰箱是白色的。",
+      "start_ms": 27376,
+      "end_ms": 30768,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The refrigerator is white.",
+          "translation": null,
+          "start_ms": 27376,
+          "end_ms": 30768,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "It is on the right.",
+      "translation": "它在右边。",
+      "start_ms": 31280,
+      "end_ms": 34192,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "It is on the right.",
+          "translation": null,
+          "start_ms": 31280,
+          "end_ms": 34192,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "There is an electric cooker in the kitchen.",
+      "translation": "厨房里有一台电炉。",
+      "start_ms": 34672,
+      "end_ms": 38980,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "There is an electric cooker in the kitchen.",
+          "translation": null,
+          "start_ms": 34672,
+          "end_ms": 38980,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "The cooker is blue.",
+      "translation": "这个炉子是蓝色的。",
+      "start_ms": 39340,
+      "end_ms": 41860,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "The cooker is blue.",
+          "translation": null,
+          "start_ms": 39340,
+          "end_ms": 41860,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "It is on the left.",
+      "translation": "它在左边。",
+      "start_ms": 42608,
+      "end_ms": 45328,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "It is on the left.",
+          "translation": null,
+          "start_ms": 42608,
+          "end_ms": 45328,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "There is a table in the middle of the room.",
+      "translation": "房间中央有一张桌子。",
+      "start_ms": 45904,
+      "end_ms": 50480,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "There is a table in the middle of the room.",
+          "translation": null,
+          "start_ms": 45904,
+          "end_ms": 50480,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "There is a bottle on the table.",
+      "translation": "桌子上有一个瓶子。",
+      "start_ms": 51216,
+      "end_ms": 54620,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "There is a bottle on the table.",
+          "translation": null,
+          "start_ms": 51216,
+          "end_ms": 54620,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "The bottle is empty.",
+      "translation": "这个瓶子是空的。",
+      "start_ms": 54960,
+      "end_ms": 57780,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "The bottle is empty.",
+          "translation": null,
+          "start_ms": 54960,
+          "end_ms": 57780,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "There is a cup on the table, too.",
+      "translation": "桌子上还有一个杯子。",
+      "start_ms": 58832,
+      "end_ms": 62840,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "There is a cup on the table, too.",
+          "translation": null,
+          "start_ms": 58832,
+          "end_ms": 62840,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "The cup is clean.",
+      "translation": "这个杯子是干净的。",
+      "start_ms": 63472,
+      "end_ms": 66180,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "The cup is clean.",
+          "translation": null,
+          "start_ms": 63472,
+          "end_ms": 66180,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    }
+  ]
+}

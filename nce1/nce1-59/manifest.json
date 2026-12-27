@@ -1,0 +1,371 @@
+{
+  "slug": "nce1-59",
+  "book": "nce1",
+  "lesson": 59,
+  "title": "Is That All",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 52892,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "I want some envelopes, please.",
+      "translation": "请给我一些信封。",
+      "start_ms": 15984,
+      "end_ms": 19400,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "I want some envelopes, please.",
+          "translation": null,
+          "start_ms": 15984,
+          "end_ms": 19400,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Do you want the large size or the small size?",
+      "translation": "您想要大号的还是小号的？",
+      "start_ms": 19920,
+      "end_ms": 24300,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Do you want the large size or the small size?",
+          "translation": null,
+          "start_ms": 19920,
+          "end_ms": 24300,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The large size, please.",
+      "translation": "请给我大号的。",
+      "start_ms": 24848,
+      "end_ms": 27640,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The large size, please.",
+          "translation": null,
+          "start_ms": 24848,
+          "end_ms": 27640,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Do you have any writing paper?",
+      "translation": "你们有写字用的纸吗？",
+      "start_ms": 28208,
+      "end_ms": 31540,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Do you have any writing paper?",
+          "translation": null,
+          "start_ms": 28208,
+          "end_ms": 31540,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Yes, we do.",
+      "translation": "是的，我们有。",
+      "start_ms": 31600,
+      "end_ms": 33380,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Yes, we do.",
+          "translation": null,
+          "start_ms": 31600,
+          "end_ms": 33380,
+          "slot_start": 0,
+          "slot_end": 7,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "I don't have any small pads.",
+      "translation": "我没有小号的便笺本。",
+      "start_ms": 34096,
+      "end_ms": 37680,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "I don't have any small pads.",
+          "translation": null,
+          "start_ms": 34096,
+          "end_ms": 37680,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "I only have large ones.",
+      "translation": "我只有大号的便笺本。",
+      "start_ms": 38000,
+      "end_ms": 40960,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "I only have large ones.",
+          "translation": null,
+          "start_ms": 38000,
+          "end_ms": 40960,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Do you want a pad?",
+      "translation": "您要一本便笺本吗？",
+      "start_ms": 41328,
+      "end_ms": 43780,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Do you want a pad?",
+          "translation": null,
+          "start_ms": 41328,
+          "end_ms": 43780,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Yes, please.",
+      "translation": "好的，请给我一本。",
+      "start_ms": 43824,
+      "end_ms": 45800,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Yes, please.",
+          "translation": null,
+          "start_ms": 43824,
+          "end_ms": 45800,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "And I want some glue.",
+      "translation": "我还需要一些胶水。",
+      "start_ms": 46100,
+      "end_ms": 48980,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "And I want some glue.",
+          "translation": null,
+          "start_ms": 46100,
+          "end_ms": 48980,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "A bottle of glue.",
+      "translation": "一瓶胶水。",
+      "start_ms": 49552,
+      "end_ms": 51820,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "A bottle of glue.",
+          "translation": null,
+          "start_ms": 49552,
+          "end_ms": 51820,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "And I want a large box of chalk, too.",
+      "translation": "我还需要一大盒粉笔。",
+      "start_ms": 52752,
+      "end_ms": 57720,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "And I want a large box of chalk, too.",
+          "translation": null,
+          "start_ms": 52752,
+          "end_ms": 57720,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "I only have small boxes.",
+      "translation": "我只有小盒的。",
+      "start_ms": 57872,
+      "end_ms": 61000,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "I only have small boxes.",
+          "translation": null,
+          "start_ms": 57872,
+          "end_ms": 61000,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Do you want one?",
+      "translation": "您要一盒吗？",
+      "start_ms": 61136,
+      "end_ms": 62828,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Do you want one?",
+          "translation": null,
+          "start_ms": 61136,
+          "end_ms": 62828,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "No, thank you.",
+      "translation": "不，谢谢。",
+      "start_ms": 62828,
+      "end_ms": 64580,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "No, thank you.",
+          "translation": null,
+          "start_ms": 62828,
+          "end_ms": 64580,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Is that all?",
+      "translation": "就这些吗？",
+      "start_ms": 64592,
+      "end_ms": 66318,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Is that all?",
+          "translation": null,
+          "start_ms": 64592,
+          "end_ms": 66318,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "That's all, thank you.",
+      "translation": "就这些，谢谢。",
+      "start_ms": 66318,
+      "end_ms": 68982,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "That's all, thank you.",
+          "translation": null,
+          "start_ms": 66318,
+          "end_ms": 68982,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "What else do you want?",
+      "translation": "您还想要什么？",
+      "start_ms": 68982,
+      "end_ms": 71200,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "What else do you want?",
+          "translation": null,
+          "start_ms": 68982,
+          "end_ms": 71200,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "I want my change.",
+      "translation": "我要我的零钱。",
+      "start_ms": 71216,
+      "end_ms": 74140,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "I want my change.",
+          "translation": null,
+          "start_ms": 71216,
+          "end_ms": 74140,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    }
+  ]
+}

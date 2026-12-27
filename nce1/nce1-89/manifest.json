@@ -1,0 +1,409 @@
+{
+  "slug": "nce1-89",
+  "book": "nce1",
+  "lesson": 89,
+  "title": "For Sale",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 64592,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Good afternoon.",
+      "translation": "下午好。",
+      "start_ms": 15984,
+      "end_ms": 17620,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Good afternoon.",
+          "translation": null,
+          "start_ms": 15984,
+          "end_ms": 17620,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I believe that this house is for sale.",
+      "translation": "我认为这栋房子正在出售。",
+      "start_ms": 18064,
+      "end_ms": 22438,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I believe that this house is for sale.",
+          "translation": null,
+          "start_ms": 18064,
+          "end_ms": 22438,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "That's right.",
+      "translation": "没错。",
+      "start_ms": 22438,
+      "end_ms": 23860,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "That's right.",
+          "translation": null,
+          "start_ms": 22438,
+          "end_ms": 23860,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "May I have a look at it, please?",
+      "translation": "我可以看看吗？",
+      "start_ms": 24260,
+      "end_ms": 27580,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "May I have a look at it, please?",
+          "translation": null,
+          "start_ms": 24260,
+          "end_ms": 27580,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Yes, of course.",
+      "translation": "当然可以。",
+      "start_ms": 27664,
+      "end_ms": 29522,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Yes, of course.",
+          "translation": null,
+          "start_ms": 27664,
+          "end_ms": 29522,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Come in.",
+      "translation": "请进来。",
+      "start_ms": 29522,
+      "end_ms": 30740,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Come in.",
+          "translation": null,
+          "start_ms": 29522,
+          "end_ms": 30740,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "How long have you lived here?",
+      "translation": "您在这里住了多久？",
+      "start_ms": 31344,
+      "end_ms": 34420,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "How long have you lived here?",
+          "translation": null,
+          "start_ms": 31344,
+          "end_ms": 34420,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "I've lived here for twenty years.",
+      "translation": "我在这里已经住了二十年。",
+      "start_ms": 34544,
+      "end_ms": 38460,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "I've lived here for twenty years.",
+          "translation": null,
+          "start_ms": 34544,
+          "end_ms": 38460,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Twenty years!",
+      "translation": "二十年了！",
+      "start_ms": 38460,
+      "end_ms": 40020,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Twenty years!",
+          "translation": null,
+          "start_ms": 38460,
+          "end_ms": 40020,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "That's a long time.",
+      "translation": "那真是很长的时间啊。",
+      "start_ms": 40144,
+      "end_ms": 42422,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "That's a long time.",
+          "translation": null,
+          "start_ms": 40144,
+          "end_ms": 42422,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Yes, I've been here since 1976.",
+      "translation": "是的，我从1976年就住在这里了。",
+      "start_ms": 42422,
+      "end_ms": 46760,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Yes, I've been here since 1976.",
+          "translation": null,
+          "start_ms": 42422,
+          "end_ms": 46760,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Then why do you want to sell it?",
+      "translation": "那你为什么想卖掉它呢？",
+      "start_ms": 47792,
+      "end_ms": 51584,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Then why do you want to sell it?",
+          "translation": null,
+          "start_ms": 47792,
+          "end_ms": 51584,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Because I've just retired.",
+      "translation": "因为我刚刚退休了。",
+      "start_ms": 51584,
+      "end_ms": 54340,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Because I've just retired.",
+          "translation": null,
+          "start_ms": 51584,
+          "end_ms": 54340,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "I want to buy a small house in the country.",
+      "translation": "我想在乡下买一座小房子。",
+      "start_ms": 54480,
+      "end_ms": 58880,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "I want to buy a small house in the country.",
+          "translation": null,
+          "start_ms": 54480,
+          "end_ms": 58880,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "How much does this house cost?",
+      "translation": "这房子多少钱？",
+      "start_ms": 59920,
+      "end_ms": 63200,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "How much does this house cost?",
+          "translation": null,
+          "start_ms": 59920,
+          "end_ms": 63200,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "£68,500.",
+      "translation": "68,500英镑。",
+      "start_ms": 64600,
+      "end_ms": 67160,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "68,500.",
+          "translation": null,
+          "start_ms": 64600,
+          "end_ms": 67160,
+          "slot_start": 0,
+          "slot_end": 5,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "That's a lot of money!",
+      "translation": "那可是一大笔钱啊！",
+      "start_ms": 68080,
+      "end_ms": 70572,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "That's a lot of money!",
+          "translation": null,
+          "start_ms": 68080,
+          "end_ms": 70572,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "It's worth every penny of it.",
+      "translation": "这笔钱花得很值。",
+      "start_ms": 70572,
+      "end_ms": 73680,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "It's worth every penny of it.",
+          "translation": null,
+          "start_ms": 70572,
+          "end_ms": 73680,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "Well, I like the house, but I can't decide yet.",
+      "translation": "嗯，我很喜欢这房子，但我还没决定下来。",
+      "start_ms": 73680,
+      "end_ms": 79952,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "Well, I like the house, but I can't decide yet.",
+          "translation": null,
+          "start_ms": 73680,
+          "end_ms": 79952,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "My wife must see it first.",
+      "translation": "我得先让我妻子看看才行。",
+      "start_ms": 80112,
+      "end_ms": 83568,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "My wife must see it first.",
+          "translation": null,
+          "start_ms": 80112,
+          "end_ms": 83568,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "Women always have the last word.",
+      "translation": "女人总是有最终发言权。",
+      "start_ms": 83580,
+      "end_ms": 87060,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "Women always have the last word.",
+          "translation": null,
+          "start_ms": 83580,
+          "end_ms": 87060,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    }
+  ]
+}

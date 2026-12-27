@@ -1,0 +1,361 @@
+{
+  "slug": "nce1-139",
+  "book": "nce1",
+  "lesson": 139,
+  "title": "Is That You, John",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 74764,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Is that you, John?",
+      "translation": "那是你吗，约翰？",
+      "start_ms": 19952,
+      "end_ms": 22340,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Is that you, John?",
+          "translation": null,
+          "start_ms": 19952,
+          "end_ms": 22340,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Yes, speaking.",
+      "translation": "是的，我就是。",
+      "start_ms": 22384,
+      "end_ms": 24220,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Yes, speaking.",
+          "translation": null,
+          "start_ms": 22384,
+          "end_ms": 24220,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Tell Mary we'll be late for dinner this evening.",
+      "translation": "告诉玛丽，我们今晚吃晚饭会迟到。",
+      "start_ms": 24520,
+      "end_ms": 28900,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Tell Mary we'll be late for dinner this evening.",
+          "translation": null,
+          "start_ms": 24520,
+          "end_ms": 28900,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "I'm afraid I don't understand.",
+      "translation": "恐怕我不太明白。",
+      "start_ms": 29008,
+      "end_ms": 32380,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "I'm afraid I don't understand.",
+          "translation": null,
+          "start_ms": 29008,
+          "end_ms": 32380,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Hasn't Mary told you?",
+      "translation": "玛丽不是已经告诉你了吗？",
+      "start_ms": 33020,
+      "end_ms": 35500,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Hasn't Mary told you?",
+          "translation": null,
+          "start_ms": 33020,
+          "end_ms": 35500,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "She invited Charlotte and me to dinner this evening.",
+      "translation": "她邀请了夏洛特和我今晚一起吃晚餐。",
+      "start_ms": 35760,
+      "end_ms": 40560,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "She invited Charlotte and me to dinner this evening.",
+          "translation": null,
+          "start_ms": 35760,
+          "end_ms": 40560,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "I said I would be at your house at six o'clock, but the boss wants me to do some extra work.",
+      "translation": "我说过六点会去你家，但老板让我去做一些额外的工作。",
+      "start_ms": 41136,
+      "end_ms": 50880,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "I said I would be at your house at six o'clock,",
+          "translation": null,
+          "start_ms": 41136,
+          "end_ms": 46432,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "but the boss wants me to do some extra work.",
+          "translation": null,
+          "start_ms": 46432,
+          "end_ms": 50880,
+          "slot_start": 35,
+          "slot_end": 69,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "I'll have to stay at the office.",
+      "translation": "我得留在办公室。",
+      "start_ms": 51152,
+      "end_ms": 54200,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "I'll have to stay at the office.",
+          "translation": null,
+          "start_ms": 51152,
+          "end_ms": 54200,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "I don't know when I'll finish.",
+      "translation": "我不知道我什么时候能完成这项工作。",
+      "start_ms": 54416,
+      "end_ms": 57320,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "I don't know when I'll finish.",
+          "translation": null,
+          "start_ms": 54416,
+          "end_ms": 57320,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Oh, and by the way, my wife wants to know if Mary needs any help.",
+      "translation": "哦，顺便问一下，我妻子想知道玛丽是否需要帮忙。",
+      "start_ms": 57776,
+      "end_ms": 65584,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Oh, and by the way, my wife wants to know if Mary needs any help.",
+          "translation": null,
+          "start_ms": 57776,
+          "end_ms": 65584,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "I don't know what you're talking about.",
+      "translation": "我不明白你在说什么。",
+      "start_ms": 65776,
+      "end_ms": 69800,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "I don't know what you're talking about.",
+          "translation": null,
+          "start_ms": 65776,
+          "end_ms": 69800,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "That is John Smith, isn't it?",
+      "translation": "那个人是约翰·史密斯，对吧？",
+      "start_ms": 70384,
+      "end_ms": 74064,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "That is John Smith, isn't it?",
+          "translation": null,
+          "start_ms": 70384,
+          "end_ms": 74064,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Yes, I'm John Smith.",
+      "translation": "是的，我就是约翰·史密斯。",
+      "start_ms": 74064,
+      "end_ms": 76620,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Yes, I'm John Smith.",
+          "translation": null,
+          "start_ms": 74064,
+          "end_ms": 76620,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "You are John Smith, the engineer, aren't you?",
+      "translation": "你是那位工程师约翰·史密斯，对吗？",
+      "start_ms": 76880,
+      "end_ms": 82070,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "You are John Smith, the engineer, aren't you?",
+          "translation": null,
+          "start_ms": 76880,
+          "end_ms": 82070,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "That's right.",
+      "translation": "没错。",
+      "start_ms": 82070,
+      "end_ms": 83440,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "That's right.",
+          "translation": null,
+          "start_ms": 82070,
+          "end_ms": 83440,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "You work for the Overseas Engineering Company, don't you?",
+      "translation": "你在海外工程公司工作，对吗？",
+      "start_ms": 84016,
+      "end_ms": 89964,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "You work for the Overseas Engineering Company, don't you?",
+          "translation": null,
+          "start_ms": 84016,
+          "end_ms": 89964,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "No, I don't.",
+      "translation": "不，我不在那里工作。",
+      "start_ms": 89964,
+      "end_ms": 91740,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "No, I don't.",
+          "translation": null,
+          "start_ms": 89964,
+          "end_ms": 91740,
+          "slot_start": 0,
+          "slot_end": 7,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "I'm John Smith the telephone engineer and I'm repairing your telephone line.",
+      "translation": "我是电话工程师约翰·史密斯，我正在修理你们的电话线路。",
+      "start_ms": 91740,
+      "end_ms": 99200,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "I'm John Smith the telephone engineer and I'm repairing your telephone line.",
+          "translation": null,
+          "start_ms": 91740,
+          "end_ms": 99200,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    }
+  ]
+}

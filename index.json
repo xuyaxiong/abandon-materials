@@ -1,6 +1,11 @@
 {
   "books": [
     {
+      "id": "nce1",
+      "title": "新概念英语第一册",
+      "lesson_count": 72
+    },
+    {
       "id": "nce3",
       "title": "新概念英语第三册",
       "lesson_count": 60
@@ -12,6 +17,582 @@
     }
   ],
   "lessons": [
+    {
+      "slug": "nce1-01",
+      "book": "nce1",
+      "lesson": 1,
+      "title": "Excuse Me",
+      "sentence_count": 7,
+      "duration_ms": 15060
+    },
+    {
+      "slug": "nce1-03",
+      "book": "nce1",
+      "lesson": 3,
+      "title": "Sorry, Sir.",
+      "sentence_count": 12,
+      "duration_ms": 31168
+    },
+    {
+      "slug": "nce1-05",
+      "book": "nce1",
+      "lesson": 5,
+      "title": "Nice to Meet You.",
+      "sentence_count": 20,
+      "duration_ms": 47476
+    },
+    {
+      "slug": "nce1-07",
+      "book": "nce1",
+      "lesson": 7,
+      "title": "Are You a Teacher",
+      "sentence_count": 16,
+      "duration_ms": 39032
+    },
+    {
+      "slug": "nce1-09",
+      "book": "nce1",
+      "lesson": 9,
+      "title": "How Are You Today",
+      "sentence_count": 14,
+      "duration_ms": 28956
+    },
+    {
+      "slug": "nce1-11",
+      "book": "nce1",
+      "lesson": 11,
+      "title": "Is This Your Shirt",
+      "sentence_count": 16,
+      "duration_ms": 31640
+    },
+    {
+      "slug": "nce1-13",
+      "book": "nce1",
+      "lesson": 13,
+      "title": "A New Dress",
+      "sentence_count": 13,
+      "duration_ms": 30632
+    },
+    {
+      "slug": "nce1-15",
+      "book": "nce1",
+      "lesson": 15,
+      "title": "Your Passports, Please.",
+      "sentence_count": 18,
+      "duration_ms": 42796
+    },
+    {
+      "slug": "nce1-17",
+      "book": "nce1",
+      "lesson": 17,
+      "title": "How do you do",
+      "sentence_count": 16,
+      "duration_ms": 51516
+    },
+    {
+      "slug": "nce1-19",
+      "book": "nce1",
+      "lesson": 19,
+      "title": "Tired and Thirsty",
+      "sentence_count": 14,
+      "duration_ms": 34488
+    },
+    {
+      "slug": "nce1-21",
+      "book": "nce1",
+      "lesson": 21,
+      "title": "Which Book",
+      "sentence_count": 8,
+      "duration_ms": 17392
+    },
+    {
+      "slug": "nce1-23",
+      "book": "nce1",
+      "lesson": 23,
+      "title": "Which Glasses",
+      "sentence_count": 9,
+      "duration_ms": 18628
+    },
+    {
+      "slug": "nce1-25",
+      "book": "nce1",
+      "lesson": 25,
+      "title": "Mrs. Smith's Kitchen",
+      "sentence_count": 12,
+      "duration_ms": 41620
+    },
+    {
+      "slug": "nce1-27",
+      "book": "nce1",
+      "lesson": 27,
+      "title": "Mrs. Smith's Living Room",
+      "sentence_count": 13,
+      "duration_ms": 49504
+    },
+    {
+      "slug": "nce1-29",
+      "book": "nce1",
+      "lesson": 29,
+      "title": "Come In, Amy.",
+      "sentence_count": 9,
+      "duration_ms": 26916
+    },
+    {
+      "slug": "nce1-31",
+      "book": "nce1",
+      "lesson": 31,
+      "title": "Where's Sally",
+      "sentence_count": 14,
+      "duration_ms": 35984
+    },
+    {
+      "slug": "nce1-33",
+      "book": "nce1",
+      "lesson": 33,
+      "title": "A Fine Day",
+      "sentence_count": 10,
+      "duration_ms": 39528
+    },
+    {
+      "slug": "nce1-35",
+      "book": "nce1",
+      "lesson": 35,
+      "title": "Our Village",
+      "sentence_count": 15,
+      "duration_ms": 52852
+    },
+    {
+      "slug": "nce1-37",
+      "book": "nce1",
+      "lesson": 37,
+      "title": "Making a Bookcase",
+      "sentence_count": 18,
+      "duration_ms": 45140
+    },
+    {
+      "slug": "nce1-39",
+      "book": "nce1",
+      "lesson": 39,
+      "title": "Don't Drop It",
+      "sentence_count": 12,
+      "duration_ms": 40868
+    },
+    {
+      "slug": "nce1-41",
+      "book": "nce1",
+      "lesson": 41,
+      "title": "Penny's Bag",
+      "sentence_count": 16,
+      "duration_ms": 41200
+    },
+    {
+      "slug": "nce1-43",
+      "book": "nce1",
+      "lesson": 43,
+      "title": "Hurry Up",
+      "sentence_count": 17,
+      "duration_ms": 49200
+    },
+    {
+      "slug": "nce1-45",
+      "book": "nce1",
+      "lesson": 45,
+      "title": "The Boss's Letter",
+      "sentence_count": 18,
+      "duration_ms": 43156
+    },
+    {
+      "slug": "nce1-47",
+      "book": "nce1",
+      "lesson": 47,
+      "title": "A Cup of Coffee",
+      "sentence_count": 14,
+      "duration_ms": 35368
+    },
+    {
+      "slug": "nce1-49",
+      "book": "nce1",
+      "lesson": 49,
+      "title": "At the Butcher's",
+      "sentence_count": 15,
+      "duration_ms": 52204
+    },
+    {
+      "slug": "nce1-51",
+      "book": "nce1",
+      "lesson": 51,
+      "title": "A Pleasant Climate",
+      "sentence_count": 16,
+      "duration_ms": 61712
+    },
+    {
+      "slug": "nce1-53",
+      "book": "nce1",
+      "lesson": 53,
+      "title": "An Interesting Climate",
+      "sentence_count": 15,
+      "duration_ms": 68148
+    },
+    {
+      "slug": "nce1-55",
+      "book": "nce1",
+      "lesson": 55,
+      "title": "The Sawyer Family",
+      "sentence_count": 15,
+      "duration_ms": 63464
+    },
+    {
+      "slug": "nce1-57",
+      "book": "nce1",
+      "lesson": 57,
+      "title": "An Unusual Day",
+      "sentence_count": 14,
+      "duration_ms": 74128
+    },
+    {
+      "slug": "nce1-59",
+      "book": "nce1",
+      "lesson": 59,
+      "title": "Is That All",
+      "sentence_count": 19,
+      "duration_ms": 52892
+    },
+    {
+      "slug": "nce1-61",
+      "book": "nce1",
+      "lesson": 61,
+      "title": "A Bad Cold",
+      "sentence_count": 16,
+      "duration_ms": 53108
+    },
+    {
+      "slug": "nce1-63",
+      "book": "nce1",
+      "lesson": 63,
+      "title": "Thank You, Doctor.",
+      "sentence_count": 20,
+      "duration_ms": 70288
+    },
+    {
+      "slug": "nce1-65",
+      "book": "nce1",
+      "lesson": 65,
+      "title": "Not a Baby",
+      "sentence_count": 22,
+      "duration_ms": 64392
+    },
+    {
+      "slug": "nce1-67",
+      "book": "nce1",
+      "lesson": 67,
+      "title": "The Weekend",
+      "sentence_count": 16,
+      "duration_ms": 58788
+    },
+    {
+      "slug": "nce1-69",
+      "book": "nce1",
+      "lesson": 69,
+      "title": "The Car Race",
+      "sentence_count": 15,
+      "duration_ms": 74604
+    },
+    {
+      "slug": "nce1-71",
+      "book": "nce1",
+      "lesson": 71,
+      "title": "He's Awful",
+      "sentence_count": 19,
+      "duration_ms": 77692
+    },
+    {
+      "slug": "nce1-73",
+      "book": "nce1",
+      "lesson": 73,
+      "title": "The Way to King Street",
+      "sentence_count": 15,
+      "duration_ms": 64088
+    },
+    {
+      "slug": "nce1-75",
+      "book": "nce1",
+      "lesson": 75,
+      "title": "Uncomfortable Shoes",
+      "sentence_count": 19,
+      "duration_ms": 63236
+    },
+    {
+      "slug": "nce1-77",
+      "book": "nce1",
+      "lesson": 77,
+      "title": "Terrible Toothache",
+      "sentence_count": 19,
+      "duration_ms": 65612
+    },
+    {
+      "slug": "nce1-79",
+      "book": "nce1",
+      "lesson": 79,
+      "title": "Carol's Shopping List",
+      "sentence_count": 18,
+      "duration_ms": 67492
+    },
+    {
+      "slug": "nce1-81",
+      "book": "nce1",
+      "lesson": 81,
+      "title": "Roast Beef and Potatoes",
+      "sentence_count": 23,
+      "duration_ms": 54996
+    },
+    {
+      "slug": "nce1-83",
+      "book": "nce1",
+      "lesson": 83,
+      "title": "Going on Holiday",
+      "sentence_count": 24,
+      "duration_ms": 66740
+    },
+    {
+      "slug": "nce1-85",
+      "book": "nce1",
+      "lesson": 85,
+      "title": "Paris in the Spring.",
+      "sentence_count": 18,
+      "duration_ms": 48912
+    },
+    {
+      "slug": "nce1-87",
+      "book": "nce1",
+      "lesson": 87,
+      "title": "A Car Crash",
+      "sentence_count": 18,
+      "duration_ms": 60548
+    },
+    {
+      "slug": "nce1-89",
+      "book": "nce1",
+      "lesson": 89,
+      "title": "For Sale",
+      "sentence_count": 21,
+      "duration_ms": 64592
+    },
+    {
+      "slug": "nce1-91",
+      "book": "nce1",
+      "lesson": 91,
+      "title": "Poor Ian",
+      "sentence_count": 20,
+      "duration_ms": 71544
+    },
+    {
+      "slug": "nce1-93",
+      "book": "nce1",
+      "lesson": 93,
+      "title": "Our New Neighbour",
+      "sentence_count": 12,
+      "duration_ms": 48912
+    },
+    {
+      "slug": "nce1-95",
+      "book": "nce1",
+      "lesson": 95,
+      "title": "Tickets, Please.",
+      "sentence_count": 22,
+      "duration_ms": 62512
+    },
+    {
+      "slug": "nce1-97",
+      "book": "nce1",
+      "lesson": 97,
+      "title": "A Small Blue Case",
+      "sentence_count": 20,
+      "duration_ms": 62784
+    },
+    {
+      "slug": "nce1-99",
+      "book": "nce1",
+      "lesson": 99,
+      "title": "Ow",
+      "sentence_count": 16,
+      "duration_ms": 46676
+    },
+    {
+      "slug": "nce1-101",
+      "book": "nce1",
+      "lesson": 101,
+      "title": "A Card From Jimmy",
+      "sentence_count": 20,
+      "duration_ms": 74728
+    },
+    {
+      "slug": "nce1-103",
+      "book": "nce1",
+      "lesson": 103,
+      "title": "The French Test",
+      "sentence_count": 21,
+      "duration_ms": 68408
+    },
+    {
+      "slug": "nce1-105",
+      "book": "nce1",
+      "lesson": 105,
+      "title": "Full of Mistakes",
+      "sentence_count": 21,
+      "duration_ms": 65444
+    },
+    {
+      "slug": "nce1-107",
+      "book": "nce1",
+      "lesson": 107,
+      "title": "It's Too Small.",
+      "sentence_count": 18,
+      "duration_ms": 70688
+    },
+    {
+      "slug": "nce1-109",
+      "book": "nce1",
+      "lesson": 109,
+      "title": "A Good Idea",
+      "sentence_count": 23,
+      "duration_ms": 65500
+    },
+    {
+      "slug": "nce1-111",
+      "book": "nce1",
+      "lesson": 111,
+      "title": "The Most Expensive Model",
+      "sentence_count": 19,
+      "duration_ms": 78544
+    },
+    {
+      "slug": "nce1-113",
+      "book": "nce1",
+      "lesson": 113,
+      "title": "Small Change",
+      "sentence_count": 21,
+      "duration_ms": 60232
+    },
+    {
+      "slug": "nce1-115",
+      "book": "nce1",
+      "lesson": 115,
+      "title": "Knock, Knock",
+      "sentence_count": 24,
+      "duration_ms": 64820
+    },
+    {
+      "slug": "nce1-117",
+      "book": "nce1",
+      "lesson": 117,
+      "title": "Tommy's Breakfast",
+      "sentence_count": 10,
+      "duration_ms": 69852
+    },
+    {
+      "slug": "nce1-119",
+      "book": "nce1",
+      "lesson": 119,
+      "title": "A True Story",
+      "sentence_count": 16,
+      "duration_ms": 80064
+    },
+    {
+      "slug": "nce1-121",
+      "book": "nce1",
+      "lesson": 121,
+      "title": "The Man in a Hat",
+      "sentence_count": 16,
+      "duration_ms": 56164
+    },
+    {
+      "slug": "nce1-123",
+      "book": "nce1",
+      "lesson": 123,
+      "title": "A Trip to Australia",
+      "sentence_count": 21,
+      "duration_ms": 56676
+    },
+    {
+      "slug": "nce1-125",
+      "book": "nce1",
+      "lesson": 125,
+      "title": "Tea for Two",
+      "sentence_count": 20,
+      "duration_ms": 53812
+    },
+    {
+      "slug": "nce1-127",
+      "book": "nce1",
+      "lesson": 127,
+      "title": "A Famous Actress",
+      "sentence_count": 21,
+      "duration_ms": 71568
+    },
+    {
+      "slug": "nce1-129",
+      "book": "nce1",
+      "lesson": 129,
+      "title": "Seventy Miles an Hour",
+      "sentence_count": 22,
+      "duration_ms": 71296
+    },
+    {
+      "slug": "nce1-131",
+      "book": "nce1",
+      "lesson": 131,
+      "title": "Don't be So Sure",
+      "sentence_count": 19,
+      "duration_ms": 63540
+    },
+    {
+      "slug": "nce1-133",
+      "book": "nce1",
+      "lesson": 133,
+      "title": "Sensational News",
+      "sentence_count": 18,
+      "duration_ms": 77432
+    },
+    {
+      "slug": "nce1-135",
+      "book": "nce1",
+      "lesson": 135,
+      "title": "The Latest Report",
+      "sentence_count": 21,
+      "duration_ms": 90332
+    },
+    {
+      "slug": "nce1-137",
+      "book": "nce1",
+      "lesson": 137,
+      "title": "A Pleasant Dream",
+      "sentence_count": 16,
+      "duration_ms": 75664
+    },
+    {
+      "slug": "nce1-139",
+      "book": "nce1",
+      "lesson": 139,
+      "title": "Is That You, John",
+      "sentence_count": 18,
+      "duration_ms": 74764
+    },
+    {
+      "slug": "nce1-141",
+      "book": "nce1",
+      "lesson": 141,
+      "title": "Sally's First Train Ride",
+      "sentence_count": 15,
+      "duration_ms": 93404
+    },
+    {
+      "slug": "nce1-143",
+      "book": "nce1",
+      "lesson": 143,
+      "title": "A Walk Through the Woods",
+      "sentence_count": 10,
+      "duration_ms": 81552
+    },
     {
       "slug": "nce3-01",
       "book": "nce3",

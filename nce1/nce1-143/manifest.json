@@ -1,0 +1,227 @@
+{
+  "slug": "nce1-143",
+  "book": "nce1",
+  "lesson": 143,
+  "title": "A Walk Through the Woods",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 81552,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "I live in a very old town which is surrounded by beautiful woods.",
+      "translation": "我住在一个非常古老的城镇里，这个城镇被美丽的树林环绕着。",
+      "start_ms": 19504,
+      "end_ms": 26980,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "I live in a very old town which is surrounded by beautiful woods.",
+          "translation": null,
+          "start_ms": 19504,
+          "end_ms": 26980,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "It is a famous beauty spot.",
+      "translation": "这是一个著名的风景优美、景色宜人的地方。",
+      "start_ms": 27664,
+      "end_ms": 30960,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "It is a famous beauty spot.",
+          "translation": null,
+          "start_ms": 27664,
+          "end_ms": 30960,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "On Sundays, hundreds of people come from the city to see our town and to walk through the woods.",
+      "translation": "每到周日，都会有数百人从城里来到我们这个小镇，然后漫步在树林里。",
+      "start_ms": 31760,
+      "end_ms": 41640,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "On Sundays,",
+          "translation": null,
+          "start_ms": 31760,
+          "end_ms": 33400,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "hundreds of people come from the city to see our town and to walk through the woods.",
+          "translation": null,
+          "start_ms": 33400,
+          "end_ms": 41640,
+          "slot_start": 9,
+          "slot_end": 76,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Visitors have been asked to keep the woods clean and tidy.",
+      "translation": "游客们被要求保持森林的整洁和干净。",
+      "start_ms": 42700,
+      "end_ms": 48540,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Visitors have been asked to keep the woods clean and tidy.",
+          "translation": null,
+          "start_ms": 42700,
+          "end_ms": 48540,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Litter baskets have been placed under the trees, but people still throw their rubbish everywhere.",
+      "translation": "虽然树底下已经放置了垃圾篓，人们仍然把垃圾扔得到处都是。",
+      "start_ms": 49200,
+      "end_ms": 58140,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Litter baskets have been placed under the trees, but people still throw their rubbish everywhere.",
+          "translation": null,
+          "start_ms": 49200,
+          "end_ms": 58140,
+          "slot_start": 0,
+          "slot_end": 81,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Last Wednesday, I went for a walk in the woods.",
+      "translation": "上周三，我去树林里散步了。",
+      "start_ms": 58640,
+      "end_ms": 64580,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Last Wednesday, I went for a walk in the woods.",
+          "translation": null,
+          "start_ms": 58640,
+          "end_ms": 64580,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "What I saw made me very sad.",
+      "translation": "我所看到的一切让我感到非常难过。",
+      "start_ms": 65168,
+      "end_ms": 69720,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "What I saw made me very sad.",
+          "translation": null,
+          "start_ms": 65168,
+          "end_ms": 69720,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "I counted seven old cars and three old refrigerators.",
+      "translation": "我数了七辆旧汽车和三台旧冰箱。",
+      "start_ms": 70416,
+      "end_ms": 77380,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "I counted seven old cars and three old refrigerators.",
+          "translation": null,
+          "start_ms": 70416,
+          "end_ms": 77380,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The little baskets were empty and the ground was covered with pieces of paper, cigarette ends, old tyres, empty bottles and rusty tins.",
+      "translation": "那些小篮子都是空的，地面上散落着许多纸片、烟头、旧轮胎、空瓶子以及生锈的铁罐。",
+      "start_ms": 77776,
+      "end_ms": 93600,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The little baskets were empty and the ground was covered with pieces of paper,",
+          "translation": null,
+          "start_ms": 77776,
+          "end_ms": 85580,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "cigarette ends, old tyres, empty bottles and rusty tins.",
+          "translation": null,
+          "start_ms": 85700,
+          "end_ms": 93600,
+          "slot_start": 64,
+          "slot_end": 109,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Among the rubbish, I found a sign which said, 'Anyone who leaves litter in these woods will be prosecuted!'",
+      "translation": "在那些垃圾中，我发现了一张告示，上面写着：“任何在这些树林里乱扔垃圾的人都将受到法律追究！”",
+      "start_ms": 94160,
+      "end_ms": 107000,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Among the rubbish, I found a sign which said,",
+          "translation": null,
+          "start_ms": 94160,
+          "end_ms": 99380,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "'Anyone who leaves litter in these woods will be prosecuted!'",
+          "translation": null,
+          "start_ms": 100208,
+          "end_ms": 107000,
+          "slot_start": 35,
+          "slot_end": 84,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    }
+  ]
+}

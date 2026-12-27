@@ -1,0 +1,295 @@
+{
+  "slug": "nce1-73",
+  "book": "nce1",
+  "lesson": 73,
+  "title": "The Way to King Street",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 64088,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Last week Mrs. Mills went to London.",
+      "translation": "上周，米尔斯夫人去了伦敦。",
+      "start_ms": 18384,
+      "end_ms": 23040,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Last week Mrs. Mills went to London.",
+          "translation": null,
+          "start_ms": 18384,
+          "end_ms": 23040,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "She does not know London very well, and she lost her way.",
+      "translation": "她对伦敦不太熟悉，结果迷路了。",
+      "start_ms": 23280,
+      "end_ms": 29720,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "She does not know London very well, and she lost her way.",
+          "translation": null,
+          "start_ms": 23280,
+          "end_ms": 29720,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Suddenly, she saw a man near a bus stop.",
+      "translation": "突然，她在公交车站附近看到一个男人。",
+      "start_ms": 30320,
+      "end_ms": 35420,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Suddenly, she saw a man near a bus stop.",
+          "translation": null,
+          "start_ms": 30320,
+          "end_ms": 35420,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "'I can ask him the way,' she said to herself.",
+      "translation": "“我可以问他路该怎么走，”她自言自语道。",
+      "start_ms": 35792,
+      "end_ms": 40920,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "'I can ask him the way,' she said to herself.",
+          "translation": null,
+          "start_ms": 35792,
+          "end_ms": 40920,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "'Excuse me,' she said.",
+      "translation": "“对不起，”她说。",
+      "start_ms": 41500,
+      "end_ms": 44680,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "'Excuse me,' she said.",
+          "translation": null,
+          "start_ms": 41500,
+          "end_ms": 44680,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "'Can you tell me the way to King Street, please?'",
+      "translation": "“请问您能告诉我去国王街的路吗？”",
+      "start_ms": 44880,
+      "end_ms": 49920,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "'Can you tell me the way to King Street, please?'",
+          "translation": null,
+          "start_ms": 44880,
+          "end_ms": 49920,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "The man smiled pleasantly.",
+      "translation": "那个男人愉快地笑了。",
+      "start_ms": 50768,
+      "end_ms": 53940,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "The man smiled pleasantly.",
+          "translation": null,
+          "start_ms": 50768,
+          "end_ms": 53940,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "He did not understand English!",
+      "translation": "他不懂英语！",
+      "start_ms": 54352,
+      "end_ms": 57960,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "He did not understand English!",
+          "translation": null,
+          "start_ms": 54352,
+          "end_ms": 57960,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "He spoke German.",
+      "translation": "他说的是德语。",
+      "start_ms": 58224,
+      "end_ms": 60480,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "He spoke German.",
+          "translation": null,
+          "start_ms": 58224,
+          "end_ms": 60480,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "He was a tourist.",
+      "translation": "他是一名游客。",
+      "start_ms": 60848,
+      "end_ms": 63664,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "He was a tourist.",
+          "translation": null,
+          "start_ms": 60848,
+          "end_ms": 63664,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Then he put his hand into his pocket, and took out a phrasebook.",
+      "translation": "然后他把手伸进口袋，拿出一本短语手册。",
+      "start_ms": 63824,
+      "end_ms": 71536,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Then he put his hand into his pocket, and took out a phrasebook.",
+          "translation": null,
+          "start_ms": 63824,
+          "end_ms": 71536,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "He opened the book and found a phrase.",
+      "translation": "他打开书，找到了一句话。",
+      "start_ms": 71568,
+      "end_ms": 75860,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "He opened the book and found a phrase.",
+          "translation": null,
+          "start_ms": 71568,
+          "end_ms": 75860,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "He read the phrase slowly.",
+      "translation": "他慢慢地读了这个短语。",
+      "start_ms": 76464,
+      "end_ms": 80020,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "He read the phrase slowly.",
+          "translation": null,
+          "start_ms": 76464,
+          "end_ms": 80020,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "'I am sorry,' he said.",
+      "translation": "“我很抱歉，”他说。",
+      "start_ms": 80848,
+      "end_ms": 84472,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "'I am sorry,' he said.",
+          "translation": null,
+          "start_ms": 80848,
+          "end_ms": 84472,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "'I do not speak English.'",
+      "translation": "“我不会说英语。”",
+      "start_ms": 84472,
+      "end_ms": 87980,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "'I do not speak English.'",
+          "translation": null,
+          "start_ms": 84472,
+          "end_ms": 87980,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,390 @@
+{
+  "slug": "nce1-101",
+  "book": "nce1",
+  "lesson": 101,
+  "title": "A Card From Jimmy",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 74728,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Read Jimmy's card to me please, Penny.",
+      "translation": "请把吉米的卡片内容读给我听，佩妮。",
+      "start_ms": 23280,
+      "end_ms": 27740,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Read Jimmy's card to me please, Penny.",
+          "translation": null,
+          "start_ms": 23280,
+          "end_ms": 27740,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "'I have just arrived in Scotland and I'm staying at a Youth Hostel.'",
+      "translation": "我刚到苏格兰，现在住在一家青年旅舍里。",
+      "start_ms": 28560,
+      "end_ms": 36688,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "'I have just arrived in Scotland and I'm staying at a Youth Hostel.'",
+          "translation": null,
+          "start_ms": 28560,
+          "end_ms": 36688,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Eh?",
+      "translation": "嗯？",
+      "start_ms": 36980,
+      "end_ms": 38000,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Eh?",
+          "translation": null,
+          "start_ms": 36980,
+          "end_ms": 38000,
+          "slot_start": 0,
+          "slot_end": 2,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "He says he's just arrived in Scotland.",
+      "translation": "他说他刚刚抵达苏格兰。",
+      "start_ms": 38576,
+      "end_ms": 43420,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "He says he's just arrived in Scotland.",
+          "translation": null,
+          "start_ms": 38576,
+          "end_ms": 43420,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "He says he's staying at a Youth Hostel.",
+      "translation": "他说他现在住在一家青年旅舍里。",
+      "start_ms": 43728,
+      "end_ms": 49020,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "He says he's staying at a Youth Hostel.",
+          "translation": null,
+          "start_ms": 43728,
+          "end_ms": 49020,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "You know he's a member of the Y.H.A.",
+      "translation": "你知道他是 Y.H.A. 的成员。",
+      "start_ms": 49104,
+      "end_ms": 55344,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "You know he's a member of the Y.H.A.",
+          "translation": null,
+          "start_ms": 49104,
+          "end_ms": 55344,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "The what?",
+      "translation": "什么？",
+      "start_ms": 55952,
+      "end_ms": 57712,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "The what?",
+          "translation": null,
+          "start_ms": 55952,
+          "end_ms": 57712,
+          "slot_start": 0,
+          "slot_end": 7,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "The Y.H.A., Mum.",
+      "translation": "是 Y.H.A.，妈妈。",
+      "start_ms": 57820,
+      "end_ms": 60760,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "The Y.H.A., Mum.",
+          "translation": null,
+          "start_ms": 57820,
+          "end_ms": 60760,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The Youth Hostels Association.",
+      "translation": "青年旅舍协会。",
+      "start_ms": 61040,
+      "end_ms": 64340,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The Youth Hostels Association.",
+          "translation": null,
+          "start_ms": 61040,
+          "end_ms": 64340,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "What else does he say?",
+      "translation": "他还说了什么？",
+      "start_ms": 65488,
+      "end_ms": 68260,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "What else does he say?",
+          "translation": null,
+          "start_ms": 65488,
+          "end_ms": 68260,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "'I'll write a letter soon.",
+      "translation": "我很快就会写一封信。",
+      "start_ms": 69008,
+      "end_ms": 71960,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "'I'll write a letter soon.",
+          "translation": null,
+          "start_ms": 69008,
+          "end_ms": 71960,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "I hope you are all well.'",
+      "translation": "我希望你们大家都好。",
+      "start_ms": 72112,
+      "end_ms": 75520,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "I hope you are all well.'",
+          "translation": null,
+          "start_ms": 72112,
+          "end_ms": 75520,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "What? Speak up, Penny.",
+      "translation": "什么？大声点，佩妮。",
+      "start_ms": 76304,
+      "end_ms": 79740,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "What? Speak up, Penny.",
+          "translation": null,
+          "start_ms": 76304,
+          "end_ms": 79740,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "I'm afraid I can't hear you.",
+      "translation": "恐怕我听不清你的话。",
+      "start_ms": 79984,
+      "end_ms": 83300,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "I'm afraid I can't hear you.",
+          "translation": null,
+          "start_ms": 79984,
+          "end_ms": 83300,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "He says he'll write a letter soon.",
+      "translation": "他说他很快就会写一封信。",
+      "start_ms": 83888,
+      "end_ms": 88040,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "He says he'll write a letter soon.",
+          "translation": null,
+          "start_ms": 83888,
+          "end_ms": 88040,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "He hopes we are all well.",
+      "translation": "他希望我们所有人都安好。",
+      "start_ms": 88112,
+      "end_ms": 91800,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "He hopes we are all well.",
+          "translation": null,
+          "start_ms": 88112,
+          "end_ms": 91800,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "'Love, Jimmy.'",
+      "translation": "“爱你的，吉米。”",
+      "start_ms": 92400,
+      "end_ms": 94460,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "'Love, Jimmy.'",
+          "translation": null,
+          "start_ms": 92400,
+          "end_ms": 94460,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Is that all?",
+      "translation": "就这些吗？",
+      "start_ms": 95376,
+      "end_ms": 97240,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Is that all?",
+          "translation": null,
+          "start_ms": 95376,
+          "end_ms": 97240,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "He doesn't say very much, does he?",
+      "translation": "他说得不多，对吧？",
+      "start_ms": 97520,
+      "end_ms": 101680,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "He doesn't say very much, does he?",
+          "translation": null,
+          "start_ms": 97520,
+          "end_ms": 101680,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "He can't write very much on a card, Mum.",
+      "translation": "妈妈，他在卡片上写不了太多内容。",
+      "start_ms": 102064,
+      "end_ms": 107000,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "He can't write very much on a card, Mum.",
+          "translation": null,
+          "start_ms": 102064,
+          "end_ms": 107000,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    }
+  ]
+}

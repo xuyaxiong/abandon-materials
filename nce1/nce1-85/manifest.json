@@ -1,0 +1,352 @@
+{
+  "slug": "nce1-85",
+  "book": "nce1",
+  "lesson": 85,
+  "title": "Paris in the Spring.",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 48912,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Hello, Ken.",
+      "translation": "你好，肯。",
+      "start_ms": 18320,
+      "end_ms": 19860,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Hello, Ken.",
+          "translation": null,
+          "start_ms": 18320,
+          "end_ms": 19860,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Hi, George.",
+      "translation": "嗨，乔治。",
+      "start_ms": 19920,
+      "end_ms": 21560,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Hi, George.",
+          "translation": null,
+          "start_ms": 19920,
+          "end_ms": 21560,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Have you just been to the cinema?",
+      "translation": "你刚去过电影院吗？",
+      "start_ms": 21960,
+      "end_ms": 24880,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Have you just been to the cinema?",
+          "translation": null,
+          "start_ms": 21960,
+          "end_ms": 24880,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Yes, I have.",
+      "translation": "是的，刚去过。",
+      "start_ms": 24880,
+      "end_ms": 27040,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Yes, I have.",
+          "translation": null,
+          "start_ms": 24880,
+          "end_ms": 27040,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "What's on?",
+      "translation": "上映什么？",
+      "start_ms": 27184,
+      "end_ms": 28700,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "What's on?",
+          "translation": null,
+          "start_ms": 27184,
+          "end_ms": 28700,
+          "slot_start": 0,
+          "slot_end": 7,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "'Paris in the Spring'.",
+      "translation": "《春天的巴黎》。",
+      "start_ms": 28816,
+      "end_ms": 31326,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "'Paris in the Spring'.",
+          "translation": null,
+          "start_ms": 28816,
+          "end_ms": 31326,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Oh, I've already seen it.",
+      "translation": "哦，我已经看过了。",
+      "start_ms": 31326,
+      "end_ms": 34552,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Oh, I've already seen it.",
+          "translation": null,
+          "start_ms": 31326,
+          "end_ms": 34552,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "I saw it on television last year.",
+      "translation": "我去年在电视上看过。",
+      "start_ms": 34552,
+      "end_ms": 38340,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "I saw it on television last year.",
+          "translation": null,
+          "start_ms": 34552,
+          "end_ms": 38340,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "It's an old film, but it's very good.",
+      "translation": "这是一部老电影，不过非常精彩。",
+      "start_ms": 38512,
+      "end_ms": 42820,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "It's an old film, but it's very good.",
+          "translation": null,
+          "start_ms": 38512,
+          "end_ms": 42820,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Paris is a beautiful city.",
+      "translation": "巴黎是一座美丽的城市。",
+      "start_ms": 43088,
+      "end_ms": 46260,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Paris is a beautiful city.",
+          "translation": null,
+          "start_ms": 43088,
+          "end_ms": 46260,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "I've never been there.",
+      "translation": "我从未去过那里。",
+      "start_ms": 46480,
+      "end_ms": 48720,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "I've never been there.",
+          "translation": null,
+          "start_ms": 46480,
+          "end_ms": 48720,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Have you ever been there, Ken?",
+      "translation": "你曾经去过那里吗，肯？",
+      "start_ms": 48720,
+      "end_ms": 51560,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Have you ever been there, Ken?",
+          "translation": null,
+          "start_ms": 48720,
+          "end_ms": 51560,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Yes, I have.",
+      "translation": "是的，我去过。",
+      "start_ms": 51664,
+      "end_ms": 53698,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Yes, I have.",
+          "translation": null,
+          "start_ms": 51664,
+          "end_ms": 53698,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "I was there in April.",
+      "translation": "我四月份去过那里。",
+      "start_ms": 53698,
+      "end_ms": 56160,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "I was there in April.",
+          "translation": null,
+          "start_ms": 53698,
+          "end_ms": 56160,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Paris in the spring, eh?",
+      "translation": "春天的巴黎，对吧？",
+      "start_ms": 57040,
+      "end_ms": 60020,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Paris in the spring, eh?",
+          "translation": null,
+          "start_ms": 57040,
+          "end_ms": 60020,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "It was spring, but the weather was awful.",
+      "translation": "虽然是春天，但天气却糟透了。",
+      "start_ms": 60144,
+      "end_ms": 64470,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "It was spring, but the weather was awful.",
+          "translation": null,
+          "start_ms": 60144,
+          "end_ms": 64470,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "It rained all the time.",
+      "translation": "雨一直下个不停。",
+      "start_ms": 64470,
+      "end_ms": 67300,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "It rained all the time.",
+          "translation": null,
+          "start_ms": 64470,
+          "end_ms": 67300,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Just like London!",
+      "translation": "就像伦敦一样！",
+      "start_ms": 67680,
+      "end_ms": 70100,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Just like London!",
+          "translation": null,
+          "start_ms": 67680,
+          "end_ms": 70100,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    }
+  ]
+}

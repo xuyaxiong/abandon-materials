@@ -1,0 +1,371 @@
+{
+  "slug": "nce1-131",
+  "book": "nce1",
+  "lesson": 131,
+  "title": "Don't be So Sure",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 63540,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Where are you going to spend your holidays this year, Gary?",
+      "translation": "加里，今年你打算在哪里度过假期呢？",
+      "start_ms": 19376,
+      "end_ms": 24840,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Where are you going to spend your holidays this year, Gary?",
+          "translation": null,
+          "start_ms": 19376,
+          "end_ms": 24840,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "We may go abroad.",
+      "translation": "我们可能会出国旅行。",
+      "start_ms": 25488,
+      "end_ms": 27940,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "We may go abroad.",
+          "translation": null,
+          "start_ms": 25488,
+          "end_ms": 27940,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "I'm not sure.",
+      "translation": "我还不确定。",
+      "start_ms": 28272,
+      "end_ms": 30200,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "I'm not sure.",
+          "translation": null,
+          "start_ms": 28272,
+          "end_ms": 30200,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "My wife wants to go to Egypt.",
+      "translation": "我妻子想去埃及。",
+      "start_ms": 30608,
+      "end_ms": 33900,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "My wife wants to go to Egypt.",
+          "translation": null,
+          "start_ms": 30608,
+          "end_ms": 33900,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "I'd like to go there, too.",
+      "translation": "我也想去那里。",
+      "start_ms": 34320,
+      "end_ms": 36940,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "I'd like to go there, too.",
+          "translation": null,
+          "start_ms": 34320,
+          "end_ms": 36940,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "We can't make up our minds.",
+      "translation": "我们还是拿不定主意。",
+      "start_ms": 37584,
+      "end_ms": 40600,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "We can't make up our minds.",
+          "translation": null,
+          "start_ms": 37584,
+          "end_ms": 40600,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Will you travel by sea or by air?",
+      "translation": "你们会选择乘船还是乘飞机出行呢？",
+      "start_ms": 41552,
+      "end_ms": 45700,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Will you travel by sea or by air?",
+          "translation": null,
+          "start_ms": 41552,
+          "end_ms": 45700,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "We may travel by sea.",
+      "translation": "我们可能会选择乘船。",
+      "start_ms": 45700,
+      "end_ms": 48460,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "We may travel by sea.",
+          "translation": null,
+          "start_ms": 45700,
+          "end_ms": 48460,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "It's cheaper, isn't it?",
+      "translation": "这更便宜，不是吗？",
+      "start_ms": 49008,
+      "end_ms": 51534,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "It's cheaper, isn't it?",
+          "translation": null,
+          "start_ms": 49008,
+          "end_ms": 51534,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "It may be cheaper, but it takes a long time.",
+      "translation": "虽然这种方式可能更便宜，但所需的时间会很长。",
+      "start_ms": 51534,
+      "end_ms": 56400,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "It may be cheaper, but it takes a long time.",
+          "translation": null,
+          "start_ms": 51534,
+          "end_ms": 56400,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "I'm sure you'll enjoy yourselves.",
+      "translation": "我相信你们会玩得很开心的。",
+      "start_ms": 56848,
+      "end_ms": 59840,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "I'm sure you'll enjoy yourselves.",
+          "translation": null,
+          "start_ms": 56848,
+          "end_ms": 59840,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Don't be so sure.",
+      "translation": "别这么确定。",
+      "start_ms": 60000,
+      "end_ms": 62126,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Don't be so sure.",
+          "translation": null,
+          "start_ms": 60000,
+          "end_ms": 62126,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "We might not go anywhere.",
+      "translation": "我们可能哪儿也不去。",
+      "start_ms": 62126,
+      "end_ms": 64802,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "We might not go anywhere.",
+          "translation": null,
+          "start_ms": 62126,
+          "end_ms": 64802,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "My wife always worries too much.",
+      "translation": "我妻子总是过于担心了。",
+      "start_ms": 64802,
+      "end_ms": 68580,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "My wife always worries too much.",
+          "translation": null,
+          "start_ms": 64802,
+          "end_ms": 68580,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Who's going to look after the dog?",
+      "translation": "谁来照顾这只狗呢？",
+      "start_ms": 68752,
+      "end_ms": 72100,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Who's going to look after the dog?",
+          "translation": null,
+          "start_ms": 68752,
+          "end_ms": 72100,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Who's going to look after the house?",
+      "translation": "谁来负责照看这栋房子呢？",
+      "start_ms": 72208,
+      "end_ms": 75620,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Who's going to look after the house?",
+          "translation": null,
+          "start_ms": 72208,
+          "end_ms": 75620,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Who's going to look after the garden?",
+      "translation": "谁来负责照看这个花园呢？",
+      "start_ms": 75824,
+      "end_ms": 79100,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Who's going to look after the garden?",
+          "translation": null,
+          "start_ms": 75824,
+          "end_ms": 79100,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "We have this problem every year.",
+      "translation": "我们每年都会遇到这个问题。",
+      "start_ms": 79312,
+      "end_ms": 82640,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "We have this problem every year.",
+          "translation": null,
+          "start_ms": 79312,
+          "end_ms": 82640,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "In the end, we stay at home and look after everything!",
+      "translation": "最终，我们还是待在家里，负责照顾所有的事情！",
+      "start_ms": 82768,
+      "end_ms": 88300,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "In the end, we stay at home and look after everything!",
+          "translation": null,
+          "start_ms": 82768,
+          "end_ms": 88300,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    }
+  ]
+}

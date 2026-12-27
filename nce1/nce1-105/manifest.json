@@ -1,0 +1,409 @@
+{
+  "slug": "nce1-105",
+  "book": "nce1",
+  "lesson": 105,
+  "title": "Full of Mistakes",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 65444,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Where's Sandra, Bob?",
+      "translation": "鲍勃，桑德拉在哪里？",
+      "start_ms": 17968,
+      "end_ms": 20312,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Where's Sandra, Bob?",
+          "translation": null,
+          "start_ms": 17968,
+          "end_ms": 20312,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I want her.",
+      "translation": "我想要见她。",
+      "start_ms": 20312,
+      "end_ms": 22100,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I want her.",
+          "translation": null,
+          "start_ms": 20312,
+          "end_ms": 22100,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Do you want to speak to her?",
+      "translation": "你想和她说话吗？",
+      "start_ms": 23088,
+      "end_ms": 26100,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Do you want to speak to her?",
+          "translation": null,
+          "start_ms": 23088,
+          "end_ms": 26100,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Yes, I do.",
+      "translation": "是的，我想。",
+      "start_ms": 27056,
+      "end_ms": 29100,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Yes, I do.",
+          "translation": null,
+          "start_ms": 27056,
+          "end_ms": 29100,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "I want her to come to my office.",
+      "translation": "我希望她能来我的办公室。",
+      "start_ms": 29296,
+      "end_ms": 32880,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "I want her to come to my office.",
+          "translation": null,
+          "start_ms": 29296,
+          "end_ms": 32880,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Tell her to come at once.",
+      "translation": "告诉她立刻过来。",
+      "start_ms": 33072,
+      "end_ms": 36220,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Tell her to come at once.",
+          "translation": null,
+          "start_ms": 33072,
+          "end_ms": 36220,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Did you want to see me?",
+      "translation": "你是想见我吗？",
+      "start_ms": 36912,
+      "end_ms": 40240,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Did you want to see me?",
+          "translation": null,
+          "start_ms": 36912,
+          "end_ms": 40240,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Ah, yes, Sandra.",
+      "translation": "啊，是的，桑德拉。",
+      "start_ms": 40340,
+      "end_ms": 42900,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Ah, yes, Sandra.",
+          "translation": null,
+          "start_ms": 40340,
+          "end_ms": 42900,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "How do you spell 'intelligent'?",
+      "translation": "“intelligent”怎么拼写？",
+      "start_ms": 43408,
+      "end_ms": 46540,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "How do you spell 'intelligent'?",
+          "translation": null,
+          "start_ms": 43408,
+          "end_ms": 46540,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Can you tell me?",
+      "translation": "你能告诉我吗？",
+      "start_ms": 46960,
+      "end_ms": 49232,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Can you tell me?",
+          "translation": null,
+          "start_ms": 46960,
+          "end_ms": 49232,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "I-N-T-E-L-L-I-G-E-N-T.",
+      "translation": "I-N-T-E-L-L-I-G-E-N-T。",
+      "start_ms": 49296,
+      "end_ms": 59940,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "I-N-T-E-L-L-I-G-E-N-T.",
+          "translation": null,
+          "start_ms": 49296,
+          "end_ms": 59940,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "That's right.",
+      "translation": "没错。",
+      "start_ms": 60740,
+      "end_ms": 62320,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "That's right.",
+          "translation": null,
+          "start_ms": 60740,
+          "end_ms": 62320,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "You've typed it with only one 'L'.",
+      "translation": "你打这个词时只打了一个“L”。",
+      "start_ms": 62480,
+      "end_ms": 66120,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "You've typed it with only one 'L'.",
+          "translation": null,
+          "start_ms": 62480,
+          "end_ms": 66120,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "This letter's full of mistakes.",
+      "translation": "这封信里满是错误。",
+      "start_ms": 66416,
+      "end_ms": 70368,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "This letter's full of mistakes.",
+          "translation": null,
+          "start_ms": 66416,
+          "end_ms": 70368,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "I want you to type it again.",
+      "translation": "我希望你重新打一遍。",
+      "start_ms": 70368,
+      "end_ms": 73900,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "I want you to type it again.",
+          "translation": null,
+          "start_ms": 70368,
+          "end_ms": 73900,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Yes, I'll do that.",
+      "translation": "好的，我会重新打的。",
+      "start_ms": 74544,
+      "end_ms": 77392,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Yes, I'll do that.",
+          "translation": null,
+          "start_ms": 74544,
+          "end_ms": 77392,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "I'm sorry about that.",
+      "translation": "关于刚才的错误，我很抱歉。",
+      "start_ms": 77392,
+      "end_ms": 80176,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "I'm sorry about that.",
+          "translation": null,
+          "start_ms": 77392,
+          "end_ms": 80176,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "And here's a little present for you.",
+      "translation": "这里有一个小礼物给你。",
+      "start_ms": 80176,
+      "end_ms": 83520,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "And here's a little present for you.",
+          "translation": null,
+          "start_ms": 80176,
+          "end_ms": 83520,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "What is it?",
+      "translation": "是什么礼物呢？",
+      "start_ms": 83520,
+      "end_ms": 85264,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "What is it?",
+          "translation": null,
+          "start_ms": 83520,
+          "end_ms": 85264,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "It's a dictionary.",
+      "translation": "是一本字典。",
+      "start_ms": 85264,
+      "end_ms": 86880,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "It's a dictionary.",
+          "translation": null,
+          "start_ms": 85264,
+          "end_ms": 86880,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "I hope it'll help you.",
+      "translation": "希望这能对你有所帮助。",
+      "start_ms": 87312,
+      "end_ms": 89860,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "I hope it'll help you.",
+          "translation": null,
+          "start_ms": 87312,
+          "end_ms": 89860,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "slug": "nce1-49",
+  "book": "nce1",
+  "lesson": 49,
+  "title": "At the Butcher's",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 52204,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Do you want any meat today, Mrs. Bird?",
+      "translation": "伯德夫人，今天您想要吃点肉吗？",
+      "start_ms": 15376,
+      "end_ms": 19600,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Do you want any meat today, Mrs. Bird?",
+          "translation": null,
+          "start_ms": 15376,
+          "end_ms": 19600,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Yes, please.",
+      "translation": "好的，谢谢。",
+      "start_ms": 20304,
+      "end_ms": 21980,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Yes, please.",
+          "translation": null,
+          "start_ms": 20304,
+          "end_ms": 21980,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Do you want beef or lamb?",
+      "translation": "您想要牛肉还是羊肉？",
+      "start_ms": 22832,
+      "end_ms": 26480,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Do you want beef or lamb?",
+          "translation": null,
+          "start_ms": 22832,
+          "end_ms": 26480,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Beef, please.",
+      "translation": "请给我来一份牛肉。",
+      "start_ms": 26700,
+      "end_ms": 28500,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Beef, please.",
+          "translation": null,
+          "start_ms": 26700,
+          "end_ms": 28500,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "This lamb's very good.",
+      "translation": "这羊肉非常好。",
+      "start_ms": 29424,
+      "end_ms": 32320,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "This lamb's very good.",
+          "translation": null,
+          "start_ms": 29424,
+          "end_ms": 32320,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "I like lamb, but my husband doesn't.",
+      "translation": "我喜欢羊肉，但我丈夫不喜欢。",
+      "start_ms": 33424,
+      "end_ms": 37820,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "I like lamb, but my husband doesn't.",
+          "translation": null,
+          "start_ms": 33424,
+          "end_ms": 37820,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "What about some steak?",
+      "translation": "来点牛排怎么样？",
+      "start_ms": 38256,
+      "end_ms": 41168,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "What about some steak?",
+          "translation": null,
+          "start_ms": 38256,
+          "end_ms": 41168,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "This is a nice piece.",
+      "translation": "这块肉很不错。",
+      "start_ms": 41232,
+      "end_ms": 44060,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "This is a nice piece.",
+          "translation": null,
+          "start_ms": 41232,
+          "end_ms": 44060,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Give me that piece, please.",
+      "translation": "请给我那块肉。",
+      "start_ms": 44656,
+      "end_ms": 47620,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Give me that piece, please.",
+          "translation": null,
+          "start_ms": 44656,
+          "end_ms": 47620,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "And a pound of mince, too.",
+      "translation": "再给我一磅肉末。",
+      "start_ms": 47980,
+      "end_ms": 51460,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "And a pound of mince, too.",
+          "translation": null,
+          "start_ms": 47980,
+          "end_ms": 51460,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Do you want a chicken, Mrs. Bird?",
+      "translation": "伯德夫人，您要一只鸡吗？",
+      "start_ms": 52592,
+      "end_ms": 56660,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Do you want a chicken, Mrs. Bird?",
+          "translation": null,
+          "start_ms": 52592,
+          "end_ms": 56660,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "They're very nice.",
+      "translation": "这些鸡很不错。",
+      "start_ms": 57104,
+      "end_ms": 59400,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "They're very nice.",
+          "translation": null,
+          "start_ms": 57104,
+          "end_ms": 59400,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "No, thank you.",
+      "translation": "不用了，谢谢。",
+      "start_ms": 59536,
+      "end_ms": 61480,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "No, thank you.",
+          "translation": null,
+          "start_ms": 59536,
+          "end_ms": 61480,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "My husband likes steak, but he doesn't like chicken.",
+      "translation": "我丈夫喜欢牛排，但他不喜欢鸡肉。",
+      "start_ms": 61904,
+      "end_ms": 67360,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "My husband likes steak, but he doesn't like chicken.",
+          "translation": null,
+          "start_ms": 61904,
+          "end_ms": 67360,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "To tell you the truth, Mrs. Bird, I don't like chicken either!",
+      "translation": "说实话，伯德夫人，我也不喜欢鸡肉！",
+      "start_ms": 68304,
+      "end_ms": 75920,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "To tell you the truth, Mrs. Bird, I don't like chicken either!",
+          "translation": null,
+          "start_ms": 68304,
+          "end_ms": 75920,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    }
+  ]
+}

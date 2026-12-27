@@ -1,0 +1,314 @@
+{
+  "slug": "nce1-67",
+  "book": "nce1",
+  "lesson": 67,
+  "title": "The Weekend",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 58788,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Hello. Were you at the butcher's?",
+      "translation": "你好。你刚才在肉店吗？",
+      "start_ms": 17488,
+      "end_ms": 21540,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Hello. Were you at the butcher's?",
+          "translation": null,
+          "start_ms": 17488,
+          "end_ms": 21540,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Yes, I was.",
+      "translation": "是的，我在。",
+      "start_ms": 21540,
+      "end_ms": 23540,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Yes, I was.",
+          "translation": null,
+          "start_ms": 21540,
+          "end_ms": 23540,
+          "slot_start": 0,
+          "slot_end": 7,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Were you at the butcher's, too?",
+      "translation": "你刚才也在肉店吗？",
+      "start_ms": 23580,
+      "end_ms": 26800,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Were you at the butcher's, too?",
+          "translation": null,
+          "start_ms": 23580,
+          "end_ms": 26800,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "No, I wasn't.",
+      "translation": "不，我不在。",
+      "start_ms": 27056,
+      "end_ms": 30000,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "No, I wasn't.",
+          "translation": null,
+          "start_ms": 27056,
+          "end_ms": 30000,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "I was at the greengrocer's.",
+      "translation": "我在蔬菜店。",
+      "start_ms": 30160,
+      "end_ms": 33800,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "I was at the greengrocer's.",
+          "translation": null,
+          "start_ms": 30160,
+          "end_ms": 33800,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "How's Jimmy today?",
+      "translation": "吉米今天怎么样？",
+      "start_ms": 33968,
+      "end_ms": 36240,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "How's Jimmy today?",
+          "translation": null,
+          "start_ms": 33968,
+          "end_ms": 36240,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "He's very well, thank you.",
+      "translation": "他很好，谢谢。",
+      "start_ms": 36848,
+      "end_ms": 40280,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "He's very well, thank you.",
+          "translation": null,
+          "start_ms": 36848,
+          "end_ms": 40280,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Was he absent from school last week?",
+      "translation": "他上周缺课了吗？",
+      "start_ms": 40848,
+      "end_ms": 45264,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Was he absent from school last week?",
+          "translation": null,
+          "start_ms": 40848,
+          "end_ms": 45264,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Yes, he was.",
+      "translation": "是的，他缺课了。",
+      "start_ms": 45424,
+      "end_ms": 47660,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Yes, he was.",
+          "translation": null,
+          "start_ms": 45424,
+          "end_ms": 47660,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "He was absent on Monday, Tuesday, Wednesday and Thursday.",
+      "translation": "他周一、周二、周三和周四都缺席了。",
+      "start_ms": 47792,
+      "end_ms": 54480,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "He was absent on Monday, Tuesday, Wednesday and Thursday.",
+          "translation": null,
+          "start_ms": 47792,
+          "end_ms": 54480,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "How are you all keeping?",
+      "translation": "大家最近怎么样？过得还好吗？",
+      "start_ms": 54480,
+      "end_ms": 58120,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "How are you all keeping?",
+          "translation": null,
+          "start_ms": 54480,
+          "end_ms": 58120,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Very well, thank you.",
+      "translation": "很好，谢谢。",
+      "start_ms": 59152,
+      "end_ms": 61900,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Very well, thank you.",
+          "translation": null,
+          "start_ms": 59152,
+          "end_ms": 61900,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "We're going to spend three days in the country!",
+      "translation": "我们要在乡下待三天！",
+      "start_ms": 62032,
+      "end_ms": 66840,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "We're going to spend three days in the country!",
+          "translation": null,
+          "start_ms": 62032,
+          "end_ms": 66840,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "We're going to stay at my mother's for the weekend.",
+      "translation": "我们这个周末要住在我妈妈家。",
+      "start_ms": 67248,
+      "end_ms": 72160,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "We're going to stay at my mother's for the weekend.",
+          "translation": null,
+          "start_ms": 67248,
+          "end_ms": 72160,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Friday, Saturday and Sunday in the country!",
+      "translation": "周五、周六和周日都在乡下！",
+      "start_ms": 73220,
+      "end_ms": 78540,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Friday, Saturday and Sunday in the country!",
+          "translation": null,
+          "start_ms": 73220,
+          "end_ms": 78540,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Aren't you lucky!",
+      "translation": "你们真幸运啊！",
+      "start_ms": 78760,
+      "end_ms": 81220,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Aren't you lucky!",
+          "translation": null,
+          "start_ms": 78760,
+          "end_ms": 81220,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    }
+  ]
+}

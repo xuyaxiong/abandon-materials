@@ -1,0 +1,447 @@
+{
+  "slug": "nce1-109",
+  "book": "nce1",
+  "lesson": 109,
+  "title": "A Good Idea",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 65500,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Shall I make some coffee, Jane?",
+      "translation": "“我给你煮点咖啡吧，简？”",
+      "start_ms": 16656,
+      "end_ms": 20440,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Shall I make some coffee, Jane?",
+          "translation": null,
+          "start_ms": 16656,
+          "end_ms": 20440,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "That's a good idea, Charlotte.",
+      "translation": "“那是个好主意，夏洛特。”",
+      "start_ms": 21296,
+      "end_ms": 25296,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "That's a good idea, Charlotte.",
+          "translation": null,
+          "start_ms": 21296,
+          "end_ms": 25296,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "It's ready.",
+      "translation": "“咖啡煮好了。”",
+      "start_ms": 25712,
+      "end_ms": 27240,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "It's ready.",
+          "translation": null,
+          "start_ms": 25712,
+          "end_ms": 27240,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Do you want any milk?",
+      "translation": "“你要加牛奶吗？”",
+      "start_ms": 27600,
+      "end_ms": 30512,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Do you want any milk?",
+          "translation": null,
+          "start_ms": 27600,
+          "end_ms": 30512,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Just a little, please.",
+      "translation": "“请加一点点。”",
+      "start_ms": 30600,
+      "end_ms": 33020,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Just a little, please.",
+          "translation": null,
+          "start_ms": 30600,
+          "end_ms": 33020,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "What about some sugar?",
+      "translation": "“那加点糖怎么样？”",
+      "start_ms": 34096,
+      "end_ms": 36660,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "What about some sugar?",
+          "translation": null,
+          "start_ms": 34096,
+          "end_ms": 36660,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Two teaspoonfuls?",
+      "translation": "“两茶匙？”",
+      "start_ms": 37140,
+      "end_ms": 39920,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Two teaspoonfuls?",
+          "translation": null,
+          "start_ms": 37140,
+          "end_ms": 39920,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "No, less than that.",
+      "translation": "“不，少一点就好。”",
+      "start_ms": 40336,
+      "end_ms": 43776,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "No, less than that.",
+          "translation": null,
+          "start_ms": 40336,
+          "end_ms": 43776,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "One and a half teaspoonfuls, please.",
+      "translation": "“请给我一茶匙半。”",
+      "start_ms": 43776,
+      "end_ms": 47760,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "One and a half teaspoonfuls, please.",
+          "translation": null,
+          "start_ms": 43776,
+          "end_ms": 47760,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "That's enough for me.",
+      "translation": "“对我来说，这就够了。”",
+      "start_ms": 47920,
+      "end_ms": 50340,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "That's enough for me.",
+          "translation": null,
+          "start_ms": 47920,
+          "end_ms": 50340,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "That was very nice.",
+      "translation": "“那真是太好了。”",
+      "start_ms": 51664,
+      "end_ms": 54560,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "That was very nice.",
+          "translation": null,
+          "start_ms": 51664,
+          "end_ms": 54560,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Would you like some more?",
+      "translation": "“您还要再来一些吗？”",
+      "start_ms": 54896,
+      "end_ms": 57380,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Would you like some more?",
+          "translation": null,
+          "start_ms": 54896,
+          "end_ms": 57380,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Yes, please.",
+      "translation": "“好的，请再来点。”",
+      "start_ms": 57860,
+      "end_ms": 60220,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Yes, please.",
+          "translation": null,
+          "start_ms": 57860,
+          "end_ms": 60220,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "I'd like a cigarette, too.",
+      "translation": "“我也想抽根烟。”",
+      "start_ms": 61100,
+      "end_ms": 64460,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "I'd like a cigarette, too.",
+          "translation": null,
+          "start_ms": 61100,
+          "end_ms": 64460,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "May I have one?",
+      "translation": "“我可以来一根吗？”",
+      "start_ms": 64620,
+      "end_ms": 66700,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "May I have one?",
+          "translation": null,
+          "start_ms": 64620,
+          "end_ms": 66700,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Of course.",
+      "translation": "“当然。”",
+      "start_ms": 67184,
+      "end_ms": 68780,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Of course.",
+          "translation": null,
+          "start_ms": 67184,
+          "end_ms": 68780,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "I think there are a few in that box.",
+      "translation": "“我想那个盒子里还有几支。”",
+      "start_ms": 69136,
+      "end_ms": 73936,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "I think there are a few in that box.",
+          "translation": null,
+          "start_ms": 69136,
+          "end_ms": 73936,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "I'm afraid it's empty.",
+      "translation": "“恐怕它是空的。”",
+      "start_ms": 74320,
+      "end_ms": 77180,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "I'm afraid it's empty.",
+          "translation": null,
+          "start_ms": 74320,
+          "end_ms": 77180,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "What a pity!",
+      "translation": "“真遗憾！”",
+      "start_ms": 77840,
+      "end_ms": 79740,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "What a pity!",
+          "translation": null,
+          "start_ms": 77840,
+          "end_ms": 79740,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "It doesn't matter.",
+      "translation": "“没关系。”",
+      "start_ms": 80112,
+      "end_ms": 82200,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "It doesn't matter.",
+          "translation": null,
+          "start_ms": 80112,
+          "end_ms": 82200,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "Have a biscuit instead.",
+      "translation": "“那就吃块饼干吧。”",
+      "start_ms": 82864,
+      "end_ms": 85580,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "Have a biscuit instead.",
+          "translation": null,
+          "start_ms": 82864,
+          "end_ms": 85580,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "Eat more and smoke less!",
+      "translation": "“多吃点，少抽烟！”",
+      "start_ms": 85904,
+      "end_ms": 89440,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "Eat more and smoke less!",
+          "translation": null,
+          "start_ms": 85904,
+          "end_ms": 89440,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "That's very good advice!",
+      "translation": "“这真是很好的建议！”",
+      "start_ms": 89968,
+      "end_ms": 92960,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "That's very good advice!",
+          "translation": null,
+          "start_ms": 89968,
+          "end_ms": 92960,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    }
+  ]
+}

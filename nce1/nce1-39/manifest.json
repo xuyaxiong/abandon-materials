@@ -1,0 +1,238 @@
+{
+  "slug": "nce1-39",
+  "book": "nce1",
+  "lesson": 39,
+  "title": "Don't Drop It",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 40868,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "What are you going to do with that vase, Penny?",
+      "translation": "佩妮，你打算怎么处理那个花瓶？",
+      "start_ms": 18224,
+      "end_ms": 23040,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "What are you going to do with that vase, Penny?",
+          "translation": null,
+          "start_ms": 18224,
+          "end_ms": 23040,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I'm going to put it on this table, Sam.",
+      "translation": "“我要把它放在这张桌子上，萨姆。”",
+      "start_ms": 23696,
+      "end_ms": 28060,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I'm going to put it on this table, Sam.",
+          "translation": null,
+          "start_ms": 23696,
+          "end_ms": 28060,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Don't do that.",
+      "translation": "“别那么做！”",
+      "start_ms": 28816,
+      "end_ms": 30740,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Don't do that.",
+          "translation": null,
+          "start_ms": 28816,
+          "end_ms": 30740,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Give it to me.",
+      "translation": "“把它给我吧。”",
+      "start_ms": 30960,
+      "end_ms": 33160,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Give it to me.",
+          "translation": null,
+          "start_ms": 30960,
+          "end_ms": 33160,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "What are you going to do with it?",
+      "translation": "“你到底打算怎么处理它？”",
+      "start_ms": 33360,
+      "end_ms": 36784,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "What are you going to do with it?",
+          "translation": null,
+          "start_ms": 33360,
+          "end_ms": 36784,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "I'm going to put it here, in front of the window.",
+      "translation": "“我要把它放在这里，窗子前面。”",
+      "start_ms": 37072,
+      "end_ms": 42580,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "I'm going to put it here, in front of the window.",
+          "translation": null,
+          "start_ms": 37072,
+          "end_ms": 42580,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Be careful! Don't drop it!",
+      "translation": "“小心点！别把它掉下来！”",
+      "start_ms": 42704,
+      "end_ms": 46480,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Be careful! Don't drop it!",
+          "translation": null,
+          "start_ms": 42704,
+          "end_ms": 46480,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Don't put it there, Sam.",
+      "translation": "“别放在那儿，萨姆。”",
+      "start_ms": 46928,
+      "end_ms": 50320,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Don't put it there, Sam.",
+          "translation": null,
+          "start_ms": 46928,
+          "end_ms": 50320,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Put it here, on this shelf.",
+      "translation": "把它放在这里，这个架子上。",
+      "start_ms": 50320,
+      "end_ms": 53776,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Put it here, on this shelf.",
+          "translation": null,
+          "start_ms": 50320,
+          "end_ms": 53776,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "There we are!",
+      "translation": "好了，放好了！",
+      "start_ms": 54352,
+      "end_ms": 56320,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "There we are!",
+          "translation": null,
+          "start_ms": 54352,
+          "end_ms": 56320,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "It's a lovely vase.",
+      "translation": "这是一个很漂亮的花瓶。",
+      "start_ms": 56400,
+      "end_ms": 58820,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "It's a lovely vase.",
+          "translation": null,
+          "start_ms": 56400,
+          "end_ms": 58820,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Those flowers are lovely, too.",
+      "translation": "那些花也很漂亮。",
+      "start_ms": 59140,
+      "end_ms": 62760,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Those flowers are lovely, too.",
+          "translation": null,
+          "start_ms": 59140,
+          "end_ms": 62760,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    }
+  ]
+}

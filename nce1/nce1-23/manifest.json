@@ -1,0 +1,181 @@
+{
+  "slug": "nce1-23",
+  "book": "nce1",
+  "lesson": 23,
+  "title": "Which Glasses",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 18628,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Give me some glasses please, Jane.",
+      "translation": "请给我拿些杯子来，简。",
+      "start_ms": 16784,
+      "end_ms": 20560,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Give me some glasses please, Jane.",
+          "translation": null,
+          "start_ms": 16784,
+          "end_ms": 20560,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Which glasses?",
+      "translation": "哪些杯子？",
+      "start_ms": 20784,
+      "end_ms": 22600,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Which glasses?",
+          "translation": null,
+          "start_ms": 20784,
+          "end_ms": 22600,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "These glasses?",
+      "translation": "这些杯子？",
+      "start_ms": 23040,
+      "end_ms": 24760,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "These glasses?",
+          "translation": null,
+          "start_ms": 23040,
+          "end_ms": 24760,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "No, not those.",
+      "translation": "不，不是那些。",
+      "start_ms": 25424,
+      "end_ms": 28040,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "No, not those.",
+          "translation": null,
+          "start_ms": 25424,
+          "end_ms": 28040,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The ones on the shelf.",
+      "translation": "架子上的那些。",
+      "start_ms": 28272,
+      "end_ms": 30860,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The ones on the shelf.",
+          "translation": null,
+          "start_ms": 28272,
+          "end_ms": 30860,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "These?",
+      "translation": "这些？",
+      "start_ms": 31280,
+      "end_ms": 32380,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "These?",
+          "translation": null,
+          "start_ms": 31280,
+          "end_ms": 32380,
+          "slot_start": 0,
+          "slot_end": 5,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Yes, please.",
+      "translation": "好的，请。",
+      "start_ms": 32464,
+      "end_ms": 34440,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Yes, please.",
+          "translation": null,
+          "start_ms": 32464,
+          "end_ms": 34440,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Here you are.",
+      "translation": "给你。",
+      "start_ms": 34672,
+      "end_ms": 36480,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Here you are.",
+          "translation": null,
+          "start_ms": 34672,
+          "end_ms": 36480,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Thanks.",
+      "translation": "谢谢。",
+      "start_ms": 36752,
+      "end_ms": 37980,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Thanks.",
+          "translation": null,
+          "start_ms": 36752,
+          "end_ms": 37980,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    }
+  ]
+}

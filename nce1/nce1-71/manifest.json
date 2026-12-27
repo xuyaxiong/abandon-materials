@@ -1,0 +1,371 @@
+{
+  "slug": "nce1-71",
+  "book": "nce1",
+  "lesson": 71,
+  "title": "He's Awful",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 77692,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "What's Ron Marston like, Pauline?",
+      "translation": "罗恩·马斯顿是个怎么样的人啊，保琳？",
+      "start_ms": 19312,
+      "end_ms": 23280,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "What's Ron Marston like, Pauline?",
+          "translation": null,
+          "start_ms": 19312,
+          "end_ms": 23280,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "He's awful!",
+      "translation": "他太糟糕了！",
+      "start_ms": 23728,
+      "end_ms": 26352,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "He's awful!",
+          "translation": null,
+          "start_ms": 23728,
+          "end_ms": 26352,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "He telephoned me four times yesterday and three times the day before yesterday.",
+      "translation": "他昨天给我打了四次电话，前天则打了三次电话。",
+      "start_ms": 26352,
+      "end_ms": 35840,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "He telephoned me four times yesterday and three times the day before yesterday.",
+          "translation": null,
+          "start_ms": 26352,
+          "end_ms": 35840,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "He telephoned the office yesterday morning and yesterday afternoon.",
+      "translation": "他昨天上午和昨天下午都给办公室打了电话。",
+      "start_ms": 36880,
+      "end_ms": 44860,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "He telephoned the office yesterday morning and yesterday afternoon.",
+          "translation": null,
+          "start_ms": 36880,
+          "end_ms": 44860,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "My boss answered the telephone.",
+      "translation": "我的老板接了电话。",
+      "start_ms": 45200,
+      "end_ms": 48760,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "My boss answered the telephone.",
+          "translation": null,
+          "start_ms": 45200,
+          "end_ms": 48760,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "What did your boss say to him?",
+      "translation": "你的老板对他说了什么？",
+      "start_ms": 49808,
+      "end_ms": 52960,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "What did your boss say to him?",
+          "translation": null,
+          "start_ms": 49808,
+          "end_ms": 52960,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "He said, 'Pauline is typing letters.",
+      "translation": "他说：“保琳正在打字。",
+      "start_ms": 53488,
+      "end_ms": 58100,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "He said, 'Pauline is typing letters.",
+          "translation": null,
+          "start_ms": 53488,
+          "end_ms": 58100,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "She can't speak to you now!'",
+      "translation": "她现在没法和你说话！”",
+      "start_ms": 58180,
+      "end_ms": 61200,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "She can't speak to you now!'",
+          "translation": null,
+          "start_ms": 58180,
+          "end_ms": 61200,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Then I arrived home at six o'clock yesterday evening.",
+      "translation": "然后我昨天晚上六点钟回到了家。",
+      "start_ms": 62100,
+      "end_ms": 68260,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Then I arrived home at six o'clock yesterday evening.",
+          "translation": null,
+          "start_ms": 62100,
+          "end_ms": 68260,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "He telephoned again.",
+      "translation": "他又打了一次电话。",
+      "start_ms": 68464,
+      "end_ms": 71080,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "He telephoned again.",
+          "translation": null,
+          "start_ms": 68464,
+          "end_ms": 71080,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "But I didn't answer the phone!",
+      "translation": "但我没有接电话啊！",
+      "start_ms": 71280,
+      "end_ms": 74580,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "But I didn't answer the phone!",
+          "translation": null,
+          "start_ms": 71280,
+          "end_ms": 74580,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Did he telephone again last night?",
+      "translation": "他昨晚又打电话来了吗？",
+      "start_ms": 75344,
+      "end_ms": 78920,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Did he telephone again last night?",
+          "translation": null,
+          "start_ms": 75344,
+          "end_ms": 78920,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Yes, he did.",
+      "translation": "是的，他确实这么做了。",
+      "start_ms": 79440,
+      "end_ms": 81820,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Yes, he did.",
+          "translation": null,
+          "start_ms": 79440,
+          "end_ms": 81820,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "He telephoned at nine o'clock.",
+      "translation": "他是在九点钟打来的电话。",
+      "start_ms": 81840,
+      "end_ms": 85680,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "He telephoned at nine o'clock.",
+          "translation": null,
+          "start_ms": 81840,
+          "end_ms": 85680,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "What did you say to him?",
+      "translation": "你对他说了什么？",
+      "start_ms": 86096,
+      "end_ms": 88740,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "What did you say to him?",
+          "translation": null,
+          "start_ms": 86096,
+          "end_ms": 88740,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "I said, 'This is Pauline's mother.",
+      "translation": "我说：“这是保琳的母亲。",
+      "start_ms": 89328,
+      "end_ms": 93560,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "I said, 'This is Pauline's mother.",
+          "translation": null,
+          "start_ms": 89328,
+          "end_ms": 93560,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Please don't telephone my daughter again!'",
+      "translation": "请不要再给我女儿打电话了！”",
+      "start_ms": 93560,
+      "end_ms": 98200,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Please don't telephone my daughter again!'",
+          "translation": null,
+          "start_ms": 93560,
+          "end_ms": 98200,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Did he telephone again?",
+      "translation": "他又打电话来了吗？",
+      "start_ms": 99120,
+      "end_ms": 101848,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Did he telephone again?",
+          "translation": null,
+          "start_ms": 99120,
+          "end_ms": 101848,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "No, he didn't!",
+      "translation": "不，他并没有！",
+      "start_ms": 101848,
+      "end_ms": 105020,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "No, he didn't!",
+          "translation": null,
+          "start_ms": 101848,
+          "end_ms": 105020,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    }
+  ]
+}

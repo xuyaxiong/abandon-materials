@@ -1,0 +1,236 @@
+{
+  "slug": "nce1-117",
+  "book": "nce1",
+  "lesson": 117,
+  "title": "Tommy's Breakfast",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 69852,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "When my husband was going into the dining room this morning, he dropped some coins on the floor.",
+      "translation": "今天早上，当我丈夫走进餐厅的时候，他把一些硬币掉在了地上。",
+      "start_ms": 20944,
+      "end_ms": 30640,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "When my husband was going into the dining room this morning,",
+          "translation": null,
+          "start_ms": 20944,
+          "end_ms": 26892,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "he dropped some coins on the floor.",
+          "translation": null,
+          "start_ms": 26892,
+          "end_ms": 30640,
+          "slot_start": 49,
+          "slot_end": 77,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "There were coins everywhere.",
+      "translation": "硬币到处都是。",
+      "start_ms": 31280,
+      "end_ms": 34300,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "There were coins everywhere.",
+          "translation": null,
+          "start_ms": 31280,
+          "end_ms": 34300,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "We looked for them, but we could not find them all.",
+      "translation": "我们寻找过它们，但没能把它们全部找到。",
+      "start_ms": 34608,
+      "end_ms": 39920,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "We looked for them, but we could not find them all.",
+          "translation": null,
+          "start_ms": 34608,
+          "end_ms": 39920,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "While we were having breakfast, our little boy, Tommy, found two small coins on the floor.",
+      "translation": "我们正在吃早餐的时候，我们的小男孩汤米在地板上发现了两枚小硬币。",
+      "start_ms": 40848,
+      "end_ms": 51500,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "While we were having breakfast, our little boy, Tommy,",
+          "translation": null,
+          "start_ms": 40848,
+          "end_ms": 47232,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "found two small coins on the floor.",
+          "translation": null,
+          "start_ms": 47232,
+          "end_ms": 51500,
+          "slot_start": 43,
+          "slot_end": 71,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "He put them both into his mouth.",
+      "translation": "他把它们都放进了嘴里。",
+      "start_ms": 52272,
+      "end_ms": 56336,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "He put them both into his mouth.",
+          "translation": null,
+          "start_ms": 52272,
+          "end_ms": 56336,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "We both tried to get the coins, but it was too late.",
+      "translation": "我们都试图拿到那些硬币，但已经太晚了。",
+      "start_ms": 56860,
+      "end_ms": 63280,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "We both tried to get the coins, but it was too late.",
+          "translation": null,
+          "start_ms": 56860,
+          "end_ms": 63280,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Tommy had already swallowed them!",
+      "translation": "汤米已经把它们吞下去了！",
+      "start_ms": 63480,
+      "end_ms": 68180,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Tommy had already swallowed them!",
+          "translation": null,
+          "start_ms": 63480,
+          "end_ms": 68180,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Later that morning, when I was doing the housework, my husband phoned me from the office.",
+      "translation": "那天上午晚些时候，当我正在做家务时，我丈夫从办公室给我打了电话。",
+      "start_ms": 69552,
+      "end_ms": 79460,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Later that morning, when I was doing the housework,",
+          "translation": null,
+          "start_ms": 69552,
+          "end_ms": 75104,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "my husband phoned me from the office.",
+          "translation": null,
+          "start_ms": 75104,
+          "end_ms": 79460,
+          "slot_start": 41,
+          "slot_end": 71,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "'How's Tommy?' he asked.",
+      "translation": "“汤米怎么样了？”他问道。",
+      "start_ms": 80048,
+      "end_ms": 83408,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "'How's Tommy?' he asked.",
+          "translation": null,
+          "start_ms": 80048,
+          "end_ms": 83408,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "'I don't know,' I answered, 'Tommy's been to the toilet three times this morning, but I haven't had any change yet!'",
+      "translation": "“我不知道，”我回答道，“今天早上汤米已经去了三次厕所了，但我还没有拿到任何零钱呢！”",
+      "start_ms": 83500,
+      "end_ms": 96220,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "'I don't know,' I answered, 'Tommy's been to the toilet three times this morning,",
+          "translation": null,
+          "start_ms": 83500,
+          "end_ms": 92300,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "but I haven't had any change yet!'",
+          "translation": null,
+          "start_ms": 92368,
+          "end_ms": 96220,
+          "slot_start": 60,
+          "slot_end": 85,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    }
+  ]
+}

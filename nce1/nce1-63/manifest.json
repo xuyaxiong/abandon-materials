@@ -1,0 +1,399 @@
+{
+  "slug": "nce1-63",
+  "book": "nce1",
+  "lesson": 63,
+  "title": "Thank You, Doctor.",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 70288,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "How's Jimmy today?",
+      "translation": "Jimmy今天怎么样？",
+      "start_ms": 18896,
+      "end_ms": 21180,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "How's Jimmy today?",
+          "translation": null,
+          "start_ms": 18896,
+          "end_ms": 21180,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Better.",
+      "translation": "更好了。",
+      "start_ms": 21264,
+      "end_ms": 22360,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Better.",
+          "translation": null,
+          "start_ms": 21264,
+          "end_ms": 22360,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Thank you, doctor.",
+      "translation": "谢谢您，医生。",
+      "start_ms": 22360,
+      "end_ms": 24528,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Thank you, doctor.",
+          "translation": null,
+          "start_ms": 22360,
+          "end_ms": 24528,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Can I see him please, Mrs. Williams?",
+      "translation": "请问威廉姆斯夫人，我能见见他吗？",
+      "start_ms": 24656,
+      "end_ms": 28280,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Can I see him please, Mrs. Williams?",
+          "translation": null,
+          "start_ms": 24656,
+          "end_ms": 28280,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Certainly, doctor.",
+      "translation": "当然可以，医生。",
+      "start_ms": 28912,
+      "end_ms": 31156,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Certainly, doctor.",
+          "translation": null,
+          "start_ms": 28912,
+          "end_ms": 31156,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Come upstairs.",
+      "translation": "上来吧。",
+      "start_ms": 31156,
+      "end_ms": 32880,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Come upstairs.",
+          "translation": null,
+          "start_ms": 31156,
+          "end_ms": 32880,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "You look very well, Jimmy.",
+      "translation": "你看起来气色很好，吉米。",
+      "start_ms": 33776,
+      "end_ms": 36560,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "You look very well, Jimmy.",
+          "translation": null,
+          "start_ms": 33776,
+          "end_ms": 36560,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "You are better now, but you mustn't get up yet.",
+      "translation": "你现在好多了，但还不能起床哦。",
+      "start_ms": 36752,
+      "end_ms": 41800,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "You are better now, but you mustn't get up yet.",
+          "translation": null,
+          "start_ms": 36752,
+          "end_ms": 41800,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "You must stay in bed for another two days.",
+      "translation": "你必须再卧床休息两天。",
+      "start_ms": 42128,
+      "end_ms": 47020,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "You must stay in bed for another two days.",
+          "translation": null,
+          "start_ms": 42128,
+          "end_ms": 47020,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "The boy mustn't go to school yet, Mrs. Williams.",
+      "translation": "这个男孩还不能去上学，威廉姆斯夫人。",
+      "start_ms": 47984,
+      "end_ms": 52620,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "The boy mustn't go to school yet, Mrs. Williams.",
+          "translation": null,
+          "start_ms": 47984,
+          "end_ms": 52620,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "And he mustn't eat rich food.",
+      "translation": "而且他也不能吃油腻的食物。",
+      "start_ms": 52880,
+      "end_ms": 56300,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "And he mustn't eat rich food.",
+          "translation": null,
+          "start_ms": 52880,
+          "end_ms": 56300,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Does he have a temperature, doctor?",
+      "translation": "医生，他发烧了吗？",
+      "start_ms": 57744,
+      "end_ms": 61808,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Does he have a temperature, doctor?",
+          "translation": null,
+          "start_ms": 57744,
+          "end_ms": 61808,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "No, he doesn't.",
+      "translation": "没有，他没有发烧。",
+      "start_ms": 61808,
+      "end_ms": 63950,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "No, he doesn't.",
+          "translation": null,
+          "start_ms": 61808,
+          "end_ms": 63950,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Must he stay in bed?",
+      "translation": "他必须继续卧床吗？",
+      "start_ms": 63950,
+      "end_ms": 66620,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Must he stay in bed?",
+          "translation": null,
+          "start_ms": 63950,
+          "end_ms": 66620,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Yes. He must remain in bed for another two days.",
+      "translation": "是的，他必须再卧床两天。",
+      "start_ms": 66672,
+      "end_ms": 72220,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Yes. He must remain in bed for another two days.",
+          "translation": null,
+          "start_ms": 66672,
+          "end_ms": 72220,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "He can get up for about two hours each day, but you must keep the room warm.",
+      "translation": "他每天可以起来大约两个小时，但你们必须保持房间温暖。",
+      "start_ms": 72464,
+      "end_ms": 81460,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "He can get up for about two hours each day,",
+          "translation": null,
+          "start_ms": 72464,
+          "end_ms": 77580,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "but you must keep the room warm.",
+          "translation": null,
+          "start_ms": 77584,
+          "end_ms": 81460,
+          "slot_start": 33,
+          "slot_end": 58,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Where's Mr. Williams this evening?",
+      "translation": "威廉姆斯先生今晚在哪儿？",
+      "start_ms": 83088,
+      "end_ms": 86740,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Where's Mr. Williams this evening?",
+          "translation": null,
+          "start_ms": 83088,
+          "end_ms": 86740,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "He's in bed, doctor.",
+      "translation": "他在床上，医生。",
+      "start_ms": 87024,
+      "end_ms": 90182,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "He's in bed, doctor.",
+          "translation": null,
+          "start_ms": 87024,
+          "end_ms": 90182,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "Can you see him, please?",
+      "translation": "您能去看看他吗？",
+      "start_ms": 90182,
+      "end_ms": 92720,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "Can you see him, please?",
+          "translation": null,
+          "start_ms": 90182,
+          "end_ms": 92720,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "He has a bad cold, too!",
+      "translation": "他也得了重感冒！",
+      "start_ms": 92880,
+      "end_ms": 96480,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "He has a bad cold, too!",
+          "translation": null,
+          "start_ms": 92880,
+          "end_ms": 96480,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    }
+  ]
+}

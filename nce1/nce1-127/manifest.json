@@ -1,0 +1,409 @@
+{
+  "slug": "nce1-127",
+  "book": "nce1",
+  "lesson": 127,
+  "title": "A Famous Actress",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 71568,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Can you recognize that woman, Liz?",
+      "translation": "你能认出那个女人吗，莉兹？",
+      "start_ms": 20240,
+      "end_ms": 24320,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Can you recognize that woman, Liz?",
+          "translation": null,
+          "start_ms": 20240,
+          "end_ms": 24320,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I think I can, Kate.",
+      "translation": "我想我能认出来，凯特。",
+      "start_ms": 24784,
+      "end_ms": 27888,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I think I can, Kate.",
+          "translation": null,
+          "start_ms": 24784,
+          "end_ms": 27888,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "It must be Karen Marsh, the actress.",
+      "translation": "那一定是凯伦·马什，那位女演员。",
+      "start_ms": 27920,
+      "end_ms": 32560,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "It must be Karen Marsh, the actress.",
+          "translation": null,
+          "start_ms": 27920,
+          "end_ms": 32560,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "I thought so.",
+      "translation": "我也这么认为。",
+      "start_ms": 33100,
+      "end_ms": 34970,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "I thought so.",
+          "translation": null,
+          "start_ms": 33100,
+          "end_ms": 34970,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Who's that beside her?",
+      "translation": "她旁边的是谁？",
+      "start_ms": 34970,
+      "end_ms": 37640,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Who's that beside her?",
+          "translation": null,
+          "start_ms": 34970,
+          "end_ms": 37640,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "That must be Conrad Reeves.",
+      "translation": "那一定是康拉德·里夫斯吧。",
+      "start_ms": 37936,
+      "end_ms": 41660,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "That must be Conrad Reeves.",
+          "translation": null,
+          "start_ms": 37936,
+          "end_ms": 41660,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Conrad Reeves, the actor?",
+      "translation": "康拉德·里夫斯，那位演员？",
+      "start_ms": 42448,
+      "end_ms": 45440,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Conrad Reeves, the actor?",
+          "translation": null,
+          "start_ms": 42448,
+          "end_ms": 45440,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "It can't be.",
+      "translation": "不可能吧……",
+      "start_ms": 45552,
+      "end_ms": 47420,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "It can't be.",
+          "translation": null,
+          "start_ms": 45552,
+          "end_ms": 47420,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Let me have another look.",
+      "translation": "让我再看看。",
+      "start_ms": 47472,
+      "end_ms": 50544,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Let me have another look.",
+          "translation": null,
+          "start_ms": 47472,
+          "end_ms": 50544,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "I think you're right!",
+      "translation": "我觉得你是对的！",
+      "start_ms": 50896,
+      "end_ms": 53060,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "I think you're right!",
+          "translation": null,
+          "start_ms": 50896,
+          "end_ms": 53060,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Isn't he her third husband?",
+      "translation": "他不是她的第三任丈夫吗？",
+      "start_ms": 53280,
+      "end_ms": 56460,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Isn't he her third husband?",
+          "translation": null,
+          "start_ms": 53280,
+          "end_ms": 56460,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "No.",
+      "translation": "不是。",
+      "start_ms": 57136,
+      "end_ms": 58340,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "No.",
+          "translation": null,
+          "start_ms": 57136,
+          "end_ms": 58340,
+          "slot_start": 0,
+          "slot_end": 2,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "He must be her fourth or fifth.",
+      "translation": "他应该是她的第四或第五任丈夫吧。",
+      "start_ms": 58540,
+      "end_ms": 62480,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "He must be her fourth or fifth.",
+          "translation": null,
+          "start_ms": 58540,
+          "end_ms": 62480,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Doesn't Karen Marsh look old!",
+      "translation": "凯伦·马什看起来多显老啊！",
+      "start_ms": 63540,
+      "end_ms": 66780,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Doesn't Karen Marsh look old!",
+          "translation": null,
+          "start_ms": 63540,
+          "end_ms": 66780,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "She does, doesn't she!",
+      "translation": "是啊，她确实很老了！",
+      "start_ms": 67200,
+      "end_ms": 70360,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "She does, doesn't she!",
+          "translation": null,
+          "start_ms": 67200,
+          "end_ms": 70360,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "I read she's twenty-nine, but she must be at least forty.",
+      "translation": "我听说她才29岁，但她肯定至少有40岁了。",
+      "start_ms": 70704,
+      "end_ms": 78040,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "I read she's twenty-nine, but she must be at least forty.",
+          "translation": null,
+          "start_ms": 70704,
+          "end_ms": 78040,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "I'm sure she is.",
+      "translation": "我敢肯定她确实有40岁了。",
+      "start_ms": 78768,
+      "end_ms": 81460,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "I'm sure she is.",
+          "translation": null,
+          "start_ms": 78768,
+          "end_ms": 81460,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "She was a famous actress when I was still at school.",
+      "translation": "我还在上学的时候，她还是个著名的演员呢。",
+      "start_ms": 82192,
+      "end_ms": 87680,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "She was a famous actress when I was still at school.",
+          "translation": null,
+          "start_ms": 82192,
+          "end_ms": 87680,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "That was a long time ago, wasn't it?",
+      "translation": "那已经是很久以前的事了，对吧？",
+      "start_ms": 88528,
+      "end_ms": 92880,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "That was a long time ago, wasn't it?",
+          "translation": null,
+          "start_ms": 88528,
+          "end_ms": 92880,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "Not that long ago!",
+      "translation": "其实并没有那么久以前！",
+      "start_ms": 93072,
+      "end_ms": 95780,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "Not that long ago!",
+          "translation": null,
+          "start_ms": 93072,
+          "end_ms": 95780,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "I'm not more than twenty-nine myself.",
+      "translation": "我自己也不过二十九岁而已。",
+      "start_ms": 96016,
+      "end_ms": 100100,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "I'm not more than twenty-nine myself.",
+          "translation": null,
+          "start_ms": 96016,
+          "end_ms": 100100,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    }
+  ]
+}

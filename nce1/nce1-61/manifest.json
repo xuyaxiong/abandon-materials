@@ -1,0 +1,323 @@
+{
+  "slug": "nce1-61",
+  "book": "nce1",
+  "lesson": 61,
+  "title": "A Bad Cold",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 53108,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Where's Jimmy?",
+      "translation": "吉米在哪里？",
+      "start_ms": 16208,
+      "end_ms": 17854,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Where's Jimmy?",
+          "translation": null,
+          "start_ms": 16208,
+          "end_ms": 17854,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "He's in bed.",
+      "translation": "他在床上。",
+      "start_ms": 17854,
+      "end_ms": 19700,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "He's in bed.",
+          "translation": null,
+          "start_ms": 17854,
+          "end_ms": 19700,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "What's the matter with him?",
+      "translation": "他怎么了？",
+      "start_ms": 20336,
+      "end_ms": 22748,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "What's the matter with him?",
+          "translation": null,
+          "start_ms": 20336,
+          "end_ms": 22748,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "He feels ill.",
+      "translation": "他感觉不舒服。",
+      "start_ms": 22748,
+      "end_ms": 24880,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "He feels ill.",
+          "translation": null,
+          "start_ms": 22748,
+          "end_ms": 24880,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "He looks ill.",
+      "translation": "他看起来不舒服。",
+      "start_ms": 25520,
+      "end_ms": 27596,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "He looks ill.",
+          "translation": null,
+          "start_ms": 25520,
+          "end_ms": 27596,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "We must call the doctor.",
+      "translation": "我们必须叫医生来。",
+      "start_ms": 27596,
+      "end_ms": 30320,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "We must call the doctor.",
+          "translation": null,
+          "start_ms": 27596,
+          "end_ms": 30320,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Yes, we must.",
+      "translation": "是的，我们必须这么做。",
+      "start_ms": 30736,
+      "end_ms": 33136,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Yes, we must.",
+          "translation": null,
+          "start_ms": 30736,
+          "end_ms": 33136,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Can you remember the doctor's telephone number?",
+      "translation": "你能记住医生的电话号码吗？",
+      "start_ms": 33808,
+      "end_ms": 38468,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Can you remember the doctor's telephone number?",
+          "translation": null,
+          "start_ms": 33808,
+          "end_ms": 38468,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Yes. It's 09754.",
+      "translation": "是的，号码是 09754。",
+      "start_ms": 38468,
+      "end_ms": 44780,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Yes. It's 09754.",
+          "translation": null,
+          "start_ms": 38468,
+          "end_ms": 44780,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Open your mouth, Jimmy.",
+      "translation": "张开你的嘴，吉米。",
+      "start_ms": 45456,
+      "end_ms": 47860,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Open your mouth, Jimmy.",
+          "translation": null,
+          "start_ms": 45456,
+          "end_ms": 47860,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Show me your tongue. Say, 'Ah'.",
+      "translation": "把你的舌头伸出来，然后说“Ah”。",
+      "start_ms": 48080,
+      "end_ms": 51920,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Show me your tongue. Say, 'Ah'.",
+          "translation": null,
+          "start_ms": 48080,
+          "end_ms": 51920,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "What's the matter with him, doctor?",
+      "translation": "医生，他怎么了？",
+      "start_ms": 53328,
+      "end_ms": 56784,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "What's the matter with him, doctor?",
+          "translation": null,
+          "start_ms": 53328,
+          "end_ms": 56784,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "He has a bad cold, Mr. Williams, so he must stay in bed for a week.",
+      "translation": "威廉姆斯先生，他得了重感冒，因此他必须卧床休息一周。",
+      "start_ms": 56880,
+      "end_ms": 64912,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "He has a bad cold, Mr. Williams,",
+          "translation": null,
+          "start_ms": 56880,
+          "end_ms": 60440,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "so he must stay in bed for a week.",
+          "translation": null,
+          "start_ms": 60592,
+          "end_ms": 64912,
+          "slot_start": 23,
+          "slot_end": 48,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "That's good news for Jimmy.",
+      "translation": "这对吉米来说是个好消息。",
+      "start_ms": 65456,
+      "end_ms": 68720,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "That's good news for Jimmy.",
+          "translation": null,
+          "start_ms": 65456,
+          "end_ms": 68720,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Good news? Why?",
+      "translation": "好消息？为什么？",
+      "start_ms": 69060,
+      "end_ms": 71480,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Good news? Why?",
+          "translation": null,
+          "start_ms": 69060,
+          "end_ms": 71480,
+          "slot_start": 0,
+          "slot_end": 11,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Because he doesn't like school!",
+      "translation": "因为他不喜欢上学！",
+      "start_ms": 72016,
+      "end_ms": 75500,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Because he doesn't like school!",
+          "translation": null,
+          "start_ms": 72016,
+          "end_ms": 75500,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    }
+  ]
+}

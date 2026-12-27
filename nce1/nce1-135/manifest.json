@@ -1,0 +1,409 @@
+{
+  "slug": "nce1-135",
+  "book": "nce1",
+  "lesson": 135,
+  "title": "The Latest Report",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 90332,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Are you really going to retire, Miss Marsh?",
+      "translation": "马什小姐，你真的打算退休吗？",
+      "start_ms": 18512,
+      "end_ms": 22540,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Are you really going to retire, Miss Marsh?",
+          "translation": null,
+          "start_ms": 18512,
+          "end_ms": 22540,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I may.",
+      "translation": "我可能会吧……",
+      "start_ms": 22768,
+      "end_ms": 24280,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I may.",
+          "translation": null,
+          "start_ms": 22768,
+          "end_ms": 24280,
+          "slot_start": 0,
+          "slot_end": 4,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "I can't make up my mind.",
+      "translation": "我还没拿定主意。",
+      "start_ms": 24304,
+      "end_ms": 27440,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "I can't make up my mind.",
+          "translation": null,
+          "start_ms": 24304,
+          "end_ms": 27440,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "I will have to ask my future husband.",
+      "translation": "我得问问我的未婚夫。",
+      "start_ms": 27632,
+      "end_ms": 31820,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "I will have to ask my future husband.",
+          "translation": null,
+          "start_ms": 27632,
+          "end_ms": 31820,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "He won't let me make another film.",
+      "translation": "他不会允许我再拍电影了。",
+      "start_ms": 32016,
+      "end_ms": 35940,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "He won't let me make another film.",
+          "translation": null,
+          "start_ms": 32016,
+          "end_ms": 35940,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Your future husband, Miss Marsh?",
+      "translation": "你的未婚夫吗，马什小姐？",
+      "start_ms": 36660,
+      "end_ms": 39520,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Your future husband, Miss Marsh?",
+          "translation": null,
+          "start_ms": 36660,
+          "end_ms": 39520,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Yes.",
+      "translation": "是的。",
+      "start_ms": 39664,
+      "end_ms": 40860,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Yes.",
+          "translation": null,
+          "start_ms": 39664,
+          "end_ms": 40860,
+          "slot_start": 0,
+          "slot_end": 3,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Let me introduce him to you.",
+      "translation": "让我把他介绍给你。",
+      "start_ms": 40880,
+      "end_ms": 43964,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Let me introduce him to you.",
+          "translation": null,
+          "start_ms": 40880,
+          "end_ms": 43964,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "His name is Carlos.",
+      "translation": "他的名字叫卡洛斯。",
+      "start_ms": 43964,
+      "end_ms": 47616,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "His name is Carlos.",
+          "translation": null,
+          "start_ms": 43964,
+          "end_ms": 47616,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "We're going to get married next week.",
+      "translation": "我们下周就要结婚了。",
+      "start_ms": 47616,
+      "end_ms": 52048,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "We're going to get married next week.",
+          "translation": null,
+          "start_ms": 47616,
+          "end_ms": 52048,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Look, Liz!",
+      "translation": "看，莉兹！",
+      "start_ms": 52656,
+      "end_ms": 54280,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Look, Liz!",
+          "translation": null,
+          "start_ms": 52656,
+          "end_ms": 54280,
+          "slot_start": 0,
+          "slot_end": 7,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Here's another report about Karen Marsh.",
+      "translation": "这是另一篇关于凯伦·马什的报道。",
+      "start_ms": 54360,
+      "end_ms": 58740,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Here's another report about Karen Marsh.",
+          "translation": null,
+          "start_ms": 54360,
+          "end_ms": 58740,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Listen: 'Karen Marsh: The latest.",
+      "translation": "听着：‘凯伦·马什：最新消息。’",
+      "start_ms": 59460,
+      "end_ms": 64304,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Listen: 'Karen Marsh: The latest.",
+          "translation": null,
+          "start_ms": 59460,
+          "end_ms": 64304,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "At her London Hotel today Miss Marsh told reporters she might retire.",
+      "translation": "今天在伦敦的酒店里，马什小姐对记者们表示她可能会退休。",
+      "start_ms": 64336,
+      "end_ms": 73080,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "At her London Hotel today Miss Marsh told reporters she might retire.",
+          "translation": null,
+          "start_ms": 64336,
+          "end_ms": 73080,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "She said she couldn't make up her mind.",
+      "translation": "她说她拿不定主意。",
+      "start_ms": 73392,
+      "end_ms": 77660,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "She said she couldn't make up her mind.",
+          "translation": null,
+          "start_ms": 73392,
+          "end_ms": 77660,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "She said she would have to ask her future husband.",
+      "translation": "她说她必须先征求她未来丈夫的意见。",
+      "start_ms": 77776,
+      "end_ms": 83520,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "She said she would have to ask her future husband.",
+          "translation": null,
+          "start_ms": 77776,
+          "end_ms": 83520,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "She said her future husband would not let her make another film.",
+      "translation": "她说她的未来丈夫不会允许她再拍电影了。",
+      "start_ms": 84016,
+      "end_ms": 91300,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "She said her future husband would not let her make another film.",
+          "translation": null,
+          "start_ms": 84016,
+          "end_ms": 91300,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Then she introduced us to Carlos and told us they would get married next week.'",
+      "translation": "然后她把我们介绍给了卡洛斯，并告诉我们他们下周就要结婚了。",
+      "start_ms": 91696,
+      "end_ms": 101456,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Then she introduced us to Carlos and told us they would get married next week.'",
+          "translation": null,
+          "start_ms": 91696,
+          "end_ms": 101456,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "That's sensational news, isn't it, Kate?",
+      "translation": "这真是个惊人的消息，对吧，凯特？",
+      "start_ms": 101488,
+      "end_ms": 106928,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "That's sensational news, isn't it, Kate?",
+          "translation": null,
+          "start_ms": 101488,
+          "end_ms": 106928,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "It certainly is.",
+      "translation": "确实如此。",
+      "start_ms": 107088,
+      "end_ms": 109520,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "It certainly is.",
+          "translation": null,
+          "start_ms": 107088,
+          "end_ms": 109520,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "He'll be her sixth husband!",
+      "translation": "他将成为她的第六任丈夫！",
+      "start_ms": 109520,
+      "end_ms": 113320,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "He'll be her sixth husband!",
+          "translation": null,
+          "start_ms": 109520,
+          "end_ms": 113320,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    }
+  ]
+}

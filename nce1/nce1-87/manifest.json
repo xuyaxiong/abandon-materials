@@ -1,0 +1,352 @@
+{
+  "slug": "nce1-87",
+  "book": "nce1",
+  "lesson": 87,
+  "title": "A Car Crash",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 60548,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Is my car ready yet?",
+      "translation": "我的车准备好了吗？",
+      "start_ms": 17040,
+      "end_ms": 19728,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Is my car ready yet?",
+          "translation": null,
+          "start_ms": 17040,
+          "end_ms": 19728,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I don't know, sir.",
+      "translation": "我不知道，先生。",
+      "start_ms": 19792,
+      "end_ms": 21958,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I don't know, sir.",
+          "translation": null,
+          "start_ms": 19792,
+          "end_ms": 21958,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "What's the number of your car?",
+      "translation": "您的车车牌号是多少？",
+      "start_ms": 21958,
+      "end_ms": 24880,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "What's the number of your car?",
+          "translation": null,
+          "start_ms": 21958,
+          "end_ms": 24880,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "It's LFZ 312 G.",
+      "translation": "车牌号是LFZ 312 G。",
+      "start_ms": 25232,
+      "end_ms": 31420,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "It's LFZ 312 G.",
+          "translation": null,
+          "start_ms": 25232,
+          "end_ms": 31420,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "When did you bring it to us?",
+      "translation": "您是什么时候把车送到我们这里的？",
+      "start_ms": 31856,
+      "end_ms": 34740,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "When did you bring it to us?",
+          "translation": null,
+          "start_ms": 31856,
+          "end_ms": 34740,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "I brought it here three days ago.",
+      "translation": "我三天前把车送到这里的。",
+      "start_ms": 34992,
+      "end_ms": 38700,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "I brought it here three days ago.",
+          "translation": null,
+          "start_ms": 34992,
+          "end_ms": 38700,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Ah yes, I remember now.",
+      "translation": "啊，对了，我现在想起来了。",
+      "start_ms": 38780,
+      "end_ms": 42180,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Ah yes, I remember now.",
+          "translation": null,
+          "start_ms": 38780,
+          "end_ms": 42180,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Have your mechanics finished yet?",
+      "translation": "您的修车师傅们修好了吗？",
+      "start_ms": 42640,
+      "end_ms": 46000,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Have your mechanics finished yet?",
+          "translation": null,
+          "start_ms": 42640,
+          "end_ms": 46000,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "No, they're still working on it.",
+      "translation": "不，他们还在修呢。",
+      "start_ms": 46000,
+      "end_ms": 49266,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "No, they're still working on it.",
+          "translation": null,
+          "start_ms": 46000,
+          "end_ms": 49266,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Let's go into the garage and have a look at it.",
+      "translation": "我们进车库去看看吧。",
+      "start_ms": 49266,
+      "end_ms": 54260,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Let's go into the garage and have a look at it.",
+          "translation": null,
+          "start_ms": 49266,
+          "end_ms": 54260,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Isn't that your car?",
+      "translation": "那不是你的车吗？",
+      "start_ms": 55408,
+      "end_ms": 57880,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Isn't that your car?",
+          "translation": null,
+          "start_ms": 55408,
+          "end_ms": 57880,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Well, it was my car.",
+      "translation": "嗯，它以前是我的车。",
+      "start_ms": 58416,
+      "end_ms": 62100,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Well, it was my car.",
+          "translation": null,
+          "start_ms": 58416,
+          "end_ms": 62100,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Didn't you have a crash?",
+      "translation": "你不是出车祸了吗？",
+      "start_ms": 62240,
+      "end_ms": 64700,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Didn't you have a crash?",
+          "translation": null,
+          "start_ms": 62240,
+          "end_ms": 64700,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "That's right.",
+      "translation": "没错。",
+      "start_ms": 64880,
+      "end_ms": 66500,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "That's right.",
+          "translation": null,
+          "start_ms": 64880,
+          "end_ms": 66500,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "I drove it into a lamp-post.",
+      "translation": "我把车撞到路灯柱上了。",
+      "start_ms": 66608,
+      "end_ms": 69900,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "I drove it into a lamp-post.",
+          "translation": null,
+          "start_ms": 66608,
+          "end_ms": 69900,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Can your mechanics repair it?",
+      "translation": "你们的修车师傅能修好它吗？",
+      "start_ms": 70096,
+      "end_ms": 73200,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Can your mechanics repair it?",
+          "translation": null,
+          "start_ms": 70096,
+          "end_ms": 73200,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Well, they're trying to repair it, sir.",
+      "translation": "嗯，他们正在设法修理它，先生。",
+      "start_ms": 73200,
+      "end_ms": 76724,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Well, they're trying to repair it, sir.",
+          "translation": null,
+          "start_ms": 73200,
+          "end_ms": 76724,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "But to tell you the truth, you need a new car!",
+      "translation": "但说实话，您需要一辆新车了！",
+      "start_ms": 76724,
+      "end_ms": 81540,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "But to tell you the truth, you need a new car!",
+          "translation": null,
+          "start_ms": 76724,
+          "end_ms": 81540,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    }
+  ]
+}

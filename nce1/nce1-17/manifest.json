@@ -1,0 +1,314 @@
+{
+  "slug": "nce1-17",
+  "book": "nce1",
+  "lesson": 17,
+  "title": "How do you do",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 51516,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Come and meet our employees Mr. Richards.",
+      "translation": "请来认识一下我们的员工，理查兹先生。",
+      "start_ms": 19248,
+      "end_ms": 23880,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Come and meet our employees Mr. Richards.",
+          "translation": null,
+          "start_ms": 19248,
+          "end_ms": 23880,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Thank you Mr. Jackson.",
+      "translation": "谢谢您，杰克逊先生。",
+      "start_ms": 24816,
+      "end_ms": 27400,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Thank you Mr. Jackson.",
+          "translation": null,
+          "start_ms": 24816,
+          "end_ms": 27400,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "This is Nicola Grey and this is Claire Taylor.",
+      "translation": "这是尼古拉·格雷，这是克莱尔·泰勒。",
+      "start_ms": 28080,
+      "end_ms": 34220,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "This is Nicola Grey and this is Claire Taylor.",
+          "translation": null,
+          "start_ms": 28080,
+          "end_ms": 34220,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "How do you do?",
+      "translation": "您好！",
+      "start_ms": 34960,
+      "end_ms": 37104,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "How do you do?",
+          "translation": null,
+          "start_ms": 34960,
+          "end_ms": 37104,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Those women are very hard-working.",
+      "translation": "那些女性都非常勤奋。",
+      "start_ms": 38096,
+      "end_ms": 41840,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Those women are very hard-working.",
+          "translation": null,
+          "start_ms": 38096,
+          "end_ms": 41840,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "What are their jobs?",
+      "translation": "她们的工作是什么？",
+      "start_ms": 42832,
+      "end_ms": 45140,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "What are their jobs?",
+          "translation": null,
+          "start_ms": 42832,
+          "end_ms": 45140,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "They're keyboard operators.",
+      "translation": "她们是键盘操作员。",
+      "start_ms": 46256,
+      "end_ms": 49320,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "They're keyboard operators.",
+          "translation": null,
+          "start_ms": 46256,
+          "end_ms": 49320,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "This is Michael Baker and this is Jeremy Short.",
+      "translation": "这是迈克尔·贝克，这位是杰里米·肖特。",
+      "start_ms": 50512,
+      "end_ms": 56976,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "This is Michael Baker and this is Jeremy Short.",
+          "translation": null,
+          "start_ms": 50512,
+          "end_ms": 56976,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "How do you do?",
+      "translation": "您好！",
+      "start_ms": 57072,
+      "end_ms": 59380,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "How do you do?",
+          "translation": null,
+          "start_ms": 57072,
+          "end_ms": 59380,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "They aren't very busy!",
+      "translation": "他们现在不是很忙！",
+      "start_ms": 60304,
+      "end_ms": 63020,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "They aren't very busy!",
+          "translation": null,
+          "start_ms": 60304,
+          "end_ms": 63020,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "What are their jobs?",
+      "translation": "他们的工作是什么？",
+      "start_ms": 63472,
+      "end_ms": 66260,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "What are their jobs?",
+          "translation": null,
+          "start_ms": 63472,
+          "end_ms": 66260,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "They're sales reps.",
+      "translation": "他们是销售代表。",
+      "start_ms": 67600,
+      "end_ms": 69680,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "They're sales reps.",
+          "translation": null,
+          "start_ms": 67600,
+          "end_ms": 69680,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "They're very lazy.",
+      "translation": "他们非常懒。",
+      "start_ms": 69840,
+      "end_ms": 72320,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "They're very lazy.",
+          "translation": null,
+          "start_ms": 69840,
+          "end_ms": 72320,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Who is this young man?",
+      "translation": "这个年轻人是谁？",
+      "start_ms": 72912,
+      "end_ms": 75900,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Who is this young man?",
+          "translation": null,
+          "start_ms": 72912,
+          "end_ms": 75900,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "This is Jim.",
+      "translation": "这是吉姆。",
+      "start_ms": 76688,
+      "end_ms": 78860,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "This is Jim.",
+          "translation": null,
+          "start_ms": 76688,
+          "end_ms": 78860,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "He's our office assistant.",
+      "translation": "他是我们的办公室助理。",
+      "start_ms": 79056,
+      "end_ms": 81960,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "He's our office assistant.",
+          "translation": null,
+          "start_ms": 79056,
+          "end_ms": 81960,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    }
+  ]
+}

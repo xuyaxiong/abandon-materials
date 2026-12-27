@@ -1,0 +1,295 @@
+{
+  "slug": "nce1-55",
+  "book": "nce1",
+  "lesson": 55,
+  "title": "The Sawyer Family",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 63464,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "The Sawyers live at 87 King Street.",
+      "translation": "索耶一家住在国王街87号。",
+      "start_ms": 16528,
+      "end_ms": 21100,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "The Sawyers live at 87 King Street.",
+          "translation": null,
+          "start_ms": 16528,
+          "end_ms": 21100,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "In the morning, Mr. Sawyer goes to work and the children go to school.",
+      "translation": "早上，索耶先生去上班，孩子们去上学。",
+      "start_ms": 21584,
+      "end_ms": 29160,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "In the morning, Mr. Sawyer goes to work and the children go to school.",
+          "translation": null,
+          "start_ms": 21584,
+          "end_ms": 29160,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Their father takes them to school every day.",
+      "translation": "他们的父亲每天都会送他们去学校。",
+      "start_ms": 29680,
+      "end_ms": 34000,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Their father takes them to school every day.",
+          "translation": null,
+          "start_ms": 29680,
+          "end_ms": 34000,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Mrs. Sawyer stays at home every day.",
+      "translation": "索耶夫人每天都待在家里。",
+      "start_ms": 34820,
+      "end_ms": 38740,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Mrs. Sawyer stays at home every day.",
+          "translation": null,
+          "start_ms": 34820,
+          "end_ms": 38740,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "She does the housework.",
+      "translation": "她负责做家务。",
+      "start_ms": 38896,
+      "end_ms": 41520,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "She does the housework.",
+          "translation": null,
+          "start_ms": 38896,
+          "end_ms": 41520,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "She always eats her lunch at noon.",
+      "translation": "她总是在中午吃午饭。",
+      "start_ms": 41744,
+      "end_ms": 45540,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "She always eats her lunch at noon.",
+          "translation": null,
+          "start_ms": 41744,
+          "end_ms": 45540,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "In the afternoon, she usually sees her friends.",
+      "translation": "下午，她通常会和朋友见面。",
+      "start_ms": 46480,
+      "end_ms": 51300,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "In the afternoon, she usually sees her friends.",
+          "translation": null,
+          "start_ms": 46480,
+          "end_ms": 51300,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "They often drink tea together.",
+      "translation": "他们经常一起喝茶。",
+      "start_ms": 51760,
+      "end_ms": 54900,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "They often drink tea together.",
+          "translation": null,
+          "start_ms": 51760,
+          "end_ms": 54900,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "In the evening, the children come home from school.",
+      "translation": "傍晚时分，孩子们从学校回家了。",
+      "start_ms": 55540,
+      "end_ms": 60080,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "In the evening, the children come home from school.",
+          "translation": null,
+          "start_ms": 55540,
+          "end_ms": 60080,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "They arrive home early.",
+      "translation": "他们很早就到家了。",
+      "start_ms": 60464,
+      "end_ms": 63160,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "They arrive home early.",
+          "translation": null,
+          "start_ms": 60464,
+          "end_ms": 63160,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Mr. Sawyer comes home from work.",
+      "translation": "索耶先生下班后回到了家。",
+      "start_ms": 63900,
+      "end_ms": 67600,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Mr. Sawyer comes home from work.",
+          "translation": null,
+          "start_ms": 63900,
+          "end_ms": 67600,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "He arrives home late.",
+      "translation": "他很晚才回到家。",
+      "start_ms": 67664,
+      "end_ms": 70280,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "He arrives home late.",
+          "translation": null,
+          "start_ms": 67664,
+          "end_ms": 70280,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "At night, the children always do their homework.",
+      "translation": "晚上，孩子们总是会做他们的作业。",
+      "start_ms": 71152,
+      "end_ms": 75600,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "At night, the children always do their homework.",
+          "translation": null,
+          "start_ms": 71152,
+          "end_ms": 75600,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Then they go to bed.",
+      "translation": "然后他们就上床睡觉了。",
+      "start_ms": 75952,
+      "end_ms": 78280,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Then they go to bed.",
+          "translation": null,
+          "start_ms": 75952,
+          "end_ms": 78280,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Mr. Sawyer usually reads his newspaper, but sometimes he and his wife watch television.",
+      "translation": "索耶先生通常会读报纸，但有时候他和他妻子也会一起看电视。",
+      "start_ms": 78832,
+      "end_ms": 87200,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Mr. Sawyer usually reads his newspaper, but sometimes he and his wife watch television.",
+          "translation": null,
+          "start_ms": 78832,
+          "end_ms": 87200,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    }
+  ]
+}

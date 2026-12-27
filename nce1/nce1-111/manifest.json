@@ -1,0 +1,380 @@
+{
+  "slug": "nce1-111",
+  "book": "nce1",
+  "lesson": 111,
+  "title": "The Most Expensive Model",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 78544,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "I like this television very much.",
+      "translation": "我非常喜欢这台电视机。",
+      "start_ms": 23312,
+      "end_ms": 27008,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "I like this television very much.",
+          "translation": null,
+          "start_ms": 23312,
+          "end_ms": 27008,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "How much does it cost?",
+      "translation": "这需要多少钱？",
+      "start_ms": 27008,
+      "end_ms": 29360,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "How much does it cost?",
+          "translation": null,
+          "start_ms": 27008,
+          "end_ms": 29360,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "It's the most expensive model in the shop.",
+      "translation": "这是店里最贵的型号。",
+      "start_ms": 30192,
+      "end_ms": 34314,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "It's the most expensive model in the shop.",
+          "translation": null,
+          "start_ms": 30192,
+          "end_ms": 34314,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "It costs five hundred pounds.",
+      "translation": "它的价格是五百英镑。",
+      "start_ms": 34314,
+      "end_ms": 37640,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "It costs five hundred pounds.",
+          "translation": null,
+          "start_ms": 34314,
+          "end_ms": 37640,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "That's too expensive for us.",
+      "translation": "那对我们来说太贵了。",
+      "start_ms": 38512,
+      "end_ms": 42000,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "That's too expensive for us.",
+          "translation": null,
+          "start_ms": 38512,
+          "end_ms": 42000,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "We can't afford all that money.",
+      "translation": "我们负担不起那么多钱。",
+      "start_ms": 42000,
+      "end_ms": 45520,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "We can't afford all that money.",
+          "translation": null,
+          "start_ms": 42000,
+          "end_ms": 45520,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "This model's less expensive than that one.",
+      "translation": "这个型号比那个型号便宜。",
+      "start_ms": 45648,
+      "end_ms": 49700,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "This model's less expensive than that one.",
+          "translation": null,
+          "start_ms": 45648,
+          "end_ms": 49700,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "It's only three hundred pounds.",
+      "translation": "它只要三百英镑。",
+      "start_ms": 49744,
+      "end_ms": 52720,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "It's only three hundred pounds.",
+          "translation": null,
+          "start_ms": 49744,
+          "end_ms": 52720,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "But, of course, it's not as good as the expensive one.",
+      "translation": "但是，当然了，它没有那个昂贵的型号好。",
+      "start_ms": 52720,
+      "end_ms": 58640,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "But, of course, it's not as good as the expensive one.",
+          "translation": null,
+          "start_ms": 52720,
+          "end_ms": 58640,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "I don't like this model.",
+      "translation": "我不喜欢这个型号。",
+      "start_ms": 59600,
+      "end_ms": 62380,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "I don't like this model.",
+          "translation": null,
+          "start_ms": 59600,
+          "end_ms": 62380,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "The other model's more expensive, but it's worth the money.",
+      "translation": "另一个型号虽然更贵，但物有所值。",
+      "start_ms": 62448,
+      "end_ms": 68380,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "The other model's more expensive, but it's worth the money.",
+          "translation": null,
+          "start_ms": 62448,
+          "end_ms": 68380,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Can we buy it on instalments?",
+      "translation": "我们可以分期付款购买吗？",
+      "start_ms": 69040,
+      "end_ms": 72460,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Can we buy it on instalments?",
+          "translation": null,
+          "start_ms": 69040,
+          "end_ms": 72460,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Of course.",
+      "translation": "当然可以。",
+      "start_ms": 72784,
+      "end_ms": 74240,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Of course.",
+          "translation": null,
+          "start_ms": 72784,
+          "end_ms": 74240,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "You can pay a deposit of thirty pounds, and then fourteen pounds a month for three years.",
+      "translation": "你可以先支付30英镑的定金，然后每月支付14英镑，共分三年。",
+      "start_ms": 74256,
+      "end_ms": 83520,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "You can pay a deposit of thirty pounds,",
+          "translation": null,
+          "start_ms": 74256,
+          "end_ms": 78340,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "and then fourteen pounds a month for three years.",
+          "translation": null,
+          "start_ms": 78340,
+          "end_ms": 83520,
+          "slot_start": 31,
+          "slot_end": 71,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Do you like it, dear?",
+      "translation": "你喜欢吗，亲爱的？",
+      "start_ms": 84144,
+      "end_ms": 86440,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Do you like it, dear?",
+          "translation": null,
+          "start_ms": 84144,
+          "end_ms": 86440,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "I certainly do, but I don't like the price.",
+      "translation": "我当然喜欢，但我不喜欢这个价格。",
+      "start_ms": 87344,
+      "end_ms": 92420,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "I certainly do, but I don't like the price.",
+          "translation": null,
+          "start_ms": 87344,
+          "end_ms": 92420,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "You always want the best, but we can't afford it.",
+      "translation": "你总是想要最好的东西，但我们负担不起。",
+      "start_ms": 92592,
+      "end_ms": 98592,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "You always want the best, but we can't afford it.",
+          "translation": null,
+          "start_ms": 92592,
+          "end_ms": 98592,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Sometimes you think you're a millionaire!",
+      "translation": "有时候你真觉得自己是个百万富翁啊！",
+      "start_ms": 98592,
+      "end_ms": 103440,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Sometimes you think you're a millionaire!",
+          "translation": null,
+          "start_ms": 98592,
+          "end_ms": 103440,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "Millionaires don't buy things on instalments!",
+      "translation": "百万富翁才不会分期付款买东西呢！",
+      "start_ms": 105280,
+      "end_ms": 109300,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "Millionaires don't buy things on instalments!",
+          "translation": null,
+          "start_ms": 105280,
+          "end_ms": 109300,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    }
+  ]
+}

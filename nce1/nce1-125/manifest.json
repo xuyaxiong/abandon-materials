@@ -1,0 +1,390 @@
+{
+  "slug": "nce1-125",
+  "book": "nce1",
+  "lesson": 125,
+  "title": "Tea for Two",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 53812,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Can't you come in and have tea now, Peter?",
+      "translation": "彼得，你现在就不能进来喝杯茶吗？",
+      "start_ms": 16180,
+      "end_ms": 20540,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Can't you come in and have tea now, Peter?",
+          "translation": null,
+          "start_ms": 16180,
+          "end_ms": 20540,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Not yet.",
+      "translation": "还不行。",
+      "start_ms": 20660,
+      "end_ms": 22192,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Not yet.",
+          "translation": null,
+          "start_ms": 20660,
+          "end_ms": 22192,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "I must water the garden first.",
+      "translation": "我必须先给花园浇水。",
+      "start_ms": 22192,
+      "end_ms": 25220,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "I must water the garden first.",
+          "translation": null,
+          "start_ms": 22192,
+          "end_ms": 25220,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Do you have to water it now?",
+      "translation": "现在需要给它浇水吗？",
+      "start_ms": 25456,
+      "end_ms": 28740,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Do you have to water it now?",
+          "translation": null,
+          "start_ms": 25456,
+          "end_ms": 28740,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "I'm afraid I must.",
+      "translation": "恐怕我必须这么做。",
+      "start_ms": 29136,
+      "end_ms": 31260,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "I'm afraid I must.",
+          "translation": null,
+          "start_ms": 29136,
+          "end_ms": 31260,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Look at it!",
+      "translation": "你看看它！",
+      "start_ms": 31360,
+      "end_ms": 32814,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Look at it!",
+          "translation": null,
+          "start_ms": 31360,
+          "end_ms": 32814,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "It's terribly dry.",
+      "translation": "它干得厉害。",
+      "start_ms": 32814,
+      "end_ms": 35114,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "It's terribly dry.",
+          "translation": null,
+          "start_ms": 32814,
+          "end_ms": 35114,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "What a nuisance!",
+      "translation": "真讨厌！",
+      "start_ms": 35114,
+      "end_ms": 37160,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "What a nuisance!",
+          "translation": null,
+          "start_ms": 35114,
+          "end_ms": 37160,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Last summer it was very dry, too.",
+      "translation": "去年夏天也非常干燥。",
+      "start_ms": 37660,
+      "end_ms": 41500,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Last summer it was very dry, too.",
+          "translation": null,
+          "start_ms": 37660,
+          "end_ms": 41500,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Don't you remember?",
+      "translation": "你不记得了吗？",
+      "start_ms": 41700,
+      "end_ms": 43460,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Don't you remember?",
+          "translation": null,
+          "start_ms": 41700,
+          "end_ms": 43460,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "I had to water it every day.",
+      "translation": "我每天都必须给它浇水。",
+      "start_ms": 43856,
+      "end_ms": 47140,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "I had to water it every day.",
+          "translation": null,
+          "start_ms": 43856,
+          "end_ms": 47140,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Well, I'll have tea by myself.",
+      "translation": "好吧，我就自己喝杯茶吧。",
+      "start_ms": 47220,
+      "end_ms": 51360,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Well, I'll have tea by myself.",
+          "translation": null,
+          "start_ms": 47220,
+          "end_ms": 51360,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "That was quick!",
+      "translation": "真快啊！",
+      "start_ms": 52368,
+      "end_ms": 54488,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "That was quick!",
+          "translation": null,
+          "start_ms": 52368,
+          "end_ms": 54488,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Have you finished already?",
+      "translation": "你已经完成了吗？",
+      "start_ms": 54488,
+      "end_ms": 56940,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Have you finished already?",
+          "translation": null,
+          "start_ms": 54488,
+          "end_ms": 56940,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Yes.",
+      "translation": "是的。",
+      "start_ms": 56976,
+      "end_ms": 58200,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Yes.",
+          "translation": null,
+          "start_ms": 56976,
+          "end_ms": 58200,
+          "slot_start": 0,
+          "slot_end": 3,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Look out of the window.",
+      "translation": "看看窗外。",
+      "start_ms": 58380,
+      "end_ms": 60580,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Look out of the window.",
+          "translation": null,
+          "start_ms": 58380,
+          "end_ms": 60580,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "It's raining!",
+      "translation": "下雨了！",
+      "start_ms": 61020,
+      "end_ms": 62700,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "It's raining!",
+          "translation": null,
+          "start_ms": 61020,
+          "end_ms": 62700,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "That means you don't need to water the garden.",
+      "translation": "这意味着你不需要给花园浇水了。",
+      "start_ms": 63120,
+      "end_ms": 67820,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "That means you don't need to water the garden.",
+          "translation": null,
+          "start_ms": 63120,
+          "end_ms": 67820,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "That was a pleasant surprise.",
+      "translation": "这真是个令人愉快的惊喜。",
+      "start_ms": 68464,
+      "end_ms": 71300,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "That was a pleasant surprise.",
+          "translation": null,
+          "start_ms": 68464,
+          "end_ms": 71300,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "It means I can have tea, instead.",
+      "translation": "这意味着我可以改喝茶了。",
+      "start_ms": 71952,
+      "end_ms": 75400,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "It means I can have tea, instead.",
+          "translation": null,
+          "start_ms": 71952,
+          "end_ms": 75400,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    }
+  ]
+}

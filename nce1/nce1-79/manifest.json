@@ -1,0 +1,352 @@
+{
+  "slug": "nce1-79",
+  "book": "nce1",
+  "lesson": 79,
+  "title": "Carol's Shopping List",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 67492,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "What are you doing, Carol?",
+      "translation": "你在做什么，卡罗尔？",
+      "start_ms": 17584,
+      "end_ms": 20320,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "What are you doing, Carol?",
+          "translation": null,
+          "start_ms": 17584,
+          "end_ms": 20320,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I'm making a shopping list, Tom.",
+      "translation": "我在列购物清单呢，汤姆。",
+      "start_ms": 21392,
+      "end_ms": 25360,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I'm making a shopping list, Tom.",
+          "translation": null,
+          "start_ms": 21392,
+          "end_ms": 25360,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "What do we need?",
+      "translation": "我们需要些什么？",
+      "start_ms": 26128,
+      "end_ms": 28260,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "What do we need?",
+          "translation": null,
+          "start_ms": 26128,
+          "end_ms": 28260,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "We need a lot of things this week.",
+      "translation": "这周我们需要很多东西。",
+      "start_ms": 29200,
+      "end_ms": 33344,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "We need a lot of things this week.",
+          "translation": null,
+          "start_ms": 29200,
+          "end_ms": 33344,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "I must go to the grocer's.",
+      "translation": "我必须去杂货店。",
+      "start_ms": 33344,
+      "end_ms": 36560,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "I must go to the grocer's.",
+          "translation": null,
+          "start_ms": 33344,
+          "end_ms": 36560,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "We haven't got much tea or coffee, and we haven't got any sugar or jam.",
+      "translation": "我们的茶和咖啡不多了，糖和果酱也没有了。",
+      "start_ms": 36912,
+      "end_ms": 45060,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "We haven't got much tea or coffee, and we haven't got any sugar or jam.",
+          "translation": null,
+          "start_ms": 36912,
+          "end_ms": 45060,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "What about vegetables?",
+      "translation": "蔬菜呢？",
+      "start_ms": 46224,
+      "end_ms": 48700,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "What about vegetables?",
+          "translation": null,
+          "start_ms": 46224,
+          "end_ms": 48700,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "I must go to the greengrocer's.",
+      "translation": "我必须去蔬菜店。",
+      "start_ms": 49040,
+      "end_ms": 52840,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "I must go to the greengrocer's.",
+          "translation": null,
+          "start_ms": 49040,
+          "end_ms": 52840,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "We haven't got many tomatoes, but we've got a lot of potatoes.",
+      "translation": "我们的番茄不多，但是土豆有很多。",
+      "start_ms": 53200,
+      "end_ms": 60320,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "We haven't got many tomatoes, but we've got a lot of potatoes.",
+          "translation": null,
+          "start_ms": 53200,
+          "end_ms": 60320,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "I must go to the butcher's, too.",
+      "translation": "我也必须去肉店一趟。",
+      "start_ms": 61168,
+      "end_ms": 64740,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "I must go to the butcher's, too.",
+          "translation": null,
+          "start_ms": 61168,
+          "end_ms": 64740,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "We need some meat.",
+      "translation": "我们需要一些肉。",
+      "start_ms": 65104,
+      "end_ms": 67904,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "We need some meat.",
+          "translation": null,
+          "start_ms": 65104,
+          "end_ms": 67904,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "We haven't got any meat at all.",
+      "translation": "我们一点肉也没有了。",
+      "start_ms": 67904,
+      "end_ms": 71860,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "We haven't got any meat at all.",
+          "translation": null,
+          "start_ms": 67904,
+          "end_ms": 71860,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Have we got any beer and wine?",
+      "translation": "我们还有啤酒和葡萄酒吗？",
+      "start_ms": 73040,
+      "end_ms": 76740,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Have we got any beer and wine?",
+          "translation": null,
+          "start_ms": 73040,
+          "end_ms": 76740,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "No, we haven't.",
+      "translation": "不，没有。",
+      "start_ms": 76976,
+      "end_ms": 79562,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "No, we haven't.",
+          "translation": null,
+          "start_ms": 76976,
+          "end_ms": 79562,
+          "slot_start": 0,
+          "slot_end": 10,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "And I'm not going to get any!",
+      "translation": "而且我也不打算去买！",
+      "start_ms": 79562,
+      "end_ms": 82880,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "And I'm not going to get any!",
+          "translation": null,
+          "start_ms": 79562,
+          "end_ms": 82880,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "I hope that you've got some money.",
+      "translation": "我希望你有些钱。",
+      "start_ms": 83216,
+      "end_ms": 86500,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "I hope that you've got some money.",
+          "translation": null,
+          "start_ms": 83216,
+          "end_ms": 86500,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "I haven't got much.",
+      "translation": "我没多少钱。",
+      "start_ms": 86704,
+      "end_ms": 89376,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "I haven't got much.",
+          "translation": null,
+          "start_ms": 86704,
+          "end_ms": 89376,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Well, I haven't got much either!",
+      "translation": "唉，我也没多少钱！",
+      "start_ms": 89376,
+      "end_ms": 93240,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Well, I haven't got much either!",
+          "translation": null,
+          "start_ms": 89376,
+          "end_ms": 93240,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    }
+  ]
+}

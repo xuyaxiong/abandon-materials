@@ -1,0 +1,314 @@
+{
+  "slug": "nce1-51",
+  "book": "nce1",
+  "lesson": 51,
+  "title": "A Pleasant Climate",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 61712,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Where do you come from?",
+      "translation": "你来自哪里？",
+      "start_ms": 16656,
+      "end_ms": 19340,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Where do you come from?",
+          "translation": null,
+          "start_ms": 16656,
+          "end_ms": 19340,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "I come from Greece.",
+      "translation": "我来自希腊。",
+      "start_ms": 19568,
+      "end_ms": 22100,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "I come from Greece.",
+          "translation": null,
+          "start_ms": 19568,
+          "end_ms": 22100,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "What's the climate like in your country?",
+      "translation": "你们国家的气候是怎样的？",
+      "start_ms": 22608,
+      "end_ms": 26360,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "What's the climate like in your country?",
+          "translation": null,
+          "start_ms": 22608,
+          "end_ms": 26360,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "It's very pleasant.",
+      "translation": "气候非常宜人。",
+      "start_ms": 26960,
+      "end_ms": 29744,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "It's very pleasant.",
+          "translation": null,
+          "start_ms": 26960,
+          "end_ms": 29744,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "What's the weather like in spring?",
+      "translation": "春天的天气是怎样的？",
+      "start_ms": 30032,
+      "end_ms": 33120,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "What's the weather like in spring?",
+          "translation": null,
+          "start_ms": 30032,
+          "end_ms": 33120,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "It's often windy in March.",
+      "translation": "三月份经常有风。",
+      "start_ms": 33936,
+      "end_ms": 37140,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "It's often windy in March.",
+          "translation": null,
+          "start_ms": 33936,
+          "end_ms": 37140,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "It's always warm in April and May, but it rains sometimes.",
+      "translation": "四月和五月总是很温暖，但有时会下雨。",
+      "start_ms": 37424,
+      "end_ms": 44500,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "It's always warm in April and May, but it rains sometimes.",
+          "translation": null,
+          "start_ms": 37424,
+          "end_ms": 44500,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "What's it like in summer?",
+      "translation": "夏天的天气是怎样的？",
+      "start_ms": 45200,
+      "end_ms": 48000,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "What's it like in summer?",
+          "translation": null,
+          "start_ms": 45200,
+          "end_ms": 48000,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "It's always hot in June, July and August.",
+      "translation": "六月、七月和八月总是很热。",
+      "start_ms": 48688,
+      "end_ms": 53820,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "It's always hot in June, July and August.",
+          "translation": null,
+          "start_ms": 48688,
+          "end_ms": 53820,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "The sun shines every day.",
+      "translation": "每天都阳光灿烂。",
+      "start_ms": 54352,
+      "end_ms": 57600,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "The sun shines every day.",
+          "translation": null,
+          "start_ms": 54352,
+          "end_ms": 57600,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Is it cold or warm in autumn?",
+      "translation": "秋天是冷还是暖呢？",
+      "start_ms": 57840,
+      "end_ms": 61320,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Is it cold or warm in autumn?",
+          "translation": null,
+          "start_ms": 57840,
+          "end_ms": 61320,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "It's always warm in September and October.",
+      "translation": "九月份和十月份总是很暖和的。",
+      "start_ms": 61840,
+      "end_ms": 66460,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "It's always warm in September and October.",
+          "translation": null,
+          "start_ms": 61840,
+          "end_ms": 66460,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "It's often cold in November and it rains sometimes.",
+      "translation": "十一月份天气通常很冷，有时还会下雨。",
+      "start_ms": 66768,
+      "end_ms": 72820,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "It's often cold in November and it rains sometimes.",
+          "translation": null,
+          "start_ms": 66768,
+          "end_ms": 72820,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Is it very cold in winter?",
+      "translation": "冬天会很冷吗？",
+      "start_ms": 73168,
+      "end_ms": 76220,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Is it very cold in winter?",
+          "translation": null,
+          "start_ms": 73168,
+          "end_ms": 76220,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "It's often cold in December, January and February.",
+      "translation": "十二月、一月和二月通常都很冷。",
+      "start_ms": 76880,
+      "end_ms": 82820,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "It's often cold in December, January and February.",
+          "translation": null,
+          "start_ms": 76880,
+          "end_ms": 82820,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "It snows sometimes.",
+      "translation": "有时候会下雪。",
+      "start_ms": 82992,
+      "end_ms": 85260,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "It snows sometimes.",
+          "translation": null,
+          "start_ms": 82992,
+          "end_ms": 85260,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    }
+  ]
+}

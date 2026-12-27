@@ -1,0 +1,314 @@
+{
+  "slug": "nce1-07",
+  "book": "nce1",
+  "lesson": 7,
+  "title": "Are You a Teacher",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 39032,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "I am a new student.",
+      "translation": "我是一名新学生。",
+      "start_ms": 14896,
+      "end_ms": 17812,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "I am a new student.",
+          "translation": null,
+          "start_ms": 14896,
+          "end_ms": 17812,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "My name's Robert.",
+      "translation": "我的名字叫罗伯特。",
+      "start_ms": 17812,
+      "end_ms": 20304,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "My name's Robert.",
+          "translation": null,
+          "start_ms": 17812,
+          "end_ms": 20304,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Nice to meet you.",
+      "translation": "很高兴见到你。",
+      "start_ms": 20304,
+      "end_ms": 22300,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Nice to meet you.",
+          "translation": null,
+          "start_ms": 20304,
+          "end_ms": 22300,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "My name's Sophie.",
+      "translation": "我的名字叫索菲。",
+      "start_ms": 22300,
+      "end_ms": 24380,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "My name's Sophie.",
+          "translation": null,
+          "start_ms": 22300,
+          "end_ms": 24380,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Are you French?",
+      "translation": "你是法国人吗？",
+      "start_ms": 25392,
+      "end_ms": 27360,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Are you French?",
+          "translation": null,
+          "start_ms": 25392,
+          "end_ms": 27360,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Yes, I am.",
+      "translation": "是的，我是。",
+      "start_ms": 27376,
+      "end_ms": 29560,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Yes, I am.",
+          "translation": null,
+          "start_ms": 27376,
+          "end_ms": 29560,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Are you French too?",
+      "translation": "你也是法国人吗？",
+      "start_ms": 30064,
+      "end_ms": 32540,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Are you French too?",
+          "translation": null,
+          "start_ms": 30064,
+          "end_ms": 32540,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "No, I am not.",
+      "translation": "不，我不是。",
+      "start_ms": 32912,
+      "end_ms": 36112,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "No, I am not.",
+          "translation": null,
+          "start_ms": 32912,
+          "end_ms": 36112,
+          "slot_start": 0,
+          "slot_end": 8,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "What nationality are you?",
+      "translation": "你是什么国籍的？",
+      "start_ms": 36240,
+      "end_ms": 39160,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "What nationality are you?",
+          "translation": null,
+          "start_ms": 36240,
+          "end_ms": 39160,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "I'm Italian.",
+      "translation": "我是意大利人。",
+      "start_ms": 39760,
+      "end_ms": 42020,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "I'm Italian.",
+          "translation": null,
+          "start_ms": 39760,
+          "end_ms": 42020,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Are you a teacher?",
+      "translation": "你是老师吗？",
+      "start_ms": 43184,
+      "end_ms": 45592,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Are you a teacher?",
+          "translation": null,
+          "start_ms": 43184,
+          "end_ms": 45592,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "No, I'm not.",
+      "translation": "不，我不是。",
+      "start_ms": 45592,
+      "end_ms": 48176,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "No, I'm not.",
+          "translation": null,
+          "start_ms": 45592,
+          "end_ms": 48176,
+          "slot_start": 0,
+          "slot_end": 7,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "What's your job?",
+      "translation": "你的工作是什么？",
+      "start_ms": 48180,
+      "end_ms": 50280,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "What's your job?",
+          "translation": null,
+          "start_ms": 48180,
+          "end_ms": 50280,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "I'm a keyboard operator.",
+      "translation": "我是一名键盘操作员。",
+      "start_ms": 50320,
+      "end_ms": 53380,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "I'm a keyboard operator.",
+          "translation": null,
+          "start_ms": 50320,
+          "end_ms": 53380,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "What's your job?",
+      "translation": "你的工作是什么？",
+      "start_ms": 53808,
+      "end_ms": 55720,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "What's your job?",
+          "translation": null,
+          "start_ms": 53808,
+          "end_ms": 55720,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "I'm an engineer.",
+      "translation": "我是一名工程师。",
+      "start_ms": 55984,
+      "end_ms": 58460,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "I'm an engineer.",
+          "translation": null,
+          "start_ms": 55984,
+          "end_ms": 58460,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    }
+  ]
+}

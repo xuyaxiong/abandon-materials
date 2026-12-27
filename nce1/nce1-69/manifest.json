@@ -1,0 +1,295 @@
+{
+  "slug": "nce1-69",
+  "book": "nce1",
+  "lesson": 69,
+  "title": "The Car Race",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第1册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：字幕行按句合并，对照公开文本源校正标点与错字",
+  "duration_ms": 74604,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "There is a car race near our town every year.",
+      "translation": "每年我们镇附近都会举行一场汽车比赛。",
+      "start_ms": 18800,
+      "end_ms": 24700,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "There is a car race near our town every year.",
+          "translation": null,
+          "start_ms": 18800,
+          "end_ms": 24700,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "In 1995, there was a very big race.",
+      "translation": "1995年，有一场规模非常大的比赛。",
+      "start_ms": 25040,
+      "end_ms": 31420,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "In 1995, there was a very big race.",
+          "translation": null,
+          "start_ms": 25040,
+          "end_ms": 31420,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "There were hundreds of people there.",
+      "translation": "那里有数百人。",
+      "start_ms": 31856,
+      "end_ms": 35480,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "There were hundreds of people there.",
+          "translation": null,
+          "start_ms": 31856,
+          "end_ms": 35480,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "My wife and I were at the race.",
+      "translation": "我和妻子当时在比赛现场。",
+      "start_ms": 35696,
+      "end_ms": 39600,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "My wife and I were at the race.",
+          "translation": null,
+          "start_ms": 35696,
+          "end_ms": 39600,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Our friends Julie and Jack were there, too.",
+      "translation": "我们的朋友朱莉和杰克也在那里。",
+      "start_ms": 39984,
+      "end_ms": 44780,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Our friends Julie and Jack were there, too.",
+          "translation": null,
+          "start_ms": 39984,
+          "end_ms": 44780,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "You can see us in the crowd.",
+      "translation": "你们可以在人群中看到我们。",
+      "start_ms": 45296,
+      "end_ms": 48660,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "You can see us in the crowd.",
+          "translation": null,
+          "start_ms": 45296,
+          "end_ms": 48660,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "We are standing on the left.",
+      "translation": "我们站在左边。",
+      "start_ms": 49136,
+      "end_ms": 52880,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "We are standing on the left.",
+          "translation": null,
+          "start_ms": 49136,
+          "end_ms": 52880,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "There were twenty cars in the race.",
+      "translation": "比赛中共有二十辆汽车参与角逐。",
+      "start_ms": 53648,
+      "end_ms": 57620,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "There were twenty cars in the race.",
+          "translation": null,
+          "start_ms": 53648,
+          "end_ms": 57620,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "There were English cars, French cars, German cars, Italian cars, American cars and Japanese cars.",
+      "translation": "有英国汽车、法国汽车、德国汽车、意大利汽车、美国汽车和日本汽车。",
+      "start_ms": 58000,
+      "end_ms": 70940,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "There were English cars, French cars, German cars, Italian cars, American cars and Japanese cars.",
+          "translation": null,
+          "start_ms": 58000,
+          "end_ms": 70940,
+          "slot_start": 0,
+          "slot_end": 78,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "It was an exciting finish.",
+      "translation": "比赛的最后冲刺十分激动人心。",
+      "start_ms": 71536,
+      "end_ms": 74920,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "It was an exciting finish.",
+          "translation": null,
+          "start_ms": 71536,
+          "end_ms": 74920,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "The winner was Billy Stewart.",
+      "translation": "获胜者是比利·斯图尔特。",
+      "start_ms": 75360,
+      "end_ms": 78800,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "The winner was Billy Stewart.",
+          "translation": null,
+          "start_ms": 75360,
+          "end_ms": 78800,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "He was in car number fifteen.",
+      "translation": "他坐在第十五号的车里。",
+      "start_ms": 79120,
+      "end_ms": 82740,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "He was in car number fifteen.",
+          "translation": null,
+          "start_ms": 79120,
+          "end_ms": 82740,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Five other cars were just behind him.",
+      "translation": "还有另外五辆车紧跟在他后面。",
+      "start_ms": 83380,
+      "end_ms": 87888,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Five other cars were just behind him.",
+          "translation": null,
+          "start_ms": 83380,
+          "end_ms": 87888,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "On the way home, my wife said to me, 'Don't drive so quickly!",
+      "translation": "在回家的路上，我的妻子对我说：“别开得太快！”",
+      "start_ms": 88752,
+      "end_ms": 97060,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "On the way home, my wife said to me, 'Don't drive so quickly!",
+          "translation": null,
+          "start_ms": 88752,
+          "end_ms": 97060,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "You're not Billy Stewart!'",
+      "translation": "你可不是比利·斯图尔特！”",
+      "start_ms": 97060,
+      "end_ms": 99780,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "You're not Billy Stewart!'",
+          "translation": null,
+          "start_ms": 97060,
+          "end_ms": 99780,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    }
+  ]
+}
