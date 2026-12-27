@@ -1,0 +1,715 @@
+{
+  "slug": "nce3-46",
+  "book": "nce3",
+  "lesson": 46,
+  "title": "Do It Yourself",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 232368,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "So great is our passion for doing things for ourselves, that we are becoming increasingly less dependent on specialized labour.",
+      "translation": "我们对亲自动手做事的热情如此之高，以至于我们越来越不依赖专业劳动力了。",
+      "start_ms": 16624,
+      "end_ms": 26400,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "So great is our passion for doing things for ourselves,",
+          "translation": null,
+          "start_ms": 16624,
+          "end_ms": 21106,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "that we are becoming increasingly less dependent on specialized labour.",
+          "translation": null,
+          "start_ms": 21106,
+          "end_ms": 26400,
+          "slot_start": 45,
+          "slot_end": 106,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "No one can plead ignorance of a subject any longer, for there are countless do-it-yourself publications.",
+      "translation": "如今，再没有人能够以“对某个主题一无所知”为借口了，因为市面上有数不胜数的自己动手做方面的出版物可供参考。",
+      "start_ms": 26896,
+      "end_ms": 34600,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "No one can plead ignorance of a subject any longer,",
+          "translation": null,
+          "start_ms": 26896,
+          "end_ms": 30712,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "for there are countless do-it-yourself publications.",
+          "translation": null,
+          "start_ms": 30712,
+          "end_ms": 34600,
+          "slot_start": 41,
+          "slot_end": 85,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Armed with the right tools and materials, newlyweds gaily embark on the task of decorating their own homes.",
+      "translation": "配备了合适的工具和材料后，新婚夫妇便兴高采烈地开始装饰自己的家。",
+      "start_ms": 34880,
+      "end_ms": 43260,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Armed with the right tools and materials,",
+          "translation": null,
+          "start_ms": 34880,
+          "end_ms": 37840,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "newlyweds gaily embark on the task of decorating their own homes.",
+          "translation": null,
+          "start_ms": 38180,
+          "end_ms": 43260,
+          "slot_start": 34,
+          "slot_end": 88,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Men, particularly, spend hours of their leisure time installing their own fireplaces, laying out their own gardens; building garages and making furniture.",
+      "translation": "尤其是男性，他们会花费大量的闲暇时间来自己安装壁炉，规划自家花园的布局，建造车库并制作家具。",
+      "start_ms": 43420,
+      "end_ms": 55500,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Men, particularly, spend hours of their leisure time installing their own fireplaces,",
+          "translation": null,
+          "start_ms": 43420,
+          "end_ms": 50420,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "laying out their own gardens; building garages and making furniture.",
+          "translation": null,
+          "start_ms": 50420,
+          "end_ms": 55500,
+          "slot_start": 71,
+          "slot_end": 128,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Some really keen enthusiasts go so far as to build their own computers.",
+      "translation": "一些非常热衷的爱好者甚至会自己组装电脑。",
+      "start_ms": 55920,
+      "end_ms": 61740,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Some really keen enthusiasts go so far as to build their own computers.",
+          "translation": null,
+          "start_ms": 55920,
+          "end_ms": 61740,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Shops cater for the do-it-yourself craze not only by running special advisory services for novices, but by offering consumers bits and pieces which they can assemble at home.",
+      "translation": "商店迎合这股自己动手做的热潮，不仅为初学者提供专门的咨询服务，还向消费者提供各种零散部件，让他们可以在家中自行组装。",
+      "start_ms": 62340,
+      "end_ms": 75040,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Shops cater for the do-it-yourself craze not only by running special advisory services for novices,",
+          "translation": null,
+          "start_ms": 62340,
+          "end_ms": 69840,
+          "slot_start": 0,
+          "slot_end": 82,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "but by offering consumers bits and pieces which they can assemble at home.",
+          "translation": null,
+          "start_ms": 69904,
+          "end_ms": 75040,
+          "slot_start": 82,
+          "slot_end": 143,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Such things provide an excellent outlet for pent up creative energy, but unfortunately not all of us are born handymen.",
+      "translation": "这类活动为释放内心积压的创造力提供了绝佳途径，但遗憾的是，并非我们所有人天生都是巧手。",
+      "start_ms": 75440,
+      "end_ms": 85360,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Such things provide an excellent outlet for pent up creative energy,",
+          "translation": null,
+          "start_ms": 75440,
+          "end_ms": 80558,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "but unfortunately not all of us are born handymen.",
+          "translation": null,
+          "start_ms": 80558,
+          "end_ms": 85360,
+          "slot_start": 57,
+          "slot_end": 98,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Some wives tend to believe that their husbands are infinitely resourceful and can fix anything.",
+      "translation": "有些妻子往往认为自己的丈夫无所不能，什么都能修好。",
+      "start_ms": 86160,
+      "end_ms": 93180,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Some wives tend to believe that their husbands are infinitely resourceful and can fix anything.",
+          "translation": null,
+          "start_ms": 86160,
+          "end_ms": 93180,
+          "slot_start": 0,
+          "slot_end": 80,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Even men who can hardly drive a nail in straight are supposed to be born electricians, carpenters, plumbers and mechanics.",
+      "translation": "即使是那些连钉子都钉不直的男人，也被认为天生就是电工、木匠、水管工和机修工。",
+      "start_ms": 93620,
+      "end_ms": 102900,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Even men who can hardly drive a nail in straight are supposed to be born electricians,",
+          "translation": null,
+          "start_ms": 93620,
+          "end_ms": 100040,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "carpenters, plumbers and mechanics.",
+          "translation": null,
+          "start_ms": 100040,
+          "end_ms": 102900,
+          "slot_start": 70,
+          "slot_end": 100,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "When lights fuse, furniture gets rickety, pipes get clogged, or vacuum cleaners fail to operate, some women assume that their husbands will somehow put things right.",
+      "translation": "当电灯保险丝烧断、家具变得摇摇晃晃、水管堵塞或吸尘器无法运转时，有些女人便认为自己的丈夫总会设法把事情修好。",
+      "start_ms": 103240,
+      "end_ms": 116080,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "When lights fuse, furniture gets rickety, pipes get clogged, or vacuum cleaners fail to operate,",
+          "translation": null,
+          "start_ms": 103240,
+          "end_ms": 111540,
+          "slot_start": 0,
+          "slot_end": 78,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "some women assume that their husbands will somehow put things right.",
+          "translation": null,
+          "start_ms": 111620,
+          "end_ms": 116080,
+          "slot_start": 78,
+          "slot_end": 135,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "The worst thing about the do-it-yourself game is that sometimes even men live under the delusion that they can do anything, even when they have repeatedly been proved wrong.",
+      "translation": "自己动手做这种事最糟糕的地方在于，有时候就连男人也会抱着一种错觉，以为自己什么都能做，即使他们已经一再被证明是错的。",
+      "start_ms": 116208,
+      "end_ms": 128680,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "The worst thing about the do-it-yourself game is that sometimes even men live under the delusion that they can do anything,",
+          "translation": null,
+          "start_ms": 116208,
+          "end_ms": 124848,
+          "slot_start": 0,
+          "slot_end": 100,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "even when they have repeatedly been proved wrong.",
+          "translation": null,
+          "start_ms": 124848,
+          "end_ms": 128680,
+          "slot_start": 100,
+          "slot_end": 141,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "It is a question of pride as much as anything else.",
+      "translation": "这和其他任何因素一样，也是一个关乎自尊的问题。",
+      "start_ms": 128720,
+      "end_ms": 132400,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "It is a question of pride as much as anything else.",
+          "translation": null,
+          "start_ms": 128720,
+          "end_ms": 132400,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Last spring my wife suggested that I call in a man to look at our lawn mower.",
+      "translation": "去年春天，妻子建议我请个人来看看我们的割草机。",
+      "start_ms": 132860,
+      "end_ms": 138480,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Last spring my wife suggested that I call in a man to look at our lawn mower.",
+          "translation": null,
+          "start_ms": 132860,
+          "end_ms": 138480,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "It had broken down the previous summer, and though I promised to repair it, I had never got round to it.",
+      "translation": "它在前一年夏天就坏了，虽然我答应过要修，却一直没有抽空去修。",
+      "start_ms": 138960,
+      "end_ms": 147080,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "It had broken down the previous summer, and though I promised to repair it,",
+          "translation": null,
+          "start_ms": 138960,
+          "end_ms": 144580,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "I had never got round to it.",
+          "translation": null,
+          "start_ms": 144656,
+          "end_ms": 147080,
+          "slot_start": 60,
+          "slot_end": 81,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "I would not hear of the suggestion and said that I would fix it myself.",
+      "translation": "我断然拒绝了这个建议，说我自己会修好它。",
+      "start_ms": 147472,
+      "end_ms": 152976,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "I would not hear of the suggestion and said that I would fix it myself.",
+          "translation": null,
+          "start_ms": 147472,
+          "end_ms": 152976,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "One Saturday afternoon, I hauled the machine into the garden and had a close look at it.",
+      "translation": "一个星期六的下午，我把那台机器搬进花园，仔细看了看它。",
+      "start_ms": 153392,
+      "end_ms": 160144,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "One Saturday afternoon,",
+          "translation": null,
+          "start_ms": 153392,
+          "end_ms": 155100,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "I hauled the machine into the garden and had a close look at it.",
+          "translation": null,
+          "start_ms": 155100,
+          "end_ms": 160144,
+          "slot_start": 20,
+          "slot_end": 70,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "As far as I could see, it needed only a minor adjustment: a turn of a screw here, a little tightening up there, a drop of oil and it would be as good as new.",
+      "translation": "据我所见，它只需要稍作调整：这里拧一下螺丝，那里稍微紧一紧，再滴一滴油，它就会像新的一样。",
+      "start_ms": 160144,
+      "end_ms": 173612,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "As far as I could see, it needed only a minor adjustment:",
+          "translation": null,
+          "start_ms": 160144,
+          "end_ms": 165002,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "a turn of a screw here, a little tightening up there,",
+          "translation": null,
+          "start_ms": 165002,
+          "end_ms": 169646,
+          "slot_start": 44,
+          "slot_end": 85,
+          "clip": "clips/sentence-17-2.flac"
+        },
+        {
+          "text": "a drop of oil and it would be as good as new.",
+          "translation": null,
+          "start_ms": 169646,
+          "end_ms": 173612,
+          "slot_start": 85,
+          "slot_end": 118,
+          "clip": "clips/sentence-17-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Inevitably the repair job was not quite so simple.",
+      "translation": "不可避免的是，这项修理工作并没有那么简单。",
+      "start_ms": 173612,
+      "end_ms": 178460,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Inevitably the repair job was not quite so simple.",
+          "translation": null,
+          "start_ms": 173612,
+          "end_ms": 178460,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "The mower firmly refused to mow, so I decided to dismantle it.",
+      "translation": "割草机硬是不肯割草，于是我决定把它拆开。",
+      "start_ms": 178736,
+      "end_ms": 184966,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "The mower firmly refused to mow, so I decided to dismantle it.",
+          "translation": null,
+          "start_ms": 178736,
+          "end_ms": 184966,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "The garden was soon littered with chunks of metal which had once made up a lawn mower.",
+      "translation": "花园里很快就散落着一块块金属，它们原本组成了一台割草机。",
+      "start_ms": 184966,
+      "end_ms": 191660,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "The garden was soon littered with chunks of metal which had once made up a lawn mower.",
+          "translation": null,
+          "start_ms": 184966,
+          "end_ms": 191660,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "But I was extremely pleased with myself.",
+      "translation": "但我对自己感到非常满意。",
+      "start_ms": 191696,
+      "end_ms": 194860,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "But I was extremely pleased with myself.",
+          "translation": null,
+          "start_ms": 191696,
+          "end_ms": 194860,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "I had traced the cause of the trouble.",
+      "translation": "我已经查明了故障的原因。",
+      "start_ms": 195216,
+      "end_ms": 198020,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "I had traced the cause of the trouble.",
+          "translation": null,
+          "start_ms": 195216,
+          "end_ms": 198020,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "One of the links in the chain that drives the wheels had snapped.",
+      "translation": "驱动轮子的链条中有一个链节断了。",
+      "start_ms": 198320,
+      "end_ms": 203040,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "One of the links in the chain that drives the wheels had snapped.",
+          "translation": null,
+          "start_ms": 198320,
+          "end_ms": 203040,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "After buying a new chain I was faced with the insurmountable task of putting the confusing jigsaw puzzle together again.",
+      "translation": "买了一条新链条后，我面临着一项看似无法完成的任务：把这个令人困惑的拼图重新拼装起来。",
+      "start_ms": 203312,
+      "end_ms": 213740,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "After buying a new chain I was faced with the insurmountable task of putting the confusing jigsaw puzzle together again.",
+          "translation": null,
+          "start_ms": 203312,
+          "end_ms": 213740,
+          "slot_start": 0,
+          "slot_end": 100,
+          "clip": "clips/sentence-24.flac"
+        }
+      ]
+    },
+    {
+      "idx": 24,
+      "text": "I was not surprised to find that the machine still refused to work after I had reassembled it, for the simple reason that I was left with several curiously shaped bits of metal which did not seem to fit anywhere.",
+      "translation": "当我重新组装好这台机器后，发现它仍然无法工作，我并不感到惊讶，原因很简单：我还剩下几块形状奇特的金属片，似乎哪儿也装不上。",
+      "start_ms": 214384,
+      "end_ms": 231680,
+      "clip": "clips/sentence-25.flac",
+      "segments": [
+        {
+          "text": "I was not surprised to find that the machine still refused to work after I had reassembled it,",
+          "translation": null,
+          "start_ms": 214384,
+          "end_ms": 222116,
+          "slot_start": 0,
+          "slot_end": 76,
+          "clip": "clips/sentence-25-1.flac"
+        },
+        {
+          "text": "for the simple reason that I was left with several curiously shaped bits of metal which did not seem to fit anywhere.",
+          "translation": null,
+          "start_ms": 222116,
+          "end_ms": 231680,
+          "slot_start": 76,
+          "slot_end": 171,
+          "clip": "clips/sentence-25-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 25,
+      "text": "I gave up in despair.",
+      "translation": "我绝望地放弃了。",
+      "start_ms": 232112,
+      "end_ms": 234360,
+      "clip": "clips/sentence-26.flac",
+      "segments": [
+        {
+          "text": "I gave up in despair.",
+          "translation": null,
+          "start_ms": 232112,
+          "end_ms": 234360,
+          "slot_start": 0,
+          "slot_end": 16,
+          "clip": "clips/sentence-26.flac"
+        }
+      ]
+    },
+    {
+      "idx": 26,
+      "text": "The weeks passed and the grass grew.",
+      "translation": "几周过去了，草也长高了。",
+      "start_ms": 234704,
+      "end_ms": 237640,
+      "clip": "clips/sentence-27.flac",
+      "segments": [
+        {
+          "text": "The weeks passed and the grass grew.",
+          "translation": null,
+          "start_ms": 234704,
+          "end_ms": 237640,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-27.flac"
+        }
+      ]
+    },
+    {
+      "idx": 27,
+      "text": "When my wife nagged me to do something about it, I told her that either I would have to buy a new mower or let the grass grow.",
+      "translation": "当妻子唠叨着要我对此想点办法时，我告诉她，要么我得买一台新割草机，要么就让草继续长下去。",
+      "start_ms": 237776,
+      "end_ms": 246340,
+      "clip": "clips/sentence-28.flac",
+      "segments": [
+        {
+          "text": "When my wife nagged me to do something about it,",
+          "translation": null,
+          "start_ms": 237776,
+          "end_ms": 241200,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-28-1.flac"
+        },
+        {
+          "text": "I told her that either I would have to buy a new mower or let the grass grow.",
+          "translation": null,
+          "start_ms": 241200,
+          "end_ms": 246340,
+          "slot_start": 38,
+          "slot_end": 97,
+          "clip": "clips/sentence-28-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 28,
+      "text": "Needless to say our house is now surrounded by a jungle.",
+      "translation": "不用说，我们的房子现在已被一片丛林包围了。",
+      "start_ms": 246620,
+      "end_ms": 251200,
+      "clip": "clips/sentence-29.flac",
+      "segments": [
+        {
+          "text": "Needless to say our house is now surrounded by a jungle.",
+          "translation": null,
+          "start_ms": 246620,
+          "end_ms": 251200,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-29.flac"
+        }
+      ]
+    },
+    {
+      "idx": 29,
+      "text": "Buried somewhere in deep grass there is a rusting lawn mower which I have promised to repair one day.",
+      "translation": "在深草丛中的某个地方，埋着一台正在生锈的割草机；我曾答应有朝一日要把它修好。",
+      "start_ms": 251680,
+      "end_ms": 258400,
+      "clip": "clips/sentence-30.flac",
+      "segments": [
+        {
+          "text": "Buried somewhere in deep grass there is a rusting lawn mower which I have promised to repair one day.",
+          "translation": null,
+          "start_ms": 251680,
+          "end_ms": 258400,
+          "slot_start": 0,
+          "slot_end": 82,
+          "clip": "clips/sentence-30.flac"
+        }
+      ]
+    }
+  ]
+}

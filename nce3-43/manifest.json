@@ -1,0 +1,613 @@
+{
+  "slug": "nce3-43",
+  "book": "nce3",
+  "lesson": 43,
+  "title": "Fully Insured",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 226092,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Insurance companies are normally willing to insure anything.",
+      "translation": "保险公司通常愿意为任何物品提供保险服务。",
+      "start_ms": 15740,
+      "end_ms": 20120,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Insurance companies are normally willing to insure anything.",
+          "translation": null,
+          "start_ms": 15740,
+          "end_ms": 20120,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Insuring public or private property is a standard practice in most countries in the world.",
+      "translation": "在世界上大多数国家，为公共或私人财产投保都是常规做法。",
+      "start_ms": 20600,
+      "end_ms": 27480,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Insuring public or private property is a standard practice in most countries in the world.",
+          "translation": null,
+          "start_ms": 20600,
+          "end_ms": 27480,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "If, however, you were holding an open air garden party or a fete it would be equally possible to insure yourself in the event of bad weather.",
+      "translation": "不过，如果你要举办露天花园聚会或游乐会，同样可以为恶劣天气投保。",
+      "start_ms": 27792,
+      "end_ms": 39300,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "If, however,",
+          "translation": null,
+          "start_ms": 27792,
+          "end_ms": 29420,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "you were holding an open air garden party or a fete it would be equally possible to insure yourself in the event of bad weather.",
+          "translation": null,
+          "start_ms": 29424,
+          "end_ms": 39300,
+          "slot_start": 9,
+          "slot_end": 112,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Needless to say, the bigger the risk an insurance company takes, the higher the premium you will have to pay.",
+      "translation": "不用说，保险公司承担的风险越大，你需要支付的保费就越高。",
+      "start_ms": 39952,
+      "end_ms": 48960,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Needless to say, the bigger the risk an insurance company takes,",
+          "translation": null,
+          "start_ms": 39952,
+          "end_ms": 45214,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "the higher the premium you will have to pay.",
+          "translation": null,
+          "start_ms": 45214,
+          "end_ms": 48960,
+          "slot_start": 52,
+          "slot_end": 87,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "It is not uncommon to hear that a shipping company has made a claim for the cost of salvaging a sunken ship.",
+      "translation": "听说航运公司为打捞沉船的费用提出索赔，这并不罕见。",
+      "start_ms": 49552,
+      "end_ms": 57240,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "It is not uncommon to hear that a shipping company has made a claim for the cost of salvaging a sunken ship.",
+          "translation": null,
+          "start_ms": 49552,
+          "end_ms": 57240,
+          "slot_start": 0,
+          "slot_end": 86,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "But the claim made by a local authority to recover the cost of salvaging a sunken pie dish must surely be unique.",
+      "translation": "不过，地方政府为收回打捞一个沉没派盘的费用而提出的索赔，必定是独一无二的。",
+      "start_ms": 57680,
+      "end_ms": 67360,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "But the claim made by a local authority to recover the cost of salvaging a sunken pie dish must surely be unique.",
+          "translation": null,
+          "start_ms": 57680,
+          "end_ms": 67360,
+          "slot_start": 0,
+          "slot_end": 91,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Admittedly it was an unusual pie dish, for it was eighteen feet long and six feet wide.",
+      "translation": "诚然，这个派盘非同寻常，它有18英尺长、6英尺宽。",
+      "start_ms": 67984,
+      "end_ms": 76780,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Admittedly it was an unusual pie dish,",
+          "translation": null,
+          "start_ms": 67984,
+          "end_ms": 71900,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "for it was eighteen feet long and six feet wide.",
+          "translation": null,
+          "start_ms": 72016,
+          "end_ms": 76780,
+          "slot_start": 31,
+          "slot_end": 69,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "It had been purchased by a local authority so that an enormous pie could be baked for an annual fair.",
+      "translation": "它是当地政府购买的，以便为一年一度的集市烤制一个巨大的派。",
+      "start_ms": 77072,
+      "end_ms": 85460,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "It had been purchased by a local authority so that an enormous pie could be baked for an annual fair.",
+          "translation": null,
+          "start_ms": 77072,
+          "end_ms": 85460,
+          "slot_start": 0,
+          "slot_end": 81,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The pie committee decided that the best way to transport the dish would be by canal, so they insured it for the trip.",
+      "translation": "派饼委员会决定，用运河运输这个派盘是最好的办法，因此他们为这次运输投了保。",
+      "start_ms": 86260,
+      "end_ms": 95888,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The pie committee decided that the best way to transport the dish would be by canal,",
+          "translation": null,
+          "start_ms": 86260,
+          "end_ms": 92960,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "so they insured it for the trip.",
+          "translation": null,
+          "start_ms": 93104,
+          "end_ms": 95888,
+          "slot_start": 68,
+          "slot_end": 93,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Shortly after it was launched, the pie committee went to a local inn to celebrate.",
+      "translation": "它下水后不久，派饼委员会便前往当地一家酒馆庆祝。",
+      "start_ms": 96360,
+      "end_ms": 102520,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Shortly after it was launched, the pie committee went to a local inn to celebrate.",
+          "translation": null,
+          "start_ms": 96360,
+          "end_ms": 102520,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "At the same time, a number of teenagers climbed on to the dish and held a little party of their own.",
+      "translation": "与此同时，一群青少年爬上派盘，举办了一场属于他们自己的小型聚会。",
+      "start_ms": 102960,
+      "end_ms": 110680,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "At the same time,",
+          "translation": null,
+          "start_ms": 102960,
+          "end_ms": 104694,
+          "slot_start": 0,
+          "slot_end": 13,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "a number of teenagers climbed on to the dish and held a little party of their own.",
+          "translation": null,
+          "start_ms": 104694,
+          "end_ms": 110680,
+          "slot_start": 13,
+          "slot_end": 78,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Dancing proved to be more than the dish could bear, for during the party it capsized and sank in seven feet of water.",
+      "translation": "事实证明，跳舞超出了这个派盘的承受能力，因为在聚会期间它倾覆并沉入了七英尺深的水中。",
+      "start_ms": 110896,
+      "end_ms": 120800,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Dancing proved to be more than the dish could bear,",
+          "translation": null,
+          "start_ms": 110896,
+          "end_ms": 114900,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "for during the party it capsized and sank in seven feet of water.",
+          "translation": null,
+          "start_ms": 114928,
+          "end_ms": 120800,
+          "slot_start": 41,
+          "slot_end": 93,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "The pie committee telephoned a local garage owner who arrived in a recovery truck to salvage the pie dish.",
+      "translation": "派饼委员会给当地一位汽车修理厂老板打了电话，后者开着一辆救援卡车赶来打捞派盘。",
+      "start_ms": 121456,
+      "end_ms": 129940,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "The pie committee telephoned a local garage owner who arrived in a recovery truck to salvage the pie dish.",
+          "translation": null,
+          "start_ms": 121456,
+          "end_ms": 129940,
+          "slot_start": 0,
+          "slot_end": 87,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Shivering in their wet clothes, the teenagers looked on while three men dived repeatedly into the water to locate the dish.",
+      "translation": "那些青少年穿着湿衣服瑟瑟发抖，眼看着三名男子一次次潜入水中寻找派盘。",
+      "start_ms": 130420,
+      "end_ms": 140500,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Shivering in their wet clothes,",
+          "translation": null,
+          "start_ms": 130420,
+          "end_ms": 133090,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "the teenagers looked on while three men dived repeatedly into the water to locate the dish.",
+          "translation": null,
+          "start_ms": 133090,
+          "end_ms": 140500,
+          "slot_start": 26,
+          "slot_end": 101,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "They had little difficulty in finding it, but hauling it out of the water proved to be a serious problem.",
+      "translation": "他们没费多大劲就找到了它，但把它从水里拖出来却成了一个大难题。",
+      "start_ms": 141136,
+      "end_ms": 149680,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "They had little difficulty in finding it,",
+          "translation": null,
+          "start_ms": 141136,
+          "end_ms": 144172,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "but hauling it out of the water proved to be a serious problem.",
+          "translation": null,
+          "start_ms": 144172,
+          "end_ms": 149680,
+          "slot_start": 34,
+          "slot_end": 84,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "The sides of the dish were so smooth that it was almost impossible to attach hawsers and chains to the rim without damaging it.",
+      "translation": "派盘的侧面非常光滑，几乎不可能在不损坏盘沿的情况下把粗缆绳和链条固定上去。",
+      "start_ms": 149936,
+      "end_ms": 161296,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "The sides of the dish were so smooth that it was almost impossible to attach hawsers and chains to the rim without damaging it.",
+          "translation": null,
+          "start_ms": 149936,
+          "end_ms": 161296,
+          "slot_start": 0,
+          "slot_end": 103,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Eventually chains were fixed to one end of the dish and a powerful winch was put into operation.",
+      "translation": "最后，链条被固定到派盘的一端，一台大功率绞车开始运转。",
+      "start_ms": 161744,
+      "end_ms": 169900,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Eventually chains were fixed to one end of the dish and a powerful winch was put into operation.",
+          "translation": null,
+          "start_ms": 161744,
+          "end_ms": 169900,
+          "slot_start": 0,
+          "slot_end": 78,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "The dish rose to the surface and was gently drawn towards the canal bank.",
+      "translation": "派盘浮出水面，被轻轻拉向运河岸边。",
+      "start_ms": 170544,
+      "end_ms": 177460,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "The dish rose to the surface and was gently drawn towards the canal bank.",
+          "translation": null,
+          "start_ms": 170544,
+          "end_ms": 177460,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "For one agonizing moment, the dish was perched precariously on the bank of the canal, but it suddenly overbalanced and slid back into the water.",
+      "translation": "在令人揪心的一刻，派盘摇摇欲坠地搁在运河岸边，但它突然失去平衡，又滑回了水中。",
+      "start_ms": 177904,
+      "end_ms": 190840,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "For one agonizing moment, the dish was perched precariously on the bank of the canal,",
+          "translation": null,
+          "start_ms": 177904,
+          "end_ms": 185240,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "but it suddenly overbalanced and slid back into the water.",
+          "translation": null,
+          "start_ms": 185392,
+          "end_ms": 190840,
+          "slot_start": 69,
+          "slot_end": 117,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "The men were now obliged to try once more.",
+      "translation": "这些人现在不得不再次尝试。",
+      "start_ms": 190992,
+      "end_ms": 195180,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "The men were now obliged to try once more.",
+          "translation": null,
+          "start_ms": 190992,
+          "end_ms": 195180,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "This time they fixed heavy metal clamps to both sides of the dish so that they could fasten the chains.",
+      "translation": "这次，他们在派盘两侧固定了沉重的金属夹钳，以便系牢链条。",
+      "start_ms": 195472,
+      "end_ms": 204020,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "This time they fixed heavy metal clamps to both sides of the dish so that they could fasten the chains.",
+          "translation": null,
+          "start_ms": 195472,
+          "end_ms": 204020,
+          "slot_start": 0,
+          "slot_end": 83,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "The dish now had to be lifted vertically because one edge was resting against the side of the canal.",
+      "translation": "现在派盘必须垂直起吊，因为它的一个边缘正抵着运河的侧壁。",
+      "start_ms": 204464,
+      "end_ms": 211740,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "The dish now had to be lifted vertically because one edge was resting against the side of the canal.",
+          "translation": null,
+          "start_ms": 204464,
+          "end_ms": 211740,
+          "slot_start": 0,
+          "slot_end": 81,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "The winch was again put into operation and one of the men started up the truck.",
+      "translation": "绞车再次启动，其中一名男子发动了卡车。",
+      "start_ms": 211952,
+      "end_ms": 218120,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "The winch was again put into operation and one of the men started up the truck.",
+          "translation": null,
+          "start_ms": 211952,
+          "end_ms": 218120,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "Several minutes later, the dish was successfully hauled above the surface of the water.",
+      "translation": "几分钟后，派盘被成功吊出水面。",
+      "start_ms": 218544,
+      "end_ms": 224780,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "Several minutes later, the dish was successfully hauled above the surface of the water.",
+          "translation": null,
+          "start_ms": 218544,
+          "end_ms": 224780,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-24.flac"
+        }
+      ]
+    },
+    {
+      "idx": 24,
+      "text": "Water streamed in torrents over its sides with such force that it set up a huge wave in the canal.",
+      "translation": "水流如洪流般从派盘两侧倾泻而下，力量极大，在运河中掀起了巨浪。",
+      "start_ms": 225060,
+      "end_ms": 233460,
+      "clip": "clips/sentence-25.flac",
+      "segments": [
+        {
+          "text": "Water streamed in torrents over its sides with such force that it set up a huge wave in the canal.",
+          "translation": null,
+          "start_ms": 225060,
+          "end_ms": 233460,
+          "slot_start": 0,
+          "slot_end": 78,
+          "clip": "clips/sentence-25.flac"
+        }
+      ]
+    },
+    {
+      "idx": 25,
+      "text": "There was danger that the wave would rebound off the other side of the bank and send the dish plunging into the water again.",
+      "translation": "存在这样的危险：那股波浪会从运河对岸反弹回来，使派盘再次扎入水中。",
+      "start_ms": 233648,
+      "end_ms": 243580,
+      "clip": "clips/sentence-26.flac",
+      "segments": [
+        {
+          "text": "There was danger that the wave would rebound off the other side of the bank and send the dish plunging into the water again.",
+          "translation": null,
+          "start_ms": 233648,
+          "end_ms": 243580,
+          "slot_start": 0,
+          "slot_end": 100,
+          "clip": "clips/sentence-26.flac"
+        }
+      ]
+    },
+    {
+      "idx": 26,
+      "text": "By working at tremendous speed, the men managed to get the dish on to dry land before the wave returned.",
+      "translation": "这些人以极快的速度操作，赶在波浪返回之前把派盘弄上了干地。",
+      "start_ms": 244112,
+      "end_ms": 253240,
+      "clip": "clips/sentence-27.flac",
+      "segments": [
+        {
+          "text": "By working at tremendous speed,",
+          "translation": null,
+          "start_ms": 244112,
+          "end_ms": 247080,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-27-1.flac"
+        },
+        {
+          "text": "the men managed to get the dish on to dry land before the wave returned.",
+          "translation": null,
+          "start_ms": 247376,
+          "end_ms": 253240,
+          "slot_start": 26,
+          "slot_end": 83,
+          "clip": "clips/sentence-27-2.flac"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,697 @@
+{
+  "slug": "nce3-60",
+  "book": "nce3",
+  "lesson": 60,
+  "title": "Too Early and Too Late",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 242044,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Punctuality is a necessary habit in all public affairs in civilized society.",
+      "translation": "在文明社会的所有公共事务中，守时是一种必不可少的习惯。",
+      "start_ms": 15536,
+      "end_ms": 22660,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Punctuality is a necessary habit in all public affairs in civilized society.",
+          "translation": null,
+          "start_ms": 15536,
+          "end_ms": 22660,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Without it, nothing could ever be brought to a conclusion; everything would be in a state of chaos.",
+      "translation": "没有它，任何事都无法完成；一切都会陷入混乱。",
+      "start_ms": 23040,
+      "end_ms": 30900,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Without it, nothing could ever be brought to a conclusion;",
+          "translation": null,
+          "start_ms": 23040,
+          "end_ms": 27300,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "everything would be in a state of chaos.",
+          "translation": null,
+          "start_ms": 27312,
+          "end_ms": 30900,
+          "slot_start": 47,
+          "slot_end": 79,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Only in a sparsely-populated rural community is it possible to disregard it.",
+      "translation": "只有在人口稀少的农村社区，人们才有可能忽视它。",
+      "start_ms": 31200,
+      "end_ms": 38234,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Only in a sparsely-populated rural community is it possible to disregard it.",
+          "translation": null,
+          "start_ms": 31200,
+          "end_ms": 38234,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "In ordinary living, there can be some tolerance of unpunctuality.",
+      "translation": "在日常生活中，对不守时现象可以有一定的宽容。",
+      "start_ms": 38234,
+      "end_ms": 43380,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "In ordinary living, there can be some tolerance of unpunctuality.",
+          "translation": null,
+          "start_ms": 38234,
+          "end_ms": 43380,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The intellectual, who is working on some abstruse problem, has everything coordinated and organized for the matter in hand.",
+      "translation": "这位正在研究某个深奥问题的学者，已经把与手头事务相关的一切都协调、安排好了。",
+      "start_ms": 43696,
+      "end_ms": 53210,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The intellectual, who is working on some abstruse problem,",
+          "translation": null,
+          "start_ms": 43696,
+          "end_ms": 48430,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "has everything coordinated and organized for the matter in hand.",
+          "translation": null,
+          "start_ms": 48430,
+          "end_ms": 53210,
+          "slot_start": 48,
+          "slot_end": 102,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "He is therefore forgiven if late for a dinner party.",
+      "translation": "因此，如果他参加晚宴迟到，是可以被原谅的。",
+      "start_ms": 53210,
+      "end_ms": 57560,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "He is therefore forgiven if late for a dinner party.",
+          "translation": null,
+          "start_ms": 53210,
+          "end_ms": 57560,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "But people are often reproached for unpunctuality when their only fault is cutting things fine.",
+      "translation": "但人们常常因不守时而受到指责，而他们唯一的过错不过是把时间卡得太紧。",
+      "start_ms": 57820,
+      "end_ms": 65120,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "But people are often reproached for unpunctuality when their only fault is cutting things fine.",
+          "translation": null,
+          "start_ms": 57820,
+          "end_ms": 65120,
+          "slot_start": 0,
+          "slot_end": 80,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "It is hard for energetic, quick-minded people to waste time, so they are often tempted to finish a job before setting out to keep an appointment.",
+      "translation": "精力充沛、思维敏捷的人很难浪费时间，所以他们常常忍不住在出发赴约之前先把工作做完。",
+      "start_ms": 65296,
+      "end_ms": 75640,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "It is hard for energetic, quick-minded people to waste time,",
+          "translation": null,
+          "start_ms": 65296,
+          "end_ms": 70204,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "so they are often tempted to finish a job before setting out to keep an appointment.",
+          "translation": null,
+          "start_ms": 70204,
+          "end_ms": 75640,
+          "slot_start": 48,
+          "slot_end": 116,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "If no accidents occur on the way, like punctured tyres, diversions of traffic, sudden descent of fog, they will be on time.",
+      "translation": "如果途中没有发生意外，比如轮胎爆裂、交通改道、突然起雾，他们就会准时到达。",
+      "start_ms": 75920,
+      "end_ms": 85380,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "If no accidents occur on the way, like punctured tyres, diversions of traffic,",
+          "translation": null,
+          "start_ms": 75920,
+          "end_ms": 82010,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "sudden descent of fog, they will be on time.",
+          "translation": null,
+          "start_ms": 82010,
+          "end_ms": 85380,
+          "slot_start": 63,
+          "slot_end": 97,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "They are often more industrious, useful citizens than those who are never late.",
+      "translation": "他们通常比那些从不迟到的人是更勤奋、更有用的公民。",
+      "start_ms": 85584,
+      "end_ms": 91100,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "They are often more industrious, useful citizens than those who are never late.",
+          "translation": null,
+          "start_ms": 85584,
+          "end_ms": 91100,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "The over-punctual can be as much a trial to others as the unpunctual.",
+      "translation": "过分守时的人可能和不守时的人一样令人头疼。",
+      "start_ms": 91664,
+      "end_ms": 97440,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "The over-punctual can be as much a trial to others as the unpunctual.",
+          "translation": null,
+          "start_ms": 91664,
+          "end_ms": 97440,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "The guest who arrives half an hour too soon is the greatest nuisance.",
+      "translation": "那位提前半小时到达的客人是最令人讨厌的。",
+      "start_ms": 97776,
+      "end_ms": 103340,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "The guest who arrives half an hour too soon is the greatest nuisance.",
+          "translation": null,
+          "start_ms": 97776,
+          "end_ms": 103340,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Some friends of my family had this irritating habit.",
+      "translation": "我家的一些朋友就有这种令人恼火的习惯。",
+      "start_ms": 104208,
+      "end_ms": 107992,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Some friends of my family had this irritating habit.",
+          "translation": null,
+          "start_ms": 104208,
+          "end_ms": 107992,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "The only thing to do was ask them to come half an hour later than the other guests.",
+      "translation": "唯一可行的办法就是请他们比其他客人晚半小时来。",
+      "start_ms": 107992,
+      "end_ms": 113898,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "The only thing to do was ask them to come half an hour later than the other guests.",
+          "translation": null,
+          "start_ms": 107992,
+          "end_ms": 113898,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Then they arrived just when we wanted them.",
+      "translation": "这样，他们就在我们希望的时间到了。",
+      "start_ms": 113898,
+      "end_ms": 117180,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Then they arrived just when we wanted them.",
+          "translation": null,
+          "start_ms": 113898,
+          "end_ms": 117180,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "If you are catching a train, it is always better to be comfortably early than even a fraction of a minute too late.",
+      "translation": "如果你要赶火车，从容早到总比哪怕迟到一丁点儿要好。",
+      "start_ms": 117360,
+      "end_ms": 125674,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "If you are catching a train,",
+          "translation": null,
+          "start_ms": 117360,
+          "end_ms": 119352,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "it is always better to be comfortably early than even a fraction of a minute too late.",
+          "translation": null,
+          "start_ms": 119352,
+          "end_ms": 125674,
+          "slot_start": 22,
+          "slot_end": 91,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Although being early may mean wasting a little time, this will be less than if you miss the train and have to wait an hour or more for the next one; and you avoid the frustration of arriving at the very moment when the train is drawing out of the station and being unable to get on it.",
+      "translation": "虽然提前到达可能意味着浪费一点时间，但这总比错过火车、不得不等一个小时甚至更久才能等到下一班车所浪费的时间要少；而且你还能避免那种沮丧：恰好在火车驶离车站时赶到，却无法上车。",
+      "start_ms": 125674,
+      "end_ms": 146056,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Although being early may mean wasting a little time,",
+          "translation": null,
+          "start_ms": 125674,
+          "end_ms": 129356,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "this will be less than if you miss the train and have to wait an hour or more for the next one;",
+          "translation": null,
+          "start_ms": 129356,
+          "end_ms": 135152,
+          "slot_start": 43,
+          "slot_end": 116,
+          "clip": "clips/sentence-17-2.flac"
+        },
+        {
+          "text": "and you avoid the frustration of arriving at the very moment when the train is drawing out of the station and being unable to get on it.",
+          "translation": null,
+          "start_ms": 135152,
+          "end_ms": 146056,
+          "slot_start": 116,
+          "slot_end": 225,
+          "clip": "clips/sentence-17-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "An even harder situation is to be on the platform in good time for a train and still to see it go off without you.",
+      "translation": "更令人难受的情况是：你及时来到站台上等车，却还是眼睁睁看着火车抛下你开走了。",
+      "start_ms": 146056,
+      "end_ms": 155664,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "An even harder situation is to be on the platform in good time for a train and still to see it go off without you.",
+          "translation": null,
+          "start_ms": 146056,
+          "end_ms": 155664,
+          "slot_start": 0,
+          "slot_end": 89,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "Such an experience befell a certain young girl the first time she was travelling alone.",
+      "translation": "这样的经历发生在一个年轻女孩第一次独自旅行的时候。",
+      "start_ms": 155696,
+      "end_ms": 162080,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "Such an experience befell a certain young girl the first time she was travelling alone.",
+          "translation": null,
+          "start_ms": 155696,
+          "end_ms": 162080,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "She entered the station twenty minutes before the train was due, since her parents had impressed upon her that it would be unforgivable to miss it and cause the friends with whom she was going to stay to make two journeys to meet her.",
+      "translation": "她在火车预定发车前二十分钟进了车站，因为她的父母向她反复强调：错过火车是不可原谅的，而且那会让接待她住宿的朋友们不得不跑两趟去接她。",
+      "start_ms": 162384,
+      "end_ms": 178820,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "She entered the station twenty minutes before the train was due,",
+          "translation": null,
+          "start_ms": 162384,
+          "end_ms": 166932,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-20-1.flac"
+        },
+        {
+          "text": "since her parents had impressed upon her that it would be unforgivable to miss it and cause the friends with whom she was going to stay to make two journeys to meet her.",
+          "translation": null,
+          "start_ms": 166932,
+          "end_ms": 178820,
+          "slot_start": 53,
+          "slot_end": 189,
+          "clip": "clips/sentence-20-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "She gave her luggage to a porter and showed him her ticket.",
+      "translation": "她把行李交给了搬运工，并给他看了车票。",
+      "start_ms": 178992,
+      "end_ms": 183380,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "She gave her luggage to a porter and showed him her ticket.",
+          "translation": null,
+          "start_ms": 178992,
+          "end_ms": 183380,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "To her horror he said that she was two hours too soon.",
+      "translation": "令她惊恐的是，他说她早到了两个小时。",
+      "start_ms": 183568,
+      "end_ms": 188640,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "To her horror he said that she was two hours too soon.",
+          "translation": null,
+          "start_ms": 183568,
+          "end_ms": 188640,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "She felt in her handbag for the piece of paper on which her father had written down all the details of the journey and gave it to the porter.",
+      "translation": "她在手提包里摸找那张父亲写有全部旅行细节的纸，并把它交给了搬运工。",
+      "start_ms": 188848,
+      "end_ms": 198140,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "She felt in her handbag for the piece of paper on which her father had written down all the details of the journey and gave it to the porter.",
+          "translation": null,
+          "start_ms": 188848,
+          "end_ms": 198140,
+          "slot_start": 0,
+          "slot_end": 112,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "He agreed that a train did come into the station at the time on the paper and that it did stop, but only to take on mail, not passengers.",
+      "translation": "他承认，纸上所写的时间确实有一列火车进站并停靠，但它只是来装邮件的，不载乘客。",
+      "start_ms": 198448,
+      "end_ms": 210180,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "He agreed that a train did come into the station at the time on the paper and that it did stop,",
+          "translation": null,
+          "start_ms": 198448,
+          "end_ms": 206486,
+          "slot_start": 0,
+          "slot_end": 74,
+          "clip": "clips/sentence-24-1.flac"
+        },
+        {
+          "text": "but only to take on mail, not passengers.",
+          "translation": null,
+          "start_ms": 206486,
+          "end_ms": 210180,
+          "slot_start": 74,
+          "slot_end": 106,
+          "clip": "clips/sentence-24-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 24,
+      "text": "The girl asked to see a timetable, feeling sure that her father could not have made such a mistake.",
+      "translation": "女孩要求看看时刻表，她确信父亲不可能犯这样的错误。",
+      "start_ms": 210576,
+      "end_ms": 217500,
+      "clip": "clips/sentence-25.flac",
+      "segments": [
+        {
+          "text": "The girl asked to see a timetable,",
+          "translation": null,
+          "start_ms": 210576,
+          "end_ms": 213100,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-25-1.flac"
+        },
+        {
+          "text": "feeling sure that her father could not have made such a mistake.",
+          "translation": null,
+          "start_ms": 213100,
+          "end_ms": 217500,
+          "slot_start": 27,
+          "slot_end": 79,
+          "clip": "clips/sentence-25-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 25,
+      "text": "The porter went to fetch one and arrived back with the station master, who produced it with a flourish and pointed out a microscopic 'o' beside the time of the arrival of the train at his station; this little 'o' indicated that the train only stopped for mail.",
+      "translation": "搬运工去取了一份，回来时带着站长；站长神气十足地拿出时刻表，指着列车到他这个站的时间旁边一个极小的“o”；这个小“o”表示那列火车只停靠装邮件。",
+      "start_ms": 217936,
+      "end_ms": 238300,
+      "clip": "clips/sentence-26.flac",
+      "segments": [
+        {
+          "text": "The porter went to fetch one and arrived back with the station master,",
+          "translation": null,
+          "start_ms": 217936,
+          "end_ms": 222930,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-26-1.flac"
+        },
+        {
+          "text": "who produced it with a flourish and pointed out a microscopic 'o' beside the time of the arrival of the train at his station;",
+          "translation": null,
+          "start_ms": 222930,
+          "end_ms": 232640,
+          "slot_start": 57,
+          "slot_end": 156,
+          "clip": "clips/sentence-26-2.flac"
+        },
+        {
+          "text": "this little 'o' indicated that the train only stopped for mail.",
+          "translation": null,
+          "start_ms": 232688,
+          "end_ms": 238300,
+          "slot_start": 156,
+          "slot_end": 206,
+          "clip": "clips/sentence-26-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 26,
+      "text": "Just at that moment the train came into the station.",
+      "translation": "就在那一刻，火车驶进了车站。",
+      "start_ms": 238512,
+      "end_ms": 242980,
+      "clip": "clips/sentence-27.flac",
+      "segments": [
+        {
+          "text": "Just at that moment the train came into the station.",
+          "translation": null,
+          "start_ms": 238512,
+          "end_ms": 242980,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-27.flac"
+        }
+      ]
+    },
+    {
+      "idx": 27,
+      "text": "The girl, tears streaming down her face, begged to be allowed to slip into the guard's van.",
+      "translation": "女孩泪流满面，恳求让她溜进列车员车厢。",
+      "start_ms": 243280,
+      "end_ms": 250402,
+      "clip": "clips/sentence-28.flac",
+      "segments": [
+        {
+          "text": "The girl, tears streaming down her face,",
+          "translation": null,
+          "start_ms": 243280,
+          "end_ms": 246720,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-28-1.flac"
+        },
+        {
+          "text": "begged to be allowed to slip into the guard's van.",
+          "translation": null,
+          "start_ms": 246720,
+          "end_ms": 250402,
+          "slot_start": 32,
+          "slot_end": 71,
+          "clip": "clips/sentence-28-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 28,
+      "text": "But the station master was adamant: rules could not be broken.",
+      "translation": "但站长态度坚决：规定不能违反。",
+      "start_ms": 250402,
+      "end_ms": 256680,
+      "clip": "clips/sentence-29.flac",
+      "segments": [
+        {
+          "text": "But the station master was adamant: rules could not be broken.",
+          "translation": null,
+          "start_ms": 250402,
+          "end_ms": 256680,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-29.flac"
+        }
+      ]
+    },
+    {
+      "idx": 29,
+      "text": "And she had to watch that train disappear towards her destination while she was left behind.",
+      "translation": "她只能眼睁睁看着火车驶向目的地，而自己却被留在了后面。",
+      "start_ms": 256720,
+      "end_ms": 264040,
+      "clip": "clips/sentence-30.flac",
+      "segments": [
+        {
+          "text": "And she had to watch that train disappear towards her destination while she was left behind.",
+          "translation": null,
+          "start_ms": 256720,
+          "end_ms": 264040,
+          "slot_start": 0,
+          "slot_end": 76,
+          "clip": "clips/sentence-30.flac"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,620 @@
+{
+  "slug": "nce3-47",
+  "book": "nce3",
+  "lesson": 47,
+  "title": "Too High a Price",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 234750,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Pollution is the price we pay for an overpopulated, over-industrialized planet.",
+      "translation": "污染是我们这个人口过剩、过度工业化的星球所必须付出的代价。",
+      "start_ms": 18352,
+      "end_ms": 24880,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Pollution is the price we pay for an overpopulated, over-industrialized planet.",
+          "translation": null,
+          "start_ms": 18352,
+          "end_ms": 24880,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "When you come to think about it, there are only four ways you can deal with rubbish: dump it, burn it, turn it into something you can use again, attempt to produce less of it.",
+      "translation": "仔细想想，处理垃圾其实只有四种方法：把它扔掉、烧掉，把它改造成可以再次使用的东西，或者尽量减少它的产生量。",
+      "start_ms": 25200,
+      "end_ms": 37360,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "When you come to think about it,",
+          "translation": null,
+          "start_ms": 25200,
+          "end_ms": 27100,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "there are only four ways you can deal with rubbish: dump it, burn it,",
+          "translation": null,
+          "start_ms": 27100,
+          "end_ms": 32386,
+          "slot_start": 25,
+          "slot_end": 78,
+          "clip": "clips/sentence-02-2.flac"
+        },
+        {
+          "text": "turn it into something you can use again, attempt to produce less of it.",
+          "translation": null,
+          "start_ms": 32386,
+          "end_ms": 37360,
+          "slot_start": 78,
+          "slot_end": 135,
+          "clip": "clips/sentence-02-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "We keep trying all four methods, but the sheer volume of rubbish we produce worldwide threatens to overwhelm us.",
+      "translation": "我们一直在尝试这四种方法，但全球范围内产生的垃圾数量实在庞大，大有让我们不堪重负之势。",
+      "start_ms": 37456,
+      "end_ms": 47000,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "We keep trying all four methods,",
+          "translation": null,
+          "start_ms": 37456,
+          "end_ms": 40250,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "but the sheer volume of rubbish we produce worldwide threatens to overwhelm us.",
+          "translation": null,
+          "start_ms": 40250,
+          "end_ms": 47000,
+          "slot_start": 26,
+          "slot_end": 92,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Rubbish, however, is only part of the problem of polluting our planet.",
+      "translation": "然而，垃圾仅仅是污染我们星球这一问题的一部分。",
+      "start_ms": 47900,
+      "end_ms": 52680,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Rubbish, however, is only part of the problem of polluting our planet.",
+          "translation": null,
+          "start_ms": 47900,
+          "end_ms": 52680,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "The need to produce ever-increasing quantities of cheap food leads to a different kind of pollution.",
+      "translation": "生产越来越多的廉价食品这一需求，导致了另一种形式的污染。",
+      "start_ms": 53200,
+      "end_ms": 60600,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "The need to produce ever-increasing quantities of cheap food leads to a different kind of pollution.",
+          "translation": null,
+          "start_ms": 53200,
+          "end_ms": 60600,
+          "slot_start": 0,
+          "slot_end": 83,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Industrialized farming methods produce cheap meat products: beef, pork and chicken.",
+      "translation": "工业化农业生产方式生产出廉价的肉类产品：牛肉、猪肉和鸡肉。",
+      "start_ms": 60900,
+      "end_ms": 67560,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Industrialized farming methods produce cheap meat products: beef, pork and chicken.",
+          "translation": null,
+          "start_ms": 60900,
+          "end_ms": 67560,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "The use of pesticides and fertilizers produces cheap grain and vegetables.",
+      "translation": "使用农药和化肥生产出廉价的谷物和蔬菜。",
+      "start_ms": 67888,
+      "end_ms": 73660,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "The use of pesticides and fertilizers produces cheap grain and vegetables.",
+          "translation": null,
+          "start_ms": 67888,
+          "end_ms": 73660,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "The price we pay for cheap food may be already too high: Mad Cow Disease (BSE) in cattle, salmonella in chicken and eggs, and listeria in dairy products.",
+      "translation": "我们为廉价食品所付出的代价可能已经太高了：牛群中的疯牛病、鸡肉和鸡蛋中的沙门氏菌，以及乳制品中的李斯特菌。",
+      "start_ms": 74128,
+      "end_ms": 88980,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "The price we pay for cheap food may be already too high:",
+          "translation": null,
+          "start_ms": 74128,
+          "end_ms": 79000,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "Mad Cow Disease (BSE) in cattle, salmonella in chicken and eggs,",
+          "translation": null,
+          "start_ms": 79280,
+          "end_ms": 85980,
+          "slot_start": 44,
+          "slot_end": 94,
+          "clip": "clips/sentence-08-2.flac"
+        },
+        {
+          "text": "and listeria in dairy products.",
+          "translation": null,
+          "start_ms": 85980,
+          "end_ms": 88980,
+          "slot_start": 94,
+          "slot_end": 120,
+          "clip": "clips/sentence-08-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "And if you think you'll abandon meat and become a vegetarian, you have the choice of very expensive organically-grown vegetables or a steady diet of pesticides every time you think you're eating fresh salads and vegetables, or just having an innocent glass of water!",
+      "translation": "如果你打算放弃吃肉、成为素食者，那么你的选择要么是价格昂贵的有机种植蔬菜，要么是在每次以为自己吃的是新鲜沙拉和蔬菜时，实际上却在长期摄入农药，又或者只是喝一杯看似无害的水！",
+      "start_ms": 89360,
+      "end_ms": 109020,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "And if you think you'll abandon meat and become a vegetarian,",
+          "translation": null,
+          "start_ms": 89360,
+          "end_ms": 93440,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "you have the choice of very expensive organically-grown vegetables or a steady diet of pesticides every time you think you're eating fresh salads and vegetables,",
+          "translation": null,
+          "start_ms": 93520,
+          "end_ms": 105332,
+          "slot_start": 49,
+          "slot_end": 183,
+          "clip": "clips/sentence-09-2.flac"
+        },
+        {
+          "text": "or just having an innocent glass of water!",
+          "translation": null,
+          "start_ms": 105332,
+          "end_ms": 109020,
+          "slot_start": 183,
+          "slot_end": 217,
+          "clip": "clips/sentence-09-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "However, there is an even more insidious kind of pollution that particularly affects urban areas and invades our daily lives, and that is noise.",
+      "translation": "然而，还有一种更为隐蔽的污染形式，它尤其影响城市地区，并渗透到我们的日常生活中，那就是噪音。",
+      "start_ms": 109264,
+      "end_ms": 121920,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "However,",
+          "translation": null,
+          "start_ms": 109264,
+          "end_ms": 110220,
+          "slot_start": 0,
+          "slot_end": 7,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "there is an even more insidious kind of pollution that particularly affects urban areas and invades our daily lives,",
+          "translation": null,
+          "start_ms": 110220,
+          "end_ms": 119400,
+          "slot_start": 7,
+          "slot_end": 104,
+          "clip": "clips/sentence-10-2.flac"
+        },
+        {
+          "text": "and that is noise.",
+          "translation": null,
+          "start_ms": 119400,
+          "end_ms": 121920,
+          "slot_start": 104,
+          "slot_end": 118,
+          "clip": "clips/sentence-10-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Burglar alarms going off at any time of the day or night serve only to annoy passers-by and actually assist burglars to burgle.",
+      "translation": "防盗警报无论白天黑夜随时响起，只会惹恼路人，实际上反而会帮助窃贼入室行窃。",
+      "start_ms": 122160,
+      "end_ms": 132906,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Burglar alarms going off at any time of the day or night serve only to annoy passers-by and actually assist burglars to burgle.",
+          "translation": null,
+          "start_ms": 122160,
+          "end_ms": 132906,
+          "slot_start": 0,
+          "slot_end": 103,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Car alarms constantly scream at us in the street and are a source of profound irritation.",
+      "translation": "汽车警报器在街上不停地冲我们尖叫，令人极其烦躁。",
+      "start_ms": 132906,
+      "end_ms": 139210,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Car alarms constantly scream at us in the street and are a source of profound irritation.",
+          "translation": null,
+          "start_ms": 132906,
+          "end_ms": 139210,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "A recent survey of the effects of noise revealed (surprisingly) that dogs barking incessantly in the night rated the highest form of noise pollution on a scale ranging from 1 to 7.",
+      "translation": "最近一项关于噪音影响的调查显示（令人惊讶的是），在1到7分的评分范围内，夜间不停吠叫的狗被评为最严重的噪音污染。",
+      "start_ms": 139760,
+      "end_ms": 154830,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "A recent survey of the effects of noise revealed (surprisingly) that dogs barking incessantly in the night rated the highest form of noise pollution on a scale ranging from 1 to 7.",
+          "translation": null,
+          "start_ms": 139760,
+          "end_ms": 154830,
+          "slot_start": 0,
+          "slot_end": 146,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "The survey revealed a large number of sources of noise that we really dislike.",
+      "translation": "这项调查还揭示了许多我们非常讨厌的噪音来源。",
+      "start_ms": 155024,
+      "end_ms": 160510,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "The survey revealed a large number of sources of noise that we really dislike.",
+          "translation": null,
+          "start_ms": 155024,
+          "end_ms": 160510,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Lawn mowers whining on a summer's day,late-night parties in apartment blocks, noisy neighbours, vehicles of all kinds,especially large container trucks thundering through quiet villages, planes and helicopters flying overhead, large radios carried round in public places and played at maximum volume.",
+      "translation": "夏日里割草机的嗡嗡声，公寓楼里的深夜聚会，吵闹的邻居，各种各样的车辆——尤其是那些轰鸣着穿过宁静村庄的大型集装箱卡车——从头顶飞过的飞机和直升机，以及在公共场所随身携带、音量开到最大的大型收音机。",
+      "start_ms": 160510,
+      "end_ms": 185730,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Lawn mowers whining on a summer's day,late-night parties in apartment blocks, noisy neighbours,",
+          "translation": null,
+          "start_ms": 160510,
+          "end_ms": 169250,
+          "slot_start": 0,
+          "slot_end": 78,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "vehicles of all kinds,especially large container trucks thundering through quiet villages,",
+          "translation": null,
+          "start_ms": 169430,
+          "end_ms": 175970,
+          "slot_start": 78,
+          "slot_end": 156,
+          "clip": "clips/sentence-15-2.flac"
+        },
+        {
+          "text": "planes and helicopters flying overhead,",
+          "translation": null,
+          "start_ms": 175970,
+          "end_ms": 179130,
+          "slot_start": 156,
+          "slot_end": 190,
+          "clip": "clips/sentence-15-3.flac"
+        },
+        {
+          "text": "large radios carried round in public places and played at maximum volume.",
+          "translation": null,
+          "start_ms": 179370,
+          "end_ms": 185730,
+          "slot_start": 190,
+          "slot_end": 251,
+          "clip": "clips/sentence-15-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "New technology has also made its own contribution to noise.",
+      "translation": "新技术也为噪音问题作出了自己的“贡献”。",
+      "start_ms": 185936,
+      "end_ms": 190790,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "New technology has also made its own contribution to noise.",
+          "translation": null,
+          "start_ms": 185936,
+          "end_ms": 190790,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "A lot of people object to mobile phones, especially when they are used in public places like restaurants or on public transport.",
+      "translation": "很多人反感手机，尤其是当人们在餐厅或公共交通工具等公共场所使用手机时。",
+      "start_ms": 191120,
+      "end_ms": 200930,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "A lot of people object to mobile phones,",
+          "translation": null,
+          "start_ms": 191120,
+          "end_ms": 194090,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "especially when they are used in public places like restaurants or on public transport.",
+          "translation": null,
+          "start_ms": 194090,
+          "end_ms": 200930,
+          "slot_start": 32,
+          "slot_end": 105,
+          "clip": "clips/sentence-17-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Loud conversations on mobile phones invade our thoughts or interrupt the pleasure of meeting friends for a quiet chat.",
+      "translation": "大声的手机通话会侵扰我们的思绪，或者破坏我们与朋友安静聊天的乐趣。",
+      "start_ms": 201550,
+      "end_ms": 210430,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Loud conversations on mobile phones invade our thoughts or interrupt the pleasure of meeting friends for a quiet chat.",
+          "translation": null,
+          "start_ms": 201550,
+          "end_ms": 210430,
+          "slot_start": 0,
+          "slot_end": 99,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "The noise pollution survey revealed a rather surprising and possibly amusing old fashioned source of noise.",
+      "translation": "这项噪音污染调查揭示了一个相当令人惊讶、甚至可能有点滑稽的老式噪音来源。",
+      "start_ms": 210832,
+      "end_ms": 219290,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "The noise pollution survey revealed a rather surprising and possibly amusing old fashioned source of noise.",
+          "translation": null,
+          "start_ms": 210832,
+          "end_ms": 219290,
+          "slot_start": 0,
+          "slot_end": 91,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "It turned out to be snoring!",
+      "translation": "原来是打鼾！",
+      "start_ms": 219470,
+      "end_ms": 222530,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "It turned out to be snoring!",
+          "translation": null,
+          "start_ms": 219470,
+          "end_ms": 222530,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "Men were found to be the worst offenders.",
+      "translation": "研究发现，男性是打鼾最严重的群体。",
+      "start_ms": 222850,
+      "end_ms": 225750,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "Men were found to be the worst offenders.",
+          "translation": null,
+          "start_ms": 222850,
+          "end_ms": 225750,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "It was revealed that 20% of men in their mid-thirties snore.",
+      "translation": "调查显示，三十五岁左右的男性中有20%会打鼾。",
+      "start_ms": 225872,
+      "end_ms": 231530,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "It was revealed that 20% of men in their mid-thirties snore.",
+          "translation": null,
+          "start_ms": 225872,
+          "end_ms": 231530,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "This figure rises to a staggering 60% of men in their sixties.",
+      "translation": "这一数字在六十多岁的男性中上升到惊人的60%。",
+      "start_ms": 231790,
+      "end_ms": 237710,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "This figure rises to a staggering 60% of men in their sixties.",
+          "translation": null,
+          "start_ms": 231790,
+          "end_ms": 237710,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "Against these figures, it was found that only 5% of women snore regularly, while the rest are constantly woken or kept awake by their trumpeting partners.",
+      "translation": "与这些数据相比，研究发现只有5%的女性经常打鼾，而其余女性则不断被她们鼾声如雷的伴侣吵醒，或者被吵得无法入睡。",
+      "start_ms": 237904,
+      "end_ms": 250590,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "Against these figures, it was found that only 5% of women snore regularly,",
+          "translation": null,
+          "start_ms": 237904,
+          "end_ms": 244213,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-24-1.flac"
+        },
+        {
+          "text": "while the rest are constantly woken or kept awake by their trumpeting partners.",
+          "translation": null,
+          "start_ms": 244213,
+          "end_ms": 250590,
+          "slot_start": 59,
+          "slot_end": 125,
+          "clip": "clips/sentence-24-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 24,
+      "text": "Whatever the source of noise, one thing is certain: silence, it seems, has become a golden memory.",
+      "translation": "无论噪音的来源是什么，有一点是肯定的：宁静似乎已经成为一段美好的回忆。",
+      "start_ms": 251024,
+      "end_ms": 260710,
+      "clip": "clips/sentence-25.flac",
+      "segments": [
+        {
+          "text": "Whatever the source of noise, one thing is certain: silence, it seems,",
+          "translation": null,
+          "start_ms": 251024,
+          "end_ms": 257489,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-25-1.flac"
+        },
+        {
+          "text": "has become a golden memory.",
+          "translation": null,
+          "start_ms": 257489,
+          "end_ms": 260710,
+          "slot_start": 55,
+          "slot_end": 77,
+          "clip": "clips/sentence-25-2.flac"
+        }
+      ]
+    }
+  ]
+}

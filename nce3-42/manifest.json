@@ -1,0 +1,678 @@
+{
+  "slug": "nce3-42",
+  "book": "nce3",
+  "lesson": 42,
+  "title": "Modern Cavemen",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 240380,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Cave exploration, or pot-holing, as it has come to be known, is a relatively new sport.",
+      "translation": "洞穴探险，也就是现在人们常说的“pot-holing”，其实是一项相对较新的运动。",
+      "start_ms": 15056,
+      "end_ms": 22960,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Cave exploration, or pot-holing, as it has come to be known,",
+          "translation": null,
+          "start_ms": 15056,
+          "end_ms": 20372,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-01-1.flac"
+        },
+        {
+          "text": "is a relatively new sport.",
+          "translation": null,
+          "start_ms": 20372,
+          "end_ms": 22960,
+          "slot_start": 46,
+          "slot_end": 67,
+          "clip": "clips/sentence-01-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Perhaps it is the desire for solitude or the chance of making an unexpected discovery that lures people down to the depths of the earth.",
+      "translation": "也许，正是对孤独的渴望，或是希望做出意外发现的心情，驱使人们前往地球的深处。",
+      "start_ms": 23024,
+      "end_ms": 33400,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Perhaps it is the desire for solitude or the chance of making an unexpected discovery that lures people down to the depths of the earth.",
+          "translation": null,
+          "start_ms": 23024,
+          "end_ms": 33400,
+          "slot_start": 0,
+          "slot_end": 111,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "It is impossible to give a satisfactory explanation for a pot-holer's motives.",
+      "translation": "对于洞穴探险者的动机，不可能给出一个令人满意的解释。",
+      "start_ms": 34096,
+      "end_ms": 40580,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "It is impossible to give a satisfactory explanation for a pot-holer's motives.",
+          "translation": null,
+          "start_ms": 34096,
+          "end_ms": 40580,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "For him, caves have the same peculiar fascination which high mountains have for the climber.",
+      "translation": "对他来说，洞穴具有与高山对登山者同样的独特吸引力。",
+      "start_ms": 40624,
+      "end_ms": 48620,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "For him, caves have the same peculiar fascination which high mountains have for the climber.",
+          "translation": null,
+          "start_ms": 40624,
+          "end_ms": 48620,
+          "slot_start": 0,
+          "slot_end": 76,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "They arouse instincts which can only be dimly understood.",
+      "translation": "它们唤醒了一些我们只能隐约理解的本能。",
+      "start_ms": 48656,
+      "end_ms": 53200,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "They arouse instincts which can only be dimly understood.",
+          "translation": null,
+          "start_ms": 48656,
+          "end_ms": 53200,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Exploring really deep caves is not a task for the Sunday afternoon rambler.",
+      "translation": "探索那些极其深邃的洞穴，绝不是适合在周日午后闲逛时去完成的任务。",
+      "start_ms": 54280,
+      "end_ms": 59920,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Exploring really deep caves is not a task for the Sunday afternoon rambler.",
+          "translation": null,
+          "start_ms": 54280,
+          "end_ms": 59920,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Such undertakings require the precise planning and foresight of military operations.",
+      "translation": "这样的行动需要精确的军事计划和深远的预见性。",
+      "start_ms": 59980,
+      "end_ms": 67240,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Such undertakings require the precise planning and foresight of military operations.",
+          "translation": null,
+          "start_ms": 59980,
+          "end_ms": 67240,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "It can take as long as eight days to rig up rope ladders and to establish supply bases before a descent can be made into a very deep cave.",
+      "translation": "在进入一个非常深的洞穴之前，搭建绳梯并建立补给基地可能需要长达八天的时间。",
+      "start_ms": 67696,
+      "end_ms": 79860,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "It can take as long as eight days to rig up rope ladders and to establish supply bases before a descent can be made into a very deep cave.",
+          "translation": null,
+          "start_ms": 67696,
+          "end_ms": 79860,
+          "slot_start": 0,
+          "slot_end": 109,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Precautions of this sort are necessary, for it is impossible to foretell the exact nature of the difficulties which will confront the pot-holer.",
+      "translation": "采取这样的预防措施是必要的，因为我们无法预知洞穴探险者将面临何种性质的困难。",
+      "start_ms": 80304,
+      "end_ms": 91200,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Precautions of this sort are necessary,",
+          "translation": null,
+          "start_ms": 80304,
+          "end_ms": 83160,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "for it is impossible to foretell the exact nature of the difficulties which will confront the pot-holer.",
+          "translation": null,
+          "start_ms": 83160,
+          "end_ms": 91200,
+          "slot_start": 33,
+          "slot_end": 119,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "The deepest known cave in the world is the Gouffre Berger near Grenoble.",
+      "translation": "世界上已知最深的洞穴是位于格勒诺布尔附近的贝尔热洞穴（Gouffre Berger）。",
+      "start_ms": 91760,
+      "end_ms": 98340,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "The deepest known cave in the world is the Gouffre Berger near Grenoble.",
+          "translation": null,
+          "start_ms": 91760,
+          "end_ms": 98340,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "It extends to a depth of 3,723 feet.",
+      "translation": "它的深度达到了3,723英尺。",
+      "start_ms": 98340,
+      "end_ms": 103780,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "It extends to a depth of 3,723 feet.",
+          "translation": null,
+          "start_ms": 98340,
+          "end_ms": 103780,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "This immense chasm has been formed by an underground stream which has tunnelled a course through a flaw in the rocks.",
+      "translation": "这个巨大的深渊是由一条地下溪流形成的；这条溪流在岩石的裂缝中穿行，逐渐侵蚀出了这条通道。",
+      "start_ms": 104016,
+      "end_ms": 113104,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "This immense chasm has been formed by an underground stream which has tunnelled a course through a flaw in the rocks.",
+          "translation": null,
+          "start_ms": 104016,
+          "end_ms": 113104,
+          "slot_start": 0,
+          "slot_end": 96,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "The entrance to the cave is on a plateau in the Dauphine Alps.",
+      "translation": "洞穴的入口位于多菲内阿尔卑斯山脉的一个高原上。",
+      "start_ms": 113296,
+      "end_ms": 119340,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "The entrance to the cave is on a plateau in the Dauphine Alps.",
+          "translation": null,
+          "start_ms": 113296,
+          "end_ms": 119340,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "As it is only six feet across, it is barely noticeable.",
+      "translation": "由于它的宽度只有六英尺，几乎看不出来它的存在。",
+      "start_ms": 119792,
+      "end_ms": 124620,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "As it is only six feet across, it is barely noticeable.",
+          "translation": null,
+          "start_ms": 119792,
+          "end_ms": 124620,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "The cave might never have been discovered had not the entrance been spotted by the distinguished French pot-holer, Berger.",
+      "translation": "要不是那位著名的法国洞穴探险者伯杰发现了那个入口，这个洞穴可能永远不会被人发现。",
+      "start_ms": 125072,
+      "end_ms": 134260,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "The cave might never have been discovered had not the entrance been spotted by the distinguished French pot-holer,",
+          "translation": null,
+          "start_ms": 125072,
+          "end_ms": 133200,
+          "slot_start": 0,
+          "slot_end": 95,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "Berger.",
+          "translation": null,
+          "start_ms": 133200,
+          "end_ms": 134260,
+          "slot_start": 95,
+          "slot_end": 101,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Since its discovery, it has become a sort of potholers' Everest.",
+      "translation": "自从被发现以来，它就成了洞穴探险者的某种“珠穆朗玛峰”。",
+      "start_ms": 134640,
+      "end_ms": 140060,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Since its discovery, it has become a sort of potholers' Everest.",
+          "translation": null,
+          "start_ms": 134640,
+          "end_ms": 140060,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Though a number of descents have been made, much of it still remains to be explored.",
+      "translation": "尽管已经进行过多次下探，但其中大部分区域仍有待探索。",
+      "start_ms": 140336,
+      "end_ms": 146980,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Though a number of descents have been made,",
+          "translation": null,
+          "start_ms": 140336,
+          "end_ms": 143600,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "much of it still remains to be explored.",
+          "translation": null,
+          "start_ms": 143600,
+          "end_ms": 146980,
+          "slot_start": 35,
+          "slot_end": 67,
+          "clip": "clips/sentence-17-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "A team of pot-holers recently went down the Gouffre Berger.",
+      "translation": "最近，一支洞穴探险队进入了贝尔热洞穴（Gouffre Berger）。",
+      "start_ms": 147504,
+      "end_ms": 152460,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "A team of pot-holers recently went down the Gouffre Berger.",
+          "translation": null,
+          "start_ms": 147504,
+          "end_ms": 152460,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "After entering the narrow gap on the plateau, they climbed down the steep sides of the cave until they came to a narrow corridor.",
+      "translation": "在进入高原上的那个狭窄缝隙之后，他们沿着洞穴陡峭的侧壁向下攀爬，直到来到一条狭窄的通道前。",
+      "start_ms": 152944,
+      "end_ms": 162980,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "After entering the narrow gap on the plateau,",
+          "translation": null,
+          "start_ms": 152944,
+          "end_ms": 156760,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "they climbed down the steep sides of the cave until they came to a narrow corridor.",
+          "translation": null,
+          "start_ms": 156800,
+          "end_ms": 162980,
+          "slot_start": 37,
+          "slot_end": 104,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "They had to edge their way along this, sometimes wading across shallow streams, or swimming across deep pools.",
+      "translation": "他们不得不沿着这条路小心翼翼地前行，有时涉水穿过浅溪，有时游过深水潭。",
+      "start_ms": 163312,
+      "end_ms": 172200,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "They had to edge their way along this, sometimes wading across shallow streams,",
+          "translation": null,
+          "start_ms": 163312,
+          "end_ms": 169362,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-20-1.flac"
+        },
+        {
+          "text": "or swimming across deep pools.",
+          "translation": null,
+          "start_ms": 169362,
+          "end_ms": 172200,
+          "slot_start": 65,
+          "slot_end": 90,
+          "clip": "clips/sentence-20-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "Suddenly they came to a waterfall which dropped into an underground lake at the bottom of the cave.",
+      "translation": "突然，他们来到了一处瀑布前；那瀑布的水流直接注入了洞穴底部的一个地下湖泊中。",
+      "start_ms": 172380,
+      "end_ms": 180280,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "Suddenly they came to a waterfall which dropped into an underground lake at the bottom of the cave.",
+          "translation": null,
+          "start_ms": 172380,
+          "end_ms": 180280,
+          "slot_start": 0,
+          "slot_end": 81,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "They plunged into the lake, and after loading their gear on an inflatable rubber dinghy, let the current carry them to the other side.",
+      "translation": "他们跳进了湖里，把装备装上了一个充气橡胶小艇，然后让水流将他们带到对岸。",
+      "start_ms": 180368,
+      "end_ms": 191180,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "They plunged into the lake, and after loading their gear on an inflatable rubber dinghy,",
+          "translation": null,
+          "start_ms": 180368,
+          "end_ms": 187740,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-22-1.flac"
+        },
+        {
+          "text": "let the current carry them to the other side.",
+          "translation": null,
+          "start_ms": 187740,
+          "end_ms": 191180,
+          "slot_start": 72,
+          "slot_end": 108,
+          "clip": "clips/sentence-22-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "To protect themselves from the icy water, they had to wear special rubber suits.",
+      "translation": "为了防止被冰冷的水冻伤，他们不得不穿上特制的橡胶防护服。",
+      "start_ms": 191376,
+      "end_ms": 197940,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "To protect themselves from the icy water, they had to wear special rubber suits.",
+          "translation": null,
+          "start_ms": 191376,
+          "end_ms": 197940,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "At the far end of the lake, they came to huge piles of rubble which had been washed up by the water.",
+      "translation": "在湖的尽头，他们来到一大堆被水冲上来的碎石前。",
+      "start_ms": 198256,
+      "end_ms": 206340,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "At the far end of the lake,",
+          "translation": null,
+          "start_ms": 198256,
+          "end_ms": 200440,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-24-1.flac"
+        },
+        {
+          "text": "they came to huge piles of rubble which had been washed up by the water.",
+          "translation": null,
+          "start_ms": 200440,
+          "end_ms": 206340,
+          "slot_start": 20,
+          "slot_end": 77,
+          "clip": "clips/sentence-24-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 24,
+      "text": "In this part of the cave, they could hear an insistent booming sound which they found was caused by a small waterspout shooting down into a pool from the roof of the cave.",
+      "translation": "在这个洞穴的这一部分，他们能听到一种持续不断的低沉轰鸣声；他们发现，这是由洞顶倾泻而下、落入水潭的一股小水柱发出的。",
+      "start_ms": 206544,
+      "end_ms": 219980,
+      "clip": "clips/sentence-25.flac",
+      "segments": [
+        {
+          "text": "In this part of the cave,",
+          "translation": null,
+          "start_ms": 206544,
+          "end_ms": 208770,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-25-1.flac"
+        },
+        {
+          "text": "they could hear an insistent booming sound which they found was caused by a small waterspout shooting down into a pool from the roof of the cave.",
+          "translation": null,
+          "start_ms": 208770,
+          "end_ms": 219980,
+          "slot_start": 19,
+          "slot_end": 137,
+          "clip": "clips/sentence-25-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 25,
+      "text": "Squeezing through a cleft in the rocks, the pot-holers arrived at an enormous cavern, the size of a huge concert hall.",
+      "translation": "挤过岩石间的裂缝，洞穴探险者们来到一处巨大的洞穴——其规模相当于一座大型音乐厅。",
+      "start_ms": 220160,
+      "end_ms": 229446,
+      "clip": "clips/sentence-26.flac",
+      "segments": [
+        {
+          "text": "Squeezing through a cleft in the rocks, the pot-holers arrived at an enormous cavern,",
+          "translation": null,
+          "start_ms": 220160,
+          "end_ms": 226490,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-26-1.flac"
+        },
+        {
+          "text": "the size of a huge concert hall.",
+          "translation": null,
+          "start_ms": 226490,
+          "end_ms": 229446,
+          "slot_start": 69,
+          "slot_end": 94,
+          "clip": "clips/sentence-26-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 26,
+      "text": "After switching on powerful arc lights, they saw great stalagmites -- some of them over forty feet high -- rising up like tree-trunks to meet the stalactites suspended from the roof.",
+      "translation": "打开强力的弧光灯后，他们看到了巨大的石笋——其中一些高达四十多英尺——像树干一样矗立着，与从洞顶悬挂下来的钟乳石相接。",
+      "start_ms": 229446,
+      "end_ms": 244080,
+      "clip": "clips/sentence-27.flac",
+      "segments": [
+        {
+          "text": "After switching on powerful arc lights, they saw great stalagmites --",
+          "translation": null,
+          "start_ms": 229446,
+          "end_ms": 235376,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-27-1.flac"
+        },
+        {
+          "text": "some of them over forty feet high --",
+          "translation": null,
+          "start_ms": 235376,
+          "end_ms": 238228,
+          "slot_start": 56,
+          "slot_end": 83,
+          "clip": "clips/sentence-27-2.flac"
+        },
+        {
+          "text": "rising up like tree-trunks to meet the stalactites suspended from the roof.",
+          "translation": null,
+          "start_ms": 238228,
+          "end_ms": 244080,
+          "slot_start": 83,
+          "slot_end": 145,
+          "clip": "clips/sentence-27-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 27,
+      "text": "Round about, piles of limestone glistened in all the colours of the rainbow.",
+      "translation": "周围，成堆的石灰岩闪烁着彩虹般的各种色彩。",
+      "start_ms": 244080,
+      "end_ms": 251400,
+      "clip": "clips/sentence-28.flac",
+      "segments": [
+        {
+          "text": "Round about, piles of limestone glistened in all the colours of the rainbow.",
+          "translation": null,
+          "start_ms": 244080,
+          "end_ms": 251400,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-28.flac"
+        }
+      ]
+    },
+    {
+      "idx": 28,
+      "text": "In the eerie silence of the cavern, the only sound that could be heard was made by water which dripped continuously from the high dome above them.",
+      "translation": "在洞穴那令人毛骨悚然的寂静中，唯一能听到的声音，就是从他们头顶的高耸穹顶上不断滴落的水声。",
+      "start_ms": 251792,
+      "end_ms": 263760,
+      "clip": "clips/sentence-29.flac",
+      "segments": [
+        {
+          "text": "In the eerie silence of the cavern,",
+          "translation": null,
+          "start_ms": 251792,
+          "end_ms": 254770,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-29-1.flac"
+        },
+        {
+          "text": "the only sound that could be heard was made by water which dripped continuously from the high dome above them.",
+          "translation": null,
+          "start_ms": 254770,
+          "end_ms": 263760,
+          "slot_start": 28,
+          "slot_end": 118,
+          "clip": "clips/sentence-29-2.flac"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "slug": "nce3-45",
+  "book": "nce3",
+  "lesson": 45,
+  "title": "The Power of the Press",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 187768,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "In democratic countries any efforts to restrict the freedom of the press are rightly condemned.",
+      "translation": "在民主国家，任何限制新闻自由的做法都应受到谴责。",
+      "start_ms": 19920,
+      "end_ms": 28080,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "In democratic countries any efforts to restrict the freedom of the press are rightly condemned.",
+          "translation": null,
+          "start_ms": 19920,
+          "end_ms": 28080,
+          "slot_start": 0,
+          "slot_end": 80,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "However, this freedom can easily be abused.",
+      "translation": "然而，这种自由很容易被滥用。",
+      "start_ms": 28240,
+      "end_ms": 32420,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "However, this freedom can easily be abused.",
+          "translation": null,
+          "start_ms": 28240,
+          "end_ms": 32420,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Stories about people often attract far more public attention than political events.",
+      "translation": "关于人的故事往往比政治事件更能吸引公众的注意力。",
+      "start_ms": 33500,
+      "end_ms": 40060,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Stories about people often attract far more public attention than political events.",
+          "translation": null,
+          "start_ms": 33500,
+          "end_ms": 40060,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Though we may enjoy reading about the lives of others, it is extremely doubtful whether we would equally enjoy reading about ourselves.",
+      "translation": "虽然我们可能喜欢阅读关于他人生活的故事，但我们是否也会同样喜欢阅读关于自己的内容，这一点实在非常值得怀疑。",
+      "start_ms": 40432,
+      "end_ms": 50900,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Though we may enjoy reading about the lives of others,",
+          "translation": null,
+          "start_ms": 40432,
+          "end_ms": 44540,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "it is extremely doubtful whether we would equally enjoy reading about ourselves.",
+          "translation": null,
+          "start_ms": 44624,
+          "end_ms": 50900,
+          "slot_start": 44,
+          "slot_end": 112,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Acting on the contention that facts are sacred, reporters can cause untold suffering to individuals by publishing details about their private lives.",
+      "translation": "基于“事实是神圣的”这一观点，记者通过公开个人的私生活细节，可能会给这些人带来难以估量的痛苦。",
+      "start_ms": 51440,
+      "end_ms": 64800,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Acting on the contention that facts are sacred,",
+          "translation": null,
+          "start_ms": 51440,
+          "end_ms": 55840,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "reporters can cause untold suffering to individuals by publishing details about their private lives.",
+          "translation": null,
+          "start_ms": 56060,
+          "end_ms": 64800,
+          "slot_start": 39,
+          "slot_end": 125,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Newspapers exert such tremendous influence that they can not only bring about major changes to the lives of ordinary people but can even overthrow a government.",
+      "translation": "报纸的影响力极其巨大；它们不仅能够对普通人的生活产生重大影响，甚至有可能推翻一个政府。",
+      "start_ms": 65520,
+      "end_ms": 77860,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Newspapers exert such tremendous influence that they can not only bring about major changes to the lives of ordinary people but can even overthrow a government.",
+          "translation": null,
+          "start_ms": 65520,
+          "end_ms": 77860,
+          "slot_start": 0,
+          "slot_end": 134,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "The story of a poor family that acquired fame and fortune overnight, dramatically illustrates the power of the press.",
+      "translation": "一个贫困家庭一夜之间获得名望和财富的故事，生动地说明了新闻媒体的力量。",
+      "start_ms": 78928,
+      "end_ms": 87660,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "The story of a poor family that acquired fame and fortune overnight,",
+          "translation": null,
+          "start_ms": 78928,
+          "end_ms": 84350,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "dramatically illustrates the power of the press.",
+          "translation": null,
+          "start_ms": 84350,
+          "end_ms": 87660,
+          "slot_start": 56,
+          "slot_end": 97,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "The family lived in Aberdeen, a small town of 23,000 inhabitants in South Dakota.",
+      "translation": "这家人住在南达科他州的阿伯丁，一个拥有两万三千名居民的小镇。",
+      "start_ms": 88040,
+      "end_ms": 95240,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "The family lived in Aberdeen, a small town of 23,000 inhabitants in South Dakota.",
+          "translation": null,
+          "start_ms": 88040,
+          "end_ms": 95240,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "As the parents had five children, life was a perpetual struggle against poverty.",
+      "translation": "由于这对父母有五个孩子，生活便成了与贫困无休止的斗争。",
+      "start_ms": 95696,
+      "end_ms": 101740,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "As the parents had five children, life was a perpetual struggle against poverty.",
+          "translation": null,
+          "start_ms": 95696,
+          "end_ms": 101740,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "They were expecting their sixth child and were faced with even more pressing economic problems.",
+      "translation": "他们即将迎来第六个孩子，同时也面临着更加紧迫的经济问题。",
+      "start_ms": 101840,
+      "end_ms": 108840,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "They were expecting their sixth child and were faced with even more pressing economic problems.",
+          "translation": null,
+          "start_ms": 101840,
+          "end_ms": 108840,
+          "slot_start": 0,
+          "slot_end": 80,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "If they had only had one more child, the fact would have passed unnoticed.",
+      "translation": "要是他们只是多添了一个孩子，这件事本不会引起任何注意。",
+      "start_ms": 109200,
+      "end_ms": 114980,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "If they had only had one more child, the fact would have passed unnoticed.",
+          "translation": null,
+          "start_ms": 109200,
+          "end_ms": 114980,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "They would have continued to struggle against economic odds and would have lived in obscurity.",
+      "translation": "他们本会继续与不利的经济状况作斗争，过着默默无闻的生活。",
+      "start_ms": 115216,
+      "end_ms": 121800,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "They would have continued to struggle against economic odds and would have lived in obscurity.",
+          "translation": null,
+          "start_ms": 115216,
+          "end_ms": 121800,
+          "slot_start": 0,
+          "slot_end": 79,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "But they suddenly became the parents of quintuplets, four girls and a boy, an event which radically changed their lives.",
+      "translation": "但他们突然成了五胞胎——四个女孩和一个男孩——的父母，这一事件彻底改变了他们的生活。",
+      "start_ms": 122160,
+      "end_ms": 132360,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "But they suddenly became the parents of quintuplets, four girls and a boy,",
+          "translation": null,
+          "start_ms": 122160,
+          "end_ms": 128532,
+          "slot_start": 0,
+          "slot_end": 60,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "an event which radically changed their lives.",
+          "translation": null,
+          "start_ms": 128532,
+          "end_ms": 132360,
+          "slot_start": 60,
+          "slot_end": 98,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "The day after the birth of the five children, an aeroplane arrived in Aberdeen bringing sixty reporters and photographers.",
+      "translation": "在五个孩子出生的第二天，一架飞机抵达阿伯丁，带来了六十名记者和摄影师。",
+      "start_ms": 132800,
+      "end_ms": 141520,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "The day after the birth of the five children,",
+          "translation": null,
+          "start_ms": 132800,
+          "end_ms": 135590,
+          "slot_start": 0,
+          "slot_end": 36,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "an aeroplane arrived in Aberdeen bringing sixty reporters and photographers.",
+          "translation": null,
+          "start_ms": 135590,
+          "end_ms": 141520,
+          "slot_start": 36,
+          "slot_end": 102,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "The rise to fame was swift.",
+      "translation": "他们的成名十分迅速。",
+      "start_ms": 142096,
+      "end_ms": 144500,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "The rise to fame was swift.",
+          "translation": null,
+          "start_ms": 142096,
+          "end_ms": 144500,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Television cameras and newspapers carried the news to everyone in the country.",
+      "translation": "电视摄像机与报纸将这一消息传遍了全国的每一个人。",
+      "start_ms": 144660,
+      "end_ms": 149780,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Television cameras and newspapers carried the news to everyone in the country.",
+          "translation": null,
+          "start_ms": 144660,
+          "end_ms": 149780,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "Newspapers and magazines offered the family huge sums for the exclusive rights to publish stories and photographs.",
+      "translation": "报纸和杂志向这家人开出巨额报酬，以换取独家刊登报道和照片的权利。",
+      "start_ms": 149860,
+      "end_ms": 157980,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "Newspapers and magazines offered the family huge sums for the exclusive rights to publish stories and photographs.",
+          "translation": null,
+          "start_ms": 149860,
+          "end_ms": 157980,
+          "slot_start": 0,
+          "slot_end": 97,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Gifts poured in not only from unknown people, but from baby food and soap manufacturers who wished to advertise their products.",
+      "translation": "礼物纷至沓来，不仅来自素不相识的人，也来自那些希望宣传自己产品的婴儿食品和肥皂制造商。",
+      "start_ms": 158500,
+      "end_ms": 167888,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Gifts poured in not only from unknown people,",
+          "translation": null,
+          "start_ms": 158500,
+          "end_ms": 161912,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "but from baby food and soap manufacturers who wished to advertise their products.",
+          "translation": null,
+          "start_ms": 161912,
+          "end_ms": 167888,
+          "slot_start": 37,
+          "slot_end": 105,
+          "clip": "clips/sentence-18-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "The old farmhouse the family lived in was to be replaced by a new $500,000 home.",
+      "translation": "这家人居住的旧农舍将被一座价值50万美元的新房子取代。",
+      "start_ms": 168464,
+      "end_ms": 176200,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "The old farmhouse the family lived in was to be replaced by a new $500,000 home.",
+          "translation": null,
+          "start_ms": 168464,
+          "end_ms": 176200,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "Reporters kept pressing for interviews so lawyers had to be employed to act as spokesmen for the family at press conferences.",
+      "translation": "记者们不断要求采访，这家人只好聘请律师在新闻发布会上充当他们的发言人。",
+      "start_ms": 176580,
+      "end_ms": 186040,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "Reporters kept pressing for interviews so lawyers had to be employed to act as spokesmen for the family at press conferences.",
+          "translation": null,
+          "start_ms": 176580,
+          "end_ms": 186040,
+          "slot_start": 0,
+          "slot_end": 104,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "While the five babies were still quietly sleeping in oxygen tents in a hospital nursery, their parents were paying the price for fame.",
+      "translation": "当这五个婴儿还在医院婴儿房的氧气帐篷里安静地睡着时，他们的父母正在为成名付出代价。",
+      "start_ms": 186576,
+      "end_ms": 196900,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "While the five babies were still quietly sleeping in oxygen tents in a hospital nursery,",
+          "translation": null,
+          "start_ms": 186576,
+          "end_ms": 193160,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-21-1.flac"
+        },
+        {
+          "text": "their parents were paying the price for fame.",
+          "translation": null,
+          "start_ms": 193360,
+          "end_ms": 196900,
+          "slot_start": 73,
+          "slot_end": 110,
+          "clip": "clips/sentence-21-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "It would never again be possible for them to lead normal lives.",
+      "translation": "他们再也无法过上正常的生活了。",
+      "start_ms": 196944,
+      "end_ms": 201460,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "It would never again be possible for them to lead normal lives.",
+          "translation": null,
+          "start_ms": 196944,
+          "end_ms": 201460,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "They had become the victims of commercialization, for their names had acquired a market value.",
+      "translation": "他们成了商业化的受害者，因为他们的名字已经具有了市场价值。",
+      "start_ms": 201904,
+      "end_ms": 209840,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "They had become the victims of commercialization, for their names had acquired a market value.",
+          "translation": null,
+          "start_ms": 201904,
+          "end_ms": 209840,
+          "slot_start": 0,
+          "slot_end": 78,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "Instead of being five new family members, these children had immediately become a commodity.",
+      "translation": "这些孩子没有成为五个新的家庭成员，而是立刻变成了商品。",
+      "start_ms": 209904,
+      "end_ms": 217340,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "Instead of being five new family members, these children had immediately become a commodity.",
+          "translation": null,
+          "start_ms": 209904,
+          "end_ms": 217340,
+          "slot_start": 0,
+          "slot_end": 77,
+          "clip": "clips/sentence-24.flac"
+        }
+      ]
+    }
+  ]
+}

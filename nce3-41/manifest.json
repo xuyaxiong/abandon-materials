@@ -1,0 +1,640 @@
+{
+  "slug": "nce3-41",
+  "book": "nce3",
+  "lesson": 41,
+  "title": "Illusions of Pastoral Peace",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 233700,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "The quiet life of the country has never appealed to me.",
+      "translation": "乡村的宁静生活从来都没有吸引过我。",
+      "start_ms": 17648,
+      "end_ms": 21968,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "The quiet life of the country has never appealed to me.",
+          "translation": null,
+          "start_ms": 17648,
+          "end_ms": 21968,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "City born and city bred, I have always regarded the country as something you look at through a train window, or something you occasionally visit during the weekend.",
+      "translation": "我生在城市、长在城市，一直把乡村看作坐火车时透过车窗看到的风景，或是周末偶尔去走走的地方。",
+      "start_ms": 22280,
+      "end_ms": 34800,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "City born and city bred,",
+          "translation": null,
+          "start_ms": 22280,
+          "end_ms": 24570,
+          "slot_start": 0,
+          "slot_end": 19,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "I have always regarded the country as something you look at through a train window,",
+          "translation": null,
+          "start_ms": 24570,
+          "end_ms": 30324,
+          "slot_start": 19,
+          "slot_end": 87,
+          "clip": "clips/sentence-02-2.flac"
+        },
+        {
+          "text": "or something you occasionally visit during the weekend.",
+          "translation": null,
+          "start_ms": 30324,
+          "end_ms": 34800,
+          "slot_start": 87,
+          "slot_end": 134,
+          "clip": "clips/sentence-02-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Most of my friends live in the city, yet they always go into raptures at the mere mention of the country.",
+      "translation": "我的大多数朋友都住在城里，可他们一提到乡村，总是会欣喜若狂。",
+      "start_ms": 35312,
+      "end_ms": 44260,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Most of my friends live in the city,",
+          "translation": null,
+          "start_ms": 35312,
+          "end_ms": 37904,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "yet they always go into raptures at the mere mention of the country.",
+          "translation": null,
+          "start_ms": 37904,
+          "end_ms": 44260,
+          "slot_start": 28,
+          "slot_end": 83,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Though they extol the virtues of the peaceful life, only one of them has ever gone to live in the country and he was back in town within six months.",
+      "translation": "尽管他们大肆赞扬宁静生活的种种好处，但其中只有一个人真的去乡下住过，而且不到六个月就回城了。",
+      "start_ms": 44880,
+      "end_ms": 56460,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Though they extol the virtues of the peaceful life,",
+          "translation": null,
+          "start_ms": 44880,
+          "end_ms": 48832,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "only one of them has ever gone to live in the country and he was back in town within six months.",
+          "translation": null,
+          "start_ms": 48832,
+          "end_ms": 56460,
+          "slot_start": 42,
+          "slot_end": 117,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Even he still lives under the illusion that country life is somehow superior to town life.",
+      "translation": "就连他也仍然抱着一种幻想，认为乡村生活在某种意义上优于城市生活。",
+      "start_ms": 57040,
+      "end_ms": 65552,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Even he still lives under the illusion that country life is somehow superior to town life.",
+          "translation": null,
+          "start_ms": 57040,
+          "end_ms": 65552,
+          "slot_start": 0,
+          "slot_end": 74,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "He is forever talking about the friendly people, the clean atmosphere, the closeness to nature and the gentle pace of living.",
+      "translation": "他总是喋喋不休地谈论那里友好的人们、清新的空气、贴近自然的感觉以及悠闲的生活节奏。",
+      "start_ms": 65744,
+      "end_ms": 75380,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "He is forever talking about the friendly people, the clean atmosphere,",
+          "translation": null,
+          "start_ms": 65744,
+          "end_ms": 71330,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "the closeness to nature and the gentle pace of living.",
+          "translation": null,
+          "start_ms": 71330,
+          "end_ms": 75380,
+          "slot_start": 58,
+          "slot_end": 102,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Nothing can be compared, he maintains, with the first cockcrow, the twittering of birds at dawn, the sight of the rising sun glinting on the trees and pastures.",
+      "translation": "他坚持认为，没有什么能与清晨的第一声鸡鸣、黎明时鸟儿的啁啾声以及朝阳在树木和牧场上闪耀的景象相媲美。",
+      "start_ms": 75728,
+      "end_ms": 89600,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Nothing can be compared, he maintains, with the first cockcrow,",
+          "translation": null,
+          "start_ms": 75728,
+          "end_ms": 81632,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "the twittering of birds at dawn,",
+          "translation": null,
+          "start_ms": 81632,
+          "end_ms": 84420,
+          "slot_start": 51,
+          "slot_end": 77,
+          "clip": "clips/sentence-07-2.flac"
+        },
+        {
+          "text": "the sight of the rising sun glinting on the trees and pastures.",
+          "translation": null,
+          "start_ms": 84496,
+          "end_ms": 89600,
+          "slot_start": 77,
+          "slot_end": 128,
+          "clip": "clips/sentence-07-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "This idyllic pastoral scene is only part of the picture.",
+      "translation": "这幅田园诗般的景象只是整个画面的一部分。",
+      "start_ms": 90256,
+      "end_ms": 95340,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "This idyllic pastoral scene is only part of the picture.",
+          "translation": null,
+          "start_ms": 90256,
+          "end_ms": 95340,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "My friend fails to mention the long and friendless winter evenings in front of the TV -- virtually the only form of entertainment.",
+      "translation": "我的朋友却没有提到那些漫长而寂寞的冬夜——人们只能守在电视机前，而电视几乎是唯一的娱乐方式。",
+      "start_ms": 95632,
+      "end_ms": 106080,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "My friend fails to mention the long and friendless winter evenings in front of the TV --",
+          "translation": null,
+          "start_ms": 95632,
+          "end_ms": 102440,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "virtually the only form of entertainment.",
+          "translation": null,
+          "start_ms": 102660,
+          "end_ms": 106080,
+          "slot_start": 70,
+          "slot_end": 105,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "He says nothing about the poor selection of goods in the shops, or about those unfortunate people who have to travel from the country to the city every day to get to work.",
+      "translation": "他对商店里商品选择匮乏只字不提，也对那些每天不得不从乡下赶到城里上班的不幸之人不置一词。",
+      "start_ms": 106544,
+      "end_ms": 119800,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "He says nothing about the poor selection of goods in the shops,",
+          "translation": null,
+          "start_ms": 106544,
+          "end_ms": 111300,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "or about those unfortunate people who have to travel from the country to the city every day to get to work.",
+          "translation": null,
+          "start_ms": 111344,
+          "end_ms": 119800,
+          "slot_start": 51,
+          "slot_end": 137,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "Why people are prepared to tolerate a four-hour journey each day for the dubious privilege of living in the country is beyond me.",
+      "translation": "我实在无法理解，为什么人们竟愿意每天忍受四小时的通勤，只为换取住在乡下那种名不副实的特权。",
+      "start_ms": 120368,
+      "end_ms": 131340,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "Why people are prepared to tolerate a four-hour journey each day for the dubious privilege of living in the country is beyond me.",
+          "translation": null,
+          "start_ms": 120368,
+          "end_ms": 131340,
+          "slot_start": 0,
+          "slot_end": 105,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "They could be saved so much misery and expense if they chose to live in the city where they rightly belong.",
+      "translation": "如果他们选择住在自己理应归属的城市，就能少受许多苦，也省下许多开销。",
+      "start_ms": 131536,
+      "end_ms": 140680,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "They could be saved so much misery and expense if they chose to live in the city where they rightly belong.",
+          "translation": null,
+          "start_ms": 131536,
+          "end_ms": 140680,
+          "slot_start": 0,
+          "slot_end": 86,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "If you can do without the few pastoral pleasures of the country, you will find the city can provide you with the best that life can offer.",
+      "translation": "如果你能舍弃乡村中那点有限的田园乐趣，就会发现城市能为你提供生活所能给予的最美好的一切。",
+      "start_ms": 141648,
+      "end_ms": 151360,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "If you can do without the few pastoral pleasures of the country,",
+          "translation": null,
+          "start_ms": 141648,
+          "end_ms": 146200,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "you will find the city can provide you with the best that life can offer.",
+          "translation": null,
+          "start_ms": 146200,
+          "end_ms": 151360,
+          "slot_start": 52,
+          "slot_end": 110,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "You never have to travel miles to see your friends.",
+      "translation": "你永远不必跑上几英里路去见朋友。",
+      "start_ms": 151792,
+      "end_ms": 155620,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "You never have to travel miles to see your friends.",
+          "translation": null,
+          "start_ms": 151792,
+          "end_ms": 155620,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "They invariably live nearby and are always available for an informal chat or an evening's entertainment.",
+      "translation": "他们总是住在附近，随时可以和你随意聊天，或一起消磨晚上的时光。",
+      "start_ms": 155792,
+      "end_ms": 164800,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "They invariably live nearby and are always available for an informal chat or an evening's entertainment.",
+          "translation": null,
+          "start_ms": 155792,
+          "end_ms": 164800,
+          "slot_start": 0,
+          "slot_end": 87,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Some of my acquaintances in the country come up to town once or twice a year to visit the theatre as a special treat.",
+      "translation": "我在乡下的几位熟人每年会进城一两次，把看戏当作一种特别的享受。",
+      "start_ms": 165456,
+      "end_ms": 174120,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Some of my acquaintances in the country come up to town once or twice a year to visit the theatre as a special treat.",
+          "translation": null,
+          "start_ms": 165456,
+          "end_ms": 174120,
+          "slot_start": 0,
+          "slot_end": 93,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "For them this is a major operation which involves considerable planning.",
+      "translation": "对他们来说，这是一项大工程，需要精心筹划。",
+      "start_ms": 174448,
+      "end_ms": 180600,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "For them this is a major operation which involves considerable planning.",
+          "translation": null,
+          "start_ms": 174448,
+          "end_ms": 180600,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "As the play draws to its close, they wonder whether they will ever catch that last train home.",
+      "translation": "戏快演完时，他们就开始担心自己能否赶上回家的末班火车。",
+      "start_ms": 181200,
+      "end_ms": 188000,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "As the play draws to its close,",
+          "translation": null,
+          "start_ms": 181200,
+          "end_ms": 183584,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "they wonder whether they will ever catch that last train home.",
+          "translation": null,
+          "start_ms": 183584,
+          "end_ms": 188000,
+          "slot_start": 24,
+          "slot_end": 75,
+          "clip": "clips/sentence-18-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "The city dweller never experiences anxieties of this sort.",
+      "translation": "城市居民从来不会经历这种焦虑。",
+      "start_ms": 188464,
+      "end_ms": 193400,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "The city dweller never experiences anxieties of this sort.",
+          "translation": null,
+          "start_ms": 188464,
+          "end_ms": 193400,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "The latest exhibitions, films, or plays are only a short bus ride away.",
+      "translation": "最新的展览、电影或戏剧，坐一小段公交车就能看到。",
+      "start_ms": 193808,
+      "end_ms": 200680,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "The latest exhibitions, films, or plays are only a short bus ride away.",
+          "translation": null,
+          "start_ms": 193808,
+          "end_ms": 200680,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "Shopping, too, is always a pleasure.",
+      "translation": "购物也总是一件乐事。",
+      "start_ms": 201280,
+      "end_ms": 204840,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "Shopping, too, is always a pleasure.",
+          "translation": null,
+          "start_ms": 201280,
+          "end_ms": 204840,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "There is so much variety that you never have to make do with second best.",
+      "translation": "商品种类繁多，你永远不必退而求其次。",
+      "start_ms": 204944,
+      "end_ms": 211340,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "There is so much variety that you never have to make do with second best.",
+          "translation": null,
+          "start_ms": 204944,
+          "end_ms": 211340,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "Country people run wild when they go shopping in the city and stagger home loaded with as many of the exotic items as they can carry.",
+      "translation": "乡下人进城购物时简直发了狂，带着尽可能多的新奇商品，摇摇晃晃地满载而归。",
+      "start_ms": 211952,
+      "end_ms": 222500,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "Country people run wild when they go shopping in the city and stagger home loaded with as many of the exotic items as they can carry.",
+          "translation": null,
+          "start_ms": 211952,
+          "end_ms": 222500,
+          "slot_start": 0,
+          "slot_end": 107,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "Nor is the city without its moments of beauty.",
+      "translation": "城市也并非没有美好的时刻。",
+      "start_ms": 222864,
+      "end_ms": 226460,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "Nor is the city without its moments of beauty.",
+          "translation": null,
+          "start_ms": 222864,
+          "end_ms": 226460,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-24.flac"
+        }
+      ]
+    },
+    {
+      "idx": 24,
+      "text": "There is something comforting about the warm glow shed by advertisements on cold wet winter nights.",
+      "translation": "在寒冷潮湿的冬夜，广告散发的温暖光芒总让人感到几分慰藉。",
+      "start_ms": 226736,
+      "end_ms": 234400,
+      "clip": "clips/sentence-25.flac",
+      "segments": [
+        {
+          "text": "There is something comforting about the warm glow shed by advertisements on cold wet winter nights.",
+          "translation": null,
+          "start_ms": 226736,
+          "end_ms": 234400,
+          "slot_start": 0,
+          "slot_end": 83,
+          "clip": "clips/sentence-25.flac"
+        }
+      ]
+    },
+    {
+      "idx": 25,
+      "text": "Few things could be more impressive than the peace that descends on deserted city streets at weekends when the thousands that travel to work every day are tucked away in their homes in the country.",
+      "translation": "周末，每天成千上万进城上班的人都躲回乡下的家中，空无一人的城市街道上笼罩着一片宁静，几乎没有什么比这更令人印象深刻的了。",
+      "start_ms": 234864,
+      "end_ms": 249300,
+      "clip": "clips/sentence-26.flac",
+      "segments": [
+        {
+          "text": "Few things could be more impressive than the peace that descends on deserted city streets at weekends when the thousands that travel to work every day are tucked away in their homes in the country.",
+          "translation": null,
+          "start_ms": 234864,
+          "end_ms": 249300,
+          "slot_start": 0,
+          "slot_end": 162,
+          "clip": "clips/sentence-26.flac"
+        }
+      ]
+    },
+    {
+      "idx": 26,
+      "text": "It has always been a mystery to me why city dwellers, who appreciate all these things, obstinately pretend that they would prefer to live in the country.",
+      "translation": "我一直百思不得其解：为什么城市居民明明欣赏这一切，却偏要固执地假装自己更愿意住在乡下。",
+      "start_ms": 249744,
+      "end_ms": 262980,
+      "clip": "clips/sentence-27.flac",
+      "segments": [
+        {
+          "text": "It has always been a mystery to me why city dwellers,",
+          "translation": null,
+          "start_ms": 249744,
+          "end_ms": 254092,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-27-1.flac"
+        },
+        {
+          "text": "who appreciate all these things,",
+          "translation": null,
+          "start_ms": 254092,
+          "end_ms": 257340,
+          "slot_start": 42,
+          "slot_end": 69,
+          "clip": "clips/sentence-27-2.flac"
+        },
+        {
+          "text": "obstinately pretend that they would prefer to live in the country.",
+          "translation": null,
+          "start_ms": 257360,
+          "end_ms": 262980,
+          "slot_start": 69,
+          "slot_end": 124,
+          "clip": "clips/sentence-27-3.flac"
+        }
+      ]
+    }
+  ]
+}

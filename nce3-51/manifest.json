@@ -1,0 +1,590 @@
+{
+  "slug": "nce3-51",
+  "book": "nce3",
+  "lesson": 51,
+  "title": "Predicting the Future",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 224056,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Predicting the future is notoriously difficult.",
+      "translation": "预测未来向来是一件极其困难的事情。",
+      "start_ms": 19152,
+      "end_ms": 22840,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Predicting the future is notoriously difficult.",
+          "translation": null,
+          "start_ms": 19152,
+          "end_ms": 22840,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Who could have imagined, in the mid 1970s, for example, that by the end of the 20th century, computers would be as common in people's homes as TV sets?",
+      "translation": "例如，在20世纪70年代中期，谁能想到，到20世纪末，计算机会在人们家中像电视机一样普遍呢？",
+      "start_ms": 22928,
+      "end_ms": 35980,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Who could have imagined, in the mid 1970s, for example,",
+          "translation": null,
+          "start_ms": 22928,
+          "end_ms": 27870,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "that by the end of the 20th century,",
+          "translation": null,
+          "start_ms": 27870,
+          "end_ms": 31030,
+          "slot_start": 43,
+          "slot_end": 71,
+          "clip": "clips/sentence-02-2.flac"
+        },
+        {
+          "text": "computers would be as common in people's homes as TV sets?",
+          "translation": null,
+          "start_ms": 31030,
+          "end_ms": 35980,
+          "slot_start": 71,
+          "slot_end": 117,
+          "clip": "clips/sentence-02-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "In the 1970s, computers were common enough, but only in big business, government departments, and large organizations.",
+      "translation": "在20世纪70年代，计算机已经相当普及，但这仅限于大企业、政府部门和大型组织。",
+      "start_ms": 36208,
+      "end_ms": 46280,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "In the 1970s, computers were common enough, but only in big business, government departments,",
+          "translation": null,
+          "start_ms": 36208,
+          "end_ms": 44180,
+          "slot_start": 0,
+          "slot_end": 76,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "and large organizations.",
+          "translation": null,
+          "start_ms": 44180,
+          "end_ms": 46280,
+          "slot_start": 76,
+          "slot_end": 97,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "These were the so-called mainframe machines.",
+      "translation": "这些就是所谓的大型机。",
+      "start_ms": 46896,
+      "end_ms": 50960,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "These were the so-called mainframe machines.",
+          "translation": null,
+          "start_ms": 46896,
+          "end_ms": 50960,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Mainframe computers were very large indeed, often occupying whole air-conditioned rooms, employing full-time technicians and run on specially-written software.",
+      "translation": "大型机确实体积庞大，往往要占用整间装有空调的机房，配备全职技术人员，并运行专门编写的软件。",
+      "start_ms": 51696,
+      "end_ms": 64240,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Mainframe computers were very large indeed, often occupying whole air-conditioned rooms,",
+          "translation": null,
+          "start_ms": 51696,
+          "end_ms": 58900,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "employing full-time technicians and run on specially-written software.",
+          "translation": null,
+          "start_ms": 58900,
+          "end_ms": 64240,
+          "slot_start": 75,
+          "slot_end": 135,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Though these large machines still exist, many of their functions have been taken over by small powerful personal computers, commonly known as PCs.",
+      "translation": "尽管这些大型机器仍然存在，但它们的许多功能已经被体积小巧、功能强大的个人电脑所取代，也就是人们通常所说的个人电脑。",
+      "start_ms": 64784,
+      "end_ms": 77060,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Though these large machines still exist,",
+          "translation": null,
+          "start_ms": 64784,
+          "end_ms": 67910,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "many of their functions have been taken over by small powerful personal computers,",
+          "translation": null,
+          "start_ms": 67910,
+          "end_ms": 74500,
+          "slot_start": 34,
+          "slot_end": 103,
+          "clip": "clips/sentence-06-2.flac"
+        },
+        {
+          "text": "commonly known as PCs.",
+          "translation": null,
+          "start_ms": 74500,
+          "end_ms": 77060,
+          "slot_start": 103,
+          "slot_end": 121,
+          "clip": "clips/sentence-06-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "In 1975, a primitive machine called the Altair, was launched in the USA.",
+      "translation": "1975年，一种名为阿尔泰尔的早期计算机在美国问世。",
+      "start_ms": 77776,
+      "end_ms": 85820,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "In 1975, a primitive machine called the Altair, was launched in the USA.",
+          "translation": null,
+          "start_ms": 77776,
+          "end_ms": 85820,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "It can properly be described as the first 'home computer' and it pointed the way to the future.",
+      "translation": "它完全可以被称为第一台“家用电脑”，并为未来指明了方向。",
+      "start_ms": 86192,
+      "end_ms": 93220,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "It can properly be described as the first 'home computer' and it pointed the way to the future.",
+          "translation": null,
+          "start_ms": 86192,
+          "end_ms": 93220,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "This was followed, at the end of the 1970s, by a machine called an Apple.",
+      "translation": "随后，在20世纪70年代末，出现了一种名为“苹果”的机器。",
+      "start_ms": 93232,
+      "end_ms": 100160,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "This was followed, at the end of the 1970s, by a machine called an Apple.",
+          "translation": null,
+          "start_ms": 93232,
+          "end_ms": 100160,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "In the early 1980s, the computer giant, IBM produced the world's first Personal Computer.",
+      "translation": "20世纪80年代初，计算机巨头国际商业机器公司推出了世界上第一台个人电脑。",
+      "start_ms": 100720,
+      "end_ms": 109280,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "In the early 1980s, the computer giant, IBM produced the world's first Personal Computer.",
+          "translation": null,
+          "start_ms": 100720,
+          "end_ms": 109280,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "This ran on an 'operating system' called DOS, produced by a then small company named Microsoft.",
+      "translation": "它运行在一个名为“磁盘操作系统”的操作系统上，这个系统由当时还是一家小公司的微软开发。",
+      "start_ms": 109424,
+      "end_ms": 118100,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "This ran on an 'operating system' called DOS,",
+          "translation": null,
+          "start_ms": 109424,
+          "end_ms": 113900,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "produced by a then small company named Microsoft.",
+          "translation": null,
+          "start_ms": 113900,
+          "end_ms": 118100,
+          "slot_start": 35,
+          "slot_end": 76,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "The IBM Personal Computer was widely copied.",
+      "translation": "国际商业机器公司的个人电脑被广泛仿制。",
+      "start_ms": 118768,
+      "end_ms": 123280,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "The IBM Personal Computer was widely copied.",
+          "translation": null,
+          "start_ms": 118768,
+          "end_ms": 123280,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "From those humble beginnings, we have seen the development of the user-friendly home computers and multimedia machines which are in common use today.",
+      "translation": "从这些不起眼的开端一路走来，我们见证了如今广泛使用的、操作简便的家用电脑和多媒体设备的发展。",
+      "start_ms": 123440,
+      "end_ms": 135080,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "From those humble beginnings,",
+          "translation": null,
+          "start_ms": 123440,
+          "end_ms": 125940,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "we have seen the development of the user-friendly home computers and multimedia machines which are in common use today.",
+          "translation": null,
+          "start_ms": 125940,
+          "end_ms": 135080,
+          "slot_start": 25,
+          "slot_end": 124,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Considering how recent these developments are, it is even more remarkable that as long ago as the 1960s, an Englishman,Leon Bagrit, was able to predict some of the uses of computers which we know today.",
+      "translation": "考虑到这些发展离现在如此之近，更令人惊叹的是，早在20世纪60年代，一位名叫莱昂·巴格里特的英国人就能预测到今天我们所知道的一些计算机用途。",
+      "start_ms": 136020,
+      "end_ms": 154320,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Considering how recent these developments are,",
+          "translation": null,
+          "start_ms": 136020,
+          "end_ms": 139662,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "it is even more remarkable that as long ago as the 1960s,",
+          "translation": null,
+          "start_ms": 139662,
+          "end_ms": 145280,
+          "slot_start": 40,
+          "slot_end": 85,
+          "clip": "clips/sentence-14-2.flac"
+        },
+        {
+          "text": "an Englishman,Leon Bagrit,",
+          "translation": null,
+          "start_ms": 145584,
+          "end_ms": 148670,
+          "slot_start": 85,
+          "slot_end": 107,
+          "clip": "clips/sentence-14-3.flac"
+        },
+        {
+          "text": "was able to predict some of the uses of computers which we know today.",
+          "translation": null,
+          "start_ms": 148670,
+          "end_ms": 154320,
+          "slot_start": 107,
+          "slot_end": 163,
+          "clip": "clips/sentence-14-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Bagrit dismissed the idea that computers would learn to 'think' for themselves and would 'rule the world', which people liked to believe in those days.",
+      "translation": "巴格里特驳斥了计算机将学会“自行思考”并“统治世界”的观点，而当时人们却乐于相信这种说法。",
+      "start_ms": 154740,
+      "end_ms": 165100,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Bagrit dismissed the idea that computers would learn to 'think' for themselves and would 'rule the world',",
+          "translation": null,
+          "start_ms": 154740,
+          "end_ms": 161780,
+          "slot_start": 0,
+          "slot_end": 85,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "which people liked to believe in those days.",
+          "translation": null,
+          "start_ms": 161780,
+          "end_ms": 165100,
+          "slot_start": 85,
+          "slot_end": 121,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Bagrit foresaw a time when computers would be small enough to hold in the hand, when they would be capable of providing information about traffic jams and suggesting alternative routes, when they would be used in hospitals to help doctors to diagnose illnesses, when they would relieve office workers and accountants of dull, repetitive clerical work.",
+      "translation": "巴格里特预见到，有一天计算机会小到可以握在手中，能够提供交通拥堵信息并建议替代路线，能在医院帮助医生诊断疾病，还能把办公室工作人员和会计从枯燥、重复的文书工作中解脱出来。",
+      "start_ms": 165640,
+      "end_ms": 192400,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Bagrit foresaw a time when computers would be small enough to hold in the hand,",
+          "translation": null,
+          "start_ms": 165640,
+          "end_ms": 171508,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "when they would be capable of providing information about traffic jams and suggesting alternative routes,",
+          "translation": null,
+          "start_ms": 171508,
+          "end_ms": 179520,
+          "slot_start": 64,
+          "slot_end": 154,
+          "clip": "clips/sentence-16-2.flac"
+        },
+        {
+          "text": "when they would be used in hospitals to help doctors to diagnose illnesses,",
+          "translation": null,
+          "start_ms": 179520,
+          "end_ms": 185080,
+          "slot_start": 154,
+          "slot_end": 216,
+          "clip": "clips/sentence-16-3.flac"
+        },
+        {
+          "text": "when they would relieve office workers and accountants of dull, repetitive clerical work.",
+          "translation": null,
+          "start_ms": 185136,
+          "end_ms": 192400,
+          "slot_start": 216,
+          "slot_end": 291,
+          "clip": "clips/sentence-16-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "All these computer uses have become commonplace.",
+      "translation": "所有这些计算机用途如今都已司空见惯。",
+      "start_ms": 193328,
+      "end_ms": 197080,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "All these computer uses have become commonplace.",
+          "translation": null,
+          "start_ms": 193328,
+          "end_ms": 197080,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Of course, Leon Bagrit could not possibly have foreseen the development of the Internet, the worldwide system that enables us to communicate instantly with anyone in any part of the world by using computers linked to telephone networks.",
+      "translation": "当然，莱昂·巴格里特根本不可能预见到互联网的发展——这个全球性系统让我们能够通过连接电话网络的计算机，与世界上任何地方的任何人即时交流。",
+      "start_ms": 197616,
+      "end_ms": 216360,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Of course, Leon Bagrit could not possibly have foreseen the development of the Internet,",
+          "translation": null,
+          "start_ms": 197616,
+          "end_ms": 203920,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "the worldwide system that enables us to communicate instantly with anyone in any part of the world by using computers linked to telephone networks.",
+          "translation": null,
+          "start_ms": 203952,
+          "end_ms": 216360,
+          "slot_start": 73,
+          "slot_end": 196,
+          "clip": "clips/sentence-18-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "Nor could he have foreseen how we could use the Internet to obtain information on every known subject, so we can read it on a screen in our homes and even print it as well if we want to.",
+      "translation": "他也无法预见到，我们竟能利用互联网获取所有已知主题的信息，从而在家里的屏幕上阅读，甚至在需要时打印出来。",
+      "start_ms": 217168,
+      "end_ms": 230992,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "Nor could he have foreseen how we could use the Internet to obtain information on every known subject,",
+          "translation": null,
+          "start_ms": 217168,
+          "end_ms": 224340,
+          "slot_start": 0,
+          "slot_end": 84,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "so we can read it on a screen in our homes and even print it as well if we want to.",
+          "translation": null,
+          "start_ms": 224340,
+          "end_ms": 230992,
+          "slot_start": 84,
+          "slot_end": 146,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "Computers have become smaller and smaller, more and more powerful and cheaper and cheaper.",
+      "translation": "计算机变得越来越小，性能越来越强大，价格也越来越便宜。",
+      "start_ms": 231780,
+      "end_ms": 238880,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "Computers have become smaller and smaller, more and more powerful and cheaper and cheaper.",
+          "translation": null,
+          "start_ms": 231780,
+          "end_ms": 238880,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "This is what makes Leon Bagrit's predictions particularly remarkable.",
+      "translation": "这正是莱昂·巴格里特的预测显得格外引人注目的原因。",
+      "start_ms": 239216,
+      "end_ms": 244340,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "This is what makes Leon Bagrit's predictions particularly remarkable.",
+          "translation": null,
+          "start_ms": 239216,
+          "end_ms": 244340,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "If he, or someone like him, were alive today, he might be able to tell us what to expect in the next fifty years.",
+      "translation": "如果他，或者像他这样的人，今天还活着，他或许能够告诉我们未来五十年会发生什么。",
+      "start_ms": 244592,
+      "end_ms": 253600,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "If he, or someone like him, were alive today,",
+          "translation": null,
+          "start_ms": 244592,
+          "end_ms": 248568,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-22-1.flac"
+        },
+        {
+          "text": "he might be able to tell us what to expect in the next fifty years.",
+          "translation": null,
+          "start_ms": 248568,
+          "end_ms": 253600,
+          "slot_start": 34,
+          "slot_end": 86,
+          "clip": "clips/sentence-22-2.flac"
+        }
+      ]
+    }
+  ]
+}

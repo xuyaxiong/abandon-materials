@@ -1,0 +1,696 @@
+{
+  "slug": "nce3-50",
+  "book": "nce3",
+  "lesson": 50,
+  "title": "New Year Resolutions",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 228788,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "The New Year is a time for resolutions.",
+      "translation": "新年是下决心的时候。",
+      "start_ms": 16620,
+      "end_ms": 19700,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "The New Year is a time for resolutions.",
+          "translation": null,
+          "start_ms": 16620,
+          "end_ms": 19700,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Mentally, at least, most of us could compile formidable lists of 'dos' and 'don'ts'.",
+      "translation": "至少在脑子里，我们大多数人都能列出一长串令人望而生畏的“该做”和“不该做”的事。",
+      "start_ms": 19720,
+      "end_ms": 27280,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Mentally, at least, most of us could compile formidable lists of 'dos' and 'don'ts'.",
+          "translation": null,
+          "start_ms": 19720,
+          "end_ms": 27280,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The same old favourites recur year in year out with monotonous regularity.",
+      "translation": "那些老生常谈的“最爱”年复一年地重复出现，单调得令人乏味。",
+      "start_ms": 27280,
+      "end_ms": 33640,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The same old favourites recur year in year out with monotonous regularity.",
+          "translation": null,
+          "start_ms": 27280,
+          "end_ms": 33640,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "We resolve to get up earlier each morning, eat less, find more time to play with the children, do a thousand and one jobs about the house, be nice to people we don't like, drive carefully, and take the dog for a walk every day.",
+      "translation": "我们决心每天早上早起一些，少吃一些，多找些时间陪孩子们玩耍，做家里千头万绪的杂活，善待自己不喜欢的人，小心开车，并且每天带狗去散步。",
+      "start_ms": 33968,
+      "end_ms": 51060,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "We resolve to get up earlier each morning, eat less,",
+          "translation": null,
+          "start_ms": 33968,
+          "end_ms": 38100,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "find more time to play with the children,",
+          "translation": null,
+          "start_ms": 38100,
+          "end_ms": 40664,
+          "slot_start": 41,
+          "slot_end": 74,
+          "clip": "clips/sentence-04-2.flac"
+        },
+        {
+          "text": "do a thousand and one jobs about the house,",
+          "translation": null,
+          "start_ms": 40664,
+          "end_ms": 43840,
+          "slot_start": 74,
+          "slot_end": 108,
+          "clip": "clips/sentence-04-3.flac"
+        },
+        {
+          "text": "be nice to people we don't like, drive carefully,",
+          "translation": null,
+          "start_ms": 43840,
+          "end_ms": 47932,
+          "slot_start": 108,
+          "slot_end": 146,
+          "clip": "clips/sentence-04-4.flac"
+        },
+        {
+          "text": "and take the dog for a walk every day.",
+          "translation": null,
+          "start_ms": 47932,
+          "end_ms": 51060,
+          "slot_start": 146,
+          "slot_end": 175,
+          "clip": "clips/sentence-04-5.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "Past experience has taught us that certain accomplishments are beyond attainment.",
+      "translation": "过去的经验告诉我们，有些成就其实是无法企及的。",
+      "start_ms": 51480,
+      "end_ms": 57020,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "Past experience has taught us that certain accomplishments are beyond attainment.",
+          "translation": null,
+          "start_ms": 51480,
+          "end_ms": 57020,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "If we remain inveterate smokers, it is only because we have so often experienced the frustration that results from failure.",
+      "translation": "如果我们依然是积习难改的烟民，那只是因为我们太多次经历了失败带来的挫败感。",
+      "start_ms": 57552,
+      "end_ms": 66980,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "If we remain inveterate smokers,",
+          "translation": null,
+          "start_ms": 57552,
+          "end_ms": 60420,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "it is only because we have so often experienced the frustration that results from failure.",
+          "translation": null,
+          "start_ms": 60464,
+          "end_ms": 66980,
+          "slot_start": 27,
+          "slot_end": 102,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Most of us fail in our efforts at self-improvement because our schemes are too ambitious and we never have time to carry them out.",
+      "translation": "我们大多数人在自我提升的努力中都会失败，因为我们的计划过于雄心勃勃，而我们又总是没有时间去实施。",
+      "start_ms": 67504,
+      "end_ms": 76816,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Most of us fail in our efforts at self-improvement because our schemes are too ambitious and we never have time to carry them out.",
+          "translation": null,
+          "start_ms": 67504,
+          "end_ms": 76816,
+          "slot_start": 0,
+          "slot_end": 105,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "We also make the fundamental error of announcing our resolutions to everybody so that we look even more foolish when we slip back into our bad old ways.",
+      "translation": "我们还犯了一个根本性的错误：把自己的决心告诉所有人，结果当我们故态复萌时，看起来就更愚蠢了。",
+      "start_ms": 77072,
+      "end_ms": 88360,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "We also make the fundamental error of announcing our resolutions to everybody so that we look even more foolish when we slip back into our bad old ways.",
+          "translation": null,
+          "start_ms": 77072,
+          "end_ms": 88360,
+          "slot_start": 0,
+          "slot_end": 124,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Aware of these pitfalls, this year I attempted to keep my resolutions to myself.",
+      "translation": "意识到这些陷阱，今年我试图对自己的决心守口如瓶。",
+      "start_ms": 89160,
+      "end_ms": 95400,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Aware of these pitfalls, this year I attempted to keep my resolutions to myself.",
+          "translation": null,
+          "start_ms": 89160,
+          "end_ms": 95400,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "I limited myself to two modest ambitions: to do physical exercises every morning and to read more of an evening.",
+      "translation": "我给自己定下两个不算大的目标：每天早上做体育锻炼，晚上多读些书。",
+      "start_ms": 95856,
+      "end_ms": 106100,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "I limited myself to two modest ambitions:",
+          "translation": null,
+          "start_ms": 95856,
+          "end_ms": 99840,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "to do physical exercises every morning and to read more of an evening.",
+          "translation": null,
+          "start_ms": 100208,
+          "end_ms": 106100,
+          "slot_start": 34,
+          "slot_end": 91,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "An all-night party on New Year's Eve provided me with a good excuse for not carrying out either of these new resolutions on the first day of the year, but on the second, I applied myself assiduously to the task.",
+      "translation": "新年前夜的通宵派对给了我一个很好的借口，让我在新年的第一天没有执行这两项新决心中的任何一项；但到了第二天，我便专心致志地投入到这项任务中。",
+      "start_ms": 106256,
+      "end_ms": 122960,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "An all-night party on New Year's Eve provided me with a good excuse for not carrying out either of these new resolutions on the first day of the year,",
+          "translation": null,
+          "start_ms": 106256,
+          "end_ms": 117596,
+          "slot_start": 0,
+          "slot_end": 119,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "but on the second, I applied myself assiduously to the task.",
+          "translation": null,
+          "start_ms": 117596,
+          "end_ms": 122960,
+          "slot_start": 119,
+          "slot_end": 167,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "The daily exercises lasted only eleven minutes and I proposed to do them early in the morning before anyone had got up.",
+      "translation": "每天的锻炼只持续十一分钟，我打算清晨在大家还没起床时做这些锻炼。",
+      "start_ms": 123376,
+      "end_ms": 132580,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "The daily exercises lasted only eleven minutes and I proposed to do them early in the morning before anyone had got up.",
+          "translation": null,
+          "start_ms": 123376,
+          "end_ms": 132580,
+          "slot_start": 0,
+          "slot_end": 97,
+          "clip": "clips/sentence-12.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "The self-discipline required to drag myself out of bed eleven minutes earlier than usual was considerable.",
+      "translation": "要比平时早十一分钟把自己从床上拖起来，所需的自我约束力相当大。",
+      "start_ms": 133072,
+      "end_ms": 141040,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "The self-discipline required to drag myself out of bed eleven minutes earlier than usual was considerable.",
+          "translation": null,
+          "start_ms": 133072,
+          "end_ms": 141040,
+          "slot_start": 0,
+          "slot_end": 89,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Nevertheless, I managed to creep down into the living room for two days before anyone found me out.",
+      "translation": "尽管如此，我还是设法悄悄下楼到客厅，坚持了两天都没被人发现。",
+      "start_ms": 141424,
+      "end_ms": 149904,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Nevertheless,",
+          "translation": null,
+          "start_ms": 141424,
+          "end_ms": 142600,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "I managed to creep down into the living room for two days before anyone found me out.",
+          "translation": null,
+          "start_ms": 142672,
+          "end_ms": 149904,
+          "slot_start": 12,
+          "slot_end": 80,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "After jumping about on the carpet and twisting the human frame into uncomfortable positions, I sat down at the breakfast table in an exhausted condition.",
+      "translation": "在毯子上跳来跳去、把身体扭成各种不舒服的姿势之后，我疲惫不堪地坐到了早餐桌前。",
+      "start_ms": 150704,
+      "end_ms": 162040,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "After jumping about on the carpet and twisting the human frame into uncomfortable positions,",
+          "translation": null,
+          "start_ms": 150704,
+          "end_ms": 157360,
+          "slot_start": 0,
+          "slot_end": 78,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "I sat down at the breakfast table in an exhausted condition.",
+          "translation": null,
+          "start_ms": 157456,
+          "end_ms": 162040,
+          "slot_start": 78,
+          "slot_end": 127,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "It was this that betrayed me.",
+      "translation": "正是这一点让我露了馅。",
+      "start_ms": 162576,
+      "end_ms": 165360,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "It was this that betrayed me.",
+          "translation": null,
+          "start_ms": 162576,
+          "end_ms": 165360,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "The next morning the whole family trooped in to watch the performance.",
+      "translation": "第二天早上，全家人成群结队地进来观看这场表演。",
+      "start_ms": 165456,
+      "end_ms": 170060,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "The next morning the whole family trooped in to watch the performance.",
+          "translation": null,
+          "start_ms": 165456,
+          "end_ms": 170060,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "That was really unsettling, but I fended off the taunts and jibes of the family good-humouredly and soon everybody got used to the idea.",
+      "translation": "那确实让人不自在，但我好脾气地挡开了家人的嘲笑和挖苦，很快大家也就习惯了。",
+      "start_ms": 170224,
+      "end_ms": 179980,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "That was really unsettling,",
+          "translation": null,
+          "start_ms": 170224,
+          "end_ms": 172400,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "but I fended off the taunts and jibes of the family good-humouredly and soon everybody got used to the idea.",
+          "translation": null,
+          "start_ms": 172432,
+          "end_ms": 179980,
+          "slot_start": 23,
+          "slot_end": 110,
+          "clip": "clips/sentence-18-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "However, my enthusiasm waned.",
+      "translation": "然而，我的热情逐渐消退了。",
+      "start_ms": 180048,
+      "end_ms": 183380,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "However, my enthusiasm waned.",
+          "translation": null,
+          "start_ms": 180048,
+          "end_ms": 183380,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "The time I spent at exercises gradually diminished.",
+      "translation": "我花在锻炼上的时间逐渐减少了。",
+      "start_ms": 183472,
+      "end_ms": 187336,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "The time I spent at exercises gradually diminished.",
+          "translation": null,
+          "start_ms": 183472,
+          "end_ms": 187336,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "Little by little the eleven minutes fell to zero.",
+      "translation": "渐渐地，那十一分钟缩短到了零。",
+      "start_ms": 187336,
+      "end_ms": 191820,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "Little by little the eleven minutes fell to zero.",
+          "translation": null,
+          "start_ms": 187336,
+          "end_ms": 191820,
+          "slot_start": 0,
+          "slot_end": 40,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "By January 10th, I was back to where I had started from.",
+      "translation": "到了1月10日，我又回到了起点。",
+      "start_ms": 192016,
+      "end_ms": 196720,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "By January 10th, I was back to where I had started from.",
+          "translation": null,
+          "start_ms": 192016,
+          "end_ms": 196720,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "I argued that if I spent less time exhausting myself at exercises in the morning, I would keep my mind fresh for reading when I got home from work.",
+      "translation": "我辩称，如果我早上少花些时间在锻炼上把自己弄得筋疲力尽，下班回家后就能保持头脑清醒地读书。",
+      "start_ms": 196976,
+      "end_ms": 207568,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "I argued that if I spent less time exhausting myself at exercises in the morning,",
+          "translation": null,
+          "start_ms": 196976,
+          "end_ms": 203040,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-23-1.flac"
+        },
+        {
+          "text": "I would keep my mind fresh for reading when I got home from work.",
+          "translation": null,
+          "start_ms": 203216,
+          "end_ms": 207568,
+          "slot_start": 66,
+          "slot_end": 117,
+          "clip": "clips/sentence-23-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "Resisting the hypnotizing effect of television, I sat in my room for a few evenings with my eyes glued to a book.",
+      "translation": "我抵制住电视的催眠作用，有几个晚上坐在房间里，眼睛紧盯着书本。",
+      "start_ms": 208020,
+      "end_ms": 216848,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "Resisting the hypnotizing effect of television,",
+          "translation": null,
+          "start_ms": 208020,
+          "end_ms": 211832,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-24-1.flac"
+        },
+        {
+          "text": "I sat in my room for a few evenings with my eyes glued to a book.",
+          "translation": null,
+          "start_ms": 211832,
+          "end_ms": 216848,
+          "slot_start": 41,
+          "slot_end": 90,
+          "clip": "clips/sentence-24-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 24,
+      "text": "One night, however, feeling cold and lonely, I went downstairs and sat in front of the television pretending to read.",
+      "translation": "然而，有一天晚上，我感到寒冷又孤独，于是下楼坐在电视机前，假装在看书。",
+      "start_ms": 216880,
+      "end_ms": 226300,
+      "clip": "clips/sentence-25.flac",
+      "segments": [
+        {
+          "text": "One night, however, feeling cold and lonely,",
+          "translation": null,
+          "start_ms": 216880,
+          "end_ms": 221200,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-25-1.flac"
+        },
+        {
+          "text": "I went downstairs and sat in front of the television pretending to read.",
+          "translation": null,
+          "start_ms": 221200,
+          "end_ms": 226300,
+          "slot_start": 35,
+          "slot_end": 94,
+          "clip": "clips/sentence-25-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 25,
+      "text": "That proved to be my undoing, for I soon got back to my old bad habit of dozing off in front of the screen.",
+      "translation": "结果这成了我的祸根，因为我很快又恢复了那个老毛病：在屏幕前打瞌睡。",
+      "start_ms": 226704,
+      "end_ms": 236740,
+      "clip": "clips/sentence-26.flac",
+      "segments": [
+        {
+          "text": "That proved to be my undoing,",
+          "translation": null,
+          "start_ms": 226704,
+          "end_ms": 229904,
+          "slot_start": 0,
+          "slot_end": 23,
+          "clip": "clips/sentence-26-1.flac"
+        },
+        {
+          "text": "for I soon got back to my old bad habit of dozing off in front of the screen.",
+          "translation": null,
+          "start_ms": 230224,
+          "end_ms": 236740,
+          "slot_start": 23,
+          "slot_end": 82,
+          "clip": "clips/sentence-26-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 26,
+      "text": "I still haven't given up my resolution to do more reading.",
+      "translation": "我仍然没有放弃多读书的决心。",
+      "start_ms": 236976,
+      "end_ms": 241056,
+      "clip": "clips/sentence-27.flac",
+      "segments": [
+        {
+          "text": "I still haven't given up my resolution to do more reading.",
+          "translation": null,
+          "start_ms": 236976,
+          "end_ms": 241056,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-27.flac"
+        }
+      ]
+    },
+    {
+      "idx": 27,
+      "text": "In fact, I have just bought a book entitled How to Read a Thousand Words a Minute.",
+      "translation": "事实上，我刚刚买了一本书，书名是《如何一分钟读一千个单词》。",
+      "start_ms": 241056,
+      "end_ms": 248020,
+      "clip": "clips/sentence-28.flac",
+      "segments": [
+        {
+          "text": "In fact,",
+          "translation": null,
+          "start_ms": 241056,
+          "end_ms": 242132,
+          "slot_start": 0,
+          "slot_end": 6,
+          "clip": "clips/sentence-28-1.flac"
+        },
+        {
+          "text": "I have just bought a book entitled How to Read a Thousand Words a Minute.",
+          "translation": null,
+          "start_ms": 242132,
+          "end_ms": 248020,
+          "slot_start": 6,
+          "slot_end": 64,
+          "clip": "clips/sentence-28-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 28,
+      "text": "Perhaps it will solve my problem, but I just haven't had time to read it!",
+      "translation": "也许这本书能解决我的问题，只是我还没时间去读它罢了！",
+      "start_ms": 248368,
+      "end_ms": 253872,
+      "clip": "clips/sentence-29.flac",
+      "segments": [
+        {
+          "text": "Perhaps it will solve my problem, but I just haven't had time to read it!",
+          "translation": null,
+          "start_ms": 248368,
+          "end_ms": 253872,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-29.flac"
+        }
+      ]
+    }
+  ]
+}

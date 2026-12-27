@@ -1,0 +1,600 @@
+{
+  "slug": "nce3-56",
+  "book": "nce3",
+  "lesson": 56,
+  "title": "Our Neighbour, the River",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 197256,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "The river which forms the eastern boundary of our farm has always played an important part in our lives.",
+      "translation": "这条河流构成了我们农场的东边界，它一直都在我们的生活中扮演着重要的角色。",
+      "start_ms": 13584,
+      "end_ms": 21020,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "The river which forms the eastern boundary of our farm has always played an important part in our lives.",
+          "translation": null,
+          "start_ms": 13584,
+          "end_ms": 21020,
+          "slot_start": 0,
+          "slot_end": 85,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Without it we could not make a living.",
+      "translation": "没有它，我们就无法谋生。",
+      "start_ms": 21020,
+      "end_ms": 23800,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Without it we could not make a living.",
+          "translation": null,
+          "start_ms": 21020,
+          "end_ms": 23800,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "There is only enough spring water to supply the needs of the house, so we have to pump from the river for farm use.",
+      "translation": "这里的泉水仅够满足房屋的需求，因此我们必须从河里抽水供农场使用。",
+      "start_ms": 23952,
+      "end_ms": 32060,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "There is only enough spring water to supply the needs of the house,",
+          "translation": null,
+          "start_ms": 23952,
+          "end_ms": 28500,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "so we have to pump from the river for farm use.",
+          "translation": null,
+          "start_ms": 28500,
+          "end_ms": 32060,
+          "slot_start": 54,
+          "slot_end": 90,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "We tell the river all our secrets.",
+      "translation": "我们会把所有的秘密都告诉这条河流。",
+      "start_ms": 32176,
+      "end_ms": 34940,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "We tell the river all our secrets.",
+          "translation": null,
+          "start_ms": 32176,
+          "end_ms": 34940,
+          "slot_start": 0,
+          "slot_end": 27,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "We know instinctively, just as beekeepers with their bees, that misfortune might overtake us if the important events of our lives were not related to it.",
+      "translation": "我们凭直觉明白，就像养蜂人对待他们的蜜蜂一样，如果我们生活中的重要事件没有告诉这条河流，不幸就可能降临到我们身上。",
+      "start_ms": 35024,
+      "end_ms": 47184,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "We know instinctively, just as beekeepers with their bees,",
+          "translation": null,
+          "start_ms": 35024,
+          "end_ms": 39788,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "that misfortune might overtake us if the important events of our lives were not related to it.",
+          "translation": null,
+          "start_ms": 39788,
+          "end_ms": 47184,
+          "slot_start": 48,
+          "slot_end": 125,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "We have special river birthday parties in the summer.",
+      "translation": "夏天，我们会为这条河流举办特别的“生日派对”。",
+      "start_ms": 48336,
+      "end_ms": 52160,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "We have special river birthday parties in the summer.",
+          "translation": null,
+          "start_ms": 48336,
+          "end_ms": 52160,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Sometimes we go upstream to a favourite backwater, sometimes we have our party at the boathouse, which a predecessor of ours at the farm built in the meadow hard by the deepest pool for swimming and diving.",
+      "translation": "有时我们会去上游一个我们喜欢的小水湾，有时则在船屋举行派对；这座船屋是我们农场的一位前辈在紧挨着最深水潭的草地上建造的，那个水潭可供游泳和潜水。",
+      "start_ms": 52304,
+      "end_ms": 67040,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Sometimes we go upstream to a favourite backwater,",
+          "translation": null,
+          "start_ms": 52304,
+          "end_ms": 56262,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "sometimes we have our party at the boathouse,",
+          "translation": null,
+          "start_ms": 56262,
+          "end_ms": 59350,
+          "slot_start": 42,
+          "slot_end": 79,
+          "clip": "clips/sentence-07-2.flac"
+        },
+        {
+          "text": "which a predecessor of ours at the farm built in the meadow hard by the deepest pool for swimming and diving.",
+          "translation": null,
+          "start_ms": 59350,
+          "end_ms": 67040,
+          "slot_start": 79,
+          "slot_end": 167,
+          "clip": "clips/sentence-07-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "In a heat wave we choose a midnight birthday party and that is the most exciting of all.",
+      "translation": "在热浪期间，我们选择在午夜举办生日派对——这真的是所有庆祝方式中最令人兴奋的。",
+      "start_ms": 67408,
+      "end_ms": 74040,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "In a heat wave we choose a midnight birthday party and that is the most exciting of all.",
+          "translation": null,
+          "start_ms": 67408,
+          "end_ms": 74040,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "We welcome the seasons by the riverside, crowning the youngest girl with flowers in the spring, holding a summer festival on Midsummer Eve, giving thanks for the harvest in the autumn, and throwing a holly wreath into the current in the winter.",
+      "translation": "我们在河边迎接四季的更替：春天用鲜花为最年幼的女孩戴上花环，仲夏夜举办夏季庆典，秋天感谢丰收，冬天把冬青花环抛入水流中。",
+      "start_ms": 74160,
+      "end_ms": 91900,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "We welcome the seasons by the riverside,",
+          "translation": null,
+          "start_ms": 74160,
+          "end_ms": 77260,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "crowning the youngest girl with flowers in the spring,",
+          "translation": null,
+          "start_ms": 77260,
+          "end_ms": 80764,
+          "slot_start": 33,
+          "slot_end": 78,
+          "clip": "clips/sentence-09-2.flac"
+        },
+        {
+          "text": "holding a summer festival on Midsummer Eve, giving thanks for the harvest in the autumn,",
+          "translation": null,
+          "start_ms": 80764,
+          "end_ms": 87656,
+          "slot_start": 78,
+          "slot_end": 150,
+          "clip": "clips/sentence-09-3.flac"
+        },
+        {
+          "text": "and throwing a holly wreath into the current in the winter.",
+          "translation": null,
+          "start_ms": 87656,
+          "end_ms": 91900,
+          "slot_start": 150,
+          "slot_end": 198,
+          "clip": "clips/sentence-09-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "After a long period of rain the river may overflow its banks.",
+      "translation": "长时间降雨后，河水可能会漫过河岸。",
+      "start_ms": 92336,
+      "end_ms": 97360,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "After a long period of rain the river may overflow its banks.",
+          "translation": null,
+          "start_ms": 92336,
+          "end_ms": 97360,
+          "slot_start": 0,
+          "slot_end": 49,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "This is a rare occurrence as our climate seldom goes to extremes.",
+      "translation": "这种情况非常罕见，因为我们的气候很少走向极端。",
+      "start_ms": 97616,
+      "end_ms": 102500,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "This is a rare occurrence as our climate seldom goes to extremes.",
+          "translation": null,
+          "start_ms": 97616,
+          "end_ms": 102500,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "We are lucky in that only the lower fields, which make up a very small proportion of our farm, are affected by flooding, but other farms are less favourably sited, and flooding can sometimes spell disaster for their owners.",
+      "translation": "我们很幸运，因为只有占我们农场很小一部分的低处田地会受到洪水影响；但其他农场的位置不那么有利，洪水有时会给农场主带来灾难。",
+      "start_ms": 102768,
+      "end_ms": 119080,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "We are lucky in that only the lower fields,",
+          "translation": null,
+          "start_ms": 102768,
+          "end_ms": 106058,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "which make up a very small proportion of our farm, are affected by flooding,",
+          "translation": null,
+          "start_ms": 106058,
+          "end_ms": 111212,
+          "slot_start": 34,
+          "slot_end": 95,
+          "clip": "clips/sentence-12-2.flac"
+        },
+        {
+          "text": "but other farms are less favourably sited,",
+          "translation": null,
+          "start_ms": 111212,
+          "end_ms": 115126,
+          "slot_start": 95,
+          "slot_end": 130,
+          "clip": "clips/sentence-12-3.flac"
+        },
+        {
+          "text": "and flooding can sometimes spell disaster for their owners.",
+          "translation": null,
+          "start_ms": 115126,
+          "end_ms": 119080,
+          "slot_start": 130,
+          "slot_end": 180,
+          "clip": "clips/sentence-12-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "One bad winter we watched the river creep up the lower meadows.",
+      "translation": "有一个严冬，我们看着河水慢慢漫上低处的草甸。",
+      "start_ms": 119984,
+      "end_ms": 125140,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "One bad winter we watched the river creep up the lower meadows.",
+          "translation": null,
+          "start_ms": 119984,
+          "end_ms": 125140,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "All the cattle had been moved into stalls and we stood to lose little.",
+      "translation": "所有的牛都被赶进了牛棚里，所以我们几乎不会有什么损失。",
+      "start_ms": 125712,
+      "end_ms": 130660,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "All the cattle had been moved into stalls and we stood to lose little.",
+          "translation": null,
+          "start_ms": 125712,
+          "end_ms": 130660,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "We were, however, worried about our nearest neighbours, whose farm was low lying and who were newcomers to the district.",
+      "translation": "然而，我们很担心我们的近邻——他们的农场位于地势较低的地方，而且他们是刚搬到这个地区来的新居民。",
+      "start_ms": 130736,
+      "end_ms": 139120,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "We were, however, worried about our nearest neighbours,",
+          "translation": null,
+          "start_ms": 130736,
+          "end_ms": 134182,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "whose farm was low lying and who were newcomers to the district.",
+          "translation": null,
+          "start_ms": 134182,
+          "end_ms": 139120,
+          "slot_start": 45,
+          "slot_end": 97,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "As the floods had put the telephone out of order, we could not find out how they were managing.",
+      "translation": "由于洪水使电话失灵，我们无法得知他们是如何应付的。",
+      "start_ms": 139728,
+      "end_ms": 145920,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "As the floods had put the telephone out of order,",
+          "translation": null,
+          "start_ms": 139728,
+          "end_ms": 142790,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "we could not find out how they were managing.",
+          "translation": null,
+          "start_ms": 142790,
+          "end_ms": 145920,
+          "slot_start": 39,
+          "slot_end": 75,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "From an attic window we could get a sweeping view of the river where their land joined ours, and at the most critical juncture we took turns in watching that point.",
+      "translation": "从阁楼的窗户里，我们可以一览河流，看到他们的土地与我们的土地相接的地方；在最危急的关头，我们轮流守望那个地点。",
+      "start_ms": 146000,
+      "end_ms": 157514,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "From an attic window we could get a sweeping view of the river where their land joined ours,",
+          "translation": null,
+          "start_ms": 146000,
+          "end_ms": 152412,
+          "slot_start": 0,
+          "slot_end": 74,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "and at the most critical juncture we took turns in watching that point.",
+          "translation": null,
+          "start_ms": 152412,
+          "end_ms": 157514,
+          "slot_start": 74,
+          "slot_end": 132,
+          "clip": "clips/sentence-17-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "The first sign of disaster was a dead sheep floating down.",
+      "translation": "灾难的第一个征兆是一只死羊顺流漂下。",
+      "start_ms": 157514,
+      "end_ms": 162660,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "The first sign of disaster was a dead sheep floating down.",
+          "translation": null,
+          "start_ms": 157514,
+          "end_ms": 162660,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "Next came a horse, swimming bravely, but we were afraid that the strength of the current would prevent its landing anywhere before it became exhausted.",
+      "translation": "接下来是一匹马，它勇敢地游着，但我们担心水流太急，它还没来得及在任何地方上岸就会筋疲力尽。",
+      "start_ms": 162660,
+      "end_ms": 173180,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "Next came a horse, swimming bravely,",
+          "translation": null,
+          "start_ms": 162660,
+          "end_ms": 165880,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "but we were afraid that the strength of the current would prevent its landing anywhere before it became exhausted.",
+          "translation": null,
+          "start_ms": 165880,
+          "end_ms": 173180,
+          "slot_start": 29,
+          "slot_end": 124,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "Suddenly a raft appeared, looking rather like Noah's ark, carrying the whole family, a few hens, the dogs, a cat, and a bird in a cage.",
+      "translation": "突然，一只木筏出现了，它看起来很像诺亚方舟；木筏上载着整个家庭、几只母鸡、几只狗、一只猫，以及一只关在笼子里的鸟。",
+      "start_ms": 173940,
+      "end_ms": 185340,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "Suddenly a raft appeared, looking rather like Noah's ark, carrying the whole family,",
+          "translation": null,
+          "start_ms": 173940,
+          "end_ms": 180220,
+          "slot_start": 0,
+          "slot_end": 68,
+          "clip": "clips/sentence-20-1.flac"
+        },
+        {
+          "text": "a few hens, the dogs, a cat, and a bird in a cage.",
+          "translation": null,
+          "start_ms": 180220,
+          "end_ms": 185340,
+          "slot_start": 68,
+          "slot_end": 102,
+          "clip": "clips/sentence-20-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "We realized that they must have become unduly frightened by the rising flood, for their house, which had sound foundations, would have stood stoutly even if it had been almost submerged.",
+      "translation": "我们意识到，他们一定是被不断上涨的洪水吓得过分惊慌了，因为他们的房子地基坚固，即使几乎被淹没，也本会稳稳地屹立不倒。",
+      "start_ms": 185616,
+      "end_ms": 199620,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "We realized that they must have become unduly frightened by the rising flood,",
+          "translation": null,
+          "start_ms": 185616,
+          "end_ms": 191420,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-21-1.flac"
+        },
+        {
+          "text": "for their house, which had sound foundations,",
+          "translation": null,
+          "start_ms": 191420,
+          "end_ms": 194440,
+          "slot_start": 64,
+          "slot_end": 101,
+          "clip": "clips/sentence-21-2.flac"
+        },
+        {
+          "text": "would have stood stoutly even if it had been almost submerged.",
+          "translation": null,
+          "start_ms": 194440,
+          "end_ms": 199620,
+          "slot_start": 101,
+          "slot_end": 152,
+          "clip": "clips/sentence-21-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "The men of our family waded down through our flooded meadows with boathooks,in the hope of being able to grapple a corner of the raft and pull it out of the current towards our bank.",
+      "translation": "我们家的男人们拿着船钩，涉水穿过被洪水淹没的草甸，希望能钩住木筏的一角，把它从水流中拉到我们的岸边。",
+      "start_ms": 200048,
+      "end_ms": 213140,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "The men of our family waded down through our flooded meadows with boathooks,in the hope of being able to grapple a corner of the raft and pull it out of the current towards our bank.",
+          "translation": null,
+          "start_ms": 200048,
+          "end_ms": 213140,
+          "slot_start": 0,
+          "slot_end": 146,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "We still think it a miracle that they were able to do so.",
+      "translation": "我们仍然认为他们能够做到这一点简直是个奇迹。",
+      "start_ms": 213200,
+      "end_ms": 217700,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "We still think it a miracle that they were able to do so.",
+          "translation": null,
+          "start_ms": 213200,
+          "end_ms": 217700,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    }
+  ]
+}

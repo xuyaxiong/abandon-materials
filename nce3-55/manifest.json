@@ -1,0 +1,639 @@
+{
+  "slug": "nce3-55",
+  "book": "nce3",
+  "lesson": 55,
+  "title": "From the Earth Greetings",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 213348,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "Recent developments in astronomy have made it possible to detect planets in our own Milky Way and in other galaxies.",
+      "translation": "天文学的最新发展使我们能够探测到自己的银河系以及其他星系中的行星。",
+      "start_ms": 17072,
+      "end_ms": 26020,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "Recent developments in astronomy have made it possible to detect planets in our own Milky Way and in other galaxies.",
+          "translation": null,
+          "start_ms": 17072,
+          "end_ms": 26020,
+          "slot_start": 0,
+          "slot_end": 96,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "This is a major achievement because, in relative terms, planets are very small and do not emit light.",
+      "translation": "这是一个重大成就，因为相对而言，行星非常小，而且不发光。",
+      "start_ms": 26256,
+      "end_ms": 34520,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "This is a major achievement because, in relative terms,",
+          "translation": null,
+          "start_ms": 26256,
+          "end_ms": 30700,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "planets are very small and do not emit light.",
+          "translation": null,
+          "start_ms": 30700,
+          "end_ms": 34520,
+          "slot_start": 45,
+          "slot_end": 81,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Finding planets is proving hard enough, but finding life on them will prove infinitely more difficult.",
+      "translation": "找到行星已经相当困难，而在行星上寻找生命则要困难无数倍。",
+      "start_ms": 34980,
+      "end_ms": 42040,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Finding planets is proving hard enough,",
+          "translation": null,
+          "start_ms": 34980,
+          "end_ms": 37380,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "but finding life on them will prove infinitely more difficult.",
+          "translation": null,
+          "start_ms": 37380,
+          "end_ms": 42040,
+          "slot_start": 33,
+          "slot_end": 85,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The first question to answer is whether a planet can actually support life.",
+      "translation": "首先需要回答的问题是：一颗行星是否真的能够支持生命存在。",
+      "start_ms": 42224,
+      "end_ms": 48020,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The first question to answer is whether a planet can actually support life.",
+          "translation": null,
+          "start_ms": 42224,
+          "end_ms": 48020,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "In our own solar system, for example, Venus is far too hot and Mars is far too cold to support life.",
+      "translation": "以我们的太阳系为例，金星温度过高，而火星则过于寒冷，都无法维持生命。",
+      "start_ms": 48144,
+      "end_ms": 56730,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "In our own solar system, for example,",
+          "translation": null,
+          "start_ms": 48144,
+          "end_ms": 51170,
+          "slot_start": 0,
+          "slot_end": 29,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "Venus is far too hot and Mars is far too cold to support life.",
+          "translation": null,
+          "start_ms": 51170,
+          "end_ms": 56730,
+          "slot_start": 29,
+          "slot_end": 77,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Only the Earth provides ideal conditions, and even here it has taken more than four billion years for plant and animal life to evolve.",
+      "translation": "只有地球具备理想的条件，而且即便在地球上，植物和动物生命也历经四十多亿年才演化出来。",
+      "start_ms": 56730,
+      "end_ms": 67400,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Only the Earth provides ideal conditions,",
+          "translation": null,
+          "start_ms": 56730,
+          "end_ms": 60110,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "and even here it has taken more than four billion years for plant and animal life to evolve.",
+          "translation": null,
+          "start_ms": 60110,
+          "end_ms": 67400,
+          "slot_start": 35,
+          "slot_end": 109,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Whether a planet can support life depends on the size and brightness of its star, that is its 'sun'.",
+      "translation": "一颗行星能否支持生命，取决于其恒星——也就是它的“太阳”——的大小和亮度。",
+      "start_ms": 68048,
+      "end_ms": 75360,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Whether a planet can support life depends on the size and brightness of its star,",
+          "translation": null,
+          "start_ms": 68048,
+          "end_ms": 73540,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "that is its 'sun'.",
+          "translation": null,
+          "start_ms": 73540,
+          "end_ms": 75360,
+          "slot_start": 66,
+          "slot_end": 78,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Imagine a star up to twenty times larger, brighter and hotter than our own sun.",
+      "translation": "想象一颗恒星，它的大小、亮度和温度最高可达我们太阳的二十倍。",
+      "start_ms": 75376,
+      "end_ms": 81620,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Imagine a star up to twenty times larger, brighter and hotter than our own sun.",
+          "translation": null,
+          "start_ms": 75376,
+          "end_ms": 81620,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "A planet would have to be a very long way from it to be capable of supporting life.",
+      "translation": "要能支持生命，行星就必须离它非常遥远。",
+      "start_ms": 81872,
+      "end_ms": 87540,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "A planet would have to be a very long way from it to be capable of supporting life.",
+          "translation": null,
+          "start_ms": 81872,
+          "end_ms": 87540,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Alternatively, if the star were small, the life-supporting planet would have to have a close orbit round it and also provide the perfect conditions for life forms to develop.",
+      "translation": "或者，如果恒星较小，那么能够维持生命的行星就必须在离它很近的轨道上运行，同时还要为生命形式的发展提供完美的条件。",
+      "start_ms": 87568,
+      "end_ms": 100580,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Alternatively, if the star were small,",
+          "translation": null,
+          "start_ms": 87568,
+          "end_ms": 90990,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "the life-supporting planet would have to have a close orbit round it and also provide the perfect conditions for life forms to develop.",
+          "translation": null,
+          "start_ms": 90990,
+          "end_ms": 100580,
+          "slot_start": 31,
+          "slot_end": 142,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "But how would we find such a planet?",
+      "translation": "但是，我们该如何找到这样一颗行星呢？",
+      "start_ms": 101072,
+      "end_ms": 104080,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "But how would we find such a planet?",
+          "translation": null,
+          "start_ms": 101072,
+          "end_ms": 104080,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "At present, there is no telescope in existence that is capable of detecting the presence of life.",
+      "translation": "目前，还没有任何望远镜能够探测到生命的存在。",
+      "start_ms": 104560,
+      "end_ms": 111740,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "At present,",
+          "translation": null,
+          "start_ms": 104560,
+          "end_ms": 105670,
+          "slot_start": 0,
+          "slot_end": 9,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "there is no telescope in existence that is capable of detecting the presence of life.",
+          "translation": null,
+          "start_ms": 105670,
+          "end_ms": 111740,
+          "slot_start": 9,
+          "slot_end": 79,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "The development of such a telescope will be one of the great astronomical projects of the twenty-first century.",
+      "translation": "研制这样的望远镜将是21世纪最重大的天文项目之一。",
+      "start_ms": 111984,
+      "end_ms": 120320,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "The development of such a telescope will be one of the great astronomical projects of the twenty-first century.",
+          "translation": null,
+          "start_ms": 111984,
+          "end_ms": 120320,
+          "slot_start": 0,
+          "slot_end": 92,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "It is impossible to look for life on another planet using earth-based telescopes.",
+      "translation": "用地球上的望远镜，是不可能在其他行星上寻找生命的。",
+      "start_ms": 120784,
+      "end_ms": 126650,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "It is impossible to look for life on another planet using earth-based telescopes.",
+          "translation": null,
+          "start_ms": 120784,
+          "end_ms": 126650,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "Our own warm atmosphere and the heat generated by the telescope would make it impossible to detect objects as small as planets.",
+      "translation": "我们自身温暖的大气层和望远镜产生的热量，会使我们无法探测到像行星这样小的物体。",
+      "start_ms": 126992,
+      "end_ms": 136470,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "Our own warm atmosphere and the heat generated by the telescope would make it impossible to detect objects as small as planets.",
+          "translation": null,
+          "start_ms": 126992,
+          "end_ms": 136470,
+          "slot_start": 0,
+          "slot_end": 105,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Even a telescope in orbit round the earth, like the very successful Hubble telescope, would not be suitable because of the dust particles in our solar system.",
+      "translation": "即使是像非常成功的哈勃望远镜那样位于地球轨道上的望远镜，也会因为太阳系中的尘埃颗粒而不适用。",
+      "start_ms": 136750,
+      "end_ms": 148470,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Even a telescope in orbit round the earth, like the very successful Hubble telescope,",
+          "translation": null,
+          "start_ms": 136750,
+          "end_ms": 142995,
+          "slot_start": 0,
+          "slot_end": 70,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "would not be suitable because of the dust particles in our solar system.",
+          "translation": null,
+          "start_ms": 142995,
+          "end_ms": 148470,
+          "slot_start": 70,
+          "slot_end": 129,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "A telescope would have to be as far away as the planet Jupiter to look for life in outer space, because the dust becomes thinner the further we travel towards the outer edges of our own solar system.",
+      "translation": "要在外太空寻找生命，望远镜就必须放到像木星那么远的地方，因为我们越朝太阳系的外缘行进，尘埃就越稀薄。",
+      "start_ms": 148688,
+      "end_ms": 163450,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "A telescope would have to be as far away as the planet Jupiter to look for life in outer space,",
+          "translation": null,
+          "start_ms": 148688,
+          "end_ms": 156293,
+          "slot_start": 0,
+          "slot_end": 75,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "because the dust becomes thinner the further we travel towards the outer edges of our own solar system.",
+          "translation": null,
+          "start_ms": 156293,
+          "end_ms": 163450,
+          "slot_start": 75,
+          "slot_end": 160,
+          "clip": "clips/sentence-17-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "Once we detected a planet, we would have to find a way of blotting out the light from its star, so that we would be able to 'see' the planet properly and analyse its atmosphere.",
+      "translation": "一旦我们发现了一颗行星，就必须设法遮挡来自其恒星的光，这样我们才能清楚地“看到”这颗行星并分析它的大气层。",
+      "start_ms": 163696,
+      "end_ms": 175610,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "Once we detected a planet,",
+          "translation": null,
+          "start_ms": 163696,
+          "end_ms": 165707,
+          "slot_start": 0,
+          "slot_end": 21,
+          "clip": "clips/sentence-18-1.flac"
+        },
+        {
+          "text": "we would have to find a way of blotting out the light from its star,",
+          "translation": null,
+          "start_ms": 165707,
+          "end_ms": 170129,
+          "slot_start": 21,
+          "slot_end": 74,
+          "clip": "clips/sentence-18-2.flac"
+        },
+        {
+          "text": "so that we would be able to 'see' the planet properly and analyse its atmosphere.",
+          "translation": null,
+          "start_ms": 170129,
+          "end_ms": 175610,
+          "slot_start": 74,
+          "slot_end": 138,
+          "clip": "clips/sentence-18-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "In the first instance, we would be looking for plant life, rather than 'little green men'.",
+      "translation": "首先，我们要寻找的是植物生命，而不是“小绿人”。",
+      "start_ms": 175984,
+      "end_ms": 182490,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "In the first instance, we would be looking for plant life,",
+          "translation": null,
+          "start_ms": 175984,
+          "end_ms": 180005,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "rather than 'little green men'.",
+          "translation": null,
+          "start_ms": 180005,
+          "end_ms": 182490,
+          "slot_start": 46,
+          "slot_end": 70,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "The life forms most likely to develop on a planet would be bacteria.",
+      "translation": "最有可能在行星上演化出来的生命形式是细菌。",
+      "start_ms": 182690,
+      "end_ms": 188050,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "The life forms most likely to develop on a planet would be bacteria.",
+          "translation": null,
+          "start_ms": 182690,
+          "end_ms": 188050,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "It is bacteria that have generated the oxygen we breathe on earth.",
+      "translation": "正是细菌产生了我们在地球上呼吸的氧气。",
+      "start_ms": 188528,
+      "end_ms": 193630,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "It is bacteria that have generated the oxygen we breathe on earth.",
+          "translation": null,
+          "start_ms": 188528,
+          "end_ms": 193630,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "For most of the earth's history they have been the only form of life on our planet.",
+      "translation": "在地球历史的大部分时间里，它们都是我们星球上唯一的生命形式。",
+      "start_ms": 193776,
+      "end_ms": 199490,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "For most of the earth's history they have been the only form of life on our planet.",
+          "translation": null,
+          "start_ms": 193776,
+          "end_ms": 199490,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "As Earth-dwellers, we always cherish the hope that we will be visited by little green men and that we will be able to communicate with them.",
+      "translation": "作为地球居民，我们始终怀着这样的希望：小绿人会来访，我们能够与他们交流。",
+      "start_ms": 199632,
+      "end_ms": 209930,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "As Earth-dwellers,",
+          "translation": null,
+          "start_ms": 199632,
+          "end_ms": 201460,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-23-1.flac"
+        },
+        {
+          "text": "we always cherish the hope that we will be visited by little green men and that we will be able to communicate with them.",
+          "translation": null,
+          "start_ms": 201460,
+          "end_ms": 209930,
+          "slot_start": 15,
+          "slot_end": 112,
+          "clip": "clips/sentence-23-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "But this hope is always in the realms of science fiction.",
+      "translation": "但这种希望始终只存在于科幻的范畴之中。",
+      "start_ms": 209936,
+      "end_ms": 214530,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "But this hope is always in the realms of science fiction.",
+          "translation": null,
+          "start_ms": 209936,
+          "end_ms": 214530,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-24.flac"
+        }
+      ]
+    },
+    {
+      "idx": 24,
+      "text": "If we were able to discover lowly forms of life like bacteria on another planet, it would completely change our view of ourselves.",
+      "translation": "如果我们能够在另一颗行星上发现像细菌这样的低等生命形式，那将彻底改变我们对自己的看法。",
+      "start_ms": 215024,
+      "end_ms": 224750,
+      "clip": "clips/sentence-25.flac",
+      "segments": [
+        {
+          "text": "If we were able to discover lowly forms of life like bacteria on another planet,",
+          "translation": null,
+          "start_ms": 215024,
+          "end_ms": 221261,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-25-1.flac"
+        },
+        {
+          "text": "it would completely change our view of ourselves.",
+          "translation": null,
+          "start_ms": 221261,
+          "end_ms": 224750,
+          "slot_start": 65,
+          "slot_end": 106,
+          "clip": "clips/sentence-25-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 25,
+      "text": "As Daniel Goldin of NASA observed, 'Finding life elsewhere would change everything. No human endeavour or thought would be unchanged by it.'",
+      "translation": "正如美国国家航空航天局的丹尼尔·戈尔丁所说：“在别处发现生命将会改变一切。人类的任何努力或思想都不会因它而保持不变。”",
+      "start_ms": 225072,
+      "end_ms": 237296,
+      "clip": "clips/sentence-26.flac",
+      "segments": [
+        {
+          "text": "As Daniel Goldin of NASA observed,",
+          "translation": null,
+          "start_ms": 225072,
+          "end_ms": 228510,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-26-1.flac"
+        },
+        {
+          "text": "'Finding life elsewhere would change everything. No human endeavour or thought would be unchanged by it.'",
+          "translation": null,
+          "start_ms": 228710,
+          "end_ms": 237296,
+          "slot_start": 28,
+          "slot_end": 114,
+          "clip": "clips/sentence-26-2.flac"
+        }
+      ]
+    }
+  ]
+}

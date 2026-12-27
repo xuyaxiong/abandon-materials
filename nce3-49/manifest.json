@@ -1,0 +1,686 @@
+{
+  "slug": "nce3-49",
+  "book": "nce3",
+  "lesson": 49,
+  "title": "The Ideal Servant",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 235004,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "It is a good thing my aunt Harriet died years ago.",
+      "translation": "幸好我的哈丽特阿姨几年前就去世了。",
+      "start_ms": 14740,
+      "end_ms": 18730,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "It is a good thing my aunt Harriet died years ago.",
+          "translation": null,
+          "start_ms": 14740,
+          "end_ms": 18730,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "If she were alive today she would not be able to air her views on her favourite topic of conversation: domestic servants.",
+      "translation": "如果她今天还活着，就无法再就自己最喜欢谈论的话题——家庭佣人——公开发表看法了。",
+      "start_ms": 18730,
+      "end_ms": 28660,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "If she were alive today she would not be able to air her views on her favourite topic of conversation:",
+          "translation": null,
+          "start_ms": 18730,
+          "end_ms": 26540,
+          "slot_start": 0,
+          "slot_end": 82,
+          "clip": "clips/sentence-02-1.flac"
+        },
+        {
+          "text": "domestic servants.",
+          "translation": null,
+          "start_ms": 26660,
+          "end_ms": 28660,
+          "slot_start": 82,
+          "slot_end": 98,
+          "clip": "clips/sentence-02-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Aunt Harriet lived in that leisurely age when servants were employed to do housework.",
+      "translation": "哈丽特阿姨生活在那个悠闲的年代，那时人们还雇仆人做家务。",
+      "start_ms": 28944,
+      "end_ms": 35000,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Aunt Harriet lived in that leisurely age when servants were employed to do housework.",
+          "translation": null,
+          "start_ms": 28944,
+          "end_ms": 35000,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "She had a huge, rambling country house called 'The Gables'.",
+      "translation": "她有一座巨大而布局曲折的乡间宅邸，名叫“山墙庄园”。",
+      "start_ms": 35088,
+      "end_ms": 39880,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "She had a huge, rambling country house called 'The Gables'.",
+          "translation": null,
+          "start_ms": 35088,
+          "end_ms": 39880,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-04.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "She was sentimentally attached to this house, for even though it was far too big for her needs, she persisted in living there long after her husband's death.",
+      "translation": "她对这栋房子怀有深厚的情感依恋，因此，尽管它远远超出了她的实际需要，在丈夫去世很久之后她仍坚持住在那里。",
+      "start_ms": 40016,
+      "end_ms": 51980,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "She was sentimentally attached to this house,",
+          "translation": null,
+          "start_ms": 40016,
+          "end_ms": 43506,
+          "slot_start": 0,
+          "slot_end": 38,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "for even though it was far too big for her needs,",
+          "translation": null,
+          "start_ms": 43506,
+          "end_ms": 47514,
+          "slot_start": 38,
+          "slot_end": 76,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "she persisted in living there long after her husband's death.",
+          "translation": null,
+          "start_ms": 47514,
+          "end_ms": 51980,
+          "slot_start": 76,
+          "slot_end": 126,
+          "clip": "clips/sentence-05-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Before she grew old, Aunt Harriet used to entertain lavishly.",
+      "translation": "哈丽特阿姨年老以前，总是慷慨奢华地款待客人。",
+      "start_ms": 52528,
+      "end_ms": 57514,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Before she grew old, Aunt Harriet used to entertain lavishly.",
+          "translation": null,
+          "start_ms": 52528,
+          "end_ms": 57514,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "I often visited The Gables when I was a boy.",
+      "translation": "我小时候经常去山墙庄园。",
+      "start_ms": 57514,
+      "end_ms": 60920,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "I often visited The Gables when I was a boy.",
+          "translation": null,
+          "start_ms": 57514,
+          "end_ms": 60920,
+          "slot_start": 0,
+          "slot_end": 34,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "No matter how many guests were present, the great house was always immaculate.",
+      "translation": "无论有多少客人在场，那座大宅总是一尘不染、整洁有序。",
+      "start_ms": 61160,
+      "end_ms": 67220,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "No matter how many guests were present, the great house was always immaculate.",
+          "translation": null,
+          "start_ms": 61160,
+          "end_ms": 67220,
+          "slot_start": 0,
+          "slot_end": 64,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "The parquet floors shone like mirrors; highly polished silver was displayed in gleaming glass cabinets; even my uncle's huge collection of books was kept miraculously free from dust.",
+      "translation": "镶木地板光亮如镜；擦拭得锃亮的银器陈列在闪闪发光的玻璃柜中；就连我叔叔那数量庞大的藏书也奇迹般地一尘不染。",
+      "start_ms": 67312,
+      "end_ms": 82580,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "The parquet floors shone like mirrors; highly polished silver was displayed in gleaming glass cabinets;",
+          "translation": null,
+          "start_ms": 67312,
+          "end_ms": 75540,
+          "slot_start": 0,
+          "slot_end": 87,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "even my uncle's huge collection of books was kept miraculously free from dust.",
+          "translation": null,
+          "start_ms": 75984,
+          "end_ms": 82580,
+          "slot_start": 87,
+          "slot_end": 151,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "Aunt Harriet presided over an invisible army of servants that continuously scrubbed, cleaned, and polished.",
+      "translation": "哈丽特阿姨统领着一支看不见的仆人队伍，他们不停地擦洗、清洁和擦亮物品。",
+      "start_ms": 83056,
+      "end_ms": 92220,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "Aunt Harriet presided over an invisible army of servants that continuously scrubbed, cleaned, and polished.",
+          "translation": null,
+          "start_ms": 83056,
+          "end_ms": 92220,
+          "slot_start": 0,
+          "slot_end": 90,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "She always referred to them as 'the shifting population', for they came and went with such frequency that I never even got a chance to learn their names.",
+      "translation": "她总是把他们称为“流动人口”，因为他们来来去去如此频繁，我甚至根本没机会记住他们的名字。",
+      "start_ms": 92496,
+      "end_ms": 104380,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "She always referred to them as 'the shifting population',",
+          "translation": null,
+          "start_ms": 92496,
+          "end_ms": 97586,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "for they came and went with such frequency that I never even got a chance to learn their names.",
+          "translation": null,
+          "start_ms": 97586,
+          "end_ms": 104380,
+          "slot_start": 46,
+          "slot_end": 122,
+          "clip": "clips/sentence-11-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "Though my aunt pursued what was, in those days, an enlightened policy, in that she never allowed her domestic staff to work more than eight hours a day, she was extremely difficult to please.",
+      "translation": "尽管我阿姨奉行的是在当时堪称开明的政策——从不让家里的仆人每天工作超过八小时，但她却极难取悦。",
+      "start_ms": 105264,
+      "end_ms": 119520,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "Though my aunt pursued what was, in those days, an enlightened policy,",
+          "translation": null,
+          "start_ms": 105264,
+          "end_ms": 110880,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "in that she never allowed her domestic staff to work more than eight hours a day,",
+          "translation": null,
+          "start_ms": 110880,
+          "end_ms": 116442,
+          "slot_start": 56,
+          "slot_end": 121,
+          "clip": "clips/sentence-12-2.flac"
+        },
+        {
+          "text": "she was extremely difficult to please.",
+          "translation": null,
+          "start_ms": 116442,
+          "end_ms": 119520,
+          "slot_start": 121,
+          "slot_end": 153,
+          "clip": "clips/sentence-12-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "While she always criticized the fickleness of human nature, she carried on an unrelenting search for the ideal servant to the end of her days,even after she had been sadly disillusioned by Bessie.",
+      "translation": "尽管她总在批评人性的善变，她却一生不懈地寻找理想的仆人，直到生命的尽头，甚至在被贝西弄得大失所望之后仍然如此。",
+      "start_ms": 119920,
+      "end_ms": 136160,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "While she always criticized the fickleness of human nature,",
+          "translation": null,
+          "start_ms": 119920,
+          "end_ms": 124662,
+          "slot_start": 0,
+          "slot_end": 50,
+          "clip": "clips/sentence-13-1.flac"
+        },
+        {
+          "text": "she carried on an unrelenting search for the ideal servant to the end of her days,even after she had been sadly disillusioned by Bessie.",
+          "translation": null,
+          "start_ms": 124662,
+          "end_ms": 136160,
+          "slot_start": 50,
+          "slot_end": 161,
+          "clip": "clips/sentence-13-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "Bessie worked for Aunt Harriet for three years.",
+      "translation": "贝西在哈丽特阿姨家工作了三年。",
+      "start_ms": 136944,
+      "end_ms": 140580,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "Bessie worked for Aunt Harriet for three years.",
+          "translation": null,
+          "start_ms": 136944,
+          "end_ms": 140580,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "During that time she so gained my aunt's confidence, that she was put in charge of the domestic staff.",
+      "translation": "在那段时间里，她赢得了我阿姨的充分信任，以至于被委以管理家中仆人的重任。",
+      "start_ms": 140752,
+      "end_ms": 148160,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "During that time she so gained my aunt's confidence,",
+          "translation": null,
+          "start_ms": 140752,
+          "end_ms": 144944,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "that she was put in charge of the domestic staff.",
+          "translation": null,
+          "start_ms": 144944,
+          "end_ms": 148160,
+          "slot_start": 42,
+          "slot_end": 81,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Aunt Harriet could not find words to praise Bessie's industriousness and efficiency.",
+      "translation": "哈丽特阿姨实在找不到合适的词语来赞扬贝西的勤奋和高效。",
+      "start_ms": 148780,
+      "end_ms": 155180,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Aunt Harriet could not find words to praise Bessie's industriousness and efficiency.",
+          "translation": null,
+          "start_ms": 148780,
+          "end_ms": 155180,
+          "slot_start": 0,
+          "slot_end": 71,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "In addition to all her other qualifications, Bessie was an expert cook.",
+      "translation": "除了其他种种资历之外，贝西还是一位烹饪高手。",
+      "start_ms": 155696,
+      "end_ms": 161480,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "In addition to all her other qualifications, Bessie was an expert cook.",
+          "translation": null,
+          "start_ms": 155696,
+          "end_ms": 161480,
+          "slot_start": 0,
+          "slot_end": 58,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "She acted the role of the perfect servant for three years before Aunt Harriet discovered her 'little weakness'.",
+      "translation": "她扮演了“完美仆人”的角色长达三年，直到哈丽特阿姨发现了她的“小缺点”。",
+      "start_ms": 161744,
+      "end_ms": 169760,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "She acted the role of the perfect servant for three years before Aunt Harriet discovered her 'little weakness'.",
+          "translation": null,
+          "start_ms": 161744,
+          "end_ms": 169760,
+          "slot_start": 0,
+          "slot_end": 91,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "After being absent from The Gables for a week, my aunt unexpectedly returned one afternoon with a party of guests and instructed Bessie to prepare dinner.",
+      "translation": "我阿姨离开山墙庄园一周后，有一天下午突然带着一群客人回来了，并吩咐贝西准备晚餐。",
+      "start_ms": 170320,
+      "end_ms": 181580,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "After being absent from The Gables for a week,",
+          "translation": null,
+          "start_ms": 170320,
+          "end_ms": 173720,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "my aunt unexpectedly returned one afternoon with a party of guests and instructed Bessie to prepare dinner.",
+          "translation": null,
+          "start_ms": 173720,
+          "end_ms": 181580,
+          "slot_start": 37,
+          "slot_end": 127,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "Not only was the meal well below the usual standard, but Bessie seemed unable to walk steadily.",
+      "translation": "这顿饭的质量远低于平时的标准；而且贝西似乎也走不稳了。",
+      "start_ms": 181872,
+      "end_ms": 189638,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "Not only was the meal well below the usual standard,",
+          "translation": null,
+          "start_ms": 181872,
+          "end_ms": 186108,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-20-1.flac"
+        },
+        {
+          "text": "but Bessie seemed unable to walk steadily.",
+          "translation": null,
+          "start_ms": 186108,
+          "end_ms": 189638,
+          "slot_start": 42,
+          "slot_end": 77,
+          "clip": "clips/sentence-20-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "She bumped into the furniture and kept mumbling about the guests.",
+      "translation": "她撞到了家具，还不停地嘟囔着客人的事。",
+      "start_ms": 189638,
+      "end_ms": 194100,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "She bumped into the furniture and kept mumbling about the guests.",
+          "translation": null,
+          "start_ms": 189638,
+          "end_ms": 194100,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "When she came in with the last course -- a huge pudding -- she tripped on the carpet and the pudding went flying through the air, narrowly missed my aunt, and crashed on the dining table with considerable force.",
+      "translation": "当她端着最后一道菜——一只巨大的布丁——进来时，她在地毯上绊倒了，布丁飞了出去，险些砸中我阿姨，随后重重地砸在餐桌上。",
+      "start_ms": 194512,
+      "end_ms": 210440,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "When she came in with the last course -- a huge pudding --",
+          "translation": null,
+          "start_ms": 194512,
+          "end_ms": 199112,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-22-1.flac"
+        },
+        {
+          "text": "she tripped on the carpet and the pudding went flying through the air,",
+          "translation": null,
+          "start_ms": 199112,
+          "end_ms": 204080,
+          "slot_start": 42,
+          "slot_end": 99,
+          "clip": "clips/sentence-22-2.flac"
+        },
+        {
+          "text": "narrowly missed my aunt, and crashed on the dining table with considerable force.",
+          "translation": null,
+          "start_ms": 204580,
+          "end_ms": 210440,
+          "slot_start": 99,
+          "slot_end": 166,
+          "clip": "clips/sentence-22-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "Though this caused great mirth among the guests, Aunt Harriet was horrified.",
+      "translation": "虽然这引得客人们哄堂大笑，但哈丽特阿姨却惊骇不已。",
+      "start_ms": 210992,
+      "end_ms": 217500,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "Though this caused great mirth among the guests, Aunt Harriet was horrified.",
+          "translation": null,
+          "start_ms": 210992,
+          "end_ms": 217500,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "She reluctantly came to the conclusion that Bessie was drunk.",
+      "translation": "她很不情愿地得出结论：贝西喝醉了。",
+      "start_ms": 218032,
+      "end_ms": 222600,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "She reluctantly came to the conclusion that Bessie was drunk.",
+          "translation": null,
+          "start_ms": 218032,
+          "end_ms": 222600,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-24.flac"
+        }
+      ]
+    },
+    {
+      "idx": 24,
+      "text": "The guests had, of course, realized this from the moment Bessie opened the door for them and,long before the final catastrophe, had had a difficult time trying to conceal their amusement.",
+      "translation": "当然，从贝西为他们开门的那一刻起，客人们就意识到了这一点；早在最后那场大祸发生之前，他们就一直很难掩饰自己的笑意。",
+      "start_ms": 223056,
+      "end_ms": 237280,
+      "clip": "clips/sentence-25.flac",
+      "segments": [
+        {
+          "text": "The guests had, of course,",
+          "translation": null,
+          "start_ms": 223056,
+          "end_ms": 225490,
+          "slot_start": 0,
+          "slot_end": 20,
+          "clip": "clips/sentence-25-1.flac"
+        },
+        {
+          "text": "realized this from the moment Bessie opened the door for them and,long before the final catastrophe,",
+          "translation": null,
+          "start_ms": 225490,
+          "end_ms": 232700,
+          "slot_start": 20,
+          "slot_end": 103,
+          "clip": "clips/sentence-25-2.flac"
+        },
+        {
+          "text": "had had a difficult time trying to conceal their amusement.",
+          "translation": null,
+          "start_ms": 233040,
+          "end_ms": 237280,
+          "slot_start": 103,
+          "slot_end": 152,
+          "clip": "clips/sentence-25-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 25,
+      "text": "The poor girl was dismissed instantly.",
+      "translation": "那个可怜的女孩立刻就被解雇了。",
+      "start_ms": 237712,
+      "end_ms": 241340,
+      "clip": "clips/sentence-26.flac",
+      "segments": [
+        {
+          "text": "The poor girl was dismissed instantly.",
+          "translation": null,
+          "start_ms": 237712,
+          "end_ms": 241340,
+          "slot_start": 0,
+          "slot_end": 32,
+          "clip": "clips/sentence-26.flac"
+        }
+      ]
+    },
+    {
+      "idx": 26,
+      "text": "After her departure, Aunt Harriet discovered that there were piles of empty wine bottles of all shapes and sizes neatly stacked in what had once been Bessie's wardrobe.",
+      "translation": "她离开后，哈丽特阿姨发现，在曾是贝西衣柜的地方，整齐地堆放着一堆堆形状各异、大小不一的空酒瓶。",
+      "start_ms": 241360,
+      "end_ms": 254340,
+      "clip": "clips/sentence-27.flac",
+      "segments": [
+        {
+          "text": "After her departure,",
+          "translation": null,
+          "start_ms": 241360,
+          "end_ms": 243250,
+          "slot_start": 0,
+          "slot_end": 17,
+          "clip": "clips/sentence-27-1.flac"
+        },
+        {
+          "text": "Aunt Harriet discovered that there were piles of empty wine bottles of all shapes and sizes neatly stacked in what had once been Bessie's wardrobe.",
+          "translation": null,
+          "start_ms": 243250,
+          "end_ms": 254340,
+          "slot_start": 17,
+          "slot_end": 138,
+          "clip": "clips/sentence-27-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 27,
+      "text": "They had mysteriously found their way there from the wine cellar!",
+      "translation": "它们竟然神不知鬼不觉地从酒窖跑到了那里！",
+      "start_ms": 254640,
+      "end_ms": 259080,
+      "clip": "clips/sentence-28.flac",
+      "segments": [
+        {
+          "text": "They had mysteriously found their way there from the wine cellar!",
+          "translation": null,
+          "start_ms": 254640,
+          "end_ms": 259080,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-28.flac"
+        }
+      ]
+    }
+  ]
+}

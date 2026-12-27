@@ -1,0 +1,773 @@
+{
+  "slug": "nce3-48",
+  "book": "nce3",
+  "lesson": 48,
+  "title": "The Silent Village",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 228588,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "In this much-travelled world, there are still thousands of places which are inaccessible to tourists.",
+      "translation": "在这个充满旅行的世界里，仍然有成千上万的地方是游客无法到达的。",
+      "start_ms": 14288,
+      "end_ms": 22280,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "In this much-travelled world, there are still thousands of places which are inaccessible to tourists.",
+          "translation": null,
+          "start_ms": 14288,
+          "end_ms": 22280,
+          "slot_start": 0,
+          "slot_end": 84,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "We always assume that villagers in remote places are friendly and hospitable.",
+      "translation": "我们总是认为偏远地区的村民友好且好客。",
+      "start_ms": 22768,
+      "end_ms": 29100,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "We always assume that villagers in remote places are friendly and hospitable.",
+          "translation": null,
+          "start_ms": 22768,
+          "end_ms": 29100,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "But people who are cut off not only from foreign tourists, but even from their own countrymen can be hostile to travellers.",
+      "translation": "然而，那些不仅与外国游客隔绝、甚至与自己的同胞也隔绝的人，可能会对旅行者怀有敌意。",
+      "start_ms": 29424,
+      "end_ms": 39100,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "But people who are cut off not only from foreign tourists,",
+          "translation": null,
+          "start_ms": 29424,
+          "end_ms": 33960,
+          "slot_start": 0,
+          "slot_end": 47,
+          "clip": "clips/sentence-03-1.flac"
+        },
+        {
+          "text": "but even from their own countrymen can be hostile to travellers.",
+          "translation": null,
+          "start_ms": 33960,
+          "end_ms": 39100,
+          "slot_start": 47,
+          "slot_end": 100,
+          "clip": "clips/sentence-03-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "Visits to really remote villages are seldom enjoyable -- as my wife and I discovered during a tour through the Balkans.",
+      "translation": "真正偏远村庄的游览往往并不愉快——我和妻子在巴尔干半岛旅行时就深有体会。",
+      "start_ms": 39800,
+      "end_ms": 48040,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "Visits to really remote villages are seldom enjoyable --",
+          "translation": null,
+          "start_ms": 39800,
+          "end_ms": 43970,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "as my wife and I discovered during a tour through the Balkans.",
+          "translation": null,
+          "start_ms": 43970,
+          "end_ms": 48040,
+          "slot_start": 46,
+          "slot_end": 96,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "We had spent several days in a small town and visited a number of old churches in the vicinity.",
+      "translation": "我们在一个小镇上待了几天，还参观了附近几座古老的教堂。",
+      "start_ms": 48496,
+      "end_ms": 55300,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "We had spent several days in a small town and visited a number of old churches in the vicinity.",
+          "translation": null,
+          "start_ms": 48496,
+          "end_ms": 55300,
+          "slot_start": 0,
+          "slot_end": 76,
+          "clip": "clips/sentence-05.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "These attracted many visitors, for they were not only of great architectural interest, but contained a large number of beautifully preserved frescoes as well.",
+      "translation": "这些教堂吸引了许多游客，因为它们不仅具有极大的建筑价值，还保存着大量精美的壁画。",
+      "start_ms": 55760,
+      "end_ms": 67020,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "These attracted many visitors, for they were not only of great architectural interest,",
+          "translation": null,
+          "start_ms": 55760,
+          "end_ms": 62026,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "but contained a large number of beautifully preserved frescoes as well.",
+          "translation": null,
+          "start_ms": 62026,
+          "end_ms": 67020,
+          "slot_start": 72,
+          "slot_end": 132,
+          "clip": "clips/sentence-06-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "On the day before our departure, several bus loads of tourists descended on the town.",
+      "translation": "出发前一天，好几辆满载游客的巴士涌进了这个小镇。",
+      "start_ms": 67600,
+      "end_ms": 73940,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "On the day before our departure, several bus loads of tourists descended on the town.",
+          "translation": null,
+          "start_ms": 67600,
+          "end_ms": 73940,
+          "slot_start": 0,
+          "slot_end": 69,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "This was more than we could bear, so we decided to spend our last day exploring the countryside.",
+      "translation": "这让我们难以忍受，于是我们决定在最后一天去乡村探索一番。",
+      "start_ms": 74192,
+      "end_ms": 81340,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "This was more than we could bear,",
+          "translation": null,
+          "start_ms": 74192,
+          "end_ms": 76656,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "so we decided to spend our last day exploring the countryside.",
+          "translation": null,
+          "start_ms": 76656,
+          "end_ms": 81340,
+          "slot_start": 26,
+          "slot_end": 77,
+          "clip": "clips/sentence-08-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Taking a path which led out of the town, we crossed a few fields until we came to a dense wood.",
+      "translation": "我们沿着一条小路离开小镇，穿过几片田野，最终来到了一片茂密的树林。",
+      "start_ms": 82512,
+      "end_ms": 90116,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Taking a path which led out of the town,",
+          "translation": null,
+          "start_ms": 82512,
+          "end_ms": 85740,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-09-1.flac"
+        },
+        {
+          "text": "we crossed a few fields until we came to a dense wood.",
+          "translation": null,
+          "start_ms": 85740,
+          "end_ms": 90116,
+          "slot_start": 31,
+          "slot_end": 73,
+          "clip": "clips/sentence-09-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "We expected the path to end abruptly, but we found that it traced its way through the trees.",
+      "translation": "我们原本以为这条小路会突然中断，但实际上它蜿蜒穿过树林，继续延伸下去。",
+      "start_ms": 90116,
+      "end_ms": 97620,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "We expected the path to end abruptly,",
+          "translation": null,
+          "start_ms": 90116,
+          "end_ms": 93480,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "but we found that it traced its way through the trees.",
+          "translation": null,
+          "start_ms": 93744,
+          "end_ms": 97620,
+          "slot_start": 30,
+          "slot_end": 73,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "We tramped through the wood for over two hours until we arrived at a deep stream.",
+      "translation": "我们穿过树林跋涉了两个多小时，终于来到一条很深的小溪边。",
+      "start_ms": 97936,
+      "end_ms": 104360,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "We tramped through the wood for over two hours until we arrived at a deep stream.",
+          "translation": null,
+          "start_ms": 97936,
+          "end_ms": 104360,
+          "slot_start": 0,
+          "slot_end": 65,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "We could see that the path continued on the other side, but we had no idea how we could get across the stream.",
+      "translation": "我们可以看到小路在另一边继续延伸，但我们完全不知道该如何穿过那条小溪。",
+      "start_ms": 104688,
+      "end_ms": 112820,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "We could see that the path continued on the other side,",
+          "translation": null,
+          "start_ms": 104688,
+          "end_ms": 108760,
+          "slot_start": 0,
+          "slot_end": 44,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "but we had no idea how we could get across the stream.",
+          "translation": null,
+          "start_ms": 108784,
+          "end_ms": 112820,
+          "slot_start": 44,
+          "slot_end": 86,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Suddenly my wife spotted a boat moored to the bank.",
+      "translation": "突然，我的妻子发现有一艘船停靠在岸边。",
+      "start_ms": 113168,
+      "end_ms": 117440,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Suddenly my wife spotted a boat moored to the bank.",
+          "translation": null,
+          "start_ms": 113168,
+          "end_ms": 117440,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "In it there was a boatman fast asleep.",
+      "translation": "船上有一个正在熟睡的船夫。",
+      "start_ms": 117456,
+      "end_ms": 120940,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "In it there was a boatman fast asleep.",
+          "translation": null,
+          "start_ms": 117456,
+          "end_ms": 120940,
+          "slot_start": 0,
+          "slot_end": 30,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "We gently woke him up and asked him to ferry us to the other side.",
+      "translation": "我们轻轻地唤醒了他，请他渡我们到对岸。",
+      "start_ms": 121040,
+      "end_ms": 126340,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "We gently woke him up and asked him to ferry us to the other side.",
+          "translation": null,
+          "start_ms": 121040,
+          "end_ms": 126340,
+          "slot_start": 0,
+          "slot_end": 51,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Though he was reluctant to do so at first, we eventually persuaded him to take us.",
+      "translation": "虽然他起初不情愿，但我们最终还是说服了他载我们过去。",
+      "start_ms": 126384,
+      "end_ms": 132740,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Though he was reluctant to do so at first,",
+          "translation": null,
+          "start_ms": 126384,
+          "end_ms": 129330,
+          "slot_start": 0,
+          "slot_end": 33,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "we eventually persuaded him to take us.",
+          "translation": null,
+          "start_ms": 129330,
+          "end_ms": 132740,
+          "slot_start": 33,
+          "slot_end": 65,
+          "clip": "clips/sentence-16-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "The path led to a tiny village perched on the steep sides of a mountain.",
+      "translation": "这条小路通向一个坐落在陡峭山坡上的小村庄。",
+      "start_ms": 132944,
+      "end_ms": 138500,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "The path led to a tiny village perched on the steep sides of a mountain.",
+          "translation": null,
+          "start_ms": 132944,
+          "end_ms": 138500,
+          "slot_start": 0,
+          "slot_end": 57,
+          "clip": "clips/sentence-17.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "The place consisted of a straggling unmade road which was lined on either side by small houses.",
+      "translation": "这个地方有一条蜿蜒曲折、尚未铺好的道路，道路两旁排列着一些小房子。",
+      "start_ms": 138992,
+      "end_ms": 146300,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "The place consisted of a straggling unmade road which was lined on either side by small houses.",
+          "translation": null,
+          "start_ms": 138992,
+          "end_ms": 146300,
+          "slot_start": 0,
+          "slot_end": 78,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "Even under a clear blue sky, the village looked forbidding, as all the houses were built of grey mud bricks.",
+      "translation": "即使是在晴朗的蓝天下，这个村庄看起来依然令人望而生畏，因为所有的房屋都是用灰色的泥砖建造的。",
+      "start_ms": 146576,
+      "end_ms": 155460,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "Even under a clear blue sky, the village looked forbidding,",
+          "translation": null,
+          "start_ms": 146576,
+          "end_ms": 151604,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "as all the houses were built of grey mud bricks.",
+          "translation": null,
+          "start_ms": 151604,
+          "end_ms": 155460,
+          "slot_start": 48,
+          "slot_end": 86,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "The village seemed deserted, the only sign of life being an ugly-looking black goat on a short length of rope tied to a tree in a field nearby.",
+      "translation": "这个村庄似乎空无一人，唯一的生命迹象是一只模样丑陋的黑山羊，它被一根短绳拴在附近田野里的一棵树上。",
+      "start_ms": 155792,
+      "end_ms": 168080,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "The village seemed deserted,",
+          "translation": null,
+          "start_ms": 155792,
+          "end_ms": 158204,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-20-1.flac"
+        },
+        {
+          "text": "the only sign of life being an ugly-looking black goat on a short length of rope tied to a tree in a field nearby.",
+          "translation": null,
+          "start_ms": 158204,
+          "end_ms": 168080,
+          "slot_start": 24,
+          "slot_end": 113,
+          "clip": "clips/sentence-20-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "Sitting down on a dilapidated wooden fence near the field, we opened a couple of tins of sardines and had a picnic lunch.",
+      "translation": "我们在田野旁一道破旧的木栅栏上坐下，打开两罐沙丁鱼，吃了一顿野餐午餐。",
+      "start_ms": 168816,
+      "end_ms": 178260,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "Sitting down on a dilapidated wooden fence near the field,",
+          "translation": null,
+          "start_ms": 168816,
+          "end_ms": 173208,
+          "slot_start": 0,
+          "slot_end": 48,
+          "clip": "clips/sentence-21-1.flac"
+        },
+        {
+          "text": "we opened a couple of tins of sardines and had a picnic lunch.",
+          "translation": null,
+          "start_ms": 173208,
+          "end_ms": 178260,
+          "slot_start": 48,
+          "slot_end": 97,
+          "clip": "clips/sentence-21-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "All at once, I noticed that my wife seemed to be filled with alarm.",
+      "translation": "突然间，我注意到妻子似乎惊恐万分。",
+      "start_ms": 178544,
+      "end_ms": 184360,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "All at once, I noticed that my wife seemed to be filled with alarm.",
+          "translation": null,
+          "start_ms": 178544,
+          "end_ms": 184360,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "Looking up I saw that we were surrounded by children in rags who were looking at us silently as we ate.",
+      "translation": "我抬头一看，发现我们被一群衣衫褴褛的孩子围住了，我们吃东西时，他们默默地看着我们。",
+      "start_ms": 184432,
+      "end_ms": 192420,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "Looking up I saw that we were surrounded by children in rags who were looking at us silently as we ate.",
+          "translation": null,
+          "start_ms": 184432,
+          "end_ms": 192420,
+          "slot_start": 0,
+          "slot_end": 82,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "We offered them food and spoke to them kindly, but they remained motionless.",
+      "translation": "我们给他们食物，和蔼地跟他们说话，但他们依然一动不动。",
+      "start_ms": 192976,
+      "end_ms": 199280,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "We offered them food and spoke to them kindly, but they remained motionless.",
+          "translation": null,
+          "start_ms": 192976,
+          "end_ms": 199280,
+          "slot_start": 0,
+          "slot_end": 62,
+          "clip": "clips/sentence-24.flac"
+        }
+      ]
+    },
+    {
+      "idx": 24,
+      "text": "I concluded that they were simply shy of strangers.",
+      "translation": "我得出结论：他们只是对陌生人感到害羞而已。",
+      "start_ms": 199600,
+      "end_ms": 203460,
+      "clip": "clips/sentence-25.flac",
+      "segments": [
+        {
+          "text": "I concluded that they were simply shy of strangers.",
+          "translation": null,
+          "start_ms": 199600,
+          "end_ms": 203460,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-25.flac"
+        }
+      ]
+    },
+    {
+      "idx": 25,
+      "text": "When we later walked down the main street of the village, we were followed by a silent procession of children.",
+      "translation": "后来，当我们沿着村庄的主街走去时，一群沉默的孩子跟在我们后面。",
+      "start_ms": 203824,
+      "end_ms": 211680,
+      "clip": "clips/sentence-26.flac",
+      "segments": [
+        {
+          "text": "When we later walked down the main street of the village,",
+          "translation": null,
+          "start_ms": 203824,
+          "end_ms": 207820,
+          "slot_start": 0,
+          "slot_end": 46,
+          "clip": "clips/sentence-26-1.flac"
+        },
+        {
+          "text": "we were followed by a silent procession of children.",
+          "translation": null,
+          "start_ms": 207984,
+          "end_ms": 211680,
+          "slot_start": 46,
+          "slot_end": 89,
+          "clip": "clips/sentence-26-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 26,
+      "text": "The village which had seemed deserted, immediately came to life.",
+      "translation": "这个原本看似荒无人烟的村庄立刻变得热闹起来。",
+      "start_ms": 212176,
+      "end_ms": 217540,
+      "clip": "clips/sentence-27.flac",
+      "segments": [
+        {
+          "text": "The village which had seemed deserted, immediately came to life.",
+          "translation": null,
+          "start_ms": 212176,
+          "end_ms": 217540,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-27.flac"
+        }
+      ]
+    },
+    {
+      "idx": 27,
+      "text": "Faces appeared at windows.",
+      "translation": "窗口出现了一张张面孔。",
+      "start_ms": 218280,
+      "end_ms": 220160,
+      "clip": "clips/sentence-28.flac",
+      "segments": [
+        {
+          "text": "Faces appeared at windows.",
+          "translation": null,
+          "start_ms": 218280,
+          "end_ms": 220160,
+          "slot_start": 0,
+          "slot_end": 22,
+          "clip": "clips/sentence-28.flac"
+        }
+      ]
+    },
+    {
+      "idx": 28,
+      "text": "Men in shirt sleeves stood outside their houses and glared at us.",
+      "translation": "穿着衬衫的男人们站在自家屋外，怒视着我们。",
+      "start_ms": 220160,
+      "end_ms": 225424,
+      "clip": "clips/sentence-29.flac",
+      "segments": [
+        {
+          "text": "Men in shirt sleeves stood outside their houses and glared at us.",
+          "translation": null,
+          "start_ms": 220160,
+          "end_ms": 225424,
+          "slot_start": 0,
+          "slot_end": 53,
+          "clip": "clips/sentence-29.flac"
+        }
+      ]
+    },
+    {
+      "idx": 29,
+      "text": "Old women in black shawls peered at us from doorways.",
+      "translation": "披着黑色披肩的老妇人从门口窥视着我们。",
+      "start_ms": 225424,
+      "end_ms": 230260,
+      "clip": "clips/sentence-30.flac",
+      "segments": [
+        {
+          "text": "Old women in black shawls peered at us from doorways.",
+          "translation": null,
+          "start_ms": 225424,
+          "end_ms": 230260,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-30.flac"
+        }
+      ]
+    },
+    {
+      "idx": 30,
+      "text": "The most frightening thing of all was that not a sound could be heard.",
+      "translation": "最可怕的是，竟然一点声音都听不到。",
+      "start_ms": 230448,
+      "end_ms": 236120,
+      "clip": "clips/sentence-31.flac",
+      "segments": [
+        {
+          "text": "The most frightening thing of all was that not a sound could be heard.",
+          "translation": null,
+          "start_ms": 230448,
+          "end_ms": 236120,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-31.flac"
+        }
+      ]
+    },
+    {
+      "idx": 31,
+      "text": "There was no doubt that we were unwelcome visitors.",
+      "translation": "毫无疑问，我们是不受欢迎的访客。",
+      "start_ms": 236368,
+      "end_ms": 240960,
+      "clip": "clips/sentence-32.flac",
+      "segments": [
+        {
+          "text": "There was no doubt that we were unwelcome visitors.",
+          "translation": null,
+          "start_ms": 236368,
+          "end_ms": 240960,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-32.flac"
+        }
+      ]
+    },
+    {
+      "idx": 32,
+      "text": "We needed no further warning.",
+      "translation": "我们不需要任何进一步的警告。",
+      "start_ms": 241232,
+      "end_ms": 243860,
+      "clip": "clips/sentence-33.flac",
+      "segments": [
+        {
+          "text": "We needed no further warning.",
+          "translation": null,
+          "start_ms": 241232,
+          "end_ms": 243860,
+          "slot_start": 0,
+          "slot_end": 24,
+          "clip": "clips/sentence-33.flac"
+        }
+      ]
+    },
+    {
+      "idx": 33,
+      "text": "Turning back down the main street, we quickened our pace and made our way rapidly towards the stream where we hoped the boatman was waiting.",
+      "translation": "我们转身沿着主街往回走，加快了步伐，迅速朝小溪走去，希望船夫还在那里等着我们。",
+      "start_ms": 243920,
+      "end_ms": 254100,
+      "clip": "clips/sentence-34.flac",
+      "segments": [
+        {
+          "text": "Turning back down the main street,",
+          "translation": null,
+          "start_ms": 243920,
+          "end_ms": 246404,
+          "slot_start": 0,
+          "slot_end": 28,
+          "clip": "clips/sentence-34-1.flac"
+        },
+        {
+          "text": "we quickened our pace and made our way rapidly towards the stream where we hoped the boatman was waiting.",
+          "translation": null,
+          "start_ms": 246404,
+          "end_ms": 254100,
+          "slot_start": 28,
+          "slot_end": 114,
+          "clip": "clips/sentence-34-2.flac"
+        }
+      ]
+    }
+  ]
+}

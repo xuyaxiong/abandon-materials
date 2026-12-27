@@ -1,0 +1,566 @@
+{
+  "slug": "nce3-53",
+  "book": "nce3",
+  "lesson": 53,
+  "title": "In the Public Interest",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 216940,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "The Scandinavian countries are much admired all over the world for their enlightened social policies.",
+      "translation": "斯堪的纳维亚国家因其开明的社会政策而受到全世界的广泛赞誉。",
+      "start_ms": 15504,
+      "end_ms": 22720,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "The Scandinavian countries are much admired all over the world for their enlightened social policies.",
+          "translation": null,
+          "start_ms": 15504,
+          "end_ms": 22720,
+          "slot_start": 0,
+          "slot_end": 86,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Sweden has evolved an excellent system for protecting the individual citizen from highhanded or incompetent public officers.",
+      "translation": "瑞典已经建立了一套非常完善的制度，旨在保护公民免受专横或无能的公职人员的侵害。",
+      "start_ms": 23056,
+      "end_ms": 32360,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Sweden has evolved an excellent system for protecting the individual citizen from highhanded or incompetent public officers.",
+          "translation": null,
+          "start_ms": 23056,
+          "end_ms": 32360,
+          "slot_start": 0,
+          "slot_end": 107,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "The system has worked so well, that it has been adopted in other countries too.",
+      "translation": "该系统运行得非常出色，因此也被其他国家采纳使用了。",
+      "start_ms": 32960,
+      "end_ms": 39000,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "The system has worked so well, that it has been adopted in other countries too.",
+          "translation": null,
+          "start_ms": 32960,
+          "end_ms": 39000,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "The Swedes were the first to recognize that public officials like civil servants, police officers, health inspectors or tax-collectors can make mistakes or act over-zealously in the belief that they are serving the public.",
+      "translation": "瑞典人最早认识到，公务员、警察、卫生检查员或税务员等公职人员也会犯错，或者自以为是在为公众服务而表现得过于热心。",
+      "start_ms": 39888,
+      "end_ms": 56820,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "The Swedes were the first to recognize that public officials like civil servants, police officers,",
+          "translation": null,
+          "start_ms": 39888,
+          "end_ms": 47340,
+          "slot_start": 0,
+          "slot_end": 82,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "health inspectors or tax-collectors can make mistakes or act over-zealously in the belief that they are serving the public.",
+          "translation": null,
+          "start_ms": 47340,
+          "end_ms": 56820,
+          "slot_start": 82,
+          "slot_end": 184,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "As long ago as 1809, the Swedish Parliament introduced a scheme to safeguard the interest of the individual.",
+      "translation": "早在1809年，瑞典议会就出台了一项旨在保护个人权益的方案。",
+      "start_ms": 57040,
+      "end_ms": 66140,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "As long ago as 1809,",
+          "translation": null,
+          "start_ms": 57040,
+          "end_ms": 60280,
+          "slot_start": 0,
+          "slot_end": 15,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "the Swedish Parliament introduced a scheme to safeguard the interest of the individual.",
+          "translation": null,
+          "start_ms": 60340,
+          "end_ms": 66140,
+          "slot_start": 15,
+          "slot_end": 89,
+          "clip": "clips/sentence-05-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "A parliamentary committee representing all political parties appoints a person who is suitably qualified to investigate private grievances against the State.",
+      "translation": "一个代表所有政党的议会委员会，会任命一位具备适当资格的人来调查公民对政府提出的个人投诉。",
+      "start_ms": 66384,
+      "end_ms": 78160,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "A parliamentary committee representing all political parties appoints a person who is suitably qualified to investigate private grievances against the State.",
+          "translation": null,
+          "start_ms": 66384,
+          "end_ms": 78160,
+          "slot_start": 0,
+          "slot_end": 136,
+          "clip": "clips/sentence-06.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "The official title of the person is 'Justiteombudsman', but the Swedes commonly refer to him as the 'J.O.' or 'Ombudsman'.",
+      "translation": "这个人的正式头衔是“司法监察专员”，但瑞典人通常称他为“J.O.”或“监察专员”。",
+      "start_ms": 78460,
+      "end_ms": 88700,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "The official title of the person is 'Justiteombudsman',",
+          "translation": null,
+          "start_ms": 78460,
+          "end_ms": 82940,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-07-1.flac"
+        },
+        {
+          "text": "but the Swedes commonly refer to him as the 'J.O.' or 'Ombudsman'.",
+          "translation": null,
+          "start_ms": 82992,
+          "end_ms": 88700,
+          "slot_start": 45,
+          "slot_end": 93,
+          "clip": "clips/sentence-07-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "The Ombudsman is not subject to political pressure.",
+      "translation": "监察专员不受政治压力的影响。",
+      "start_ms": 89168,
+      "end_ms": 93340,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "The Ombudsman is not subject to political pressure.",
+          "translation": null,
+          "start_ms": 89168,
+          "end_ms": 93340,
+          "slot_start": 0,
+          "slot_end": 43,
+          "clip": "clips/sentence-08.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "He investigates complaints large and small that come to him from all levels of society.",
+      "translation": "他负责调查来自社会各个阶层的各种投诉，无论这些投诉的规模大小如何。",
+      "start_ms": 93460,
+      "end_ms": 99860,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "He investigates complaints large and small that come to him from all levels of society.",
+          "translation": null,
+          "start_ms": 93460,
+          "end_ms": 99860,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "As complaints must be made in writing, the Ombudsman receives an average of 1,200 letters a year.",
+      "translation": "由于投诉必须以书面形式提出，因此监察专员每年平均会收到 1,200 封来信。",
+      "start_ms": 99984,
+      "end_ms": 108200,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "As complaints must be made in writing,",
+          "translation": null,
+          "start_ms": 99984,
+          "end_ms": 102720,
+          "slot_start": 0,
+          "slot_end": 31,
+          "clip": "clips/sentence-10-1.flac"
+        },
+        {
+          "text": "the Ombudsman receives an average of 1,200 letters a year.",
+          "translation": null,
+          "start_ms": 102760,
+          "end_ms": 108200,
+          "slot_start": 31,
+          "slot_end": 78,
+          "clip": "clips/sentence-10-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "He has eight lawyer assistants to help him and he examines every single letter in detail.",
+      "translation": "他有八名律师助理协助他工作，他会仔细审查每一封信的内容。",
+      "start_ms": 108432,
+      "end_ms": 115660,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "He has eight lawyer assistants to help him and he examines every single letter in detail.",
+          "translation": null,
+          "start_ms": 108432,
+          "end_ms": 115660,
+          "slot_start": 0,
+          "slot_end": 73,
+          "clip": "clips/sentence-11.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "There is nothing secretive about the Ombudsman's work, for his correspondence is open to public inspection.",
+      "translation": "监察专员的工作没有任何保密性；他的所有通信记录都可供公众查阅。",
+      "start_ms": 115984,
+      "end_ms": 123960,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "There is nothing secretive about the Ombudsman's work,",
+          "translation": null,
+          "start_ms": 115984,
+          "end_ms": 119818,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "for his correspondence is open to public inspection.",
+          "translation": null,
+          "start_ms": 119818,
+          "end_ms": 123960,
+          "slot_start": 45,
+          "slot_end": 89,
+          "clip": "clips/sentence-12-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "If a citizen's complaint is justified, the Ombudsman will act on his behalf.",
+      "translation": "如果公民的投诉是合理的，监察专员将会代表该公民采取行动。",
+      "start_ms": 124176,
+      "end_ms": 130540,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "If a citizen's complaint is justified, the Ombudsman will act on his behalf.",
+          "translation": null,
+          "start_ms": 124176,
+          "end_ms": 130540,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "The action he takes varies according to the nature of the complaint.",
+      "translation": "他采取的行动会根据投诉的性质而有所不同。",
+      "start_ms": 130928,
+      "end_ms": 135540,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "The action he takes varies according to the nature of the complaint.",
+          "translation": null,
+          "start_ms": 130928,
+          "end_ms": 135540,
+          "slot_start": 0,
+          "slot_end": 56,
+          "clip": "clips/sentence-14.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "He may gently reprimand an official or even suggest to parliament that a law be altered.",
+      "translation": "他可能会温和地告诫某位官员，甚至向议会提出修改法律的建议。",
+      "start_ms": 135600,
+      "end_ms": 142640,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "He may gently reprimand an official or even suggest to parliament that a law be altered.",
+          "translation": null,
+          "start_ms": 135600,
+          "end_ms": 142640,
+          "slot_start": 0,
+          "slot_end": 72,
+          "clip": "clips/sentence-15.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "The following case is a typical example of the Ombudsman's work.",
+      "translation": "以下案例是监察专员工作的典型例子。",
+      "start_ms": 142896,
+      "end_ms": 148520,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "The following case is a typical example of the Ombudsman's work.",
+          "translation": null,
+          "start_ms": 142896,
+          "end_ms": 148520,
+          "slot_start": 0,
+          "slot_end": 52,
+          "clip": "clips/sentence-16.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "A foreigner living in a Swedish village wrote to the Ombudsman complaining that he had been ill-treated by the police, simply because he was a foreigner.",
+      "translation": "一位住在瑞典某个村庄的外国人写信给监察专员，投诉自己仅仅因为是外国人而受到警方的虐待。",
+      "start_ms": 149020,
+      "end_ms": 159820,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "A foreigner living in a Swedish village wrote to the Ombudsman complaining that he had been ill-treated by the police,",
+          "translation": null,
+          "start_ms": 149020,
+          "end_ms": 157000,
+          "slot_start": 0,
+          "slot_end": 97,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "simply because he was a foreigner.",
+          "translation": null,
+          "start_ms": 157000,
+          "end_ms": 159820,
+          "slot_start": 97,
+          "slot_end": 125,
+          "clip": "clips/sentence-17-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "The Ombudsman immediately wrote to the Chief of Police in the district asking him to send a record of the case.",
+      "translation": "监察专员立即致函该地区的警察局长，要求他提供该案件的记录。",
+      "start_ms": 160080,
+      "end_ms": 168920,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "The Ombudsman immediately wrote to the Chief of Police in the district asking him to send a record of the case.",
+          "translation": null,
+          "start_ms": 160080,
+          "end_ms": 168920,
+          "slot_start": 0,
+          "slot_end": 90,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "There was nothing in the record to show that the foreigner's complaint was justified and the Chief of Police strongly denied the accusation.",
+      "translation": "记录中没有任何内容表明那位外国人的投诉是合理的，而警察局长强烈否认了这一指控。",
+      "start_ms": 169104,
+      "end_ms": 179800,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "There was nothing in the record to show that the foreigner's complaint was justified and the Chief of Police strongly denied the accusation.",
+          "translation": null,
+          "start_ms": 169104,
+          "end_ms": 179800,
+          "slot_start": 0,
+          "slot_end": 116,
+          "clip": "clips/sentence-19.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "It was impossible for the Ombudsman to take action, but when he received a similar complaint from another foreigner in the same village, he immediately sent one of his lawyers to investigate the matter.",
+      "translation": "监察专员无法采取行动，但当他收到同一村庄另一名外国人的类似投诉时，他立即派自己的一名律师去调查此事。",
+      "start_ms": 180240,
+      "end_ms": 194600,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "It was impossible for the Ombudsman to take action,",
+          "translation": null,
+          "start_ms": 180240,
+          "end_ms": 184244,
+          "slot_start": 0,
+          "slot_end": 42,
+          "clip": "clips/sentence-20-1.flac"
+        },
+        {
+          "text": "but when he received a similar complaint from another foreigner in the same village,",
+          "translation": null,
+          "start_ms": 184244,
+          "end_ms": 189748,
+          "slot_start": 42,
+          "slot_end": 112,
+          "clip": "clips/sentence-20-2.flac"
+        },
+        {
+          "text": "he immediately sent one of his lawyers to investigate the matter.",
+          "translation": null,
+          "start_ms": 189748,
+          "end_ms": 194600,
+          "slot_start": 112,
+          "slot_end": 166,
+          "clip": "clips/sentence-20-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "The lawyer ascertained that a policeman had indeed dealt roughly with foreigners on several occasions.",
+      "translation": "律师证实，确实有警察曾多次粗暴对待外国人。",
+      "start_ms": 194704,
+      "end_ms": 202660,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "The lawyer ascertained that a policeman had indeed dealt roughly with foreigners on several occasions.",
+          "translation": null,
+          "start_ms": 194704,
+          "end_ms": 202660,
+          "slot_start": 0,
+          "slot_end": 87,
+          "clip": "clips/sentence-21.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "The fact that the policeman was prejudiced against foreigners could not be recorded in the official files.",
+      "translation": "这名警察对外国人存在偏见这一事实，无法被记录在官方文件中。",
+      "start_ms": 202896,
+      "end_ms": 210140,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "The fact that the policeman was prejudiced against foreigners could not be recorded in the official files.",
+          "translation": null,
+          "start_ms": 202896,
+          "end_ms": 210140,
+          "slot_start": 0,
+          "slot_end": 89,
+          "clip": "clips/sentence-22.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "It was only possible for the Ombudsman to find this out by sending one of his representatives to check the facts.",
+      "translation": "只有通过派遣他的代表去核实事实，监察专员才得以发现这一情况。",
+      "start_ms": 210224,
+      "end_ms": 219216,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "It was only possible for the Ombudsman to find this out by sending one of his representatives to check the facts.",
+          "translation": null,
+          "start_ms": 210224,
+          "end_ms": 219216,
+          "slot_start": 0,
+          "slot_end": 92,
+          "clip": "clips/sentence-23.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "The policeman in question was severely reprimanded and was informed that if any further complaints were lodged against him, he would be prosecuted.",
+      "translation": "涉事警察受到了严厉斥责，并被告知，如果再有针对他的投诉，他将被起诉。",
+      "start_ms": 219888,
+      "end_ms": 230980,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "The policeman in question was severely reprimanded and was informed that if any further complaints were lodged against him,",
+          "translation": null,
+          "start_ms": 219888,
+          "end_ms": 229256,
+          "slot_start": 0,
+          "slot_end": 104,
+          "clip": "clips/sentence-24-1.flac"
+        },
+        {
+          "text": "he would be prosecuted.",
+          "translation": null,
+          "start_ms": 229256,
+          "end_ms": 230980,
+          "slot_start": 104,
+          "slot_end": 123,
+          "clip": "clips/sentence-24-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 24,
+      "text": "The Ombudsman's prompt action at once put an end to an unpleasant practice which might have gone unnoticed.",
+      "translation": "监察专员的迅速行动立即制止了这一原本可能不被察觉的不良做法。",
+      "start_ms": 231440,
+      "end_ms": 240160,
+      "clip": "clips/sentence-25.flac",
+      "segments": [
+        {
+          "text": "The Ombudsman's prompt action at once put an end to an unpleasant practice which might have gone unnoticed.",
+          "translation": null,
+          "start_ms": 231440,
+          "end_ms": 240160,
+          "slot_start": 0,
+          "slot_end": 88,
+          "clip": "clips/sentence-25.flac"
+        }
+      ]
+    }
+  ]
+}

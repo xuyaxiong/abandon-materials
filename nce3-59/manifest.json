@@ -1,0 +1,682 @@
+{
+  "slug": "nce3-59",
+  "book": "nce3",
+  "lesson": 59,
+  "title": "Collecting",
+  "source": "音频与 LRC：tangx/New-Concept-English 新概念英语第3册美音（MP3+LRC）；译文：magang0425/NCE 中英对照 LRC；课文原文：五份公开文本源多数投票（xushengfeng/rmbw-book、DawnEve/IELTS、Lovecanon/nce、fracicsowang/new_concept_English、yangsimin/new-concept-english）",
+  "duration_ms": 219196,
+  "sentences": [
+    {
+      "idx": 0,
+      "text": "People tend to amass possessions, sometimes without being aware of doing so.",
+      "translation": "人们往往会积累财物，有时甚至自己都没有意识到这一点。",
+      "start_ms": 16784,
+      "end_ms": 22560,
+      "clip": "clips/sentence-01.flac",
+      "segments": [
+        {
+          "text": "People tend to amass possessions, sometimes without being aware of doing so.",
+          "translation": null,
+          "start_ms": 16784,
+          "end_ms": 22560,
+          "slot_start": 0,
+          "slot_end": 63,
+          "clip": "clips/sentence-01.flac"
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "text": "Indeed they can have a delightful surprise when they find something useful which they did not know they owned.",
+      "translation": "确实，当他们发现某些自己原本不知道拥有的、但却很实用的东西时，会感到非常惊喜。",
+      "start_ms": 22640,
+      "end_ms": 29920,
+      "clip": "clips/sentence-02.flac",
+      "segments": [
+        {
+          "text": "Indeed they can have a delightful surprise when they find something useful which they did not know they owned.",
+          "translation": null,
+          "start_ms": 22640,
+          "end_ms": 29920,
+          "slot_start": 0,
+          "slot_end": 91,
+          "clip": "clips/sentence-02.flac"
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "text": "Those who never have to move house become indiscriminate collectors of what can only be described as clutter.",
+      "translation": "那些从不必搬家的人，会成为不加选择的收集者，收集那些只能被称作杂物的东西。",
+      "start_ms": 30352,
+      "end_ms": 37560,
+      "clip": "clips/sentence-03.flac",
+      "segments": [
+        {
+          "text": "Those who never have to move house become indiscriminate collectors of what can only be described as clutter.",
+          "translation": null,
+          "start_ms": 30352,
+          "end_ms": 37560,
+          "slot_start": 0,
+          "slot_end": 91,
+          "clip": "clips/sentence-03.flac"
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "text": "They leave unwanted objects in drawers, cupboards and attics for years, in the belief that they may one day need just those very things.",
+      "translation": "他们把不需要的物品放在抽屉、橱柜或阁楼里多年，认为有朝一日自己可能会用到那些东西。",
+      "start_ms": 37936,
+      "end_ms": 47680,
+      "clip": "clips/sentence-04.flac",
+      "segments": [
+        {
+          "text": "They leave unwanted objects in drawers, cupboards and attics for years,",
+          "translation": null,
+          "start_ms": 37936,
+          "end_ms": 42968,
+          "slot_start": 0,
+          "slot_end": 59,
+          "clip": "clips/sentence-04-1.flac"
+        },
+        {
+          "text": "in the belief that they may one day need just those very things.",
+          "translation": null,
+          "start_ms": 42968,
+          "end_ms": 47680,
+          "slot_start": 59,
+          "slot_end": 110,
+          "clip": "clips/sentence-04-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "text": "As they grow old, people also accumulate belongings for two other reasons, lack of physical and mental energy, both of which are essential in turning out and throwing away, and sentiment.",
+      "translation": "随着年龄的增长，人们积累物品还有另外两个原因：一是缺乏体力和精力——清理和扔掉东西都离不开这两者；二是情感因素。",
+      "start_ms": 48048,
+      "end_ms": 62580,
+      "clip": "clips/sentence-05.flac",
+      "segments": [
+        {
+          "text": "As they grow old, people also accumulate belongings for two other reasons,",
+          "translation": null,
+          "start_ms": 48048,
+          "end_ms": 54160,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-05-1.flac"
+        },
+        {
+          "text": "lack of physical and mental energy,",
+          "translation": null,
+          "start_ms": 54512,
+          "end_ms": 57010,
+          "slot_start": 61,
+          "slot_end": 90,
+          "clip": "clips/sentence-05-2.flac"
+        },
+        {
+          "text": "both of which are essential in turning out and throwing away, and sentiment.",
+          "translation": null,
+          "start_ms": 57010,
+          "end_ms": 62580,
+          "slot_start": 90,
+          "slot_end": 152,
+          "clip": "clips/sentence-05-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "text": "Things owned for a long time are full of associations with the past, perhaps with relatives who are dead, and so they gradually acquire a value beyond their true worth.",
+      "translation": "拥有已久的东西充满了与过去的联系，也许是与已故亲属的联系，因此它们逐渐具有了超出其真实价值的价值。",
+      "start_ms": 63216,
+      "end_ms": 75280,
+      "clip": "clips/sentence-06.flac",
+      "segments": [
+        {
+          "text": "Things owned for a long time are full of associations with the past,",
+          "translation": null,
+          "start_ms": 63216,
+          "end_ms": 68146,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-06-1.flac"
+        },
+        {
+          "text": "perhaps with relatives who are dead,",
+          "translation": null,
+          "start_ms": 68146,
+          "end_ms": 70726,
+          "slot_start": 55,
+          "slot_end": 85,
+          "clip": "clips/sentence-06-2.flac"
+        },
+        {
+          "text": "and so they gradually acquire a value beyond their true worth.",
+          "translation": null,
+          "start_ms": 70726,
+          "end_ms": 75280,
+          "slot_start": 85,
+          "slot_end": 136,
+          "clip": "clips/sentence-06-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "text": "Some things are collected deliberately in the home in an attempt to avoid waste.",
+      "translation": "有些物品是人们特意在家里收集起来的，目的是避免浪费。",
+      "start_ms": 75792,
+      "end_ms": 81000,
+      "clip": "clips/sentence-07.flac",
+      "segments": [
+        {
+          "text": "Some things are collected deliberately in the home in an attempt to avoid waste.",
+          "translation": null,
+          "start_ms": 75792,
+          "end_ms": 81000,
+          "slot_start": 0,
+          "slot_end": 66,
+          "clip": "clips/sentence-07.flac"
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "text": "Among these I would list string and brown paper, kept by thrifty people when a parcel has been opened, to save buying these two requisites.",
+      "translation": "在这些物品中，我会列出细绳和牛皮纸——节俭的人在拆开包裹后会把它们留起来，以免再买这两样必需品。",
+      "start_ms": 81140,
+      "end_ms": 90560,
+      "clip": "clips/sentence-08.flac",
+      "segments": [
+        {
+          "text": "Among these I would list string and brown paper,",
+          "translation": null,
+          "start_ms": 81140,
+          "end_ms": 84354,
+          "slot_start": 0,
+          "slot_end": 39,
+          "clip": "clips/sentence-08-1.flac"
+        },
+        {
+          "text": "kept by thrifty people when a parcel has been opened,",
+          "translation": null,
+          "start_ms": 84354,
+          "end_ms": 87810,
+          "slot_start": 39,
+          "slot_end": 82,
+          "clip": "clips/sentence-08-2.flac"
+        },
+        {
+          "text": "to save buying these two requisites.",
+          "translation": null,
+          "start_ms": 87810,
+          "end_ms": 90560,
+          "slot_start": 82,
+          "slot_end": 112,
+          "clip": "clips/sentence-08-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "text": "Collecting small items can easily become a mania.",
+      "translation": "收集小物件很容易演变成一种难以自拔的癖好。",
+      "start_ms": 91120,
+      "end_ms": 95060,
+      "clip": "clips/sentence-09.flac",
+      "segments": [
+        {
+          "text": "Collecting small items can easily become a mania.",
+          "translation": null,
+          "start_ms": 91120,
+          "end_ms": 95060,
+          "slot_start": 0,
+          "slot_end": 41,
+          "clip": "clips/sentence-09.flac"
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "text": "I know someone who always cuts sketches out from newspapers of model clothes that she would like to buy if she had the money.",
+      "translation": "我认识一个人，她总是从报纸上剪下模特服装的图样，要是她有钱，她想买下这些衣服。",
+      "start_ms": 95248,
+      "end_ms": 103220,
+      "clip": "clips/sentence-10.flac",
+      "segments": [
+        {
+          "text": "I know someone who always cuts sketches out from newspapers of model clothes that she would like to buy if she had the money.",
+          "translation": null,
+          "start_ms": 95248,
+          "end_ms": 103220,
+          "slot_start": 0,
+          "slot_end": 101,
+          "clip": "clips/sentence-10.flac"
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "text": "As she is not rich, the chances that she will ever be able to afford such purchases are remote; but she is never sufficiently strong-minded to be able to stop the practice.",
+      "translation": "由于她并不富裕，她买得起这类东西的可能性微乎其微；但她的意志又不够坚定，始终无法停止这种做法。",
+      "start_ms": 103536,
+      "end_ms": 116760,
+      "clip": "clips/sentence-11.flac",
+      "segments": [
+        {
+          "text": "As she is not rich,",
+          "translation": null,
+          "start_ms": 103536,
+          "end_ms": 105640,
+          "slot_start": 0,
+          "slot_end": 14,
+          "clip": "clips/sentence-11-1.flac"
+        },
+        {
+          "text": "the chances that she will ever be able to afford such purchases are remote;",
+          "translation": null,
+          "start_ms": 105712,
+          "end_ms": 111220,
+          "slot_start": 14,
+          "slot_end": 75,
+          "clip": "clips/sentence-11-2.flac"
+        },
+        {
+          "text": "but she is never sufficiently strong-minded to be able to stop the practice.",
+          "translation": null,
+          "start_ms": 111600,
+          "end_ms": 116760,
+          "slot_start": 75,
+          "slot_end": 137,
+          "clip": "clips/sentence-11-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "text": "It is a harmless habit, but it litters up her desk to such an extent that every time she opens it, loose bits of paper fall out in every direction.",
+      "translation": "这其实是个无伤大雅的习惯，但这个习惯让她的书桌变得非常杂乱——每次她打开书桌时，散乱的纸片就会向四面八方掉出来。",
+      "start_ms": 116912,
+      "end_ms": 128080,
+      "clip": "clips/sentence-12.flac",
+      "segments": [
+        {
+          "text": "It is a harmless habit,",
+          "translation": null,
+          "start_ms": 116912,
+          "end_ms": 118896,
+          "slot_start": 0,
+          "slot_end": 18,
+          "clip": "clips/sentence-12-1.flac"
+        },
+        {
+          "text": "but it litters up her desk to such an extent that every time she opens it,",
+          "translation": null,
+          "start_ms": 118896,
+          "end_ms": 124578,
+          "slot_start": 18,
+          "slot_end": 76,
+          "clip": "clips/sentence-12-2.flac"
+        },
+        {
+          "text": "loose bits of paper fall out in every direction.",
+          "translation": null,
+          "start_ms": 124578,
+          "end_ms": 128080,
+          "slot_start": 76,
+          "slot_end": 115,
+          "clip": "clips/sentence-12-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "text": "Collecting as a serious hobby is quite different and has many advantages.",
+      "translation": "把收藏当作一项认真的爱好则完全不同，而且有许多好处。",
+      "start_ms": 128976,
+      "end_ms": 134480,
+      "clip": "clips/sentence-13.flac",
+      "segments": [
+        {
+          "text": "Collecting as a serious hobby is quite different and has many advantages.",
+          "translation": null,
+          "start_ms": 128976,
+          "end_ms": 134480,
+          "slot_start": 0,
+          "slot_end": 61,
+          "clip": "clips/sentence-13.flac"
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "text": "It provides relaxation for leisure hours, as just looking at one's treasures is always a joy.",
+      "translation": "它为休闲时光带来放松，因为光是欣赏自己的藏品就总是一种乐趣。",
+      "start_ms": 134832,
+      "end_ms": 142240,
+      "clip": "clips/sentence-14.flac",
+      "segments": [
+        {
+          "text": "It provides relaxation for leisure hours,",
+          "translation": null,
+          "start_ms": 134832,
+          "end_ms": 138324,
+          "slot_start": 0,
+          "slot_end": 35,
+          "clip": "clips/sentence-14-1.flac"
+        },
+        {
+          "text": "as just looking at one's treasures is always a joy.",
+          "translation": null,
+          "start_ms": 138324,
+          "end_ms": 142240,
+          "slot_start": 35,
+          "slot_end": 75,
+          "clip": "clips/sentence-14-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "text": "One does not have to go outside for amusement, since the collection is housed at home.",
+      "translation": "人们不必外出寻找娱乐，因为藏品就收藏在家中。",
+      "start_ms": 142448,
+      "end_ms": 148460,
+      "clip": "clips/sentence-15.flac",
+      "segments": [
+        {
+          "text": "One does not have to go outside for amusement,",
+          "translation": null,
+          "start_ms": 142448,
+          "end_ms": 145758,
+          "slot_start": 0,
+          "slot_end": 37,
+          "clip": "clips/sentence-15-1.flac"
+        },
+        {
+          "text": "since the collection is housed at home.",
+          "translation": null,
+          "start_ms": 145758,
+          "end_ms": 148460,
+          "slot_start": 37,
+          "slot_end": 69,
+          "clip": "clips/sentence-15-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "text": "Whatever it consists of, stamps, records, first editions of books, china, glass, antique furniture, pictures, model cars, stuffed birds, toy animals, there is always something to do in connection with it, from finding the right place for the latest addition, to verifying facts in reference books.",
+      "translation": "无论收藏的是什么——邮票、唱片、初版书、瓷器、玻璃器皿、古董家具、画作、模型汽车、鸟类标本、玩具动物——总有一些与之相关的事情要做，从为新添的藏品找到合适的位置，到在参考书中核实事实。",
+      "start_ms": 148496,
+      "end_ms": 173160,
+      "clip": "clips/sentence-16.flac",
+      "segments": [
+        {
+          "text": "Whatever it consists of, stamps, records, first editions of books, china, glass, antique furniture, pictures,",
+          "translation": null,
+          "start_ms": 148496,
+          "end_ms": 159600,
+          "slot_start": 0,
+          "slot_end": 87,
+          "clip": "clips/sentence-16-1.flac"
+        },
+        {
+          "text": "model cars, stuffed birds, toy animals,",
+          "translation": null,
+          "start_ms": 159620,
+          "end_ms": 163140,
+          "slot_start": 87,
+          "slot_end": 118,
+          "clip": "clips/sentence-16-2.flac"
+        },
+        {
+          "text": "there is always something to do in connection with it,",
+          "translation": null,
+          "start_ms": 163152,
+          "end_ms": 166704,
+          "slot_start": 118,
+          "slot_end": 162,
+          "clip": "clips/sentence-16-3.flac"
+        },
+        {
+          "text": "from finding the right place for the latest addition, to verifying facts in reference books.",
+          "translation": null,
+          "start_ms": 167120,
+          "end_ms": 173160,
+          "slot_start": 162,
+          "slot_end": 238,
+          "clip": "clips/sentence-16-4.flac"
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "text": "This hobby educates one not only in the chosen subject, but also in general matters which have some bearing on it.",
+      "translation": "这个爱好不仅能使人在所选的主题方面得到教益，还能使人了解与之有一定关系的一般性知识。",
+      "start_ms": 173360,
+      "end_ms": 181488,
+      "clip": "clips/sentence-17.flac",
+      "segments": [
+        {
+          "text": "This hobby educates one not only in the chosen subject,",
+          "translation": null,
+          "start_ms": 173360,
+          "end_ms": 177736,
+          "slot_start": 0,
+          "slot_end": 45,
+          "clip": "clips/sentence-17-1.flac"
+        },
+        {
+          "text": "but also in general matters which have some bearing on it.",
+          "translation": null,
+          "start_ms": 177736,
+          "end_ms": 181488,
+          "slot_start": 45,
+          "slot_end": 92,
+          "clip": "clips/sentence-17-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "text": "There are also other benefits.",
+      "translation": "还有其他一些好处。",
+      "start_ms": 181776,
+      "end_ms": 184400,
+      "clip": "clips/sentence-18.flac",
+      "segments": [
+        {
+          "text": "There are also other benefits.",
+          "translation": null,
+          "start_ms": 181776,
+          "end_ms": 184400,
+          "slot_start": 0,
+          "slot_end": 25,
+          "clip": "clips/sentence-18.flac"
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "text": "One wants to meet like-minded collectors, to get advice, to compare notes, to exchange articles, to show off the latest find.",
+      "translation": "人们想结识志同道合的收藏者，征求建议，交流心得，交换物品，展示最新发现的藏品。",
+      "start_ms": 184656,
+      "end_ms": 193720,
+      "clip": "clips/sentence-19.flac",
+      "segments": [
+        {
+          "text": "One wants to meet like-minded collectors, to get advice, to compare notes, to exchange articles,",
+          "translation": null,
+          "start_ms": 184656,
+          "end_ms": 191376,
+          "slot_start": 0,
+          "slot_end": 77,
+          "clip": "clips/sentence-19-1.flac"
+        },
+        {
+          "text": "to show off the latest find.",
+          "translation": null,
+          "start_ms": 191376,
+          "end_ms": 193720,
+          "slot_start": 77,
+          "slot_end": 99,
+          "clip": "clips/sentence-19-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "text": "So one's circle of friends grows.",
+      "translation": "因此，一个人的朋友圈子会逐渐扩大。",
+      "start_ms": 194032,
+      "end_ms": 196460,
+      "clip": "clips/sentence-20.flac",
+      "segments": [
+        {
+          "text": "So one's circle of friends grows.",
+          "translation": null,
+          "start_ms": 194032,
+          "end_ms": 196460,
+          "slot_start": 0,
+          "slot_end": 26,
+          "clip": "clips/sentence-20.flac"
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "text": "Soon the hobby leads to travel, perhaps to a meeting in another town, possibly a trip abroad in search of a rare specimen, for collectors are not confined to any one country.",
+      "translation": "很快，这项爱好会带来旅行的机会——也许是去另一个城镇参加聚会，也许是到国外寻找罕见的标本，因为收藏者并不局限于某一个国家。",
+      "start_ms": 196720,
+      "end_ms": 210014,
+      "clip": "clips/sentence-21.flac",
+      "segments": [
+        {
+          "text": "Soon the hobby leads to travel, perhaps to a meeting in another town,",
+          "translation": null,
+          "start_ms": 196720,
+          "end_ms": 201800,
+          "slot_start": 0,
+          "slot_end": 55,
+          "clip": "clips/sentence-21-1.flac"
+        },
+        {
+          "text": "possibly a trip abroad in search of a rare specimen,",
+          "translation": null,
+          "start_ms": 202192,
+          "end_ms": 206078,
+          "slot_start": 55,
+          "slot_end": 97,
+          "clip": "clips/sentence-21-2.flac"
+        },
+        {
+          "text": "for collectors are not confined to any one country.",
+          "translation": null,
+          "start_ms": 206078,
+          "end_ms": 210014,
+          "slot_start": 97,
+          "slot_end": 139,
+          "clip": "clips/sentence-21-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "text": "Over the years, one may well become an authority on one's hobby and will very probably be asked to give informal talks to little gatherings and then, if successful, to larger audiences.",
+      "translation": "多年下来，一个人很可能会成为自己爱好方面的权威，并且很可能被邀请在小型聚会上作非正式演讲；如果讲得成功，还会被邀请向更多听众演讲。",
+      "start_ms": 210014,
+      "end_ms": 224100,
+      "clip": "clips/sentence-22.flac",
+      "segments": [
+        {
+          "text": "Over the years,",
+          "translation": null,
+          "start_ms": 210014,
+          "end_ms": 211472,
+          "slot_start": 0,
+          "slot_end": 12,
+          "clip": "clips/sentence-22-1.flac"
+        },
+        {
+          "text": "one may well become an authority on one's hobby and will very probably be asked to give informal talks to little gatherings and then,",
+          "translation": null,
+          "start_ms": 211472,
+          "end_ms": 220850,
+          "slot_start": 12,
+          "slot_end": 120,
+          "clip": "clips/sentence-22-2.flac"
+        },
+        {
+          "text": "if successful, to larger audiences.",
+          "translation": null,
+          "start_ms": 220850,
+          "end_ms": 224100,
+          "slot_start": 120,
+          "slot_end": 149,
+          "clip": "clips/sentence-22-3.flac"
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "text": "In this way self-confidence grows, first from mastering a subject, then from being able to talk about it.",
+      "translation": "就这样，自信心逐渐增强：首先来自对某一主题的掌握，然后来自能够谈论它。",
+      "start_ms": 224496,
+      "end_ms": 233520,
+      "clip": "clips/sentence-23.flac",
+      "segments": [
+        {
+          "text": "In this way self-confidence grows, first from mastering a subject,",
+          "translation": null,
+          "start_ms": 224496,
+          "end_ms": 230462,
+          "slot_start": 0,
+          "slot_end": 54,
+          "clip": "clips/sentence-23-1.flac"
+        },
+        {
+          "text": "then from being able to talk about it.",
+          "translation": null,
+          "start_ms": 230462,
+          "end_ms": 233520,
+          "slot_start": 54,
+          "slot_end": 84,
+          "clip": "clips/sentence-23-2.flac"
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "text": "Collecting, by occupying spare time so constructively, makes a person contented, with no time for boredom.",
+      "translation": "收藏以如此富有建设性的方式占用闲暇时间，使人感到满足，没有时间感到无聊。",
+      "start_ms": 233616,
+      "end_ms": 243040,
+      "clip": "clips/sentence-24.flac",
+      "segments": [
+        {
+          "text": "Collecting, by occupying spare time so constructively, makes a person contented,",
+          "translation": null,
+          "start_ms": 233616,
+          "end_ms": 240912,
+          "slot_start": 0,
+          "slot_end": 67,
+          "clip": "clips/sentence-24-1.flac"
+        },
+        {
+          "text": "with no time for boredom.",
+          "translation": null,
+          "start_ms": 240912,
+          "end_ms": 243040,
+          "slot_start": 67,
+          "slot_end": 87,
+          "clip": "clips/sentence-24-2.flac"
+        }
+      ]
+    }
+  ]
+}
